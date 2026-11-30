@@ -4,13 +4,9 @@
  "currency": "USD",
  "source": "Yahoo Finance",
  "frequency": "daily closes",
- "from": "2025-11-26",
+ "from": "2025-11-28",
  "to": "2026-11-25",
  "closes": [
-  {
-   "time": "2025-11-26",
-   "value": 180.26
-  },
   {
    "time": "2025-11-28",
    "value": 177.0
