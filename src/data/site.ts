@@ -3,7 +3,7 @@
 
 export type Lang = 'ja' | 'en';
 
-export const NAME = 'J-Core Research by Ken';
+export const NAME = 'J-Core Fundamental Research';
 
 // Role line — used verbatim wherever a tagline is needed.
 export const TAGLINE =
@@ -11,7 +11,7 @@ export const TAGLINE =
 
 // TODO: once the custom domain is registered and mail is set up,
 // replace this placeholder with hello@<your-domain>.
-export const EMAIL_PLACEHOLDER = 'hello@kenmorozumi.com';
+export const EMAIL_PLACEHOLDER = 'hello@jcoreresearch.com';
 
 export interface Channel {
   name: string;
