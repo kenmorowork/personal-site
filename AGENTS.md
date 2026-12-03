@@ -29,7 +29,8 @@ src/
   pages/
     ja/  en/               One folder per language; every page exists in both
     index.astro            Root language redirect
-wrangler.jsonc             Cloudflare deploy config (assets = ./dist)
+wrangler.jsonc             Cloudflare deploy config (assets = ./dist, worker first)
+worker/index.js            Redirects kenmorozumi.com to jcoreresearch.com, else serves ./dist
 ```
 
 The site is bilingual. Every content item exists twice: a Japanese
