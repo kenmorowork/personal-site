@@ -4,13 +4,9 @@
  "currency": "JPY",
  "source": "Yahoo Finance",
  "frequency": "daily closes",
- "from": "2025-12-03",
- "to": "2026-12-02",
+ "from": "2025-12-04",
+ "to": "2026-12-03",
  "closes": [
-  {
-   "time": "2025-12-03",
-   "value": 3856.0
-  },
   {
    "time": "2025-12-04",
    "value": 3882.0
@@ -974,6 +970,10 @@
   {
    "time": "2026-12-02",
    "value": 3330.0
+  },
+  {
+   "time": "2026-12-03",
+   "value": 3346.0
   }
  ]
 }
