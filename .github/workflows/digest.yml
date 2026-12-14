@@ -1,12 +1,20 @@
 # Builds the morning and evening news digest editions and pushes them to main,
-# which deploys the site. Runs at 07:30 and 18:30 JST (GitHub may start it a
-# few minutes late). See docs/NEWS-DIGEST.md.
+# which deploys the site. See docs/NEWS-DIGEST.md.
+#
+# GitHub often starts scheduled runs late, and sometimes skips one (the first
+# 07:30 run on 2026-12-15 had not started 27 minutes later). So each edition is
+# tried three times, at minutes off the busy :00 and :30 marks. A try finds the
+# edition already made and stops, so only the first one that runs does work.
 name: News digest
 
 on:
   schedule:
-    - cron: "30 22 * * *"  # 07:30 JST, morning edition
-    - cron: "30 9 * * *"   # 18:30 JST, evening edition
+    - cron: "12 22 * * *"  # 07:12 JST, morning edition
+    - cron: "42 22 * * *"  # 07:42 JST, morning retry
+    - cron: "12 23 * * *"  # 08:12 JST, morning retry
+    - cron: "12 9 * * *"   # 18:12 JST, evening edition
+    - cron: "42 9 * * *"   # 18:42 JST, evening retry
+    - cron: "12 10 * * *"  # 19:12 JST, evening retry
   workflow_dispatch:
     inputs:
       date:
