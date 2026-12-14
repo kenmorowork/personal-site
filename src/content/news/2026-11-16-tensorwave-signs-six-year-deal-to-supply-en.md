@@ -1,7 +1,7 @@
 ---
 title: "TensorWave signs six-year deal to supply OpenAI with 457MW of AMD-powered AI capacity"
 date: 2026-11-16
-sector: "AIDC / Neocloud"
+sector: "AI & Data Centres"
 summary: "TensorWave announced on 16 Nov a six-year agreement to provide OpenAI with 457 megawatts of dedicated IT capacity across multiple US data-centre sites, powered by AMD Instinct MI455X GPUs in purpose-built AMD Helios rack-scale systems and operated as single-tenant capacity."
 externalUrl: "https://www.financialcontent.com/article/bizwire-2026-11-16-tensorwave-announces-agreement-with-openai-to-deliver-more-than-450mw-of-amd-powered-ai-infrastructure"
 lang: en

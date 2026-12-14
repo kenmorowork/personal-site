@@ -1,30 +1,14 @@
 ---
-title: "Samsung and Rainbow Robotics are building a five-finger direct-drive humanoid hand for a prototype debut at CES 2027"
+title: "サムスン電子とレインボーロボティクス、5指のダイレクトドライブ人型ロボットハンドを開発　CES 2027で試作機を披露へ"
 date: 2026-11-22
-sector: "Heavy Equipment"
-summary: "South Korea's Newsworks reported on 16 Nov (via The Robotics Media, updated 22 Nov) that Samsung Electronics and its wholly owned Rainbow Robotics are building a humanoid hand with five fingers, each driven by its own motor, sensing grip force through motor current rather than a separate touch…"
+sector: "Machinery & Heavy Industry"
+summary: "韓国のニュースワークスが11月16日に報じた（The Robotics Media経由、11月22日更新）ところによると、サムスン電子と完全子会社のレインボーロボティクスは、5本の指をそれぞれ専用のモーターで駆動し、別個の触覚センサーではなくモーター電流で把持力を検知する人型ロボットハンドを開発している。"
 externalUrl: "https://theroboticsmedia.com/article/samsung-humanoid-robot-five-finger-hand-ces-2027"
 lang: ja
 ---
 
-South Korea's Newsworks reported on 16 Nov (via The Robotics Media, updated 22 Nov) that Samsung Electronics and its wholly owned Rainbow Robotics are building a humanoid hand with five fingers, each driven by its own motor, sensing grip force through motor current rather than a separate touch sensor. The project sits in Samsung's Future Robot Promotion Group under Oh Jun-ho, with Seoul National University and Ajou University input; Samsung plans to show industrial and home-use applications at CES 2027 in January. Grip strength, battery life and pricing are not disclosed, and the report is based on sourcing rather than an official Samsung release.
+韓国のニュースワークスが11月16日に報じた（The Robotics Media経由、11月22日更新）ところによると、サムスン電子と完全子会社のレインボーロボティクスは、5本の指をそれぞれ専用のモーターで駆動し、別個の触覚センサーではなくモーター電流で把持力を検知する人型ロボットハンドを開発している。プロジェクトはオ・ジュンホ氏が率いるサムスンの未来ロボット推進団に属し、ソウル大学と亜洲大学も参画している。サムスンは1月のCES 2027で産業用と家庭用の用途を披露する計画である。把持力、バッテリー持続時間、価格は開示されておらず、報道はサムスンの公式発表ではなく関係者への取材に基づく。
 
-**Why it matters:** A five-finger, direct-drive hand that senses grip through motor current would remove a separate touch sensor from the design; the CES 2027 prototype is the checkpoint, with grip strength, battery life and pricing still undisclosed and the report based on sourcing rather than an official Samsung release.
+**なぜ重要か：** モーター電流で把持力を検知する5指のダイレクトドライブ・ハンドが実現すれば、設計から別個の触覚センサーがなくなる。CES 2027の試作機が確認点となるが、把持力、バッテリー持続時間、価格はまだ開示されておらず、報道はサムスンの公式発表ではなく関係者への取材に基づく。
 
-Source: The Robotics Media · updated 22 Nov 2026 (citing Newsworks, 16 Nov 2026) — [original article](https://theroboticsmedia.com/article/samsung-humanoid-robot-five-finger-hand-ces-2027)
-
-
-
----
-
-
-
-**三星与Rainbow Robotics开发五指直驱人形机器人手，计划在CES 2027首秀**
-
-
-
-据韩国Newsworks 11月16日报道（The Robotics Media 11月22日更新），三星电子与其全资子公司Rainbow Robotics正在开发五指直驱人形机器人手，每根手指由独立电机驱动，并通过电机电流感知握力，无需单独触觉传感器。项目由三星未来机器人推进团（吴俊浩负责）主导，首尔大学与亚洲大学研究人员参与；三星计划在2027年1月CES上展示工业与家用两种应用。握力、续航与售价尚未披露，该报道基于消息人士而非三星官方发布。
-
-
-
-五指直驱、通过电机电流感知握力的设计有望省去单独的触觉传感器；CES 2027的原型展示是检验点，握力、续航与售价仍未披露，且报道基于消息人士而非三星官方发布。
+出典：The Robotics Media・2026年11月22日更新（ニュースワークス、2026年11月16日を引用） — [元記事](https://theroboticsmedia.com/article/samsung-humanoid-robot-five-finger-hand-ces-2027)

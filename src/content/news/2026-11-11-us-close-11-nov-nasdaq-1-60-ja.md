@@ -1,30 +1,14 @@
 ---
-title: "US close, 11 Nov: Nasdaq +1.60%, SOX +5.66% as CoreWeave's beat revives the AI trade"
+title: "11月11日の米国株：ナスダック1.60%高、SOX指数5.66%高　コアウィーブの好決算でAI関連の買いが復活"
 date: 2026-11-11
 sector: "Semiconductors"
-summary: "US stocks rose on 11 Nov: the S&amp;P 500 +1.31% to 7,619.38, the Nasdaq +1.60% to 25,466.19 and the Dow +0.49% to 52,486.49."
+summary: "11月11日の米国株は上昇した。S&P500は1.31%高の7,619.38、ナスダック総合指数は1.60%高の25,466.19、ダウ工業株30種平均は0.49%高の52,486.49だった。"
 externalUrl: "https://www.tradingkey.com/analysis/stocks/us-stocks/262301417-us-stock-nasdaq-rallies-coreweave-earnings-nvidia-stock-rebound-tradingkey"
 lang: ja
 ---
 
-US stocks rose on 11 Nov: the S&amp;P 500 +1.31% to 7,619.38, the Nasdaq +1.60% to 25,466.19 and the Dow +0.49% to 52,486.49. The Philadelphia Semiconductor Index rose 5.66% to 10,564.11, with all 30 constituents higher — Arm +12.05%, Micron +11.89%, Intel +7.46%, AMD +7.32%, Lam Research +6.07% and Applied Materials +6.05%. CoreWeave surged 24.71% to $60.77 after Q3 revenue of $3.661bn beat the ~$3.54bn consensus and it raised 2026 revenue guidance to $13.0–13.3bn. Nvidia rose 2.87% to $173.73 after falling nearly 10% over the first two days of the week. The VIX fell about 10% to 17.49. Figures: TradingKey US close, 11 Nov 2026.
+11月11日の米国株は上昇した。S&P500は1.31%高の7,619.38、ナスダック総合指数は1.60%高の25,466.19、ダウ工業株30種平均は0.49%高の52,486.49だった。フィラデルフィア半導体株指数（SOX）は5.66%高の10,564.11で、構成30銘柄がすべて上昇した。アームは12.05%高、マイクロン・テクノロジーは11.89%高、インテルは7.46%高、AMDは7.32%高、ラムリサーチは6.07%高、アプライド・マテリアルズは6.05%高である。コアウィーブは、第3四半期売上高36億6100万ドルが市場予想の約35億4000万ドルを上回り、2026年の売上高見通しを130億～133億ドルに引き上げたことで24.71%急騰し、60.77ドルとなった。エヌビディアは週初の2日間で10%近く下落した後、2.87%高の173.73ドルとなった。VIX指数は約10%低下して17.49となった。数値：TradingKey米国市場引け、2026年11月11日。
 
-**Why it matters:** A broad chip rebound, not a single-name bounce — all 30 SOX names rose — after CoreWeave's beat-and-raise eased the debt-funded AI capex fear that drove last week's selloff. Tonight's test is whether Nebius, Cisco and Applied Materials confirm the same demand.
+**なぜ重要か：** SOX指数の30銘柄すべてが上昇しており、単一銘柄の反発ではなく半導体株全体の反発である。コアウィーブの好決算と見通し引き上げが、先週の売りを招いた借入依存のAI設備投資への懸念を和らげた。今夜の試金石は、ネビウス、シスコシステムズ、アプライド・マテリアルズが同じ需要を確認するかどうかである。
 
-Source: TradingKey US close · 11 Nov 2026 — [original article](https://www.tradingkey.com/analysis/stocks/us-stocks/262301417-us-stock-nasdaq-rallies-coreweave-earnings-nvidia-stock-rebound-tradingkey)
-
-
-
----
-
-
-
-**美股11月11日收盘：纳斯达克+1.60%，费城半导体指数+5.66%，CoreWeave超预期带动AI交易回暖**
-
-
-
-美股11月11日上涨：标普500指数+1.31%至7619.38点，纳斯达克指数+1.60%至25466.19点，道琼斯指数+0.49%至52486.49点。费城半导体指数上涨5.66%至10564.11点，30只成分股全部上涨——Arm +12.05%、美光+11.89%、英特尔+7.46%、AMD +7.32%、泛林+6.07%、应用材料+6.05%。CoreWeave三季度收入36.61亿美元，高于约35.4亿美元的市场预期，并将2026年收入指引上调至130–133亿美元，股价大涨24.71%至60.77美元。英伟达在前两个交易日累计下跌近10%后反弹2.87%至173.73美元。VIX下跌约10%至17.49。数据来源：TradingKey美股收盘，2026年11月11日。
-
-
-
-这是一轮普涨的芯片反弹，而非单一股票反弹——费城半导体指数30只成分股全部上涨。CoreWeave超预期并上调指引，缓解了上周抛售背后的债务融资AI资本开支担忧。今晚的考验是Nebius、思科与应用材料能否确认同样的需求。
+出典：TradingKey米国市場引け、2026年11月11日 — [元記事](https://www.tradingkey.com/analysis/stocks/us-stocks/262301417-us-stock-nasdaq-rallies-coreweave-earnings-nvidia-stock-rebound-tradingkey)

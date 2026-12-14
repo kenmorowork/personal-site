@@ -1,20 +1,14 @@
 ---
-title: "Tsukuba Seiko raised sales by 32.1% to ¥424 million on a large stage order"
+title: "筑波精工、大型ステージ受注で売上高予想を32.1%引き上げ4億2400万円に"
 date: 2026-12-11
 sector: "Semiconductors"
-summary: "Tsukuba Seiko (6596) raised its FY3/2027 sales forecast by 32.1% to ¥424 million and operating profit from ¥4 million to ¥92 million, turning every profit line positive against a prior-year net loss of ¥49 million. The driver was a stage order of about ¥249 million from an overseas semiconductor maker, of which about ¥199 million is due to be booked this fiscal year."
+summary: "筑波精工（6596）は2027年3月期の売上高予想を32.1%引き上げて4億2400万円とし、営業利益予想を400万円から9200万円に引き上げた。前期の4900万円の純損失に対し、すべての利益段階が黒字となる。けん引役は海外半導体メーカーからの約2億4900万円のステージ受注で、うち約1億9900万円を今期に計上する予定である。"
 externalUrl: "https://finance.yahoo.co.jp/news/detail/884b4fc4b51cd982898d91eb481072e38a4fa237"
 lang: ja
 ---
 
-Ordinary profit was raised from ¥3 million to ¥91 million and net profit from ¥2 million to ¥91 million, lifting the earnings-per-share forecast from ¥0.58 to ¥24.07. Sales above break-even flow directly into profit, the company said.
+経常利益予想は300万円から9100万円に、純利益予想は200万円から9100万円に引き上げられ、1株利益予想は0.58円から24.07円となった。同社によると、損益分岐点を超える売上高はそのまま利益に結び付く。
 
-**Why it matters:** A single semiconductor stage order remakes the whole year for a company of this size, showing how direct the chip-equipment link is at the small end of the supply chain.
+**なぜ重要か：** 半導体向けステージの受注1件がこの規模の会社の1年を一変させており、サプライチェーンの小規模企業の層で半導体装置との結び付きがいかに直接的かを示している。
 
-Source: Yahoo Finance Japan / Fisco · 10 Dec 2026 — [original article](https://finance.yahoo.co.jp/news/detail/884b4fc4b51cd982898d91eb481072e38a4fa237)
-
----
-
-**筑波精工凭借载台大单将销售额预期上调32.1%至4.24亿日元**
-
-筑波精工（6596）将2027年3月期销售额预期上调32.1%至4.24亿日元，营业利润从400万日元上调至9,200万日元，各利润项目均转为盈利，上年同期净亏损4,900万日元。推动因素是海外半导体厂商约2.49亿日元的载台订单，其中约1.99亿日元将在本财年确认。
+出典：Yahoo!ファイナンス／フィスコ（2026年12月10日） — [元記事](https://finance.yahoo.co.jp/news/detail/884b4fc4b51cd982898d91eb481072e38a4fa237)

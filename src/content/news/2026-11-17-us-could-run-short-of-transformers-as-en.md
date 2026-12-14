@@ -1,7 +1,7 @@
 ---
 title: "US could run short of transformers as early as 2027, a Johns Hopkins study finds; data centres drive two-thirds of the shortfall"
 date: 2026-11-17
-sector: "Power & Optics"
+sector: "Power & Energy"
 summary: "A Johns Hopkins University study published 17 Nov in Cell Reports Sustainability finds the US could run short of copper as early as next year and of transformers and other grid equipment soon after."
 externalUrl: "https://hub.jhu.edu/2026/11/17/transformer-shortages-loom-for-strained-us-power-grid/"
 lang: en

@@ -1,21 +1,14 @@
 ---
-title: "South Korea's annual exports pass $1 trillion for the first time, led by chips at $396.8bn — 42.7% of the total in January-October"
+title: "韓国の年間輸出が初めて1兆ドル突破　半導体が3968億ドルでけん引、1〜10月の全体の42.7%"
 date: 2026-11-24
 sector: "Semiconductors"
-summary: "Korea's trade ministry said cumulative 2026 exports topped $1 trillion on 19 Nov, making Korea the fourth country to reach that level after the US, China and Germany. Chip exports nearly tripled in January-October to $396.8bn, or 42.7% of all exports."
+summary: "韓国の通商当局は、2026年の累計輸出額が11月19日に1兆ドルを超えたと発表した。米国、中国、ドイツに次いで4カ国目となる。半導体輸出は1〜10月に約3倍の3968億ドルに達し、輸出全体の42.7%を占めた。"
 externalUrl: "https://bits-and-bites.com/en/semiconductor-briefing-en-2026-11-24/"
 lang: ja
 ---
 
-Korea's trade ministry said cumulative 2026 exports topped $1 trillion on 19 Nov, making Korea the fourth country to reach that level after the US, China and Germany. Chip exports nearly tripled in January-October to $396.8bn, or 42.7% of all exports. Figures: Korea trade ministry, as reported 24 Nov 2026.
+韓国の通商当局は、2026年の累計輸出額が11月19日に1兆ドルを超えたと発表した。米国、中国、ドイツに次いで4カ国目となる。半導体輸出は1〜10月に約3倍の3968億ドルに達し、輸出全体の42.7%を占めた。数値の出所：韓国の通商当局（2026年11月24日報道）。
 
-**Why it matters:** One industry now carries more than two-fifths of a major exporter's shipments — the demand side of the AI memory cycle, and its concentration risk, in a single number.
+**なぜ重要か：** 1つの産業が主要輸出国の出荷の5分の2超を担っている。AIメモリーサイクルの需要面と、その集中リスクが1つの数字に表れている。
 
-Source: Korea trade ministry via Bits & Bites semiconductor briefing · 24 Nov 2026 — [original article](https://bits-and-bites.com/en/semiconductor-briefing-en-2026-11-24/)
-
-
----
-
-**韩国年度出口首次突破1万亿美元，半导体达3968亿美元、占1至10月出口的42.7%**
-
-韩国产业通商部称，2026年累计出口于11月19日突破1万亿美元，韩国成为继美国、中国、德国之后第四个达到这一规模的国家。1至10月芯片出口增至3968亿美元，接近三倍，占出口总额的42.7%。
+出典：韓国の通商当局（Bits & Bites半導体ブリーフィング経由、2026年11月24日） — [元記事](https://bits-and-bites.com/en/semiconductor-briefing-en-2026-11-24/)

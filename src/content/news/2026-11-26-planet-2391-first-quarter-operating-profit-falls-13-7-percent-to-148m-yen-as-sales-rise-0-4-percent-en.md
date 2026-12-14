@@ -1,7 +1,7 @@
 ---
 title: "Planet (2391) first-quarter operating profit falls 13.7% to ¥148m as sales rise 0.4% to ¥798m"
 date: 2026-11-26
-sector: "Services"
+sector: "Consumer & Services"
 summary: "Planet (2391) reported first-quarter sales of ¥798m, up 0.4% year on year, with operating profit down 13.7% to ¥148m, ordinary profit down 10.0% to ¥161m and net profit down 11.6% to ¥106m for the August-October quarter. Total assets were ¥6,477m and net assets ¥5,500m at the quarter-end."
 externalUrl: "https://disclosure.catr.jp/companies/faa12/47072/tdnet/2095c/800013"
 lang: en

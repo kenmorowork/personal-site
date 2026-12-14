@@ -1,30 +1,14 @@
 ---
-title: "Tokyo Ohka raises full-year OP to ¥63.5bn as AI-server demand lifts materials and chemicals"
+title: "東京応化工業、通期営業益を635億円に上方修正　AIサーバー需要で材料・薬品が伸長"
 date: 2026-11-10
 sector: "Semiconductors"
-summary: "Jan–Sep 2026 sales ¥217.5bn (+25.9% y/y), operating profit ¥46.0bn (+44.4%), net income ¥32.1bn (+45.7%). Full-year guidance raised: sales ¥291bn→¥300bn, operating profit ¥60.6bn→¥63.5bn — the mid-term plan's final-year target now seen a year early, driven by AI-server data-centre demand."
+summary: "2026年1〜9月期の売上高は2175億円（前年同期比25.9%増）、営業利益は460億円（44.4%増）、純利益は321億円（45.7%増）だった。通期予想は売上高を2910億円から3000億円へ、営業利益を606億円から635億円へ引き上げた。AIサーバー向けデータセンター需要に押され、中期経営計画の最終年度目標を1年前倒しで達成する見通しとなった。"
 externalUrl: "https://news.jp/i/1492762717148463729"
 lang: ja
 ---
 
-Jan–Sep 2026 sales ¥217.5bn (+25.9% y/y), operating profit ¥46.0bn (+44.4%), net income ¥32.1bn (+45.7%). Full-year guidance raised: sales ¥291bn→¥300bn, operating profit ¥60.6bn→¥63.5bn — the mid-term plan's final-year target now seen a year early, driven by AI-server data-centre demand. Figures: Tokyo Ohka Q3 filing via NEWSjp, 10 Nov 2026.
+2026年1〜9月期の売上高は2175億円（前年同期比25.9%増）、営業利益は460億円（44.4%増）、純利益は321億円（45.7%増）だった。通期予想は売上高を2910億円から3000億円へ、営業利益を606億円から635億円へ引き上げた。AIサーバー向けデータセンター需要に押され、中期経営計画の最終年度目標を1年前倒しで達成する見通しとなった。数値：東京応化工業の第3四半期決算（NEWSjp経由）、2026年11月10日。
 
-**Why it matters:** Watch: electronic functional materials (+27.3% y/y) vs high-purity chemicals (+23.3%) mix — materials are confirming the wafer-start strength behind the equipment names.
+**なぜ重要か：** 注目点は、エレクトロニクス機能材料（前年同期比27.3%増）と高純度化学薬品（23.3%増）の構成である。装置銘柄の背景にあるウエハー投入の強さを、材料側も裏付けている。
 
-Source: NEWSjp · 10 Nov — [original article](https://news.jp/i/1492762717148463729)
-
-
-
----
-
-
-
-**东京应化上调全年营业利润至635亿日元，AI服务器需求拉动材料与化学品**
-
-
-
-2026年1–9月销售额2175亿日元（同比+25.9%），营业利润460亿日元（+44.4%），净利润321亿日元（+45.7%）。全年指引上调：销售额由2910亿上调至3000亿日元，营业利润由606亿上调至635亿日元——中期计划最终年度目标有望提前一年达成，主因是AI服务器数据中心需求。数据来源：东京应化三季度决算（NEWSjp），2026年11月10日。
-
-
-
-关注：电子功能材料（+27.3%）与高纯度化学品（+23.3%）的结构——材料端正在印证设备股背后的晶圆开工强度。
+出典：NEWSjp・2026年11月10日 — [元記事](https://news.jp/i/1492762717148463729)

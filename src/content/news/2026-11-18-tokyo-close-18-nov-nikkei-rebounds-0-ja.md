@@ -1,30 +1,14 @@
 ---
-title: "Tokyo close 18 Nov: Nikkei rebounds 0.28% to 59,024.28 on Nvidia tailwind as TOPIX falls 0.42%"
+title: "東京市場11月18日大引け：日経平均はエヌビディア追い風で0.28%高の5万9024円28銭に反発、TOPIXは0.42%安"
 date: 2026-11-18
 sector: "Macro & Policy"
-summary: "The Nikkei closed up 163.85 points at 59,024.28 on 18 Nov, its first rise in three sessions, after Nvidia's earnings lifted AI and chip shares intraday by more than 700 points at the peak."
+summary: "日経平均は11月18日、163円85銭高の5万9024円28銭で引け、3営業日ぶりに上昇した。エヌビディアの決算を受けてAI・半導体株が買われ、上げ幅は一時700円を超えた。"
 externalUrl: "https://finance.biggo.com/news/44bff688-18f8-4b88-9e60-ca8c0d46d2c0"
 lang: ja
 ---
 
-The Nikkei closed up 163.85 points at 59,024.28 on 18 Nov, its first rise in three sessions, after Nvidia's earnings lifted AI and chip shares intraday by more than 700 points at the peak. Advantest rose 4.56% and was the biggest contributor, while the broader TOPIX fell 16.02 points to 3,824.00, with only about a quarter of prime-market stocks rising.
+日経平均は11月18日、163円85銭高の5万9024円28銭で引け、3営業日ぶりに上昇した。エヌビディアの決算を受けてAI・半導体株が買われ、上げ幅は一時700円を超えた。アドバンテストが4.56%上昇して最大の押し上げ要因となった一方、TOPIXは16.02ポイント安の3824.00で、プライム市場で値上がりした銘柄は全体の約4分の1にとどまった。
 
-**Why it matters:** The close reversed the midday fade — the Nikkei finished higher for the first time in three sessions — but breadth was poor: TOPIX fell and only about a quarter of prime-market stocks rose, so the rebound rests on narrow AI and semiconductor leadership into tonight's US session.
+**なぜ重要か：** 大引けにかけて昼の失速を取り戻し、日経平均は3営業日ぶりに上昇して終えたが、相場の広がりは乏しかった。TOPIXは下落し、プライム市場の値上がり銘柄は約4分の1にとどまったため、今夜の米国市場を前に、反発はAI・半導体の一部主力株に依存している。
 
-Source: BigGo Finance / Reuters · 18 Nov 2026, 16:05 JST — [original article](https://finance.biggo.com/news/44bff688-18f8-4b88-9e60-ca8c0d46d2c0)
-
-
-
----
-
-
-
-**东京收盘11月18日：受英伟达提振日经反弹0.28%至59,024.28点，TOPIX下跌0.42%**
-
-
-
-11月18日日经指数收涨163.85点至59,024.28点，为三个交易日来首次上涨，英伟达财报一度推动AI与半导体股带动指数上涨逾700点。爱德万测试上涨4.56%，为最大贡献股，而更广泛的TOPIX下跌16.02点至3,824.00点，主板市场仅约四分之一股票上涨。
-
-
-
-收盘扭转了午盘的回落——日经三个交易日来首次上涨——但市场广度不佳：TOPIX下跌、主板仅约四分之一股票上涨，反弹靠的是狭窄的AI与半导体领涨，今晚美股时段将是检验。
+出典：BigGo Finance／ロイター（2026年11月18日 16:05 JST） — [元記事](https://finance.biggo.com/news/44bff688-18f8-4b88-9e60-ca8c0d46d2c0)

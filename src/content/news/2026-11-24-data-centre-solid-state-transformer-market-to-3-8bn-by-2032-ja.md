@@ -1,20 +1,14 @@
 ---
-title: "Data-centre solid-state transformer market seen rising from $35.5m in 2025 to $3.80bn in 2032, a 73.84% CAGR"
+title: "データセンター向け固体変圧器市場、2025年3550万ドルから2032年38億ドルへ拡大の予測　年平均成長率73.84%"
 date: 2026-11-24
-sector: "Power & Optics"
-summary: "QY Research (24 Nov 2026) puts the global data-centre SST market at about $35.50m in 2025 and $137.83m in 2026, reaching about $3,804.01m by 2032, a CAGR of about 73.84% for 2026-2032, as AI data centres shift toward high-voltage DC supply."
+sector: "Power & Energy"
+summary: "QY Research（2026年11月24日）は、AIデータセンターが高電圧直流給電へ移行するのに伴い、世界のデータセンター向け固体変圧器（SST）市場が2025年の約3550万ドル、2026年の1億3783万ドルから、2032年には約38億401万ドルに達し、2026〜2032年の年平均成長率は約73.84%になると予測している。"
 externalUrl: "https://newscast.jp/print/7566557"
 lang: ja
 ---
 
-QY Research (24 Nov 2026) puts the global data-centre SST market at about $35.50m in 2025 and $137.83m in 2026, reaching about $3,804.01m by 2032, a CAGR of about 73.84% for 2026-2032, as AI data centres shift toward high-voltage DC supply.
+QY Research（2026年11月24日）は、AIデータセンターが高電圧直流給電へ移行するのに伴い、世界のデータセンター向け固体変圧器（SST）市場が2025年の約3550万ドル、2026年の1億3783万ドルから、2032年には約38億401万ドルに達し、2026〜2032年の年平均成長率は約73.84%になると予測している。
 
-**Why it matters:** This is a vendor research forecast, not booked demand — it frames the SST race already visible in product news from Hyosung, Jereh and TBEA, and needs cross-checking against actual project awards.
+**なぜ重要か：** これは調査会社の予測であり、確定した需要ではない。ヒョソン、Jereh、TBEAの製品ニュースですでに見えているSST競争の枠組みを示すものだが、実際のプロジェクト受注と照合する必要がある。
 
-Source: QY Research via NEWSCAST · 24 Nov 2026 — [original article](https://newscast.jp/print/7566557)
-
----
-
-**数据中心固态变压器市场预计从2025年的3550万美元增至2032年的38.0亿美元，年均增速73.84%**
-
-QY Research（2026年11月24日）预计，全球数据中心固态变压器（SST）市场规模将从2025年的约3550万美元增至2026年的1.3783亿美元，并在2032年达到约38.0401亿美元，2026至2032年的年均增速约为73.84%，背景是AI数据中心向高压直流供电的转变。
+出典：QY Research（NEWSCAST経由）、2026年11月24日 — [元記事](https://newscast.jp/print/7566557)

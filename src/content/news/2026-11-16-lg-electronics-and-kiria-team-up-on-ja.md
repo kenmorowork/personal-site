@@ -1,30 +1,14 @@
 ---
-title: "LG Electronics and KIRIA team up on humanoid safety certification — CLOiD pilot planned, bipedal robot due Q1 2027"
+title: "LG電子とKIRIA、ヒューマノイドの安全認証で提携 — CLOiDで試験認証、二足歩行ロボットは2027年1〜3月期に公開"
 date: 2026-11-16
-sector: "Heavy Equipment"
-summary: "LG Electronics said on 16 November it signed an MOU with the Korea Institute for Robot Industry Advancement (KIRIA) on 13 November to jointly build a safety and usability evaluation system for humanoid robots, contribute to KIRIA's Humanoid Robot Safety Certification Center, and help develop…"
+sector: "Machinery & Heavy Industry"
+summary: "LG電子は11月16日、韓国ロボット産業振興院（KIRIA）と11月13日にMOUを締結したと発表した。ヒューマノイドロボットの安全性・使用性の評価体系を共同で構築し、KIRIAのヒューマノイドロボット安全認証センターに協力するとともに、国内外の標準づくりを支援する。"
 externalUrl: "https://biz.chosun.com/en/en-it/2026/11/16/4UYYKH4WHNEBFOZ7KADB2SOKBM/"
 lang: ja
 ---
 
-LG Electronics said on 16 November it signed an MOU with the Korea Institute for Robot Industry Advancement (KIRIA) on 13 November to jointly build a safety and usability evaluation system for humanoid robots, contribute to KIRIA's Humanoid Robot Safety Certification Center, and help develop national and international standards. LG will pursue a domestic pilot safety certification for its in-house humanoid LG CLOiD, and is developing a bipedal robot using Nvidia robotics technology for unveiling in the first quarter of next year.
+LG電子は11月16日、韓国ロボット産業振興院（KIRIA）と11月13日にMOUを締結したと発表した。ヒューマノイドロボットの安全性・使用性の評価体系を共同で構築し、KIRIAのヒューマノイドロボット安全認証センターに協力するとともに、国内外の標準づくりを支援する。LGは自社開発のヒューマノイド「LG CLOiD」で国内の試験的な安全認証を目指すほか、エヌビディアのロボティクス技術を使った二足歩行ロボットを開発しており、来年の第1四半期に公開する予定である。
 
-**Why it matters:** Certification is becoming the gate for humanoid deployment in Korea: a CLOiD pilot plus a Q1 2027 bipedal reveal gives LG two dated checkpoints.
+**なぜ重要か：** 韓国ではヒューマノイド導入の関門として認証が重みを増している。CLOiDの試験認証と2027年1〜3月期の二足歩行ロボット公開により、LGには日付の入った2つのチェックポイントができた。
 
-Source: ChosunBiz · 16 Nov 2026, 10:00 JST — [original article](https://biz.chosun.com/en/en-it/2026/11/16/4UYYKH4WHNEBFOZ7KADB2SOKBM/)
-
-
-
----
-
-
-
-**LG电子与KIRIA合作推进人形机器人安全认证，CLOiD将试点认证，双足机器人计划于2027年一季度亮相**
-
-
-
-LG电子11月16日表示，已于11月13日与韩国机器人产业振兴院（KIRIA）签署备忘录，共同建立人形机器人的安全性与易用性评估体系，参与KIRIA人形机器人安全认证中心的体系建设及国内外标准制定。LG还将为其自研人形机器人LG CLOiD申请国内试点安全认证；其采用英伟达机器人技术的双足机器人计划于明年第一季度亮相。
-
-
-
-认证正成为韩国人形机器人落地的门槛：CLOiD试点认证与2027年一季度双足机器人亮相为LG提供了两个有日期的检验点。
+出典：朝鮮ビズ・2026年11月16日 10:00 JST — [元記事](https://biz.chosun.com/en/en-it/2026/11/16/4UYYKH4WHNEBFOZ7KADB2SOKBM/)

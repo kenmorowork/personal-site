@@ -1,30 +1,14 @@
 ---
-title: "AI's bottleneck shifts from compute to power — electronica panel sees power semiconductors as the next shortage"
+title: "AIのボトルネックは計算能力から電力へ　electronicaの討論会、次に不足するのはパワー半導体との見方"
 date: 2026-11-12
-sector: "Power & Optics"
-summary: "At the opening panel of electronica 2026 in Munich on 10 Nov, industry leaders agreed that the primary bottleneck in AI is shifting from computing power to energy delivery, and the European supply chain sees power semiconductors as the next shortage, Digitimes reported on 12 Nov."
+sector: "Power & Energy"
+summary: "DIGITIMESが11月12日に報じたところによると、11月10日にミュンヘンで開かれたelectronica 2026の開幕パネル討論で、業界幹部らはAIの主要なボトルネックが計算能力から電力供給へ移りつつあるとの認識で一致した。欧州のサプライチェーンは、次に不足するのはパワー半導体だとみている。"
 externalUrl: "http://www.digitimes.com/news/a20261112PD214/2026-panel-supply-chain-power-semiconductors-data.html"
 lang: ja
 ---
 
-At the opening panel of electronica 2026 in Munich on 10 Nov, industry leaders agreed that the primary bottleneck in AI is shifting from computing power to energy delivery, and the European supply chain sees power semiconductors as the next shortage, Digitimes reported on 12 Nov. Source: Digitimes, 12 Nov 2026.
+DIGITIMESが11月12日に報じたところによると、11月10日にミュンヘンで開かれたelectronica 2026の開幕パネル討論で、業界幹部らはAIの主要なボトルネックが計算能力から電力供給へ移りつつあるとの認識で一致した。欧州のサプライチェーンは、次に不足するのはパワー半導体だとみている。出典：DIGITIMES、2026年11月12日。
 
-**Why it matters:** This is the framing behind Infineon's raised AI data-centre target and the onsemi capacity-diversion story — power devices are becoming the priced constraint.
+**なぜ重要か：** インフィニオンがAIデータセンター向け目標を引き上げたことや、オンセミの生産能力転用の話の背景にあるのがこの見方である。パワーデバイスが、価格に反映される制約になりつつある。
 
-Source: Digitimes · 12 Nov 2026 12:24 JST — [original article](http://www.digitimes.com/news/a20261112PD214/2026-panel-supply-chain-power-semiconductors-data.html)
-
-
-
----
-
-
-
-**AI瓶颈由算力转向电力——electronica论坛视功率半导体为下一个短缺点**
-
-
-
-Digitimes 11月12日报道，在11月10日慕尼黑electronica 2026开幕论坛上，行业领袖一致认为AI的主要瓶颈正由算力转向能源输送，欧洲供应链视功率半导体为下一个短缺点。来源：Digitimes，2026年11月12日。
-
-
-
-这正是英飞凌上调AI数据中心目标与安森美产能转移背后的框架——功率器件正在成为被定价的约束。
+出典：DIGITIMES・2026年11月12日 12:24（日本時間） — [元記事](http://www.digitimes.com/news/a20261112PD214/2026-panel-supply-chain-power-semiconductors-data.html)

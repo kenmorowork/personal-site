@@ -1,30 +1,14 @@
 ---
-title: "Advanced Energy Q3: sales $696.4m and net income $115.6m — Q4 revenue guided to $735m ±$25m on semiconductor and data-centre power demand"
+title: "アドバンスト・エナジー第3四半期、売上高6億9640万ドル・純利益1億1560万ドル 第4四半期売上高は7億3500万ドル±2500万ドルを予想"
 date: 2026-11-14
 sector: "Semiconductors"
-summary: "Advanced Energy Industries reported Q3 2026 sales of $696.4m and net income of $115.6m, with basic EPS from continuing operations of $2.90, and declared a $0.10 quarterly dividend payable 4 Dec 2026 to shareholders of record on 23 Nov (Simply Wall St News, 14 Nov 2026)."
+summary: "アドバンスト・エナジー・インダストリーズの2026年第3四半期は、売上高が6億9640万ドル、純利益が1億1560万ドル、継続事業の基本的1株当たり利益が2.90ドルとなった。また1株当たり0.10ドルの四半期配当を、11月23日時点の株主に対して2026年12月4日に支払うと発表した（Simply Wall St News、2026年11月14日）。"
 externalUrl: "https://simplywall.st/stocks/us/tech/nasdaq-aeis/advanced-energy-industries/news/how-investors-are-reacting-to-advanced-energy-industries-sto-1"
 lang: ja
 ---
 
-Advanced Energy Industries reported Q3 2026 sales of $696.4m and net income of $115.6m, with basic EPS from continuing operations of $2.90, and declared a $0.10 quarterly dividend payable 4 Dec 2026 to shareholders of record on 23 Nov (Simply Wall St News, 14 Nov 2026). Q4 2026 revenue guidance is $735m ±$25m, keeping the near-term story tied to whether semiconductor-equipment and AI data-centre power demand holds.
+アドバンスト・エナジー・インダストリーズの2026年第3四半期は、売上高が6億9640万ドル、純利益が1億1560万ドル、継続事業の基本的1株当たり利益が2.90ドルとなった。また1株当たり0.10ドルの四半期配当を、11月23日時点の株主に対して2026年12月4日に支払うと発表した（Simply Wall St News、2026年11月14日）。2026年第4四半期の売上高見通しは7億3500万ドル±2500万ドルであり、目先の焦点は半導体製造装置とAIデータセンターの電力需要が持続するかどうかにある。
 
-**Why it matters:** Precision power is the unglamorous layer of both wafer-fab equipment and AI racks: Advanced Energy's beat and $735m Q4 guide are a clean demand gauge for the same capex chain as Japan's equipment and components names.
+**なぜ重要か：** 精密電源は、ウエハー製造装置とAIラックの双方を支える地味な階層である。アドバンスト・エナジーの予想超えと第4四半期の7億3500万ドルという見通しは、日本の装置・部品銘柄と同じ設備投資チェーンの需要を測る明快な指標となる。
 
-Source: Advanced Energy Industries Q3 2026 via Simply Wall St News · 14 Nov 2026 — [original article](https://simplywall.st/stocks/us/tech/nasdaq-aeis/advanced-energy-industries/news/how-investors-are-reacting-to-advanced-energy-industries-sto-1)
-
-
-
----
-
-
-
-**Advanced Energy三季度：销售额6.964亿美元、净利润1.156亿美元——四季度营收指引7.35亿美元±2500万，受半导体与数据中心电源需求拉动**
-
-
-
-Advanced Energy Industries公布2026年第三季度销售额6.964亿美元、净利润1.156亿美元，持续经营基本每股收益2.90美元，并宣派每股0.10美元季度股息、于2026年12月4日向11月23日登记股东支付（Simply Wall St News，2026年11月14日）。2026年四季度营收指引为7.35亿美元±2500万美元，短期故事系于半导体设备与AI数据中心电源需求能否持续。
-
-
-
-精密电源是晶圆厂设备与AI机架共同的低调层：Advanced Energy的超预期与7.35亿美元四季度指引，是与日本设备及零部件厂商同一资本开支链的清晰需求指标。
+出典：アドバンスト・エナジー・インダストリーズ2026年第3四半期決算（Simply Wall St News経由）・2026年11月14日 — [元記事](https://simplywall.st/stocks/us/tech/nasdaq-aeis/advanced-energy-industries/news/how-investors-are-reacting-to-advanced-energy-industries-sto-1)

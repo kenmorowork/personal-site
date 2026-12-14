@@ -1,20 +1,14 @@
 ---
-title: "Renesas plans a ¥70 billion purchase of Sharp's Kameyama No. 2 plant for AI chips"
+title: "ルネサス、シャープ亀山第2工場を約700億円で取得へ　AI半導体の生産拠点に転換"
 date: 2026-12-06
 sector: "Semiconductors"
-summary: "Renesas Electronics plans to acquire Sharp's Kameyama No. 2 plant in Mie Prefecture for about ¥70 billion (about $435 million) and convert the idle LCD site, which ceased operations at the end of October 2026, into an AI semiconductor plant using its existing cleanrooms. Renesas said on 4 December that no decision has been finalised."
+summary: "ルネサスエレクトロニクスは、三重県にあるシャープの亀山第2工場を約700億円（約4億3500万ドル）で取得し、2026年10月末に稼働を停止した遊休の液晶工場を、既存のクリーンルームを生かしてAI半導体工場に転換する計画である。ルネサスは12月4日、決定した事実はないと述べた。"
 externalUrl: "https://finance.biggo.com/news/f9f82c9d-d6a7-4d13-b9b4-a742c8ddb188"
 lang: ja
 ---
 
-Renesas Electronics has decided to acquire Sharp's Kameyama No. 2 plant in Kameyama City, Mie Prefecture, for an estimated ¥70 billion (about $435 million), according to reporting on 4 December. The plant, which made small and midsize LCD panels, ceased operations at the end of October 2026 and will be converted into a production site for AI semiconductors, reusing the cleanroom facilities built for LCD production. Kameyama No. 1 began operations in 2004 and No. 2 in 2006. Sharp had planned in 2025 to sell No. 2 to its parent Hon Hai Precision Industry (Foxconn), but that plan fell through. Renesas said on 4 December that it is considering various possibilities to strengthen production capacity but that no decision has been made on this matter.
+12月4日の報道によると、ルネサスエレクトロニクスは、三重県亀山市にあるシャープの亀山第2工場を推定700億円（約4億3500万ドル）で取得することを決めた。中小型液晶パネルを生産していた同工場は2026年10月末に稼働を停止しており、液晶生産用に建設されたクリーンルーム設備を再利用して、AI半導体の生産拠点に転換される。亀山第1工場は2004年、第2工場は2006年に稼働を始めた。シャープは2025年に第2工場を親会社の鴻海精密工業（フォックスコン）に売却する計画だったが、実現しなかった。ルネサスは12月4日、生産能力の強化に向けてさまざまな可能性を検討しているが、本件について決定した事実はないと述べた。
 
-**Why it matters:** Reusing an idle LCD plant's cleanrooms is a faster, cheaper route to AI-related capacity than a new build — and it turns a symbol of Japan's LCD era into semiconductor capacity.
+**なぜ重要か：** 遊休の液晶工場のクリーンルームを再利用するのは、新設よりも速く安くAI関連の生産能力を得る方法である。日本の液晶時代の象徴が、半導体の生産能力に生まれ変わることにもなる。
 
-Source: BigGo Finance · 4 Dec 2026 — [original article](https://finance.biggo.com/news/f9f82c9d-d6a7-4d13-b9b4-a742c8ddb188)
-
----
-
-**瑞萨拟以700亿日元收购夏普龟山第二工厂，改建为AI芯片厂**
-
-据12月4日报道，瑞萨电子拟以约700亿日元（约4.35亿美元）收购夏普位于三重县龟山市的龟山第二工厂。该厂此前生产中小尺寸液晶面板，已于2026年10月底停产，将利用现有洁净室改建为AI半导体生产基地。龟山第一工厂2004年投产，第二工厂2006年投产。夏普原计划在2025年将第二工厂出售给母公司鸿海精密，但该计划最终落空。瑞萨12月4日表示，正在考虑强化产能的各种可能，但此事尚未正式决定。
+出典：BigGo Finance・2026年12月4日 — [元記事](https://finance.biggo.com/news/f9f82c9d-d6a7-4d13-b9b4-a742c8ddb188)

@@ -1,30 +1,14 @@
 ---
-title: "Kuo: OpenAI and Anthropic to buy or lease about 26 million Google TPUs in 2028–29 — roughly 80% of his shipment estimate"
+title: "郭明錤氏：OpenAIとアンソロピックが2028〜29年にグーグルのTPU約2600万個を購入・リース、同氏の出荷予想の約8割"
 date: 2026-11-16
 sector: "Semiconductors"
-summary: "Ming-Chi Kuo's latest survey puts OpenAI at about 12 million TPU 8t chips (MediaTek-designed, bought outright) and Anthropic at about 14 million TPU 8i chips (Broadcom-designed, lease/purchase mix) across 2028–29, against his total TPU shipment estimates of 14–15 million in 2028 and 16–18 million…"
+summary: "郭明錤（ミンチー・クオ）氏の最新調査によると、2028〜29年にOpenAIはTPU 8t（メディアテック設計、一括購入）を約1200万個、アンソロピックはTPU 8i（ブロードコム設計、リースと購入の組み合わせ）を約1400万個調達する見通しである。同氏のTPU総出荷予想は2028年が1400万〜1500万個、2029年が1600万〜1800万個である。"
 externalUrl: "https://fourweekmba.com/ai-kuo-openai-anthropic-to-buy-or-lease-26m-tpus-in-2028-29/"
 lang: ja
 ---
 
-Ming-Chi Kuo's latest survey puts OpenAI at about 12 million TPU 8t chips (MediaTek-designed, bought outright) and Anthropic at about 14 million TPU 8i chips (Broadcom-designed, lease/purchase mix) across 2028–29, against his total TPU shipment estimates of 14–15 million in 2028 and 16–18 million in 2029. Visibility now extends to 2029, ahead of Nvidia GPUs and other ASICs (mostly 4Q27–2Q28); MediaTek becomes sole design supplier from v9, with its supply share rising to 55–60% by 2029. All figures are Kuo's estimates, not company disclosures.
+郭明錤（ミンチー・クオ）氏の最新調査によると、2028〜29年にOpenAIはTPU 8t（メディアテック設計、一括購入）を約1200万個、アンソロピックはTPU 8i（ブロードコム設計、リースと購入の組み合わせ）を約1400万個調達する見通しである。同氏のTPU総出荷予想は2028年が1400万〜1500万個、2029年が1600万〜1800万個である。需要の見通しは現在2029年まで立っており、エヌビディアのGPUや他のASIC（大半が2027年第4四半期〜2028年第2四半期）より先まで見えている。メディアテックはv9から唯一の設計サプライヤーとなり、同社の供給シェアは2029年までに55〜60%に上昇する。数値はすべて郭氏の推計であり、企業の開示ではない。
 
-**Why it matters:** Custom-silicon visibility to 2029 lengthens the TPU runway against Nvidia: MediaTek's sole-supplier step-up from v9 is the dated share shift to track.
+**なぜ重要か：** カスタムシリコンの見通しが2029年まで立ったことで、エヌビディアに対するTPUの成長余地が長くなる。v9からのメディアテックの単独サプライヤー化が、追跡すべき時期の明確なシェア移動である。
 
-Source: FourWeekMBA (reporting Ming-Chi Kuo, TF International, on X) · 16 Nov 2026, 10:02 JST — [original article](https://fourweekmba.com/ai-kuo-openai-anthropic-to-buy-or-lease-26m-tpus-in-2028-29/)
-
-
-
----
-
-
-
-**郭明錤：OpenAI与Anthropic将在2028–29年采购约2600万颗Google TPU，约占其出货预估的八成**
-
-
-
-郭明錤最新产业调查显示，OpenAI将采购约1200万颗TPU 8t（联发科设计），Anthropic将以租赁与采购混合方式取得约1400万颗TPU 8i（博通设计），两者合计约占其2028年1400–1500万颗、2029年1600–1800万颗TPU出货预估的约八成。出货能见度已延伸至2029年，长于英伟达GPU及其他ASIC；联发科自v9起成为独家设计供应商。以上均为郭明錤的预估，并非公司披露。
-
-
-
-定制芯片能见度延伸至2029年，TPU对英伟达的竞争窗口拉长：联发科自v9起独家供应是值得跟踪的份额变化节点。
+出典：FourWeekMBA（TF International証券の郭明錤氏のX投稿を報道）・2026年11月16日10時02分（日本時間） — [元記事](https://fourweekmba.com/ai-kuo-openai-anthropic-to-buy-or-lease-26m-tpus-in-2028-29/)

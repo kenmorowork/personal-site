@@ -1,7 +1,7 @@
 ---
 title: "Asics lifted its annual dividend to JPY 50 and will cancel 15 million shares"
 date: 2026-12-10
-sector: "Consumer & Retail"
+sector: "Consumer & Services"
 summary: "Asics (7936) raised its year-end dividend forecast from JPY 24 to JPY 30, lifting the annual dividend to JPY 50 from a previous forecast of JPY 44 and JPY 28 last year. It will cancel 15 million treasury shares, 2.1% of shares outstanding, on 30 December, and the shares closed up 4.47% at JPY 4,344 on 10 December."
 externalUrl: "https://www.tipranks.com/news/company-announcements/asics-raises-2026-year-end-dividend-forecast-sets-treasury-share-cancellation"
 lang: en

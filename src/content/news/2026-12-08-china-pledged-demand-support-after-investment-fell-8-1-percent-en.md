@@ -1,7 +1,7 @@
 ---
 title: "China pledged demand support after investment fell 8.1%"
 date: 2026-12-08
-sector: "China / Taiwan"
+sector: "China & Taiwan"
 summary: "China's Politburo pledged on 7 December to boost domestic demand and stabilise investment in 2027. Fixed-asset investment fell 8.1% year on year in January-October, with manufacturing investment down 2.9% and property investment down 21.6%."
 externalUrl: "https://www.aa.com.tr/en/economy/china-pledges-policy-support-to-boost-demand-stem-investment-decline-in-2027/4150224"
 lang: en

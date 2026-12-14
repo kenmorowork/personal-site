@@ -1,30 +1,14 @@
 ---
-title: "Today — Fujikura interim: can the 37.1% info & comms margin hold?"
+title: "本日フジクラ中間決算　情報通信事業の利益率37.1%は維持できるか"
 date: 2026-11-10
-sector: "Power & Optics"
-summary: "Q1 FY3/27 operating profit was ¥104.8bn (+155% y/y). The company plan implies a Q2 margin of 31.0%; an independent base case uses 34.0% (Q2 OP ~¥103bn). FY guide: sales ¥1,755bn, OP ¥432bn, dividend ¥38 (40% payout target). Asia drove ~48% of Q1 info & comms growth — not just North America."
+sector: "Power & Energy"
+summary: "2027年3月期第1四半期の営業利益は1048億円（前年比+155%）だった。会社計画は第2四半期の利益率31.0%を織り込むが、独自のベースケースは34.0%（第2四半期営業利益は約1030億円）を置く。通期計画は売上高1兆7550億円、営業利益4320億円、配当38円（配当性向40%目標）である。第1四半期の情報通信事業の伸びの約48%はアジアがけん引しており、北米だけではない。"
 externalUrl: "https://www.ad-hoc-news.de/boerse/news/corporate-news/fujikura-stock-faces-a-margin-test-ahead-of-november-10-earnings/70468486"
 lang: ja
 ---
 
-Q1 FY3/27 operating profit was ¥104.8bn (+155% y/y). The company plan implies a Q2 margin of 31.0%; an independent base case uses 34.0% (Q2 OP ~¥103bn). FY guide: sales ¥1,755bn, OP ¥432bn, dividend ¥38 (40% payout target). Asia drove ~48% of Q1 info & comms growth — not just North America.
+2027年3月期第1四半期の営業利益は1048億円（前年比+155%）だった。会社計画は第2四半期の利益率31.0%を織り込むが、独自のベースケースは34.0%（第2四半期営業利益は約1030億円）を置く。通期計画は売上高1兆7550億円、営業利益4320億円、配当38円（配当性向40%目標）である。第1四半期の情報通信事業の伸びの約48%はアジアがけん引しており、北米だけではない。
 
-**Why it matters:** This is the cleanest read on AI-hall fibre pricing before Nvidia on 17 Nov.
+**なぜ重要か：** 11月17日のエヌビディア決算を前に、AIデータホール向け光ファイバーの価格動向を最も明快に読み取れる材料である。
 
-Source: Company guide / VELIQ preview · 10 Nov Tokyo — [original article](https://www.ad-hoc-news.de/boerse/news/corporate-news/fujikura-stock-faces-a-margin-test-ahead-of-november-10-earnings/70468486)
-
-
-
----
-
-
-
-**今日——藤仓中期业绩：信息通信37.1%的利润率能否守住？**
-
-
-
-FY3/27一季度营业利润1048亿日元（同比+155%）。公司计划隐含二季度利润率31.0%；独立基准情形采用34.0%（二季度营业利润约1030亿日元）。全年指引：销售额17550亿日元、营业利润4320亿日元、股息38日元（派息率目标40%）。一季度信息通信增长中约48%来自亚洲——并非只有北美。
-
-
-
-这是11月17日英伟达财报前，观察AI机房光纤定价最干净的窗口。
+出典：会社計画／VELIQプレビュー・11月10日東京 — [元記事](https://www.ad-hoc-news.de/boerse/news/corporate-news/fujikura-stock-faces-a-margin-test-ahead-of-november-10-earnings/70468486)

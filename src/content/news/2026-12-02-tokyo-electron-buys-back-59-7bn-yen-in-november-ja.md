@@ -1,20 +1,14 @@
 ---
-title: "Tokyo Electron (8035) buys back ¥59.7bn of shares in November, 40% of its ¥150bn programme"
+title: "東京エレクトロン（8035）、11月に597億円の自社株買い　1500億円枠の40%"
 date: 2026-12-02
 sector: "Semiconductors"
-summary: "Tokyo Electron disclosed on 1 December that it repurchased 6,941,700 shares for ¥59,726,157,900 in November 2026, the first monthly tranche of a ¥150bn programme authorised on 30 October. The programme covers up to 25 million shares and runs through 31 March 2027, so about 40% of the ceiling was used in a single month."
+summary: "東京エレクトロンは12月1日、2026年11月に自社株694万1700株を597億2615万7900円で取得したと開示した。10月30日に決議した1500億円の取得枠の最初の月次分である。取得枠は上限2500万株で2027年3月31日までのため、1カ月で上限の約40%を使ったことになる。"
 externalUrl: "http://trial.futurumgroup.com/insights/tels-150b-buyback-bets-on-ai-equipments-long-runway/"
 lang: ja
 ---
 
-Tokyo Electron repurchased 6,941,700 shares for about ¥59.7bn during November 2026 through market purchases on the Tokyo Stock Exchange. The buying is the first tranche of a board programme authorised on 30 October 2026 for up to 25 million shares and up to ¥150bn through 31 March 2027. Nearly 40% of the ceiling was deployed in the first month, while the company's largest customer, TSMC, has raised its 2026 capex to $64bn.
+東京エレクトロンは2026年11月、東京証券取引所での市場買付けにより自社株694万1700株を約597億円で取得した。2026年10月30日に取締役会が決議した、上限2500万株・1500億円、期限2027年3月31日の取得枠の第1弾である。最初の1カ月で上限の40%近くを使った一方、同社最大の顧客であるTSMCは2026年の設備投資を640億ドルに引き上げている。
 
-**Why it matters:** The pace front-loads the return programme into the same window in which customer capex is still rising.
+**なぜ重要か：** このペースは、顧客の設備投資がなお増えているのと同じ時期に、株主還元を前倒ししていることを意味する。
 
-Source: Tokyo Electron disclosure via Futurum · 1 Dec 2026 — [original article](http://trial.futurumgroup.com/insights/tels-150b-buyback-bets-on-ai-equipments-long-runway/)
-
----
-
-**东京电子（8035）11月回购597亿日元，占1500亿日元计划的40%**
-
-东京电子12月1日披露，11月回购了6,941,700股，金额为59,726,157,900日元。这是10月30日董事会批准的最高1500亿日元、最多2500万股回购计划的首月执行，期限至2027年3月31日，首月已使用约40%的额度。
+出典：東京エレクトロンの開示（Futurum経由）（2026年12月1日） — [元記事](http://trial.futurumgroup.com/insights/tels-150b-buyback-bets-on-ai-equipments-long-runway/)

@@ -1,20 +1,14 @@
 ---
-title: "Taiwan clears the Sony-TSMC image sensor venture"
+title: "台湾当局、ソニーとTSMCのイメージセンサー合弁を承認"
 date: 2026-12-06
 sector: "Semiconductors"
-summary: "Taiwan's Ministry of Economic Affairs cleared TSMC's investment in Advanced Vision Semiconductor Manufacturing, the image-sensor joint venture controlled by Sony Semiconductor Solutions, on 4 December. Commercial production is scheduled for 2029."
+summary: "台湾経済部は12月4日、ソニーセミコンダクタソリューションズが支配するイメージセンサー合弁会社Advanced Vision Semiconductor ManufacturingへのTSMCの出資を承認した。量産開始は2029年の予定である。"
 externalUrl: "https://www.ad-hoc-news.de/boerse/corporate-news/sony-stock-taiwan-approves-tsmc-image-sensor-joint-venture/70649018"
 lang: ja
 ---
 
-The venture will develop and manufacture image sensors and will operate as a Sony Group subsidiary. Separately, Sony Group disclosed on 3 December that it repurchased 13,548,100 shares in November for ¥58,212,457,590, taking cumulative repurchases under its May 2026 authorisation to 99,613,900 shares for ¥367,174,576,135, out of an authorisation of up to 230 million shares and ¥500 billion running to 10 May 2027.
+合弁会社はイメージセンサーの開発と製造を行い、ソニーグループの子会社として運営される。これとは別に、ソニーグループは12月3日、11月に自社株1354万8100株を582億1245万7590円で取得したと開示した。2026年5月の決議に基づく累計取得は9961万3900株・3671億7457万6135円となり、取得枠は2027年5月10日までに上限2億3000万株・5000億円である。
 
-**Why it matters:** Sony is locking in sensor capacity three years ahead while running a large buyback in parallel, so long-cycle investment and shareholder returns are advancing together.
+**なぜ重要か：** ソニーは3年先のセンサー生産能力を確保しつつ、並行して大規模な自社株買いを進めており、長期サイクルの投資と株主還元が同時に進んでいる。
 
-Source: Focus Taiwan via Ad Hoc News · 4 Dec 2026 — [original article](https://www.ad-hoc-news.de/boerse/corporate-news/sony-stock-taiwan-approves-tsmc-image-sensor-joint-venture/70649018)
-
----
-
-**台湾批准索尼与台积电图像传感器合资投资**
-
-台湾经济部于12月4日批准台积电投资由索尼半导体解决方案公司控股的图像传感器合资企业Advanced Vision Semiconductor Manufacturing，量产计划于2029年开始。索尼11月回购了1,354.81万股、共582亿日元，累计回购达9,961.39万股、3,672亿日元。
+出典：中央社フォーカス台湾（Ad Hoc News経由）・2026年12月4日 — [元記事](https://www.ad-hoc-news.de/boerse/corporate-news/sony-stock-taiwan-approves-tsmc-image-sensor-joint-venture/70649018)

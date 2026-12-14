@@ -1,20 +1,14 @@
 ---
-title: "Nissan will invest JPY 220 billion in three US plants to build more hybrids"
+title: "日産自動車、米国3工場に2200億円を投資しハイブリッド車を増産"
 date: 2026-12-14
-sector: "Machinery"
-summary: "Nissan will invest USD 1.4 billion (JPY 220 billion) across three US plants, about USD 700 million each for Tennessee and Mississippi. The gasoline Rogue starts at Smyrna in summer 2027 and the hybrid Rogue in summer 2028."
+sector: "Machinery & Heavy Industry"
+summary: "日産自動車は米国の3工場に14億ドル（2200億円）を投資し、テネシー州とミシシッピ州にそれぞれ約7億ドルを充てる。スマーナ工場ではガソリン車の「ローグ」の生産を2027年夏に、ハイブリッド版のローグを2028年夏に始める。"
 externalUrl: "https://www.nikkei.com/article/DGXZQOUC119TH0R11C26A2000000/"
 lang: ja
 ---
 
-At Canton, a new Xterra is targeted for summer 2029, alongside the Frontier pickup and an Infiniti SUV. The Rogue also continues at Nissan Motor Kyushu in Fukuoka, giving the model two production sites.
+キャントン工場では、ピックアップトラック「フロンティア」とインフィニティのSUVに加え、新型「エクステラ」の生産を2029年夏に始めることを目指す。ローグは福岡県の日産自動車九州でも引き続き生産され、同車種の生産拠点は2カ所となる。
 
-**Why it matters:** The hybrid Rogue gets two production sites on two continents — localisation is being added, not substituted.
+**なぜ重要か：** ハイブリッド版のローグは2つの大陸にある2つの生産拠点を持つことになる。現地生産は置き換えではなく、上乗せとして進められている。
 
-Source: https://www.nikkei.com/article/DGXZQOUC119TH0R11C26A2000000/
-
----
-
-**日产将向美国三家工厂投资2200亿日元，增产混合动力车**
-
-日产将向美国三家工厂投资14亿美元（2200亿日元），田纳西州与密西西比州各约7亿美元。汽油版Rogue将于2027年夏季在士麦那投产，混动版定于2028年夏季，新款Xterra则定于2029年夏季。
+出典：[元記事](https://www.nikkei.com/article/DGXZQOUC119TH0R11C26A2000000/)

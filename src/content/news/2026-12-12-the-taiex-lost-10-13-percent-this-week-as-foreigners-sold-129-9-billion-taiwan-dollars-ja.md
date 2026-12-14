@@ -1,20 +1,14 @@
 ---
-title: "The TAIEX lost 10.13% this week as foreigners sold NT$129.9 billion"
+title: "台湾加権指数は今週10.13%下落、外国人投資家が1299億台湾ドルを売り越し"
 date: 2026-12-12
 sector: "Markets"
-summary: "Taiwan's TAIEX fell 4,149.07 points, or 10.13%, this week to 36,814.39. Foreign investors were net sellers for a sixth straight day, selling NT$129.87 billion for the week, while TSMC fell 11.06% and Delta Electronics 20.42%."
+summary: "台湾加権指数（TAIEX）は今週4,149.07ポイント（10.13%）下落し、36,814.39となった。外国人投資家は6営業日連続の売り越しで、週間の売越額は1298億7000万台湾ドルだった。TSMCは11.06%、デルタ電子は20.42%下落した。"
 externalUrl: "https://www.taiwannews.com.tw/news/6487881"
 lang: ja
 ---
 
-Friday's fall of 2,065.73 points, or 5.31%, was the index's sixth-largest closing point loss on record. Turnover fell to NT$576.2 billion from NT$850.8 billion a week earlier, and market capitalisation stood at NT$120.7 trillion.
+金曜日の2,065.73ポイント（5.31%）の下落は、終値ベースのポイント下落幅として過去6番目の大きさだった。売買代金は前週の8508億台湾ドルから5762億台湾ドルに減少し、時価総額は120兆7000億台湾ドルだった。
 
-**Why it matters:** With TSMC at about 44% of the index, the week's fall was concentrated in the heaviest AI names rather than spread across the market.
+**なぜ重要か：** TSMCが指数の約44%を占めるため、今週の下落は市場全体に広がったものではなく、比重の大きいAI関連銘柄に集中した。
 
-Source: https://www.taiwannews.com.tw/news/6487881
-
----
-
-**台湾加权指数本周下跌10.13%，外资卖出新台币1,299亿元**
-
-台湾加权指数本周下跌4,149.07点、跌幅10.13%，收于36,814.39点。外资连续第六个交易日净卖出，本周共卖出新台币1,298.7亿元，台积电本周下跌11.06%，台达电子下跌20.42%。
+出典：[元記事](https://www.taiwannews.com.tw/news/6487881)

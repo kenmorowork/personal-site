@@ -1,7 +1,7 @@
 ---
 title: "China VC money rotates back to chips: integrated circuits took over half of mainland financing in one week as humanoid funding cools"
 date: 2026-11-15
-sector: "China / Taiwan"
+sector: "China & Taiwan"
 summary: "Mainland venture funding rotated back into semiconductors in October–November as embodied-intelligence deals cooled, according to CLS Chuangtou Tong data reported by UDN (15 Nov 2026)."
 externalUrl: "https://udn.com/news/amp/story/7333/9879531"
 lang: en

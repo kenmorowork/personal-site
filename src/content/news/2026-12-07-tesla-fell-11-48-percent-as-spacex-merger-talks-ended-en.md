@@ -1,7 +1,7 @@
 ---
 title: "Tesla fell 11.48% as SpaceX merger talks ended"
 date: 2026-12-07
-sector: "Technology"
+sector: "Markets"
 summary: "Tesla shares fell 11.48% to $363.49 after Tesla and SpaceX said in SEC filings on 7 December that they could not agree on valuation and had ended merger talks. Tesla was valued at about $1.62 trillion and SpaceX at about $1.8 trillion."
 externalUrl: "https://www.tradingview.com/news/gurufocus:27ae0e6bb094b:0-tesla-stocks-fall-11-48-as-spacex-merger-talks-collapse-over-valuation/"
 lang: en

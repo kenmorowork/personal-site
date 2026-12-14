@@ -1,20 +1,14 @@
 ---
-title: "Nomura cuts Fujikura (5803) target 62% to ¥2,520 and downgrades to Neutral; shares fall 14.7%"
+title: "野村證券、フジクラ（5803）の目標株価を62%引き下げ2,520円に、中立に格下げ　株価は14.7%安"
 date: 2026-11-25
-sector: "AI data centres"
-summary: "Nomura Securities cut its rating on Fujikura (5803) from Buy to Neutral and its target price from ¥6,700 to ¥2,520 in a report dated 24 November. The shares fell 14.70% to close at ¥2,062.5 on 25 November. Nomura expects strong results for the year ending March 2027, but judges that the high profitability of data-centre optical components for Southeast Asia will not continue from the year ending March 2028."
+sector: "AI & Data Centres"
+summary: "野村證券は11月24日付のレポートで、フジクラ（5803）の投資判断を「買い」から「中立」に引き下げ、目標株価を6,700円から2,520円に引き下げた。株価は11月25日に14.70%安の2,062.5円で引けた。野村は2027年3月期の好業績を見込むものの、東南アジア向けデータセンター用光部品の高い収益性は2028年3月期以降は続かないと判断している。"
 externalUrl: "https://s.kabutan.jp/news/n202611250488/"
 lang: ja
 ---
 
-Nomura Securities cut its rating on Fujikura (5803) from Buy to Neutral and its target price from ¥6,700 to ¥2,520 in a report dated 24 November. The shares fell 14.70% to close at ¥2,062.5 on 25 November. Nomura expects strong results for the year ending March 2027, but judges that the high profitability of data-centre optical components for Southeast Asia will not continue from the year ending March 2028.
+野村證券は11月24日付のレポートで、フジクラ（5803）の投資判断を「買い」から「中立」に引き下げ、目標株価を6,700円から2,520円に引き下げた。株価は11月25日に14.70%安の2,062.5円で引けた。野村は2027年3月期の好業績を見込むものの、東南アジア向けデータセンター用光部品の高い収益性は2028年3月期以降は続かないと判断している。
 
-**Why it matters:** A core data-centre optics name has been repriced on how long its margins last, not on its near-term earnings.
+**なぜ重要か：** データセンター向け光部品の中核銘柄が、目先の業績ではなく利益率がいつまで続くかという観点で評価し直された。
 
-Source: Kabutan / Fisco · 25 Nov 2026 — [original article](https://s.kabutan.jp/news/n202611250488/)
-
----
-
-**野村将藤仓（5803）目标价下调62%至2,520日元并降至中性评级，股价下跌14.7%**
-
-野村证券在11月24日的报告中将藤仓（5803）的评级从买入下调至中性，目标价从6,700日元下调至2,520日元。股价在11月25日下跌14.70%，收于2,062.5日元。野村预计2027年3月期业绩强劲，但认为东南亚数据中心光部件的高利润难以在2028年3月期之后持续。
+出典：株探／フィスコ・2026年11月25日 — [元記事](https://s.kabutan.jp/news/n202611250488/)

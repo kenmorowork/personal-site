@@ -1,20 +1,14 @@
 ---
-title: "TSMC told its tool makers it has no wafers to spare"
+title: "TSMC、装置メーカーに「ウエハーに余裕はない」と伝達"
 date: 2026-12-08
 sector: "Semiconductors"
-summary: "At the Arizona Fab 21 Phase 5 groundbreaking on 4 December, TSMC chairman C.C. Wei told ASML, Applied Materials and Lam Research that equipment deliveries were short. ASML sold 113 lithography systems in the third quarter and held a €38.8 billion backlog at the end of 2025."
+summary: "TSMCの魏哲家会長は12月4日、米アリゾナ州のFab 21第5期の起工式で、ASML、アプライド・マテリアルズ、ラムリサーチに対し、装置の納入が不足していると伝えた。ASMLは第3四半期に113台の露光装置を販売し、2025年末時点で388億ユーロの受注残を抱えていた。"
 externalUrl: "https://tensorvue.com/article/tsmc-chipmaking-tool-shortages-asml-applied-lam-2027"
 lang: ja
 ---
 
-Tom's Hardware reported that C.C. Wei invited the chief executives of ASML, Applied Materials and Lam Research to the 4 December groundbreaking because the suppliers had not delivered enough tools. ASML sold 113 new lithography systems in the third quarter, up from 86 in the second, held an order backlog of €38.8 billion at the end of 2025, and said planned supply would fall short of demand in 2027 and 2028. Applied Materials reported fourth-quarter revenue of $10.41 billion, up 53%, a $15 billion backlog, and demand for wafer fabrication equipment rising more than 30% in 2027. Lam Research disclosed $2.66 billion of deferred revenue.
+トムズハードウェアによると、魏哲家氏は、サプライヤーが十分な装置を納入していないことを理由に、ASML、アプライド・マテリアルズ、ラムリサーチのCEOを12月4日の起工式に招いた。ASMLは第3四半期に新規の露光装置を113台販売し（第2四半期は86台）、2025年末時点で388億ユーロの受注残を抱え、2027年と2028年は計画している供給が需要に届かないとしている。アプライド・マテリアルズの第4四半期売上高は53%増の104億1000万ドルで、受注残は150億ドル、2027年のウエハー製造装置需要は30%超増えるとしている。ラムリサーチは26億6000万ドルの繰延収益を開示した。
 
-**Why it matters:** The constraint sits with the tool makers' own supply chains, which frames the order outlook for Japanese equipment makers ahead of SEMICON Japan on 9 to 11 December.
+**なぜ重要か：** 制約は装置メーカー自身のサプライチェーンにある。これは、12月9〜11日のSEMICON Japanを前にした日本の装置メーカーの受注見通しを考えるうえでの前提となる。
 
-Source: Tom's Hardware via TensorVue · 7 Dec 2026 — [original article](https://tensorvue.com/article/tsmc-chipmaking-tool-shortages-asml-applied-lam-2027)
-
----
-
-**台积电告诉设备厂商：没有多余晶圆可分**
-
-12月4日亚利桑那Fab 21第五期动工仪式上，台积电董事长魏哲家向ASML、应用材料和泛林集团指出设备交付不足。ASML第三季度售出113台光刻系统，2025年底订单积压为388亿欧元。
+出典：トムズハードウェア（TensorVue経由）・2026年12月7日 — [元記事](https://tensorvue.com/article/tsmc-chipmaking-tool-shortages-asml-applied-lam-2027)

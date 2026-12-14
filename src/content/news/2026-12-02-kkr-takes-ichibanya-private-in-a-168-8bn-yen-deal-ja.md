@@ -1,20 +1,14 @@
 ---
-title: "House Foods (2810) sells Ichibanya (7630) to KKR in a ¥168.8bn take-private"
+title: "ハウス食品グループ本社（2810）、壱番屋（7630）をKKRに売却　総額1688億円の非公開化"
 date: 2026-12-02
-sector: "Consumer & Retail"
-summary: "House Foods Group will sell its 51% stake in Ichibanya, operator of the CoCo Ichibanya curry chain, to KKR for about ¥71bn. KKR plans a tender offer at ¥1,250 per share from around late January 2027, valuing the acquisition at about ¥168.8bn, after which Ichibanya is expected to be delisted."
+sector: "Consumer & Services"
+summary: "ハウス食品グループ本社は、「カレーハウスCoCo壱番屋」を運営する壱番屋の株式51%を約710億円でKKRに売却する。KKRは2027年1月下旬ごろから1株1250円でTOB（株式公開買い付け）を実施する計画で、買収総額は約1688億円となる。その後、壱番屋は上場廃止となる見通しである。"
 externalUrl: "https://www.nippon.com/ja/articles/-/58201"
 lang: ja
 ---
 
-House Foods Group announced on 30 November that it will transfer Ichibanya to KKR, receiving about ¥71bn for its 51% holding. A KKR vehicle plans a tender offer at ¥1,250 per share around late January 2027, for a total acquisition value of about ¥168.8bn, and Ichibanya is expected to be delisted. The offer price is a 39.35% premium to the six-month average close to 28 August, but only about 3.6% above the 30 November close. House plans to use the proceeds for its spice business and shareholder returns.
+ハウス食品グループ本社は11月30日、壱番屋をKKRに譲渡すると発表した。保有する51%の株式に対し約710億円を受け取る。KKRの買収目的会社は2027年1月下旬ごろに1株1250円でTOB（株式公開買い付け）を実施する計画で、買収総額は約1688億円となり、壱番屋は上場廃止となる見通しである。買い付け価格は8月28日までの6カ月間の終値平均に対して39.35%のプレミアムだが、11月30日の終値に対しては約3.6%上回るにすぎない。ハウス食品は売却資金をスパイス事業と株主還元に充てる計画である。
 
-**Why it matters:** A listed restaurant chain leaves the market while its parent recycles about ¥71bn into its core spice business and returns.
+**なぜ重要か：** 上場外食チェーンが市場から退出し、親会社は約710億円を中核のスパイス事業と株主還元に振り向ける。
 
-Source: Jiji Press via Nippon.com · 30 Nov 2026 — [original article](https://www.nippon.com/ja/articles/-/58201)
-
----
-
-**KKR以1688亿日元将壱番屋（7630）私有化**
-
-House食品（2810）将把所持壱番屋（CoCo壱番屋咖喱连锁）51%的股份以约710亿日元出售给KKR。KKR计划于2027年1月下旬以每股1250日元发起要约收购，交易总额约1688亿日元，之后壱番屋将退市。
+出典：時事通信（nippon.com経由）、2026年11月30日 — [元記事](https://www.nippon.com/ja/articles/-/58201)

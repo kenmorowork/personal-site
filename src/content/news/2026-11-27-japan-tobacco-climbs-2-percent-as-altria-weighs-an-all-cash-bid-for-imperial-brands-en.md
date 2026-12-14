@@ -1,7 +1,7 @@
 ---
 title: "Japan Tobacco climbs 2% as Altria weighs an all-cash bid for Imperial Brands, valued at £25.9bn after a 13.8% jump"
 date: 2026-11-27
-sector: "Consumer"
+sector: "Consumer & Services"
 summary: "Japan Tobacco shares climbed 2% in Tokyo after reports it may partner on a takeover of Imperial Brands. Imperial shares jumped 13.8% on Thursday to a £25.9bn ($34bn) valuation, Altria is weighing an all-cash bid, and UK rules give Altria until 24 December to make a firm offer or walk away."
 externalUrl: "https://www.reuters.com/markets/europe/japan-tobacco-up-2-imperial-brands-takeover-talk-2026-11-27/"
 lang: en

@@ -1,20 +1,14 @@
 ---
-title: "Towa Food Service (3329) lifts its operating profit forecast by 31.3% to ¥1.05bn"
+title: "東和フードサービス（3329）、営業利益予想を31.3%引き上げ10億5000万円に"
 date: 2026-11-30
-sector: "Consumer & Retail"
-summary: "Towa Food Service (3329) raised its full-year operating profit forecast from ¥0.80bn to ¥1.05bn, a rise of 31.3%. First-half sales rose 4.3% to ¥6.81bn and operating profit rose 22.3% to ¥468m. The interim and year-end dividends both rise from ¥10 to ¥12."
+sector: "Consumer & Services"
+summary: "東和フードサービス（3329）は通期営業利益予想を8億円から10億5000万円に31.3%引き上げた。上期の売上高は4.3%増の68億1000万円、営業利益は22.3%増の4億6800万円だった。中間配当と期末配当はいずれも10円から12円に引き上げる。"
 externalUrl: "https://jp.tradingview.com/news/dzh_financial:e35d413a08457:0/"
 lang: ja
 ---
 
-Towa Food Service (3329) raised its full-year operating profit forecast from ¥0.80bn to ¥1.05bn, a rise of 31.3%. First-half sales rose 4.3% to ¥6.81bn and operating profit rose 22.3% to ¥468m. The interim and year-end dividends both rise from ¥10 to ¥12.
+東和フードサービス（3329）は通期営業利益予想を8億円から10億5000万円に31.3%引き上げた。上期の売上高は4.3%増の68億1000万円、営業利益は22.3%増の4億6800万円だった。中間配当と期末配当はいずれも10円から12円に引き上げる。
 
-**Why it matters:** The revision is driven by pricing and lower food waste at the Tsubakiya Coffee chain rather than by traffic growth alone.
+**なぜ重要か：** 上方修正をもたらしたのは客数の伸びだけではなく、椿屋珈琲チェーンでの価格設定と食品ロスの削減である。
 
-Source: TradingView / TDnet disclosure · 30 Nov 2026 — [original article](https://jp.tradingview.com/news/dzh_financial:e35d413a08457:0/)
-
----
-
-**东和食品服务（3329）将营业利润预期上调31.3%至10.5亿日元**
-
-东和食品服务（3329）将全年营业利润预期从8亿日元上调至10.5亿日元，增幅31.3%。上半年销售额增长4.3%，达到68.1亿日元，营业利润增长22.3%，达到4.68亿日元。中期和期末分红均从10日元提高到12日元。
+出典：TradingView／TDnet開示・2026年11月30日 — [元記事](https://jp.tradingview.com/news/dzh_financial:e35d413a08457:0/)

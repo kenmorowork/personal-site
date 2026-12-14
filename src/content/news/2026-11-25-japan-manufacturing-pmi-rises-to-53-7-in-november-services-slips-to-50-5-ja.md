@@ -1,20 +1,14 @@
 ---
-title: "Japan's manufacturing PMI rises to 53.7 in November on semiconductor demand, while services slips to 50.5"
+title: "日本の11月製造業PMIは半導体需要で53.7に上昇、サービス業は50.5に低下"
 date: 2026-11-25
 sector: "Macro & Policy"
-summary: "The S&P Global flash Japan manufacturing PMI rose to 53.7 in November from 53.3 in October, above the 53.5 consensus, with output at 53.8 and new orders at 53.1 on semiconductor and electronics demand. The services PMI slipped to 50.5 from 51.7 and the composite eased to 51.5, a six-month low."
+summary: "S&Pグローバルの日本の11月製造業PMI速報値は53.7と10月の53.3から上昇し、予想の53.5を上回った。半導体と電子機器の需要を背景に、生産は53.8、新規受注は53.1だった。サービス業PMIは51.7から50.5に低下し、総合PMIは6カ月ぶりの低水準となる51.5に下がった。"
 externalUrl: "https://finance.biggo.com/news/a2ed585f-f7e6-4c2f-844a-502091e2e3de"
 lang: ja
 ---
 
-The S&P Global flash Japan manufacturing PMI rose to 53.7 in November from 53.3 in October, above the 53.5 consensus, with output at 53.8 and new orders at 53.1 on semiconductor and electronics demand. The services PMI slipped to 50.5 from 51.7 and the composite eased to 51.5, a six-month low.
+S&Pグローバルの日本の11月製造業PMI速報値は53.7と10月の53.3から上昇し、予想の53.5を上回った。半導体と電子機器の需要を背景に、生産は53.8、新規受注は53.1だった。サービス業PMIは51.7から50.5に低下し、総合PMIは6カ月ぶりの低水準となる51.5に下がった。
 
-**Why it matters:** Manufacturing and services are moving in opposite directions: chip demand is carrying factories while domestic services activity cools.
+**なぜ重要か：** 製造業とサービス業は逆方向に動いている。半導体需要が工場を支える一方で、国内のサービス活動は冷え込んでいる。
 
-Source: BigGo Finance / Reuters · 24 Nov 2026 — [original article](https://finance.biggo.com/news/a2ed585f-f7e6-4c2f-844a-502091e2e3de)
-
----
-
-**日本11月制造业PMI升至53.7，半导体需求提供支撑，服务业PMI降至50.5**
-
-标普全球日本制造业PMI初值11月升至53.7，高于10月的53.3和市场预期的53.5，产出为53.8，新订单为53.1，半导体和电子产品需求提供支撑。服务业PMI从51.7降至50.5，综合PMI降至51.5，为六个月低点。
+出典：BigGo Finance／ロイター・2026年11月24日 — [元記事](https://finance.biggo.com/news/a2ed585f-f7e6-4c2f-844a-502091e2e3de)

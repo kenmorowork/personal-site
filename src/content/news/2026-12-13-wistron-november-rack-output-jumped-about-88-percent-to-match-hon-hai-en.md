@@ -1,7 +1,7 @@
 ---
 title: "Wistron's November rack output jumped about 88% to match Hon Hai"
 date: 2026-12-13
-sector: "AI data centres"
+sector: "AI & Data Centres"
 summary: "Morgan Stanley estimates November NVL72-equivalent rack output at 8,800 racks, up 21% month on month. Wistron produced about 3,000 racks, up about 88%, matching Hon Hai, while Quanta produced about 1,900."
 externalUrl: "https://wantrich.chinatimes.com/news/20261213900005-420101"
 lang: en

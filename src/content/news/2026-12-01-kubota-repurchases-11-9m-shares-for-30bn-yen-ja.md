@@ -1,20 +1,14 @@
 ---
-title: "Kubota (6326) repurchases 11,909,400 shares for ¥30.0bn in one day"
+title: "クボタ（6326）、1日で1190万9400株を300億円で取得"
 date: 2026-12-01
-sector: "Heavy Equipment"
-summary: "Kubota repurchased 11,909,400 of its own shares for ¥29,999,778,600 on 1 December through the ToSTNeT-3 off-auction system, under an August resolution allowing up to 18 million shares and ¥40bn through 18 December."
+sector: "Machinery & Heavy Industry"
+summary: "クボタは12月1日、自己株式立会外買付取引（ToSTNeT-3）により自社株1190万9400株を299億9977万8600円で取得した。8月の決議に基づくもので、取得枠は12月18日までに上限1800万株・400億円である。"
 externalUrl: "https://www.tipranks.com/news/company-announcements/kubota-repurchases-11909400-own-shares-through-tostnet-3"
 lang: ja
 ---
 
-Kubota said the repurchase was made to increase value per share as part of its shareholder-return measures. The authorisation, resolved on 4 August, covers up to 18,000,000 shares and ¥40bn through 18 December 2026. Cumulative repurchases under the resolution stand at the 1 December amount of about ¥30.0bn.
+クボタは、今回の取得は株主還元策の一環として1株当たり価値を高めるために行ったとしている。8月4日に決議した取得枠は、2026年12月18日までに上限1800万株・400億円である。同決議に基づく累計取得額は、12月1日の取得分である約300億円となっている。
 
-**Why it matters:** A single-day ¥30bn execution against a ¥40bn frame shows the buyback is being used, not just announced, into the 18 December deadline.
+**なぜ重要か：** 400億円の枠に対して1日で300億円を執行したことは、自社株買いが発表だけでなく、12月18日の期限に向けて実際に使われていることを示している。
 
-Source: Kubota filing via TipRanks · 1 Dec 2026 — [original article](https://www.tipranks.com/news/company-announcements/kubota-repurchases-11909400-own-shares-through-tostnet-3)
-
----
-
-**久保田（6326）单日回购1190.94万股，金额约300亿日元**
-
-久保田于12月1日通过ToSTNeT-3盘后交易系统回购自家股票11,909,400股，金额为29,999,778,600日元（约300亿日元）。该回购依据8月4日的董事会决议，上限为1800万股、400亿日元，期限至12月18日。公司称此举是为提升每股价值的股东回报措施，该决议项下的累计回购金额即为本次的约300亿日元。
+出典：クボタの開示（TipRanks経由）・2026年12月1日 — [元記事](https://www.tipranks.com/news/company-announcements/kubota-repurchases-11909400-own-shares-through-tostnet-3)

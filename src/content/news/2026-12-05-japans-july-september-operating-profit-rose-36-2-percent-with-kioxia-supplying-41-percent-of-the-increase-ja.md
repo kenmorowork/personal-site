@@ -1,20 +1,14 @@
 ---
-title: "Japan's July–September operating profit rose 36.2%, with Kioxia supplying 41% of the increase"
+title: "7-9月期の上場企業営業利益は36.2%増、増益額の41%をキオクシアが占める"
 date: 2026-12-05
 sector: "Markets"
-summary: "Operating profit at 950 March-year-end listed companies rose 36.2% year on year to ¥17.7 trillion in July–September 2026. Kioxia Holdings alone supplied ¥1.9088 trillion of the ¥4.6932 trillion increase; excluding it, profit rose 21.6%, and 629 of 949 other companies improved."
+summary: "3月期決算の上場企業950社の2026年7-9月期の営業利益は、前年同期比36.2%増の17兆7000億円となった。増益額4兆6932億円のうち、キオクシアホールディングス1社が1兆9088億円を占めた。同社を除くと増益率は21.6%で、ほかの949社のうち629社が増益だった。"
 externalUrl: "https://www.ir-tracker.com/en/columns/topics/march-fy-h1-earnings-2026"
 lang: ja
 ---
 
-Operating profit at March-year-end listed companies rose 36.2% year on year in July–September 2026, to ¥17.7 trillion from ¥13.0 trillion, across 950 companies with comparable figures. Kioxia Holdings (285A) posted operating profit of ¥1.9947 trillion, up from ¥85.9 billion, supplying 41% of the total increase; excluding Kioxia, operating profit rose 21.6% and 629 of 949 companies (66%) improved, with median growth of 16.9% among companies profitable in both periods. Net profit fell 2.9% because SoftBank Group swung from a ¥2.5022 trillion profit to a ¥1.1153 trillion loss; excluding it, net profit rose 21.8%. In the Ministry of Finance survey, ordinary profits rose 12.0%, with information and communication electronics equipment supplying 96% of the increase. By industry, electric appliances and precision instruments rose 120.3% and pharmaceuticals 45.9%, while electric power and gas fell 74.1%.
+3月期決算の上場企業の2026年7-9月期の営業利益は、比較可能な950社で前年同期比36.2%増の17兆7000億円（前年同期は13兆円）となった。キオクシアホールディングス（285A）の営業利益は前年同期の859億円から1兆9947億円に増え、増益額全体の41%を占めた。キオクシアを除くと営業利益は21.6%増で、949社のうち629社（66%）が増益となり、両期とも黒字の企業の増益率の中央値は16.9%だった。純利益は、ソフトバンクグループが2兆5022億円の黒字から1兆1153億円の赤字に転落したため2.9%減少した。同社を除くと純利益は21.8%増だった。財務省の法人企業統計では経常利益が12.0%増え、増益額の96%を情報通信機械が占めた。業種別では、電気機器・精密機器が120.3%増、医薬品が45.9%増だった一方、電気・ガスは74.1%減だった。
 
-**Why it matters:** Profit growth was both broad and concentrated: two-thirds of companies improved, yet the yen increase was dominated by one memory maker and, in the MOF survey, one electronics industry.
+**なぜ重要か：** 増益は幅広くもあり、集中してもいた。3分の2の企業が増益となった一方、金額ベースの増加は1社のメモリーメーカーと、法人企業統計では1つの電子機器業種に支配されていた。
 
-Source: IR Tracker / MOF · 5 Dec 2026 — [original article](https://www.ir-tracker.com/en/columns/topics/march-fy-h1-earnings-2026)
-
----
-
-**日本7至9月营业利润增长36.2%，铠侠贡献了增量的41%**
-
-950家3月决算上市公司的营业利润同比增长36.2%，达到17.7万亿日元。铠侠控股一家贡献了4.6932万亿日元增量中的1.9088万亿日元；剔除铠侠后利润仍增长21.6%，949家其他公司中有629家改善。
+出典：IR Tracker／財務省・2026年12月5日 — [元記事](https://www.ir-tracker.com/en/columns/topics/march-fy-h1-earnings-2026)

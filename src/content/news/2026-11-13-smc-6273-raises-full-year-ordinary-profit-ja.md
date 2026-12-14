@@ -1,30 +1,14 @@
 ---
-title: "SMC (6273) raises full-year ordinary profit guide by 36.0%, above consensus, with a ¥50bn buyback"
+title: "SMC（6273）、通期経常利益予想を36.0%上方修正し市場予想超え 500億円の自社株買いも"
 date: 2026-11-13
-sector: "Heavy Equipment"
-summary: "SMC raised its FY ordinary profit forecast by 36.0% on 13 Nov, taking it above consensus, and announced a buyback of up to ¥50bn. The move adds factory-automation weight to a week of upward revisions across Japanese machinery and electronics names."
+sector: "Machinery & Heavy Industry"
+summary: "SMCは11月13日、通期の経常利益予想を36.0%引き上げて市場予想を上回る水準とし、最大500億円の自社株買いを発表した。日本の機械・電子銘柄で上方修正が相次いだ週に、ファクトリーオートメーション分野からの1件が加わった。"
 externalUrl: "https://kabukarin.net/fiscal/11451/"
 lang: ja
 ---
 
-SMC raised its FY ordinary profit forecast by 36.0% on 13 Nov, taking it above consensus, and announced a buyback of up to ¥50bn. The move adds factory-automation weight to a week of upward revisions across Japanese machinery and electronics names.
+SMCは11月13日、通期の経常利益予想を36.0%引き上げて市場予想を上回る水準とし、最大500億円の自社株買いを発表した。日本の機械・電子銘柄で上方修正が相次いだ週に、ファクトリーオートメーション分野からの1件が加わった。
 
-**Why it matters:** A 36.0% guide raise with a ¥50bn buyback from a core factory-automation name confirms the revision cycle is broadening from semiconductors into factory automation — directly relevant to the machinery coverage.
+**なぜ重要か：** 中核的なファクトリーオートメーション銘柄による36.0%の予想引き上げと500億円の自社株買いは、上方修正のサイクルが半導体からファクトリーオートメーションへ広がっていることを裏付けるものであり、機械セクターのカバレッジに直接関係する。
 
-Source: Kabukarin · 13 Nov 2026 (13 Nov disclosures) — [original article](https://kabukarin.net/fiscal/11451/)
-
-
-
----
-
-
-
-**SMC（6273）全年经常利润指引上调36.0%，高于市场预期，并宣布500亿日元回购**
-
-
-
-SMC于11月13日将全年经常利润预期上调36.0%，上调后高于市场共识，并宣布最高500亿日元的股票回购。此举为本周日本机械与电子企业密集上调业绩预期再添工厂自动化领域的一例。
-
-
-
-核心工厂自动化厂商上调指引36.0%并推出500亿日元回购，确认上修周期正从半导体扩散至工厂自动化——与机械覆盖直接相关。
+出典：Kabukarin・2026年11月13日（11月13日の開示） — [元記事](https://kabukarin.net/fiscal/11451/)

@@ -1,7 +1,7 @@
 ---
 title: "Hitachi Energy to expand transformer output at its Thailand plant from early 2027 on AI-driven power demand"
 date: 2026-11-18
-sector: "Power & Optics"
+sector: "Power & Energy"
 summary: "Nikkei reported on 18 Nov 2026 that Hitachi Energy will move to an expanded production setup at its transformer plant in Samut Prakan, Thailand, from early 2027, responding to rising power demand in Asia as AI spreads."
 externalUrl: "https://www.nikkei.com/article/DGXZQOGS128V10S6A111C2000000/"
 lang: en

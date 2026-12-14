@@ -1,7 +1,7 @@
 ---
 title: "China's high-tech manufacturing profit rose 50.9%, and its PMI printed 50.9%"
 date: 2026-12-05
-sector: "China / Taiwan"
+sector: "China & Taiwan"
 summary: "China's high-tech manufacturing profit rose 50.9% year on year in January–October 2026, 34.9 points above all above-scale industry. The sector's November PMI was 50.9%, a 22nd consecutive month in expansion, and October value added rose 17.6%."
 externalUrl: "https://china.qianlong.com/2026/1205/8759562.shtml"
 lang: en

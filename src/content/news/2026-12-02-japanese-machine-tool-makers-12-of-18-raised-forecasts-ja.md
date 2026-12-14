@@ -1,20 +1,14 @@
 ---
-title: "Japanese machine-tool makers: 12 of 18 raised full-year forecasts"
+title: "日本の工作機械大手18社のうち12社が通期予想を上方修正"
 date: 2026-12-02
-sector: "Machinery"
-summary: "A review of 18 major Japanese machine-tool makers shows 12 raised at least one full-year forecast, with 14 expecting higher sales and 10 higher operating profit. Makino raised its sales forecast to ¥306bn, up 17.2%, on half-year orders of ¥177.9bn, up 42.2%, while Okuma and DMG Mori left sales forecasts unchanged as delivery times lengthened."
+sector: "Machinery & Heavy Industry"
+summary: "日本の主要工作機械メーカー18社を調べたところ、12社が少なくとも1つの通期予想を引き上げ、14社が増収、10社が営業増益を見込んでいる。牧野フライス製作所は上期の受注高が1779億円（42.2%増）となったことを受けて売上高予想を3060億円（17.2%増）に引き上げた。一方、オークマとDMG森精機は納期の長期化を背景に売上高予想を据え置いた。"
 externalUrl: "https://in.asia-manufactures.com/japanese-machine-tool-makers-delivery-constraints/"
 lang: ja
 ---
 
-Order strength is centred on AI, data-centre and semiconductor investment in China and the United States. Makino's order backlog reached ¥142.2bn at the end of September, up 32.7%, and Sodick now expects to reach in the current year the targets of a medium-term plan running to 2029. At Okuma, orders are expected to run about $315m above sales.
+受注の強さは、中国と米国でのAI、データセンター、半導体投資に集中している。牧野フライス製作所の9月末の受注残高は1422億円（32.7%増）に達し、ソディックは2029年までの中期経営計画の目標を今期中に達成する見通しとなった。オークマでは、受注が売上高を約3億1500万ドル上回る見込みである。
 
-**Why it matters:** Across the sector, winning orders is no longer the constraint — turning them into shipped machines is.
+**なぜ重要か：** 業界全体で、制約はもはや受注の獲得ではなく、受注を出荷済みの機械に変えることにある。
 
-Source: Asia Manufactures · Dec 2026 — [original article](https://in.asia-manufactures.com/japanese-machine-tool-makers-delivery-constraints/)
-
----
-
-**日本工作机械厂商18家中有12家上调全年预期**
-
-对18家日本主要工作机械厂商的梳理显示，12家上调了至少一项全年预期，14家预计销售额增长，10家预计营业利润增长。牧野铣床将销售额预期上调至3060亿日元，同比增长17.2%，上半年订单达1779亿日元，同比增长42.2%；大隈和DMG森精机则因交货期拉长而维持销售额预期不变。
+出典：Asia Manufactures（2026年12月） — [元記事](https://in.asia-manufactures.com/japanese-machine-tool-makers-delivery-constraints/)

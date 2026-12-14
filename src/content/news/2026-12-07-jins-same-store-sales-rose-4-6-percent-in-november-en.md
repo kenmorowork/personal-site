@@ -1,7 +1,7 @@
 ---
 title: "JINS same-store sales rose 4.6% in November, a third straight gain"
 date: 2026-12-07
-sector: "Consumer & Retail"
+sector: "Consumer & Services"
 summary: "JINS Holdings (3046) reported November same-store sales up 4.6% year on year, a third consecutive monthly increase despite one fewer holiday than a year earlier, Fisco reported on 7 December. September–November same-store sales rose 5.2% year on year, after the previous quarter's first decline in 14 quarters."
 externalUrl: "https://diamond.jp/zai/articles/-/1076557"
 lang: en

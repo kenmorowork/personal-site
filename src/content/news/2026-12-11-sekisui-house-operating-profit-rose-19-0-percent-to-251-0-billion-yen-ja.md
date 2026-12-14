@@ -1,20 +1,14 @@
 ---
-title: "Sekisui House operating profit rose 19.0% to JPY 251.0 billion"
+title: "積水ハウス、9カ月累計の営業利益は19.0%増の2510億円"
 date: 2026-12-11
-sector: "Construction"
-summary: "Sekisui House's nine-month operating profit rose 19.0% to JPY 251.0 billion on sales up 1.8% to JPY 2.99 trillion, lifting its operating margin to 8.4% from 7.2%. Urban redevelopment profit rose to JPY 28.3 billion from JPY 6.7 billion, and full-year guidance was left unchanged at JPY 350 billion of operating profit."
+sector: "Machinery & Heavy Industry"
+summary: "積水ハウスの9カ月累計の営業利益は19.0%増の2510億円、売上高は1.8%増の2兆9900億円で、営業利益率は7.2%から8.4%に上昇した。都市再開発事業の利益は67億円から283億円に増えた。通期の営業利益予想は3500億円で据え置いた。"
 externalUrl: "https://tokyobrief.com/articles/sekisui-house-nine-month-profit-redevelopment-us-homebuilding"
 lang: ja
 ---
 
-Renovation profit rose 33.7% to JPY 19.8 billion and rental housing management rose 10.3% to JPY 60.8 billion, while overseas sales fell 2.3% to JPY 888.4 billion as US detached housing weakened. Net profit for the nine months rose 10.5% to JPY 162.5 billion.
+リフォーム事業の利益は33.7%増の198億円、賃貸住宅管理事業は10.3%増の608億円となった一方、海外事業の売上高は米国の戸建て住宅の低迷で2.3%減の8884億円だった。9カ月累計の純利益は10.5%増の1625億円だった。
 
-**Why it matters:** Profit grew ten times faster than sales, so the nine months were a margin and mix story led by domestic redevelopment rather than volume.
+**なぜ重要か：** 利益は売上高の10倍の速さで伸びており、この9カ月は数量ではなく、国内の再開発が主導した利益率と事業構成の話である。
 
-Source: Sekisui House results via Tokyo Brief · 10 Dec 2026 — [original article](https://tokyobrief.com/articles/sekisui-house-nine-month-profit-redevelopment-us-homebuilding)
-
----
-
-**积水住宅营业利润增长19.0%，至2,510亿日元**
-
-积水住宅前九个月营业利润同比增长19.0%，至2,510亿日元，销售额增长1.8%，至2.99万亿日元，营业利润率由7.2%升至8.4%。城市再开发利润由67亿日元升至283亿日元，全年营业利润预期维持在3,500亿日元不变。
+出典：積水ハウスの決算（Tokyo Brief経由）、2026年12月10日 — [元記事](https://tokyobrief.com/articles/sekisui-house-nine-month-profit-redevelopment-us-homebuilding)

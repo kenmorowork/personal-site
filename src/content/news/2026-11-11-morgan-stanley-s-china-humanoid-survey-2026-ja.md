@@ -1,30 +1,14 @@
 ---
-title: "Morgan Stanley's China humanoid survey: 2026 shipments seen at 50,000 units, but adoption timelines slip by about a year — only 18% of would-be adopters are satisfied"
+title: "モルガン・スタンレーの中国ヒューマノイド調査、2026年出荷は5万台予想も導入時期は約1年後ずれ――導入希望企業の満足度は18%のみ"
 date: 2026-11-11
-sector: "Heavy Equipment"
-summary: "Morgan Stanley's second AlphaWise survey of 94 Chinese manufacturing, industrial and services executives (CLS via Sina Finance, 11 Nov) raised the 2026 China humanoid shipment forecast to 50,000 units from an initial 14,000, with 100,000 seen for 2027 and 446,000 for 2030; 64% of firms may adopt…"
+sector: "Machinery & Heavy Industry"
+summary: "モルガン・スタンレーが中国の製造業・産業・サービス業の経営者94人を対象に実施した2回目のAlphaWise調査（財聯社、新浪財経経由、11月11日）は、2026年の中国ヒューマノイド出荷台数予想を当初の1万4000台から5万台に引き上げ、2027年は10万台、2030年は44万6000台とみている。64%の企業が3年以内に導入する可能性があるが、72%は価格が10万元を下回る必要があると答え、82%は3年以内の投資回収を求めている。"
 externalUrl: "https://www.sohu.com/a/1100203301_122014422"
 lang: ja
 ---
 
-Morgan Stanley's second AlphaWise survey of 94 Chinese manufacturing, industrial and services executives (CLS via Sina Finance, 11 Nov) raised the 2026 China humanoid shipment forecast to 50,000 units from an initial 14,000, with 100,000 seen for 2027 and 446,000 for 2030; 64% of firms may adopt within three years (2025 survey: 62%), but 72% say the price must fall below RMB 100,000 (2025: 53%) and 82% require payback within three years, at an average of 26 months.
+モルガン・スタンレーが中国の製造業・産業・サービス業の経営者94人を対象に実施した2回目のAlphaWise調査（財聯社、新浪財経経由、11月11日）は、2026年の中国ヒューマノイド出荷台数予想を当初の1万4000台から5万台に引き上げ、2027年は10万台、2030年は44万6000台とみている。64%の企業が3年以内に導入する可能性がある（2025年調査は62%）が、72%は価格が10万元を下回る必要があると答え（2025年は53%）、82%は3年以内の投資回収を求めており、その平均は26カ月である。
 
-**Why it matters:** Shipments are being revised up while deployment is revised later — the same tension as Anthropic's humanoid-economics report in the morning run, now quantified from the buyer side in China, the largest early market.
+**なぜ重要か：** 出荷予想は上方修正される一方で、実際の導入時期は後ろにずれている。朝の配信で取り上げたAnthropicのヒューマノイド経済性レポートと同じ緊張関係が、最大の初期市場である中国で、買い手側から数値として示された形である。
 
-Source: CLS via Sina Finance · 11 Nov 2026 — [original article](https://www.sohu.com/a/1100203301_122014422)
-
-
-
----
-
-
-
-**摩根士丹利中国人形机器人调查：2026年出货预计5万台，但普及时间表推迟约一年——仅18%的潜在采用者对现状满意**
-
-
-
-摩根士丹利第二份AlphaWise调查覆盖94位中国制造、工业和服务业高管（财联社经新浪财经，11月11日），将2026年中国人形机器人出货预测从最初的1.4万台上调至5万台，2027年约10万台、2030年44.6万台；64%的企业可能在三年内采用（2025年调查为62%），但72%认为售价须低于10万元人民币（2025年为53%），82%要求三年内回本、平均26个月。
-
-
-
-出货预测被上调、部署时间却被推后——与晨报Anthropic人形机器人经济性报告相同的 tension，如今在中国这个最大早期市场从买方一侧得到了量化。
+出典：財聯社（新浪財経経由）・2026年11月11日 — [元記事](https://www.sohu.com/a/1100203301_122014422)

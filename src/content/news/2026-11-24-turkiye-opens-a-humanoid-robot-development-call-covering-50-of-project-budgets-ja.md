@@ -1,21 +1,14 @@
 ---
-title: "Türkiye opens a humanoid-robot development call for industrial use, covering 50% of project budgets; applications close 31 December 2026"
+title: "トルコ、産業用ヒューマノイドロボット開発の公募を開始　事業費の50%を補助、申請締め切りは2026年12月31日"
 date: 2026-11-24
-sector: "Robotics"
-summary: "Türkiye's Industry and Technology Minister Mehmet Fatih Kacır announced on 23 Nov a Humanoid Robot Development for Industrial Applications Call offering grants covering 50% of project budgets, with a 31 Dec 2026 deadline. The strategy prioritises domestic support for robot software, reducers, motors and motor drivers."
+sector: "Machinery & Heavy Industry"
+summary: "トルコのメフメト・ファティフ・カジュル産業技術相は11月23日、「産業用途向けヒューマノイドロボット開発公募」を発表した。事業費の50%を補助金で賄うもので、締め切りは2026年12月31日である。戦略では、ロボットのソフトウエア、減速機、モーター、モータードライバーの国内での支援を優先する。"
 externalUrl: "https://www.unite.ai/turkiye-opens-humanoid-robot-call-covering-50-of-project-budgets/"
 lang: ja
 ---
 
-Türkiye's Industry and Technology Minister Mehmet Fatih Kacır announced on 23 Nov a Humanoid Robot Development for Industrial Applications Call offering grants covering 50% of project budgets, with a 31 Dec 2026 deadline. The strategy prioritises domestic support for robot software, reducers, motors and motor drivers. Figures: minister's announcement, 23 Nov 2026.
+トルコのメフメト・ファティフ・カジュル産業技術相は11月23日、「産業用途向けヒューマノイドロボット開発公募」を発表した。事業費の50%を補助金で賄うもので、締め切りは2026年12月31日である。戦略では、ロボットのソフトウエア、減速機、モーター、モータードライバーの国内での支援を優先する。数値：同相の発表、2026年11月23日。
 
-**Why it matters:** Governments are now subsidising the humanoid component chain — reducers and motors included — which is where the supply base Ken covers sits.
+**なぜ重要か：** 各国政府は、減速機やモーターを含むヒューマノイドの部品チェーンに補助金を出し始めている。そこはJ-Coreがカバーする供給基盤が位置する領域である。
 
-Source: Unite.AI · 23 Nov 2026 — [original article](https://www.unite.ai/turkiye-opens-humanoid-robot-call-covering-50-of-project-budgets/)
-
-
----
-
-**土耳其启动工业用人形机器人开发征集，补贴项目预算的50%，12月31日截止**
-
-土耳其工业和技术部长卡吉尔11月23日宣布启动面向工业应用的人形机器人开发征集，入选项目可获得相当于预算50%的补助，申请截止日期为2026年12月31日。该战略优先支持国产机器人软件、减速器、电机及电机驱动器。
+出典：Unite.AI、2026年11月23日 — [元記事](https://www.unite.ai/turkiye-opens-humanoid-robot-call-covering-50-of-project-budgets/)

@@ -1,30 +1,14 @@
 ---
-title: "Samsung and SK hynix alone carry ₩7.0tn of Korea's margin debt — 36.5% of all KOSPI credit loans"
+title: "サムスンとSKハイニックスの2銘柄だけで韓国の信用買い残7兆ウォン、KOSPI信用融資全体の36.5%"
 date: 2026-11-15
 sector: "Macro & Policy"
-summary: "Leveraged Korean retail buying is concentrated in the two mega-cap chip names: margin balances stood at ₩3.6358tn for Samsung Electronics and ₩3.3311tn for SK hynix as of 12 Nov 2026 — a combined ₩6.9669tn, or 27.2% of the ₩25.5976tn total across KOSPI and KOSDAQ and 36.5% of KOSPI-only credit…"
+summary: "韓国個人投資家のレバレッジ買いは半導体の超大型2銘柄に集中している。2026年11月12日時点の信用残高はサムスン電子が3兆6358億ウォン、SKハイニックスが3兆3311億ウォンで、合計6兆9669億ウォンとKOSPIとKOSDAQ合計25兆5976億ウォンの27.2%、KOSPIのみの信用融資19兆935億ウォンの36.5%を占める。"
 externalUrl: "https://finance.biggo.com/news/9169a546-51e5-4734-beef-6e1364d1f978"
 lang: ja
 ---
 
-Leveraged Korean retail buying is concentrated in the two mega-cap chip names: margin balances stood at ₩3.6358tn for Samsung Electronics and ₩3.3311tn for SK hynix as of 12 Nov 2026 — a combined ₩6.9669tn, or 27.2% of the ₩25.5976tn total across KOSPI and KOSDAQ and 36.5% of KOSPI-only credit loans of ₩19.0935tn (FnGuide, released 15 Nov, via BigGo). The two names' share averaged 22.35% from January to 12 Nov, versus 3–7% averages in 2020–2025, and regulators have suspended the 140% collateral-maintenance requirement from 9 Nov to 31 Jan.
+韓国個人投資家のレバレッジ買いは半導体の超大型2銘柄に集中している。2026年11月12日時点の信用残高はサムスン電子が3兆6358億ウォン、SKハイニックスが3兆3311億ウォンで、合計6兆9669億ウォンとKOSPIとKOSDAQ合計25兆5976億ウォンの27.2%、KOSPIのみの信用融資19兆935億ウォンの36.5%を占める（FnGuide、11月15日公表、BigGo経由）。2銘柄の比率は1月から11月12日までの平均で22.35%と、2020～2025年の平均3～7%を大きく上回る。規制当局は担保維持比率140%の要件を11月9日から1月31日まで停止している。
 
-**Why it matters:** With the KOSPI down about 42% from its June high, this concentration is the forced-selling overhang hanging over the two names that anchor Asia's chip tape — the same correction this board's week-in-review is tracking.
+**なぜ重要か：** KOSPIが6月の高値から約42%下落するなか、この集中はアジアの半導体相場を支える2銘柄にのしかかる強制売りの懸念要因である。本ボードの週間振り返りが追っているのと同じ調整局面だ。
 
-Source: BigGo Finance (FnGuide data) · 15 Nov 2026, 09:35 JST — [original article](https://finance.biggo.com/news/9169a546-51e5-4734-beef-6e1364d1f978)
-
-
-
----
-
-
-
-**三星与SK海力士两只股票背负7.0万亿韩元融资余额——占KOSPI信用贷款的36.5%**
-
-
-
-韩国杠杆资金高度集中于两大芯片股：FnGuide 11月15日发布的数据显示，截至2026年11月12日，三星电子融资余额为3.6358万亿韩元、SK海力士为3.3311万亿韩元，合计6.9669万亿韩元，占KOSPI与KOSDAQ融资总额25.5976万亿韩元的27.2%，占KOSPI信用贷款19.0935万亿韩元的36.5%（经BigGo报道）。两只股票的占比在今年1月至11月12日平均为22.35%，而2020–2025年平均仅为3–7%；监管机构已于11月9日至1月31日暂停140%的担保维持率要求。
-
-
-
-KOSPI已较6月高点下跌约42%，这种集中度是悬在两大亚洲芯片龙头之上的强平压力——与本看板周度回顾正在追踪的这轮调整直接相关。
+出典：BigGo Finance（FnGuideデータ）2026年11月15日 9:35（日本時間） — [元記事](https://finance.biggo.com/news/9169a546-51e5-4734-beef-6e1364d1f978)

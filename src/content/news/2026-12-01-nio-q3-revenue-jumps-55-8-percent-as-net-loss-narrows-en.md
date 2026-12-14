@@ -1,7 +1,7 @@
 ---
 title: "NIO revenue jumps 55.8% in Q3 as its net loss narrows to RMB229m"
 date: 2026-12-01
-sector: "China / Taiwan"
+sector: "China & Taiwan"
 summary: "NIO's third-quarter revenue reached RMB33.95bn, up 55.8% year on year, on 109,178 deliveries. The vehicle margin rose to 17.2% and the net loss narrowed to RMB228.7m from RMB3.66bn, while fourth-quarter guidance points to lower revenue."
 externalUrl: "https://beta.manilatimes.net/2026/12/01/tmt-newswire/globenewswire/nio-inc-reports-unaudited-third-quarter-2026-financial-results/2480861"
 lang: en

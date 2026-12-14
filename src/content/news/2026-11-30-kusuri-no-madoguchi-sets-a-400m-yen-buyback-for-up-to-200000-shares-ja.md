@@ -1,20 +1,14 @@
 ---
-title: "Kusuri no Madoguchi (5592) sets a ¥400m buyback for up to 200,000 shares, 1.75% of shares outstanding"
+title: "くすりの窓口（5592）、上限20万株・4億円の自社株買いを設定　発行済み株式の1.75%"
 date: 2026-11-30
-sector: "Consumer & Retail"
-summary: "Kusuri no Madoguchi (5592) announced a buyback of up to 200,000 shares for up to ¥400m, equal to 1.75% of shares outstanding, over the period from 1 December 2026 to 31 May 2027. The company announced the programme at midday on 30 November, and its shares rose in the afternoon session."
+sector: "Consumer & Services"
+summary: "くすりの窓口（5592）は、発行済み株式の1.75%にあたる上限20万株、上限4億円の自社株買いを発表した。取得期間は2026年12月1日から2027年5月31日までである。同社は11月30日の昼に発表し、株価は後場に上昇した。"
 externalUrl: "https://minkabu.jp/news/4674611"
 lang: ja
 ---
 
-Kusuri no Madoguchi (5592) announced a buyback of up to 200,000 shares for up to ¥400m, equal to 1.75% of shares outstanding, over the period from 1 December 2026 to 31 May 2027. The company announced the programme at midday on 30 November, and its shares rose in the afternoon session.
+くすりの窓口（5592）は、発行済み株式の1.75%にあたる上限20万株、上限4億円の自社株買いを発表した。取得期間は2026年12月1日から2027年5月31日までである。同社は11月30日の昼に発表し、株価は後場に上昇した。
 
-**Why it matters:** At 1.75% over six months, the programme is steady in pace and small next to this week's larger buybacks, such as Mitsubishi Logistics' ¥10bn ceiling.
+**なぜ重要か：** 6カ月で1.75%という規模は、着実なペースではあるが、三菱倉庫の上限100億円など今週発表された大型の自社株買いに比べると小さい。
 
-Source: Minkabu · 30 Nov 2026 — [original article](https://minkabu.jp/news/4674611)
-
----
-
-**药之窗口（5592）决定回购至多20万股，上限4亿日元，占已发行股数的1.75%**
-
-药之窗口（5592）宣布回购至多20万股，金额上限4亿日元，占已发行股数的1.75%，回购期间为2026年12月1日至2027年5月31日。该公司在11月30日中午公布了这一决定，其股价在午后上涨了。
+出典：みんかぶ・2026年11月30日 — [元記事](https://minkabu.jp/news/4674611)

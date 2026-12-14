@@ -1,7 +1,7 @@
 ---
 title: "Kyowa Kogyosho's half-year profit beat its own forecast by 49.8%"
 date: 2026-12-07
-sector: "Machinery"
+sector: "Machinery & Heavy Industry"
 summary: "Kyowa Kogyosho (5971) reported first-half ordinary profit of ¥629 million, 49.8% above its own forecast of ¥420 million, turning a planned 31.6% decline into a 2.4% increase. Sales rose 11.4% to ¥5,983 million, and progress against the unchanged full-year plan of ¥890 million reached 70.7%."
 externalUrl: "https://s.kabutan.jp/stocks/5971/news/k202612070004/"
 lang: en

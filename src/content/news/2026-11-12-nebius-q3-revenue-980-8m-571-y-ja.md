@@ -1,30 +1,14 @@
 ---
-title: "Nebius Q3 revenue $980.8m, +571% y/y, beats $907.5m consensus — but capacity slips to 2027 and 2026 capex rises to about $27bn"
+title: "ネビウス7〜9月期売上高は9億8080万ドル、前年比571%増で予想の9億750万ドルを上回る――ただし稼働は2027年にずれ込み、2026年設備投資は約270億ドルに増額"
 date: 2026-11-12
-sector: "AIDC / Neocloud"
-summary: "Nebius Q3 2026 (reported 12 Nov): revenue $980.8m, +571% y/y and +68% q/q, above the LSEG consensus of $907.5m; adjusted EBITDA $465.8m (47.5% margin) vs a $5.2m loss a year earlier; net loss narrowed to $37.5m. About $325m of revenue was non-recurring asset-light partner income."
+sector: "AI & Data Centres"
+summary: "ネビウスの2026年7〜9月期（11月12日発表）は、売上高が9億8080万ドルで前年同期比571%増、前期比68%増となり、LSEGのコンセンサス9億750万ドルを上回った。調整後EBITDAは4億6580万ドル（利益率47.5%）（前年同期は520万ドルの赤字）となり、純損失は3750万ドルに縮小した。売上高のうち約3億2500万ドルは、非経常的なアセットライト型パートナー収入である。"
 externalUrl: "https://voltgridnews.com/story/nebius-q3-earnings-revenue-980-8m-2026-capex-guide-27b"
 lang: ja
 ---
 
-Nebius Q3 2026 (reported 12 Nov): revenue $980.8m, +571% y/y and +68% q/q, above the LSEG consensus of $907.5m; adjusted EBITDA $465.8m (47.5% margin) vs a $5.2m loss a year earlier; net loss narrowed to $37.5m. About $325m of revenue was non-recurring asset-light partner income. Full-year 2026 revenue is now expected at the low end of the $3.0-3.4bn range because some third-party capacity slips to H1 2027, and the $7-9bn ARR target moves from December to February 2027. Capex guidance rises to about $27bn for 2026 (from $20-25bn), with an initial 2027 outlook of $40-45bn capex and $12-13bn revenue. The stock closed at $128.64 on 12 Nov, -16.84% on the day (Finnhub). Sources: Nebius release and shareholder letter via VoltGrid News and Reuters, 12 Nov 2026; Finnhub, 12 Nov 2026.
+ネビウスの2026年7〜9月期（11月12日発表）は、売上高が9億8080万ドルで前年同期比571%増、前期比68%増となり、LSEGのコンセンサス9億750万ドルを上回った。調整後EBITDAは4億6580万ドル（利益率47.5%）（前年同期は520万ドルの赤字）となり、純損失は3750万ドルに縮小した。売上高のうち約3億2500万ドルは、非経常的なアセットライト型パートナー収入である。第三者から調達する供給能力の一部が2027年上期にずれ込むため、2026年通期の売上高は30億〜34億ドルのレンジの下限になる見通しとなり、70億〜90億ドルのARR目標の達成時期も12月から2027年2月に後ろ倒しした。2026年の設備投資見通しは約270億ドル（従来は200億〜250億ドル）に引き上げ、2027年の初期見通しとして設備投資400億〜450億ドル、売上高120億〜130億ドルを示した。株価は11月12日に128.64ドルで引け、同日は16.84%下落した（Finnhub）。出典はネビウスの発表資料と株主宛て書簡（VoltGrid News、ロイター経由、2026年11月12日）、Finnhub（2026年11月12日）である。
 
-**Why it matters:** Demand is not the problem — delivery is: this is the cleanest neocloud read yet on power/capacity timing, and it lands directly on Ken's AIDC capex chain.
+**なぜ重要か：** 問題は需要ではなく供給である。電力と供給能力のタイミングについて、これまでで最も明確なネオクラウドからの手がかりであり、J-CoreのAIDC（AIデータセンター）設備投資チェーンに直接関わる。
 
-Source: Nebius release via VoltGrid / Reuters · 12 Nov 2026 — [original article](https://voltgridnews.com/story/nebius-q3-earnings-revenue-980-8m-2026-capex-guide-27b)
-
-
-
----
-
-
-
-**Nebius三季度营收9.808亿美元，同比+571%，高于9.075亿美元预期——但产能推迟至2027年，2026年资本开支升至约270亿美元**
-
-
-
-Nebius 2026年三季度（11月12日发布）：营收9.808亿美元，同比+571%、环比+68%，高于LSEG预期的9.075亿美元；调整后EBITDA为4.658亿美元（利润率47.5%），去年同期为亏损520万美元；净亏损收窄至3750万美元。约3.25亿美元营收为一次性的轻资产合作伙伴收入。因部分第三方产能推迟至2027年上半年，2026年全年营收现预计处于30–34亿美元区间的低端，70–90亿美元ARR目标由12月推迟至2027年2月。2026年资本开支指引升至约270亿美元（此前200–250亿美元），2027年初 outlook为资本开支400–450亿美元、营收120–130亿美元。股价11月12日收盘128.64美元，当日跌16.84%（Finnhub）。来源：Nebius公告与股东信（VoltGrid News及路透转引），2026年11月12日；Finnhub，2026年11月12日。
-
-
-
-问题不在需求而在交付：这是迄今最清晰的新云产能/电力时序信号，直接落在Ken的AIDC资本开支链条上。
+出典：ネビウス発表資料（VoltGrid／ロイター経由）・2026年11月12日 — [元記事](https://voltgridnews.com/story/nebius-q3-earnings-revenue-980-8m-2026-capex-guide-27b)

@@ -1,20 +1,14 @@
 ---
-title: "JTEKT tenders for 11m of its own shares at ¥1,733 as Toyota, a 24.26% holder, plans to tender 10m shares"
+title: "ジェイテクト、自社株1100万株を1株1733円で公開買付け　24.26%を保有するトヨタが1000万株を応募予定"
 date: 2026-11-28
-sector: "Machinery"
-summary: "JTEKT (6473) will tender for up to 11,000,000 of its own shares at ¥1,733 per share, a 10% discount to the 24 November close of ¥1,925, from 26 November to 23 December, for an expected ¥19.1bn within a ¥20bn cap. Toyota Motor, which holds 24.26%, intends to tender 10,000,000 shares, and JTEKT plans to cancel 9,500,000 repurchased shares on 15 February 2027."
+sector: "Machinery & Heavy Industry"
+summary: "ジェイテクト（6473）は、11月24日の終値1925円から10%ディスカウントした1株1733円で、自社株を最大1100万株、11月26日から12月23日まで公開買付けする。買付総額は上限200億円の範囲内で191億円を見込む。24.26%を保有するトヨタ自動車は1000万株を応募する意向で、ジェイテクトは取得した自社株のうち950万株を2027年2月15日に消却する予定である。"
 externalUrl: "https://tokyobrief.com/articles/jtekt-self-tender-toyota-10-million-shares"
 lang: ja
 ---
 
-JTEKT (6473) will tender for up to 11,000,000 of its own shares at ¥1,733 per share, a 10% discount to the 24 November close of ¥1,925, from 26 November to 23 December, for an expected ¥19.1bn within a ¥20bn cap. Toyota Motor, which holds 24.26%, intends to tender 10,000,000 shares, and JTEKT plans to cancel 9,500,000 repurchased shares on 15 February 2027.
+ジェイテクト（6473）は、11月24日の終値1925円から10%ディスカウントした1株1733円で、自社株を最大1100万株、11月26日から12月23日まで公開買付けする。買付総額は上限200億円の範囲内で191億円を見込む。24.26%を保有するトヨタ自動車は1000万株を応募する意向で、ジェイテクトは取得した自社株のうち950万株を2027年2月15日に消却する予定である。
 
-**Why it matters:** A 24.26% parent stake is being unwound through the subsidiary's own balance sheet, at a 10% discount, with the size set by a ¥20bn cash budget rather than by the stake itself.
+**なぜ重要か：** 親会社の24.26%の持ち分が、子会社自身のバランスシートを使って10%のディスカウントで解消されつつある。規模は持ち分そのものではなく、200億円という資金枠で決まっている。
 
-Source: Tokyo Brief / company disclosure · 25 Nov 2026 — [original article](https://tokyobrief.com/articles/jtekt-self-tender-toyota-10-million-shares)
-
----
-
-**捷太格特以每股1733日元要约回购1100万股，持股24.26%的丰田拟应募1000万股**
-
-捷太格特（6473）将以每股1733日元的价格要约回购至多1100万股自家股份，较11月24日收盘价1925日元折让10%，要约期为11月26日至12月23日，预计支出约191亿日元。持股24.26%的丰田汽车表示拟应募1000万股；捷太格特计划在回购超过950万股时，于2027年2月15日注销950万股。
+出典：Tokyo Brief／会社開示（2026年11月25日） — [元記事](https://tokyobrief.com/articles/jtekt-self-tender-toyota-10-million-shares)

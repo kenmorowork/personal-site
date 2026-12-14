@@ -1,20 +1,14 @@
 ---
-title: "NGK (5333) invests ¥206.5bn to lift chip-equipment parts capacity by about 70%"
+title: "日本ガイシ（5333）、2065億円を投じ半導体製造装置向け部品の生産能力を約70%増強"
 date: 2026-12-02
 sector: "Semiconductors"
-summary: "NGK will invest about ¥206.5bn (about $1.3bn) across five projects in Japan, Malaysia and the United States to expand capacity for susceptors and chamber components by about 70%, with partial METI support. Ishikawa takes about ¥120bn (including ¥70bn announced in April) and Komaki about ¥47bn, both starting in 2029."
+summary: "日本ガイシは日本、マレーシア、米国の5件の案件に約2065億円（約13億ドル）を投じ、サセプターとチャンバー部品の生産能力を約70%増やす。経済産業省の支援を一部受ける。石川は約1200億円（4月に発表した700億円を含む）、小牧は約470億円で、いずれも2029年に稼働する。"
 externalUrl: "https://www.ngk-global.com/news/2026/20261110_1.html"
 lang: ja
 ---
 
-NGK will invest about ¥206.5bn to expand global production capacity for susceptors and chamber components by about 70%. Susceptors account for about ¥175bn (Ishikawa about ¥120bn including about ¥70bn announced in April 2026, Komaki about ¥47bn, existing Gifu/Aichi plants about ¥8bn) and chamber components about ¥31.5bn (Malaysia about ¥24bn, the United States about ¥7.5bn). Start-ups run from 2027 in the United States to 2029 at Ishikawa and Komaki. The company's long-term plan targets Digital Society sales of about ¥350bn in FY2030 and about ¥600bn in FY2035.
+日本ガイシは約2065億円を投じ、サセプターとチャンバー部品の世界の生産能力を約70%増やす。サセプターが約1750億円（石川が2026年4月に発表した約700億円を含む約1200億円、小牧が約470億円、岐阜・愛知の既存工場が約80億円）、チャンバー部品が約315億円（マレーシアが約240億円、米国が約75億円）である。稼働開始は2027年の米国から、2029年の石川と小牧まで順次となる。同社の長期計画は、デジタルソサエティ事業の売上高を2030年度に約3500億円、2035年度に約6000億円とする目標を掲げている。
 
-**Why it matters:** Substrate and equipment-parts capacity for AI chips is being committed for 2027–2029 start-ups across the whole front-end supply chain.
+**なぜ重要か：** AIチップ向けの基板・装置部品の生産能力が、前工程のサプライチェーン全体で2027〜2029年の稼働に向けて確保されつつある。
 
-Source: NGK Corporation · 1 Dec 2026 — [original article](https://www.ngk-global.com/news/2026/20261110_1.html)
-
----
-
-**NGK（5333）投资2065亿日元，半导体设备零部件产能提高约70%**
-
-NGK将投资约2065亿日元（约13亿美元），在日本、马来西亚和美国的五个项目扩产サセプタ和腔体零部件，产能提高约70%，并获得经济产业省的部分支持。石川工厂约1200亿日元（包括4月已宣布的约700亿日元），小牧约470亿日元，均计划2029年投产。
+出典：日本ガイシ、2026年12月1日 — [元記事](https://www.ngk-global.com/news/2026/20261110_1.html)

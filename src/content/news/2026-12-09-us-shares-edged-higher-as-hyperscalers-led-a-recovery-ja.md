@@ -1,20 +1,14 @@
 ---
-title: "US shares edged higher as hyperscalers led a recovery"
+title: "米国株が小幅高、ハイパースケーラー主導で持ち直す"
 date: 2026-12-09
 sector: "Markets"
-summary: "US shares reclaimed ground on Tuesday morning, with the S&P 500 up 0.18% at 7,235.49 and the Nasdaq Composite up 0.37% at 23,914.91 at 10:07 a.m. ET. Microsoft rose 3%, CrowdStrike 5% and Palantir 4% ahead of the Fed decision."
+summary: "火曜午前の米国株は値を戻し、米東部時間10時7分時点でS&P500は0.18%高の7235.49、ナスダック総合指数は0.37%高の2万3914.91だった。FRBの決定を前に、マイクロソフトが3%、クラウドストライクが5%、パランティアが4%上昇した。"
 externalUrl: "https://ktwb.com/2026/12/08/wall-st-futures-edge-up-as-ai-firms-recover-fed-in-focus/"
 lang: ja
 ---
 
-At 10:07 a.m. ET on Tuesday 8 December the Dow Jones Industrial Average was up 74.18 points, or 0.15%, at 50,494.79, the S&P 500 was up 12.95 points, or 0.18%, at 7,235.49 and the Nasdaq Composite was up 88.88 points, or 0.37%, at 23,914.91. Microsoft climbed 3%, CrowdStrike advanced 5% and Palantir rose 4%, and Nvidia was on track to snap a four-session losing streak. US stocks also entered their first 23-hour trading session on the day.
+12月8日火曜の米東部時間10時7分時点で、ダウ工業株30種平均は74.18ドル（0.15%）高の5万494.79、S&P500は12.95ポイント（0.18%）高の7235.49、ナスダック総合指数は88.88ポイント（0.37%）高の2万3914.91だった。マイクロソフトが3%、クラウドストライクが5%、パランティアが4%上昇し、エヌビディアは4営業日続落を止める勢いだった。米国株はこの日、初の23時間取引も始まった。
 
-**Why it matters:** The recovery after Monday's AI-led fall was led by software and hyperscalers rather than the chip names that led the decline, hours before the Fed decision and Broadcom's earnings.
+**なぜ重要か：** 月曜のAI主導の下落の後の持ち直しを主導したのは、下げを主導した半導体株ではなく、ソフトウエアとハイパースケーラーだった。FRBの決定とブロードコムの決算を数時間後に控えた動きである。
 
-Source: Reuters via KTWB · 8 Dec 2026 — [original article](https://ktwb.com/2026/12/08/wall-st-futures-edge-up-as-ai-firms-recover-fed-in-focus/)
-
----
-
-**美国股市小幅上涨，超大规模云厂商领涨反弹**
-
-周二上午，标普500指数上涨0.18%至7,235.49点，纳斯达克综合指数上涨0.37%至23,914.91点。微软上涨3%，CrowdStrike上涨5%，Palantir上涨4%。
+出典：ロイター（KTWB経由）、2026年12月8日 — [元記事](https://ktwb.com/2026/12/08/wall-st-futures-edge-up-as-ai-firms-recover-fed-in-focus/)

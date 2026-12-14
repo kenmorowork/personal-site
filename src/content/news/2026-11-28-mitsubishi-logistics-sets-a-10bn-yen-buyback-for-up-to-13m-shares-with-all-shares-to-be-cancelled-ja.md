@@ -1,20 +1,14 @@
 ---
-title: "Mitsubishi Logistics sets a ¥10bn buyback for up to 13m shares, 3.9% of shares outstanding, with all shares to be cancelled"
+title: "三菱倉庫、発行済株式の3.9%に当たる最大1300万株・100億円の自社株買い　取得株は全株消却"
 date: 2026-11-28
-sector: "Services"
-summary: "Mitsubishi Logistics (9301) will buy back up to 13,000,000 shares, 3.9% of shares outstanding, for up to ¥10bn from 1 December 2026 to 31 May 2027, and cancel all shares acquired on 15 June 2027. The shares closed up 2.0% at ¥1,277.5 on the announcement day, and the previous programme bought 6,716,500 shares for ¥9,999,969,100, cancelled on 13 November 2026."
+sector: "Consumer & Services"
+summary: "三菱倉庫（9301）は、発行済株式の3.9%に当たる最大13,000,000株を上限100億円で2026年12月1日から2027年5月31日まで買い付け、取得した全株を2027年6月15日に消却する。発表日の株価は2.0%高の1,277.5円で引けた。前回の自社株買いでは6,716,500株を9,999,969,100円で取得し、2026年11月13日に消却した。"
 externalUrl: "https://www.nikkei.com/nkd/disclosure/tdnr/20261126587115/"
 lang: ja
 ---
 
-Mitsubishi Logistics (9301) will buy back up to 13,000,000 shares, 3.9% of shares outstanding, for up to ¥10bn from 1 December 2026 to 31 May 2027, and cancel all shares acquired on 15 June 2027. The shares closed up 2.0% at ¥1,277.5 on the announcement day, and the previous programme bought 6,716,500 shares for ¥9,999,969,100, cancelled on 13 November 2026.
+三菱倉庫（9301）は、発行済株式の3.9%に当たる最大13,000,000株を上限100億円で2026年12月1日から2027年5月31日まで買い付け、取得した全株を2027年6月15日に消却する。発表日の株価は2.0%高の1,277.5円で引けた。前回の自社株買いでは6,716,500株を9,999,969,100円で取得し、2026年11月13日に消却した。
 
-**Why it matters:** Same size, second time in a row, with full cancellation — the ¥10bn is a programme, not a signal event.
+**なぜ重要か：** 2回連続で同じ規模、全株消却という内容であり、100億円はシグナルとなる単発の出来事ではなく、継続的なプログラムである。
 
-Source: Company disclosure via Nikkei · 27 Nov 2026 — [original article](https://www.nikkei.com/nkd/disclosure/tdnr/20261126587115/)
-
----
-
-**三菱仓库设定100亿日元回购上限，拟回购至多1300万股、占已发行股数3.9%，回购股份将全部注销**
-
-三菱仓库（9301）将从2026年12月1日至2027年5月31日回购至多1300万股，上限100亿日元，占已发行股数的3.9%，回购股份将于2027年6月15日全部注销。公布当日股价上涨2.0%，收于1277.5日元。上一个计划以约100亿日元回购了671.65万股，已于2026年11月13日注销。
+出典：会社開示（日本経済新聞経由）・2026年11月27日 — [元記事](https://www.nikkei.com/nkd/disclosure/tdnr/20261126587115/)

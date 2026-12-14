@@ -1,20 +1,14 @@
 ---
-title: "Nomura raises 2027 AI server revenue by 32% as TSMC CoWoS capacity is seen up 80% in 2027 to 1.81m wafers"
+title: "野村、2027年のAIサーバー売上高予想を32%上方修正　TSMCのCoWoS能力は2027年に80%増の181万枚と想定"
 date: 2026-11-27
 sector: "Semiconductors"
-summary: "Nomura raised its 2027 global AI server revenue estimate by 32%, for growth of 143%, mainly on higher average selling prices, while cutting general-purpose server shipments by 15% for 2027. TSMC CoWoS output is assumed at 1.81 million wafers in 2027 and 2.34 million in 2028, with ASE and Amkor CoWoS-like demand seen at 5.5 times the 2026 level."
+summary: "野村は2027年の世界AIサーバー売上高予想を32%引き上げ、伸び率を143%とした。主因は平均販売価格の上昇で、一方で2027年の汎用サーバー出荷台数は15%引き下げた。TSMCのCoWoS生産量は2027年に181万枚、2028年に234万枚と想定し、ASE（日月光）とアムコーのCoWoS類似の需要は2026年の5.5倍とみている。"
 externalUrl: "https://finance.biggo.com/news/391f8bdd-7513-473c-97e2-2f0a76ce8bad"
 lang: ja
 ---
 
-Nomura raised its 2027 global AI server revenue estimate by 32%, for growth of 143%, mainly on higher average selling prices, while cutting general-purpose server shipments by 15% for 2027. TSMC CoWoS output is assumed at 1.81 million wafers in 2027 and 2.34 million in 2028, with ASE and Amkor CoWoS-like demand seen at 5.5 times the 2026 level.
+野村は2027年の世界AIサーバー売上高予想を32%引き上げ、伸び率を143%とした。主因は平均販売価格の上昇で、一方で2027年の汎用サーバー出荷台数は15%引き下げた。TSMCのCoWoS生産量は2027年に181万枚、2028年に234万枚と想定し、ASE（日月光）とアムコーのCoWoS類似の需要は2026年の5.5倍とみている。
 
-**Why it matters:** The revision rises on price rather than volume: AI server shipments were raised only 5% for 2027 while revenue was raised 32%.
+**なぜ重要か：** 今回の上方修正は数量ではなく価格によるものである。2027年のAIサーバー出荷台数の引き上げは5%にとどまる一方、売上高は32%引き上げられた。
 
-Source: BigGo Finance / Nomura · 27 Nov 2026 — [original article](https://finance.biggo.com/news/391f8bdd-7513-473c-97e2-2f0a76ce8bad)
-
----
-
-**野村将2027年AI服务器收入预期上调32%，预计台积电CoWoS产能2027年增长约80%**
-
-野村将2027年全球AI服务器收入预期上调32%，增速达143%，主要受平均售价上升推动，同时将2027年通用服务器出货量下调15%。台积电CoWoS产量预计2027年为181万片晶圆，2028年为234万片，日月光与安靠的类CoWoS需求预计为2026年的5.5倍。
+出典：BigGo Finance／野村 2026年11月27日 — [元記事](https://finance.biggo.com/news/391f8bdd-7513-473c-97e2-2f0a76ce8bad)

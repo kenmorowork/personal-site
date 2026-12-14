@@ -1,7 +1,7 @@
 ---
 title: "Hazama Ando (1719) cut operating profit by 42.6% on a ¥16bn seawall repair"
 date: 2026-12-04
-sector: "Construction"
+sector: "Machinery & Heavy Industry"
 summary: "Hazama Ando cut its FY3/2027 operating profit forecast from ¥37.6bn to ¥21.6bn, down 35.7% year on year, after a defect at the Tokai No.2 power station seawall brought about ¥16bn of additional repair costs. Sales were cut from ¥480.0bn to ¥468.0bn, while net profit was raised from ¥26.9bn to ¥27.6bn on a gain from selling investment securities."
 externalUrl: "https://minkabu.jp/news/4678401"
 lang: en

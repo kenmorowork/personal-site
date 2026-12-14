@@ -1,7 +1,7 @@
 ---
 title: "TeraWulf looks to raise $5bn in bonds for Anthropic data centres"
 date: 2026-12-04
-sector: "AIDC / Neocloud"
+sector: "AI & Data Centres"
 summary: "TeraWulf plans a high-yield bond sale of about $5bn, alongside about $1bn of its own equity, to fund three data-centre buildings and power infrastructure on a 250-acre site in Hawesville, Kentucky. Anthropic holds a 20-year lease on the campus, agreed in July 2026."
 externalUrl: "https://www.reuters.com/technology/ai-data-center-firm-terawulf-looks-raise-5-billion-bonds-ft-reports-2026-12-04/"
 lang: en

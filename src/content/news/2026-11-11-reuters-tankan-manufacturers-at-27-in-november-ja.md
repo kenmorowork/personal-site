@@ -1,30 +1,14 @@
 ---
-title: "Reuters Tankan: manufacturers at +27 in November — highest since Aug 2021 on chip demand"
+title: "ロイター短観：11月の製造業DIは+27、半導体需要で2021年8月以来の高水準"
 date: 2026-11-11
 sector: "Macro & Policy"
-summary: "The Reuters Tankan manufacturers' sentiment index rose to +27 in November from +22 in October, its highest since August 2021, while non-manufacturers jumped to +35 from +23, the highest since June 2018."
+summary: "ロイター短観の製造業の景況感指数は11月に+27と10月の+22から上昇し、2021年8月以来の高水準となった。非製造業は+23から+35へ急伸し、2018年6月以来の高水準となった。"
 externalUrl: "https://www.reuters.com/world/asia-pacific/japan-manufacturers-mood-hits-more-than-5-year-high-chip-demand-2026-11-10/"
 lang: ja
 ---
 
-The Reuters Tankan manufacturers' sentiment index rose to +27 in November from +22 in October, its highest since August 2021, while non-manufacturers jumped to +35 from +23, the highest since June 2018. Electronics sentiment rose to +39 from +25 on strong memory-chip demand, and precision machinery — which includes chip-equipment makers — rose to +42 from +38. The poll ran 27 Oct–6 Nov with 214 of 508 firms responding; the February outlook is +28 for manufacturers and +29 for non-manufacturers. Source: Reuters Tankan, 11 Nov 2026.
+ロイター短観の製造業の景況感指数は11月に+27と10月の+22から上昇し、2021年8月以来の高水準となった。非製造業は+23から+35へ急伸し、2018年6月以来の高水準となった。電機はメモリー半導体の旺盛な需要を受けて+25から+39に上昇し、半導体製造装置メーカーを含む精密機械は+38から+42に上昇した。調査期間は10月27日〜11月6日で、508社中214社が回答した。2月の見通しは製造業が+28、非製造業が+29である。出典：ロイター短観、2026年11月11日。
 
-**Why it matters:** Sentiment confirms what the order books say: the chip cycle, not consumption, is carrying Japanese business confidence into the BOJ's December meeting.
+**なぜ重要か：** 景況感は受注残が示す姿を裏付けている。日銀の12月会合に向けて日本企業の景況感を押し上げているのは、消費ではなく半導体サイクルである。
 
-Source: Reuters Tankan · 11 Nov 2026 — [original article](https://www.reuters.com/world/asia-pacific/japan-manufacturers-mood-hits-more-than-5-year-high-chip-demand-2026-11-10/)
-
-
-
----
-
-
-
-**路透短观：11月制造业景气指数+27——半导体需求推动，创2021年8月以来最高**
-
-
-
-路透短观11月制造业景气指数从10月的+22升至+27，为2021年8月以来最高；非制造业从+23跃升至+35，为2018年6月以来最高。电子行业受存储芯片强劲需求推动，从+25升至+39；包含半导体设备厂商的精密机械从+38升至+42。调查于10月27日–11月6日进行，508家企业中214家回复；2月展望为制造业+28、非制造业+29。来源：路透短观，2026年11月11日。
-
-
-
-景气调查与订单数据相互印证：把日本企业信心带进日本央行12月会议的，是芯片周期而非消费。
+出典：ロイター短観・2026年11月11日 — [元記事](https://www.reuters.com/world/asia-pacific/japan-manufacturers-mood-hits-more-than-5-year-high-chip-demand-2026-11-10/)

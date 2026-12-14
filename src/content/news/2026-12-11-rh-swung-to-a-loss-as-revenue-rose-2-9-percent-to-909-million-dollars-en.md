@@ -1,7 +1,7 @@
 ---
 title: "RH swung to a loss as revenue rose 2.9% to $909 million"
 date: 2026-12-11
-sector: "Consumer & Retail"
+sector: "Consumer & Services"
 summary: "RH's third-quarter revenue rose 2.9% year on year to $909.12 million, missing the $932.39 million consensus by 2.5%, while adjusted earnings per share were -$0.16 against a $0.67 consensus and $1.71 a year earlier. The GAAP result was a net loss of $7.81 million, and adjusted EBITDA fell 26.1% to $115.21 million, cutting the margin to 12.7% from 17.6%."
 externalUrl: "https://www.zacks.com/stock/news/3044227/rh-rh-reports-q3-loss-misses-revenue-estimates"
 lang: en

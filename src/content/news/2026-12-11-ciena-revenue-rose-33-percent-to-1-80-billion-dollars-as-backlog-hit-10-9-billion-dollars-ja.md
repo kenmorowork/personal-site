@@ -1,20 +1,14 @@
 ---
-title: "Ciena revenue rose 33% to $1.80 billion as backlog hit $10.9 billion"
+title: "シエナ、売上高は33%増の18億ドル　受注残は109億ドルに"
 date: 2026-12-11
-sector: "Power & Optics"
-summary: "Ciena's fiscal fourth-quarter revenue rose 33.0% year on year to $1.80 billion, above the $1.76 billion consensus, with a record backlog of $10.9 billion. Adjusted earnings per share of $1.89 missed estimates as an inventory charge cut the adjusted gross margin to 41.5%, and fiscal 2027 revenue was guided to $8.6 billion."
+sector: "Power & Energy"
+summary: "シエナの第4四半期売上高は前年同期比33.0%増の18億ドルで、コンセンサスの17億6000万ドルを上回り、受注残は過去最高の109億ドルとなった。在庫関連の費用で調整後粗利益率が41.5%に低下したため、調整後1株利益は1.89ドルと予想を下回った。2027年度の売上高見通しは86億ドルとした。"
 externalUrl: "https://www.businesswire.com/news/home/20261209159055/en/Ciena-Reports-Fiscal-Fourth-Quarter-2026-and-Year-End-Financial-Results"
 lang: ja
 ---
 
-Networking Platforms revenue rose 39.9% to $1.47 billion in the quarter, and full-year revenue rose 36% to $6.47 billion with adjusted earnings per share up 164% to $6.98. The board authorised a new $5 billion share repurchase programme, and the shares closed down 11.6% at $233.57 on the day.
+ネットワーキング・プラットフォーム部門の四半期売上高は39.9%増の14億7000万ドルで、通期売上高は36%増の64億7000万ドル、調整後1株利益は164%増の6.98ドルだった。取締役会は50億ドルの新たな自社株買いプログラムを承認し、株価は当日11.6%安の233.57ドルで引けた。
 
-**Why it matters:** Optical networking is the interconnect layer of AI data-centre build-out, and a record backlog is the clearest order-book evidence of that spend.
+**なぜ重要か：** 光ネットワークはAIデータセンター構築における相互接続層であり、過去最高の受注残はその支出を示す最も明確な受注面の証拠である。
 
-Source: Ciena release via BusinessWire · 10 Dec 2026 — [original article](https://www.businesswire.com/news/home/20261209159055/en/Ciena-Reports-Fiscal-Fourth-Quarter-2026-and-Year-End-Financial-Results)
-
----
-
-**希埃纳营收增长33%，至18亿美元，订单积压达109亿美元**
-
-希埃纳第四财季营收同比增长33.0%，至18亿美元，高于17.6亿美元的市场预期，订单积压创纪录达109亿美元。由于存货减值将调整后毛利率压低至41.5%，调整后每股收益1.89美元低于预期，2027财年营收指引为86亿美元。
+出典：シエナの発表（BusinessWire経由）（2026年12月10日） — [元記事](https://www.businesswire.com/news/home/20261209159055/en/Ciena-Reports-Fiscal-Fourth-Quarter-2026-and-Year-End-Financial-Results)

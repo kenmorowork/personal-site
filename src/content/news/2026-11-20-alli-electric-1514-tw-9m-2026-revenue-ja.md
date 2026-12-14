@@ -1,30 +1,14 @@
 ---
-title: "Alli Electric (1514 TW): 9M 2026 revenue NT$7.994bn, up 9.66%, EPS NT$2.44, up 14%; transformer share jumps to 18.33% and gross margin rises to 19.71%"
+title: "Alli Electric（1514 TW）、2026年1～9月期売上高は9.66%増の79億9400万台湾ドル、EPSは14%増の2.44台湾ドル　変圧器比率は18.33%、粗利益率は19.71%に上昇"
 date: 2026-11-20
-sector: "Power & Optics"
-summary: "At its 20 November briefing Alli said transformer revenue grew over 50% on semiconductor fab demand, with TSMC and UMC among its customers; AI/IDC power-equipment orders reached about NT$1.5bn this year versus NT$0.5–0.6bn a year previously, and sales at its US AI IDC UPS subsidiary roughly doubled…"
+sector: "Power & Energy"
+summary: "Alli Electricは11月20日の説明会で、半導体工場の需要により変圧器の売上高が50%超増えたと述べた。顧客にはTSMCとUMCが含まれる。AI／IDC向け電力設備の受注は今年約15億台湾ドルに達し、前年の5億～6億台湾ドルから増加した。米国のAI IDC向けUPS子会社の売上高はほぼ倍増した（BigGo Finance台湾、2026年11月20日）。"
 externalUrl: "https://finance.biggo.com.tw/news/TW_1514.TW_2026-11-20"
 lang: ja
 ---
 
-At its 20 November briefing Alli said transformer revenue grew over 50% on semiconductor fab demand, with TSMC and UMC among its customers; AI/IDC power-equipment orders reached about NT$1.5bn this year versus NT$0.5–0.6bn a year previously, and sales at its US AI IDC UPS subsidiary roughly doubled (BigGo Finance Taiwan, 20 Nov 2026).
+Alli Electricは11月20日の説明会で、半導体工場の需要により変圧器の売上高が50%超増えたと述べた。顧客にはTSMCとUMCが含まれる。AI／IDC向け電力設備の受注は今年約15億台湾ドルに達し、前年の5億～6億台湾ドルから増加した。米国のAI IDC向けUPS子会社の売上高はほぼ倍増した（BigGo Finance台湾、2026年11月20日）。
 
-**Why it matters:** Transformers rising to 18.33% of revenue with gross margin at 19.71% shows fab power demand reaching Taiwan's mid-cap electrical names; AI/IDC orders rising to about NT$1.5bn from NT$0.5–0.6bn a year previously is the growth line to track.
+**なぜ重要か：** 変圧器が売上高の18.33%に上昇し、粗利益率が19.71%となったことは、半導体工場の電力需要が台湾の中型電機銘柄にまで及んでいることを示す。AI／IDC向け受注が前年の5億～6億台湾ドルから約15億台湾ドルに増えたことが、注視すべき成長指標である。
 
-Source: BigGo Finance Taiwan · 20 Nov 2026 briefing — [original article](https://finance.biggo.com.tw/news/TW_1514.TW_2026-11-20)
-
-
-
----
-
-
-
-**亚力电机（1514）：2026年前三季度营收79.94亿新台币、同比增长9.66%，EPS 2.44元、增长14%；变压器占比升至18.33%，毛利率升至19.71%**
-
-
-
-亚力电机在11月20日的说明会上表示，受半导体晶圆厂需求拉动（客户包括台积电与联电），变压器营收增长逾50%；今年AI/IDC电力设备订单约15亿新台币，去年为5亿至6亿新台币；其美国AI IDC UPS子公司的销售额大致翻倍（BigGo Finance台湾，2026年11月20日）。
-
-
-
-变压器占营收升至18.33%、毛利率达19.71%，显示晶圆厂电力需求正惠及台湾中型电机厂商；AI/IDC订单由去年的5亿至6亿新台币升至约15亿新台币，是需要跟踪的增长线。
+出典：BigGo Finance台湾、2026年11月20日の説明会 — [元記事](https://finance.biggo.com.tw/news/TW_1514.TW_2026-11-20)

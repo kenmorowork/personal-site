@@ -1,20 +1,14 @@
 ---
-title: "Nikkei rises 672.88 points to 58,172.04 in the morning session as TOPIX gains 1.56% and 29 of 33 sectors advance"
+title: "日経平均、前場は672円88銭高の5万8172円04銭　TOPIXは1.56%高、33業種中29業種が上昇"
 date: 2026-11-27
 sector: "Markets"
-summary: "The Nikkei 225 closed the Friday morning session up 672.88 points (+1.17%) at 58,172.04, while TOPIX rose 1.56% to 3,809.02 on TSE Prime turnover of ¥3.44tn. Twenty-nine of 33 sectors advanced, and Kioxia Holdings and Lasertec posted sharp gains."
+summary: "日経平均は27日（金）の前場を672円88銭（1.17%）高の5万8172円04銭で終えた。TOPIXは1.56%高の3809.02で、東証プライムの売買代金は3兆4400億円だった。33業種中29業種が上昇し、キオクシアホールディングスとレーザーテックが大きく値上がりした。"
 externalUrl: "https://www.nikkei.com/article/DGXZQOFL270IGTX21C26A1000000/"
 lang: ja
 ---
 
-The Nikkei 225 rose 672.88 points, or 1.17%, to close the morning session at 58,172.04 on Friday 27 November, extending the previous day's gain. TOPIX rose 1.56% to 3,809.02, 29 of the Tokyo Stock Exchange's 33 sectors advanced, and TSE Prime turnover reached ¥3,440.8bn, with Kioxia Holdings and Lasertec among the sharp gainers.
+日経平均は11月27日（金）、前日に続いて上昇し、672円88銭（1.17%）高の5万8172円04銭で前場を終えた。TOPIXは1.56%高の3809.02で、東証33業種のうち29業種が上昇した。東証プライムの売買代金は3兆4408億円に達し、キオクシアホールディングスやレーザーテックが大きく値上がりした。
 
-**Why it matters:** TOPIX outperformed the Nikkei by 0.39 percentage points with 29 sectors up — the rebound broadened beyond the AI names that led it.
+**なぜ重要か：** TOPIXが日経平均を0.39ポイント上回り、29業種が上昇した。反発は、相場を主導したAI関連銘柄以外にも広がった。
 
-Source: Nikkei · 27 Nov 2026 — [original article](https://www.nikkei.com/article/DGXZQOFL270IGTX21C26A1000000/)
-
----
-
-**日经指数上午上涨672.88点至58172.04点，东证指数上涨1.56%，33个行业中有29个上涨**
-
-日经指数周五上午收盘上涨672.88点（+1.17%）至58172.04点，东证指数上涨1.56%至3809.02点，东证Prime市场成交额达3.44万亿日元。33个行业中有29个上涨，铠侠控股和Lasertec大幅上涨。
+出典：日本経済新聞（2026年11月27日） — [元記事](https://www.nikkei.com/article/DGXZQOFL270IGTX21C26A1000000/)

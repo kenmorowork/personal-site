@@ -1,20 +1,14 @@
 ---
-title: "Huang told the Senate that Nvidia chips are being smuggled to China"
+title: "フアン氏、エヌビディア製半導体が中国に密輸されていると上院で証言"
 date: 2026-12-04
 sector: "Semiconductors"
-summary: "Nvidia CEO Jensen Huang told the Senate Banking Committee on 3 December that computers containing Nvidia chips are being smuggled to China, while denying the company knowingly sold restricted chips for diversion. The hearing lasted more than three hours, Huang said President Trump called him twice after his resignation, and Nvidia shares were down 1.3% during the afternoon."
+summary: "エヌビディアのジェンスン・フアンCEOは12月3日の上院銀行委員会で、エヌビディア製半導体を搭載したコンピューターが中国に密輸されていると述べる一方、規制対象の半導体を横流しされると知りながら販売したことは否定した。公聴会は3時間を超え、フアン氏は辞任後にトランプ大統領から2回電話があったと語った。エヌビディア株は午後に1.3%下落していた。"
 externalUrl: "https://www.reuters.com/world/china/takeaways-nvidia-ceo-jensen-huangs-grilling-by-us-senators-2026-12-03/"
 lang: ja
 ---
 
-In more than three hours of public testimony before the Senate Banking Committee on 3 December, Nvidia CEO Jensen Huang acknowledged that computers containing Nvidia's advanced AI chips are being smuggled to China, reversing years of public dismissals of diversion reports. He maintained that Nvidia had not knowingly sold restricted chips to any customer it believed was diverting them, and that its investigations had found no evidence that Singapore-based Megaspeed had diverted chips. Huang said President Trump called him twice after his November resignation, and Nvidia shares were down 1.3% on Thursday afternoon, with the company's value down more than $1tn from this year's high.
+エヌビディアのジェンスン・フアンCEOは12月3日、上院銀行委員会での3時間を超える公開証言で、エヌビディアの先端AI半導体を搭載したコンピューターが中国に密輸されていることを認めた。横流しの報道を長年公に否定してきた姿勢を覆すものである。フアン氏は、横流ししていると同社が考える顧客に、規制対象の半導体をそうと知りながら販売したことはないと主張し、社内調査でもシンガポールのMegaspeedが半導体を横流しした証拠は見つからなかったとした。フアン氏は11月の辞任後にトランプ大統領から2回電話があったと述べた。エヌビディア株は木曜午後に1.3%下落しており、同社の時価総額は今年の高値から1兆ドル超減っている。
 
-**Why it matters:** The acknowledgement puts chip smuggling on the congressional record while knowing sales are denied, and the committee's record-preservation order, with confirmation due by 10 December, gives the export-control story a dated next step.
+**なぜ重要か：** 意図的な販売は否定されたものの、この証言で半導体の密輸が議会の記録に残った。委員会は記録の保全を命じ、12月10日までに確認を求めており、輸出規制をめぐる問題には日付の決まった次の節目ができた。
 
-Source: Reuters · 3 Dec 2026 — [original article](https://www.reuters.com/world/china/takeaways-nvidia-ceo-jensen-huangs-grilling-by-us-senators-2026-12-03/)
-
----
-
-**黄仁勋在参议院承认英伟达芯片被走私至中国**
-
-英伟达CEO黄仁勋12月3日在参议院银行委员会作证超过3小时，承认装有英伟达芯片的电脑正被走私到中国，但否认公司明知故犯地出售受限芯片。他表示特朗普总统在其辞职后曾两次致电。听证会期间，英伟达股价下午下跌1.3%。
+出典：ロイター・2026年12月3日 — [元記事](https://www.reuters.com/world/china/takeaways-nvidia-ceo-jensen-huangs-grilling-by-us-senators-2026-12-03/)

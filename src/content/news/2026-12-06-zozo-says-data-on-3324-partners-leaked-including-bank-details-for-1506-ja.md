@@ -1,20 +1,14 @@
 ---
-title: "ZOZO says data on 3,324 partners leaked, including bank details for 1,506"
+title: "ZOZO、取引先3,324社の情報が流出と発表　うち1,506社は口座情報も"
 date: 2026-12-06
-sector: "Consumer & Retail"
-summary: "ZOZO disclosed on 4 December that unauthorised access to ZOZOTOWN's development system leaked information on 3,324 business partners, and that bank account details for 1,506 of them were also exposed. Names of up to about 28,000 partner staff and about 38,000 employees and others may also have leaked, on top of the up to about 5.94 million customers disclosed on 27 November."
+sector: "Consumer & Services"
+summary: "ZOZOは12月4日、ZOZOTOWNの開発環境への不正アクセスにより取引先3,324社の情報が流出し、うち1,506社については銀行口座情報も流出したと開示した。11月27日に公表した最大約594万人の顧客情報に加え、取引先担当者最大約2万8000人と従業員等約3万8000人の氏名も流出した可能性がある。"
 externalUrl: "https://finance.biggo.com/news/a8e58ade-359e-490f-a0ae-ea68b6eed66b"
 lang: ja
 ---
 
-ZOZO announced on 4 December that unauthorised access to the development system for ZOZOTOWN resulted in the external leak of information on 3,324 business partners, including company names, addresses, phone numbers and payment terms. For 1,506 of those companies, bank account information registered as ZOZO's remittance destination — financial institution codes, branch codes, account numbers and account holder names — was also exposed. Names of up to about 28,000 people on the partner management portal and names or employee numbers of up to about 38,000 employees and others may also have leaked. The access was detected on 21 October. The development system held cloned past production data: customer names were masked, but partner and employee information was not. ZOZO said no secondary damage had been confirmed as of 4 December, following its 27 November disclosure that data on up to about 5.94 million customers may have leaked.
+ZOZOは12月4日、ZOZOTOWNの開発環境への不正アクセスにより、取引先3,324社の社名、住所、電話番号、支払条件などの情報が外部に流出したと発表した。このうち1,506社については、ZOZOの送金先として登録された銀行口座情報（金融機関コード、支店コード、口座番号、口座名義）も流出した。取引先管理ポータルの利用者最大約2万8000人の氏名と、従業員等最大約3万8000人の氏名または社員番号も流出した可能性がある。不正アクセスは10月21日に検知された。開発環境には過去の本番データの複製が保存されており、顧客の氏名はマスキングされていたが、取引先と従業員の情報はマスキングされていなかった。ZOZOは、最大約594万人分の顧客情報が流出した可能性があると11月27日に開示しており、12月4日時点で二次被害は確認されていないとしている。
 
-**Why it matters:** The breach widened because masking covered customers only — partner bank details are the part that enables payment fraud, which is why the scope expansion matters more than the headline count.
+**なぜ重要か：** マスキングが顧客情報だけに限られていたことで流出の範囲が広がった。取引先の口座情報は振込詐欺に悪用されうる部分であり、見出しの件数よりも範囲の拡大の方が重要である。
 
-Source: BigGo Finance · 5 Dec 2026 — [original article](https://finance.biggo.com/news/a8e58ade-359e-490f-a0ae-ea68b6eed66b)
-
----
-
-**ZOZO称3324家合作伙伴数据泄露，其中1506家银行账户信息外泄**
-
-ZOZO于12月4日披露，ZOZOTOWN开发系统遭未经授权访问，导致3324家合作伙伴的信息外泄，其中1506家的银行账户信息（金融机构代码、支行代码、账号及户名）也被曝光。合作伙伴门户上最多约2.8万人的姓名、以及最多约3.8万名员工等人员的姓名或员工编号也可能泄露。异常于10月21日被发现。开发系统保存了复制的过往生产数据：客户姓名经过了脱敏处理，但合作伙伴和员工信息没有。此前11月27日披露的客户数据泄露最多涉及约594万人。ZOZO称截至12月4日尚未确认二次损害。
+出典：BigGo Finance・2026年12月5日 — [元記事](https://finance.biggo.com/news/a8e58ade-359e-490f-a0ae-ea68b6eed66b)

@@ -1,30 +1,14 @@
 ---
-title: "Nvidia turmoil deepens: stock -7% premarket as board reportedly weighs ousting CEO Huang"
+title: "エヌビディアの混乱が深刻化　取締役会がフアンCEO解任を検討と報道、株価は時間外で7%安"
 date: 2026-11-12
 sector: "Semiconductors"
-summary: "Reuters reported on 12 Nov that Nvidia's board was weighing ousting CEO Jensen Huang; Nvidia fell about 7% premarket and Nasdaq 100 futures were -0.79% at 04:11 ET, with Intel, Marvell and Micron down 2.6-3.4% and CoreWeave -7.2%."
+summary: "ロイターは11月12日、エヌビディアの取締役会がジェンスン・フアンCEOの解任を検討していると報じた。エヌビディア株は取引開始前に約7%下落し、ナスダック100先物は米東部時間4時11分時点で−0.79%だった。インテル、マーベル、マイクロンは2.6～3.4%安、コアウィーブは−7.2%だった。"
 externalUrl: "https://www.reuters.com/business/nasdaq-futures-fall-nvidia-turmoil-rattles-ai-stocks-2026-11-12/"
 lang: ja
 ---
 
-Reuters reported on 12 Nov that Nvidia's board was weighing ousting CEO Jensen Huang; Nvidia fell about 7% premarket and Nasdaq 100 futures were -0.79% at 04:11 ET, with Intel, Marvell and Micron down 2.6-3.4% and CoreWeave -7.2%. Asian suppliers are redrawing plans; TSMC fell 2% and SK hynix 1.6% in the session reported. This is an escalation of the earlier board-probe story already on this dashboard. Figures: Reuters, 12 Nov 2026.
+ロイターは11月12日、エヌビディアの取締役会がジェンスン・フアンCEOの解任を検討していると報じた。エヌビディア株は取引開始前に約7%下落し、ナスダック100先物は米東部時間4時11分時点で−0.79%だった。インテル、マーベル、マイクロンは2.6～3.4%安、コアウィーブは−7.2%だった。アジアのサプライヤーは計画を練り直しており、報道された取引時間中にTSMCは2%、SKハイニックスは1.6%下落した。これは、本ダッシュボードで既に取り上げた取締役会による調査の件がさらに深刻化したものである。数値はロイター（2026年11月12日）による。
 
-**Why it matters:** An escalation from board probe to reported ouster talks turns a governance story into a sector-wide derating risk — Asian suppliers redrawing plans is the transmission channel to watch into the 17 Nov print.
+**なぜ重要か：** 取締役会の調査から解任協議の報道へと事態が深刻化し、ガバナンスの問題がセクター全体のバリュエーション切り下げリスクに変わった。アジアのサプライヤーによる計画の練り直しこそが、11月17日の決算に向けて注視すべき波及経路である。
 
-Source: Reuters · 12 Nov 2026 (US premarket) — [original article](https://www.reuters.com/business/nasdaq-futures-fall-nvidia-turmoil-rattles-ai-stocks-2026-11-12/)
-
-
-
----
-
-
-
-**英伟达风波升级：董事会据报考虑罢免CEO黄仁勋，股价盘前跌约7%**
-
-
-
-路透11月12日报道，英伟达董事会正考虑罢免CEO黄仁勋；英伟达盘前跌约7%，纳斯达克100期货在美东04:11跌0.79%，英特尔、美光等跌2.6–3.4%，CoreWeave跌7.2%。亚洲供应商开始重拟计划，台积电跌2%、SK海力士跌1.6%。此为本看板此前董事会调查报道的升级。数据来源：路透，2026年11月12日。
-
-
-
-从董事会调查升级到据报考虑罢免CEO，治理事件正演变为全板块的估值下调风险；亚洲供应商重拟计划是11月17日财报前最值得跟踪的传导渠道。
+出典：ロイター 2026年11月12日（米国取引開始前） — [元記事](https://www.reuters.com/business/nasdaq-futures-fall-nvidia-turmoil-rattles-ai-stocks-2026-11-12/)

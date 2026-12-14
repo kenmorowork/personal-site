@@ -1,7 +1,7 @@
 ---
 title: "Kroger and Dollar General both lifted their profit outlooks"
 date: 2026-12-04
-sector: "Consumer & Retail"
+sector: "Consumer & Services"
 summary: "Dollar General's quarterly EPS rose 16.4% to $1.49 as net sales grew 4.5% to $11.1bn and same-store sales rose 3.1%, and it narrowed its full-year EPS guide to $7.90–8.00. Kroger's adjusted EPS rose to $1.23 on sales of $34.9bn, and it raised its full-year adjusted EPS guide to $5.20–5.35."
 externalUrl: "https://stockvolt.com/stories/kroger-and-dollar-general-lift-profit-outlooks-but-sales-figures-draw-scrutiny-7897e9"
 lang: en

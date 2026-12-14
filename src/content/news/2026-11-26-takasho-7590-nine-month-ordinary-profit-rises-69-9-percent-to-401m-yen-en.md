@@ -1,7 +1,7 @@
 ---
 title: "Takasho (7590) nine-month ordinary profit rises 69.9% to ¥401m as operating profit more than triples to ¥460m on sales of ¥15,924m"
 date: 2026-11-26
-sector: "Consumer"
+sector: "Consumer & Services"
 summary: "Takasho's nine-month sales were ¥15,924m, operating profit was ¥460m, more than triple a year earlier, and ordinary profit rose 69.9% to ¥401m, reaching 77.1% of the unchanged ¥520m full-year plan. The standalone third-quarter ordinary loss narrowed to ¥62m from ¥113m, and an FX loss of ¥44m was booked as a non-operating expense."
 externalUrl: "https://minkabu.jp/news/4672690"
 lang: en

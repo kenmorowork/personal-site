@@ -1,20 +1,14 @@
 ---
-title: "The Fed raised rates to 4.00-4.25% and signals two more hikes in 2027"
+title: "FRBが政策金利を4.00〜4.25%に引き上げ、2027年にさらに2回の利上げを示唆"
 date: 2026-12-10
 sector: "Macro & Policy"
-summary: "The Federal Reserve raised the federal funds target range by 25 basis points to 4.00-4.25% on 9 December, unanimously by 12 votes to 0. The median end-2027 dot plot rose to 4.6% from 4.1% in September, implying two more hikes in 2027."
+summary: "FRBは12月9日、FF金利の誘導目標レンジを25bp引き上げて4.00〜4.25%とし、決定は12対0の全会一致だった。ドットチャートが示す2027年末の中央値は9月の4.1%から4.6%に上昇し、2027年にさらに2回の利上げを示唆している。"
 externalUrl: "https://finance.biggo.com/news/8f64772a-51ab-4a65-ad65-b4e1fb094529"
 lang: ja
 ---
 
-The December SEP raised the 2026 GDP growth median to 2.9% from 2.3% and the 2027 core PCE projection to 2.7% from 2.5%, with neither inflation gauge reaching 2% until 2029. Of 18 officials, 17 saw rates higher at the end of 2027. November payrolls fell 6,000 against an expected 86,000 increase, while October PCE inflation ran at 3.8%.
+12月の経済見通し（SEP）は、2026年のGDP成長率の中央値を2.3%から2.9%に、2027年のコアPCEの見通しを2.5%から2.7%に引き上げ、いずれのインフレ指標も2029年まで2%に達しないとした。18人の参加者のうち17人が2027年末の金利をより高く見込んだ。11月の非農業部門雇用者数は8万6000人増の予想に対し6,000人減となり、10月のPCEインフレ率は3.8%だった。
 
-**Why it matters:** The hike was expected; the 50 basis point upward shift in the 2027 dot plot is the new tightening fact for rate-sensitive AI capex financing.
+**なぜ重要か：** 利上げ自体は予想どおりだった。2027年のドットチャートが50bp上方にシフトしたことが、金利に敏感なAI設備投資の資金調達にとって新たな引き締めの事実である。
 
-Source: Federal Reserve / BigGo Finance · 9 Dec 2026 — [original article](https://finance.biggo.com/news/8f64772a-51ab-4a65-ad65-b4e1fb094529)
-
----
-
-**美联储加息至4.00%至4.25%，并暗示2027年再加息两次**
-
-美联储于12月9日以12比0全票通过，将联邦基金利率目标区间上调25个基点至4.00%至4.25%。2027年末点阵图的中位数从9月的4.1%升至4.6%，意味着2027年将再加息两次。2026年GDP增长预期中位数上调至2.9%，2027年核心PCE预期升至2.7%。
+出典：FRB／BigGo Finance・2026年12月9日 — [元記事](https://finance.biggo.com/news/8f64772a-51ab-4a65-ad65-b4e1fb094529)

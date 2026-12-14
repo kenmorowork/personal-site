@@ -1,20 +1,14 @@
 ---
-title: "The BOJ has told the government it plans to raise rates to 1.5%"
+title: "日銀、政策金利を1.5%に引き上げる方針を政府に伝達"
 date: 2026-12-07
 sector: "Macro & Policy"
-summary: "The Bank of Japan has informed the government that it plans to raise its policy rate to 1.5% from 1.25% at its 17–18 December meeting, Kyodo reported on 6 December. It would be a third hike in a single year for the first time in 37 years, and the highest rate since 1995, with a final decision after assessing market conditions."
+summary: "日銀は12月17-18日の会合で政策金利を1.25%から1.5%に引き上げる方針を政府に伝えたと、共同通信が12月6日に報じた。実現すれば1年に3回の利上げは37年ぶりで、金利は1995年以来の高水準となる。最終判断は市場動向を見極めたうえで行う。"
 externalUrl: "https://english.kyodonews.net/articles/-/93644"
 lang: ja
 ---
 
-The Bank of Japan is set to raise its benchmark interest rate to 1.5 percent from 1.25 percent at its 17–18 December policy meeting, and has informed the government of its intention to proceed, sources familiar with the matter told Kyodo on Sunday 6 December. It would be the first time in 37 years that the bank has raised rates three times in a single year, and 1.5 percent would be the highest level since 1995. The move comes just three months after the September hike, following increases to about 1 percent in June and 1.25 percent in September and a hold in October. Prolonged tensions between the United States and Iran have pushed up crude oil prices, a weaker yen is raising import costs, and strong global demand for artificial intelligence is adding to inflationary pressure; the bank aims to stabilise underlying inflation at around 2 percent. The central bank will make a final decision after assessing market conditions, including recent stock market volatility, and some policymakers remain cautious, citing weak private consumption. Governor Kazuo Ueda signalled a possible December hike in a speech in Nagoya in late November. The US Federal Reserve is also expected to raise rates on Wednesday 9 December.
+日銀は12月17-18日の金融政策決定会合で政策金利を1.25%から1.5%に引き上げる見通しで、その意向を政府に伝えたと、事情に詳しい関係者が12月6日（日）に共同通信に明らかにした。1年に3回の利上げは37年ぶりとなり、1.5%は1995年以来の高水準である。6月の約1%、9月の1.25%への引き上げと10月の据え置きに続き、9月の利上げからわずか3カ月での実施となる。米国とイランの緊張の長期化で原油価格が上昇し、円安が輸入コストを押し上げているうえ、世界的なAI需要の強さもインフレ圧力を加えている。日銀は基調的なインフレ率を2%程度で安定させることを目指している。日銀は最近の株式市場の変動を含む市場動向を見極めたうえで最終判断を下す方針で、個人消費の弱さを理由に慎重な姿勢を崩さない政策委員もいる。植田和男総裁は11月下旬の名古屋での講演で、12月の利上げの可能性を示唆していた。FRBも12月9日（水）に利上げすると予想されている。
 
-**Why it matters:** The government has now been formally notified, so the December decision itself is largely set out; what remains open is the final market check and how the statement frames the path beyond 1.5%.
+**なぜ重要か：** 政府にはすでに正式に伝達されており、12月の決定自体はほぼ固まった。残る焦点は最終的な市場の確認と、声明が1.5%以降の道筋をどう示すかである。
 
-Source: Kyodo News · 6 Dec 2026 — [original article](https://english.kyodonews.net/articles/-/93644)
-
----
-
-**日本央行已告知政府，计划将利率上调至1.5%**
-
-共同社12月6日报道，日本央行已告知政府，计划在12月17日至18日的会议上将政策利率从1.25%上调至1.5%。这将是37年来首次在一年内加息三次，1.5%也是1995年以来的最高水平。今年6月利率升至约1%，9月升至1.25%，10月按兵不动。原油价格上涨、日元贬值推高进口成本以及全球AI需求强劲都在推升物价，央行希望将基础通胀稳定在2%左右。最终决定将在评估包括近期股市波动在内的市场环境后作出，部分政策委员因个人消费疲弱而持谨慎态度。
+出典：共同通信・2026年12月6日 — [元記事](https://english.kyodonews.net/articles/-/93644)

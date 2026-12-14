@@ -1,7 +1,7 @@
 ---
 title: "China warns of countermeasures against new US AI chip curbs on offshore data centres"
 date: 2026-11-18
-sector: "China / Taiwan"
+sector: "China & Taiwan"
 summary: "China's commerce ministry warned it could take countermeasures against new US rules, effective 19 Nov, that require licences for advanced chips and servers used in overseas data centres above 12 million aggregate TPP serving designated entities."
 externalUrl: "https://www.morningstar.com/news/dow-jones/202611181933/china-warns-of-countermeasures-against-new-us-ai-chip-curbs"
 lang: en

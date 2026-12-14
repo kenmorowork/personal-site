@@ -1,30 +1,14 @@
 ---
-title: "ROBOTIS signs a $2.99m DYNAMIXEL-X actuator supply contract with France's Pollen Robotics"
+title: "ロボティズ、仏Pollen RoboticsとDYNAMIXEL-Xアクチュエーターの299万ドル供給契約"
 date: 2026-11-20
 sector: "Semiconductors"
-summary: "ROBOTIS disclosed on 20 Nov a ₩3.98bn (about $2.99m) supply agreement for DYNAMIXEL-X components with open-source humanoid developer Pollen Robotics, equal to 10.22% of ROBOTIS's consolidated 2025 revenue; signed 19 Nov, deliveries to France run through 18 April 2027, with 50% paid upfront."
+summary: "ロボティズは11月20日、オープンソースのヒューマノイド開発企業Pollen RoboticsとのDYNAMIXEL-X部品の供給契約39億8000万ウォン（約299万ドル）を開示した。ロボティズの2025年連結売上高の10.22%に相当する。契約は11月19日付で、フランスへの納入は2027年4月18日まで続き、代金の50%は前払いである。"
 externalUrl: "https://robotico.market/news/robotis-signs-2-99m-dynamixel-x-supply-contract-with-pollen-robotics"
 lang: ja
 ---
 
-ROBOTIS disclosed on 20 Nov a ₩3.98bn (about $2.99m) supply agreement for DYNAMIXEL-X components with open-source humanoid developer Pollen Robotics, equal to 10.22% of ROBOTIS's consolidated 2025 revenue; signed 19 Nov, deliveries to France run through 18 April 2027, with 50% paid upfront. Source: ROBOTIS regulatory filing via Robotico News, Nov 2026.
+ロボティズは11月20日、オープンソースのヒューマノイド開発企業Pollen RoboticsとのDYNAMIXEL-X部品の供給契約39億8000万ウォン（約299万ドル）を開示した。ロボティズの2025年連結売上高の10.22%に相当する。契約は11月19日付で、フランスへの納入は2027年4月18日まで続き、代金の50%は前払いである。出所はRobotico News経由のロボティズの開示（2026年11月）である。
 
-**Why it matters:** At 10.22% of ROBOTIS's consolidated 2025 revenue, a single actuator contract is material: 50% paid upfront and deliveries to France through 18 April 2027 give the DYNAMIXEL-X line revenue visibility into the open-source humanoid build-out.
+**なぜ重要か：** ロボティズの2025年連結売上高の10.22%に当たる以上、アクチュエーター1件の契約でも重要性は大きい。50%前払いと2027年4月18日までのフランス向け納入により、DYNAMIXEL-X事業はオープンソースのヒューマノイド開発の拡大に伴う売上の見通しを得た。
 
-Source: Robotico News (ROBOTIS disclosure) · 20 Nov 2026, reported 21–22 Nov 2026 — [original article](https://robotico.market/news/robotis-signs-2-99m-dynamixel-x-supply-contract-with-pollen-robotics)
-
-
-
----
-
-
-
-**ROBOTIS与法国Pollen Robotics签下299万美元DYNAMIXEL-X执行器供应合同**
-
-
-
-ROBOTIS于11月20日披露，与开源人形机器人厂商Pollen Robotics签订39.8亿韩元（约299万美元）的DYNAMIXEL-X部件供应协议，相当于ROBOTIS 2025年合并营收的10.22%；合同于11月19日签署，向法国交付持续至2027年4月18日，付款条件为50%预付。来源：ROBOTIS监管披露，经Robotico News报道，2026年11月。
-
-
-
-单笔执行器合同相当于ROBOTIS 2025年合并营收的10.22%，规模已具实质意义：50%预付、向法国交付持续至2027年4月18日，为DYNAMIXEL-X产品线在开源人形机器人扩张中提供了收入能见度。
+出典：Robotico News（ロボティズ開示）2026年11月20日、報道は2026年11月21～22日 — [元記事](https://robotico.market/news/robotis-signs-2-99m-dynamixel-x-supply-contract-with-pollen-robotics)

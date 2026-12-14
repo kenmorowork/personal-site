@@ -1,20 +1,14 @@
 ---
-title: "Wall Street closes lower on 4 December, with the Nasdaq down 2.37% and chip stocks down 6.40%"
+title: "12月4日の米国株は下落、ナスダックは2.37%安、半導体株は6.40%安"
 date: 2026-12-05
 sector: "Markets"
-summary: "US stocks closed lower on Friday 4 December, with the Dow Jones Industrial Average down 0.77% to 50,760.79, the S&P 500 down 1.47% to 7,297.07 and the Nasdaq Composite down 2.37% to 24,186.78. The PHLX Semiconductor Index fell 6.40%, as the November payrolls miss, Nvidia's delayed quarterly filing and the OpenAI revenue report combined in one session."
+summary: "12月4日（金）の米国株は下落して引けた。ダウ工業株30種平均は0.77%安の50,760.79ドル、S&P 500は1.47%安の7,297.07、ナスダック総合指数は2.37%安の24,186.78だった。フィラデルフィア半導体株指数は6.40%下落した。11月の雇用統計の下振れ、エヌビディアの四半期報告書の提出遅れ、OpenAIの売上に関する報道が同じ日に重なった。"
 externalUrl: "https://www.channelnewsasia.com/business/stocks-slip-nvidia-filing-delay-6603886"
 lang: ja
 ---
 
-US stocks dropped on Friday 4 December on a report that Nvidia was delaying its quarterly filing, while data showing the US economy unexpectedly shed jobs in November sent Treasury yields lower. The Dow Jones Industrial Average ended down 0.77%, or 396.08 points, at 50,760.79; the S&P 500 fell 1.47%, or 108.91 points, to 7,297.07; and the Nasdaq Composite dropped 2.37%, or 586.24 points, to 24,186.78. The PHLX Semiconductor Index fell 6.40% to 9,362.48, with Nvidia down about 7.8%. Nonfarm payrolls fell by 6,000 in November against a forecast of about 90,000, after a downwardly revised rise of 144,000 in October, and September and October were revised down by a combined 78,000; the unemployment rate fell to 4.0%. Treasury yields fell after the report and traders pared back some rate-hike expectations ahead of the Federal Reserve meeting on 8-9 December. The S&P 500 ended the week almost flat, down 0.01%, after Friday's fall unwound three days of gains.
+12月4日（金）の米国株は、エヌビディアが四半期報告書の提出を遅らせているとの報道を受けて下落した。一方、11月に米国の雇用が予想外に減少したことを示すデータで米国債利回りは低下した。ダウ工業株30種平均は0.77%（396.08ドル）安の50,760.79ドル、S&P 500は1.47%（108.91ポイント）安の7,297.07、ナスダック総合指数は2.37%（586.24ポイント）安の24,186.78で引けた。フィラデルフィア半導体株指数は6.40%安の9,362.48で、エヌビディアは約7.8%下落した。11月の非農業部門雇用者数は予想の約9万人増に対して6000人減となり、10月は下方修正後で14万4000人増、9月と10月の合計で7万8000人下方修正された。失業率は4.0%に低下した。統計発表後に米国債利回りは低下し、12月8～9日の連邦準備制度理事会（FRB）の会合を前にトレーダーは利上げ観測の一部を後退させた。S&P 500は金曜の下落で3日間の上昇を打ち消し、週間ではほぼ横ばいの0.01%安となった。
 
-**Why it matters:** These closing levels are what Monday's Tokyo session opens against — and the decline was led by the semiconductor index, down 6.40%, rather than by the broad market.
+**なぜ重要か：** この終値水準が月曜日の東京市場の出発点となる。下落を主導したのは市場全体ではなく、6.40%下げた半導体指数だった。
 
-Source: Reuters via CNA · 4 Dec 2026 — [original article](https://www.channelnewsasia.com/business/stocks-slip-nvidia-filing-delay-6603886)
-
----
-
-**华尔街12月4日收低，纳斯达克下跌2.37%，半导体股下跌6.40%**
-
-美国股市12月4日收低：道琼斯工业平均指数下跌0.77%至50,760.79点，标普500指数下跌1.47%至7,297.07点，纳斯达克综合指数下跌2.37%至24,186.78点。费城半导体指数下跌6.40%，11月非农就业意外减少6,000人、英伟达推迟提交季度报告以及OpenAI收入报道在同一交易日叠加。
+出典：ロイター（CNA経由）2026年12月4日 — [元記事](https://www.channelnewsasia.com/business/stocks-slip-nvidia-filing-delay-6603886)

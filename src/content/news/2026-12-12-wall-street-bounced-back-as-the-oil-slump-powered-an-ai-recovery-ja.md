@@ -1,20 +1,14 @@
 ---
-title: "Wall Street bounced back as the oil slump powered an AI recovery"
+title: "米国株が反発、原油安がAI関連株の回復を後押し"
 date: 2026-12-12
 sector: "Markets"
-summary: "At 11:53 a.m. ET on 11 December 2026 the S&P 500 was up 0.74% at 7,098.37, the Nasdaq Composite was up 1.10% at 23,591.79 and the Dow was up 0.48% at 49,386.41. The semiconductor index rose 3.5%, Broadcom and Micron each gained over 6%, and Meta Platforms rose 5%, while airlines led the S&P 500 as cheaper oil cut fuel-cost fears."
+summary: "2026年12月11日の米東部時間午前11時53分時点で、S&P500は0.74%高の7,098.37、ナスダック総合指数は1.10%高の23,591.79、ダウ平均は0.48%高の49,386.41ドルだった。半導体株指数は3.5%上昇し、ブロードコムとマイクロンはともに6%超、メタ・プラットフォームズは5%上昇した。原油安で燃料費への懸念が和らぎ、S&P500では航空株が上昇を主導した。"
 externalUrl: "https://srnnews.com/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff/"
 lang: ja
 ---
 
-Southwest and United each rose more than 10% and Delta rose 8%, while energy was the biggest loser, with ExxonMobil and Chevron each down over 5%. Breadth stayed thin, with 22 Nasdaq new highs against 242 new lows, a day after all three main indexes closed about 3% lower.
+サウスウエスト航空とユナイテッド航空はともに10%超、デルタ航空は8%上昇した。一方、エネルギーは最も大きく下げ、エクソンモービルとシェブロンはともに5%超下落した。値上がりの裾野は狭いままで、ナスダックの新高値銘柄は22にとどまり、新安値銘柄は242に上った。前日は主要3指数がそろって約3%下落して引けていた。
 
-**Why it matters:** The rebound was led by chips and airlines — the two groups most directly repriced by the oil fall — rather than by broad buying.
+**なぜ重要か：** 反発を主導したのは、原油安で最も直接的に評価が見直される半導体と航空の2業種であり、幅広い買いではなかった。
 
-Source: Reuters via SRN News · 11 Dec 2026 — [original article](https://srnnews.com/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff/)
-
----
-
-**油价大跌推动AI股反弹，华尔街回升**
-
-2026年12月11日美东时间11时53分，标普500指数上涨0.74%，至7,098.37点；纳斯达克综合指数上涨1.10%，至23,591.79点；道指上涨0.48%，至49,386.41点。半导体指数上涨3.5%，博通和美光均涨逾6%，Meta上涨5%；油价下跌缓解了燃油成本担忧，航空股领涨标普500指数。
+出典：ロイター（SRN News経由）・2026年12月11日 — [元記事](https://srnnews.com/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff/)

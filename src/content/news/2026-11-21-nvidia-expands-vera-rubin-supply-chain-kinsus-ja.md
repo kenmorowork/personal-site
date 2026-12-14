@@ -1,30 +1,14 @@
 ---
-title: "Nvidia expands Vera Rubin supply chain: Kinsus to lift dedicated ABF substrate capacity more than 3.5x, Amkor packaging deals total close to $3bn"
+title: "エヌビディア、Vera Rubinのサプライチェーンを拡大――景碩科技は専用ABF基板の生産能力を3.5倍超に、アムコーとのパッケージング契約は30億ドル近くに"
 date: 2026-11-21
 sector: "Semiconductors"
-summary: "Nvidia's 17 November announcement named six partners — Amkor, Foxconn, Kinsus, Samsung Electro-Mechanics, SPIL and TSMC — for substrate, packaging and testing for Vera Rubin NVL72, which per Nvidia's spec sheet pairs 72 Rubin GPUs and 36 Vera CPUs with 20.7TB of HBM4."
+summary: "エヌビディアは11月17日の発表で、Vera Rubin NVL72の基板、パッケージング、テストを担う6社として、アムコー、フォックスコン、景碩科技（Kinsus）、サムスン電機、SPIL、TSMCを挙げた。エヌビディアの仕様書によると、Vera Rubin NVL72は72個のRubin GPUと36個のVera CPUを、20.7TBのHBM4と組み合わせる。"
 externalUrl: "https://pandromeda.com/hardware/nvidia-pours-billions-into-its-vera-rubin-supply-chain"
 lang: ja
 ---
 
-Nvidia's 17 November announcement named six partners — Amkor, Foxconn, Kinsus, Samsung Electro-Mechanics, SPIL and TSMC — for substrate, packaging and testing for Vera Rubin NVL72, which per Nvidia's spec sheet pairs 72 Rubin GPUs and 36 Vera CPUs with 20.7TB of HBM4. Kinsus production starts in the second half of 2027, with the dedicated capacity targeted for Q3 2028 (Pandromeda, reporting the 17 Nov announcement).
+エヌビディアは11月17日の発表で、Vera Rubin NVL72の基板、パッケージング、テストを担う6社として、アムコー、フォックスコン、景碩科技（Kinsus）、サムスン電機、SPIL、TSMCを挙げた。エヌビディアの仕様書によると、Vera Rubin NVL72は72個のRubin GPUと36個のVera CPUを、20.7TBのHBM4と組み合わせる。景碩科技の生産は2027年下期に始まり、専用の生産能力は2028年第3四半期の整備を目指す（Pandromedaが11月17日の発表を報道）。
 
-**Why it matters:** A more than 3.5x lift in dedicated ABF substrate capacity and close to $3bn of Amkor packaging deals show Nvidia locking in the substrate and packaging layers for Rubin well ahead of the 2H 2027 production start — capacity, not demand, remains the pacing item.
+**なぜ重要か：** 専用ABF基板の生産能力を3.5倍超に引き上げ、アムコーとのパッケージング契約が30億ドル近くに達したことは、エヌビディアが2027年下期の生産開始よりかなり前に、Rubin向けの基板とパッケージングの層を押さえにいっていることを示している。ペースを決めるのは引き続き需要ではなく生産能力である。
 
-Source: Pandromeda · 21 Nov 2026 (17 Nov announcement) — [original article](https://pandromeda.com/hardware/nvidia-pours-billions-into-its-vera-rubin-supply-chain)
-
-
-
----
-
-
-
-**英伟达扩大Vera Rubin供应链：欣兴将专用ABF载板产能提升3.5倍以上，安靠封装协议总额近30亿美元**
-
-
-
-英伟达11月17日的公告点名六家合作伙伴——安靠、鸿海、欣兴、三星电机、日月光矽品与台积电——为Vera Rubin NVL72提供载板、封装与测试；按英伟达规格表，该系统搭载72块Rubin GPU、36颗Vera CPU与20.7TB HBM4。欣兴将于2027年下半年投产，专用产能目标在2028年第三季度到位（Pandromeda，报道11月17日公告）。
-
-
-
-专用ABF载板产能提升3.5倍以上、安靠封装协议近30亿美元，显示英伟达在2027年下半年投产之前已提前锁定Rubin的载板与封装环节——制约放量的仍是产能而非需求。
+出典：Pandromeda・2026年11月21日（11月17日の発表） — [元記事](https://pandromeda.com/hardware/nvidia-pours-billions-into-its-vera-rubin-supply-chain)

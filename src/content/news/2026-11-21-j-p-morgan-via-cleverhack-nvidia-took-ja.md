@@ -1,30 +1,14 @@
 ---
-title: "J.P. Morgan via CleverHack: Nvidia took 83% of AI chip revenue 2023-2025, but holds 28% of the roughly 44GW of frontier-lab compute agreements for 2026 and later"
+title: "JPモルガン：エヌビディアは2023〜25年のAIチップ売上の83%を占めたが、2026年以降の約44GW契約では28%"
 date: 2026-11-21
 sector: "Semiconductors"
-summary: "The CleverHack summary of J.P. Morgan data puts Broadcom's custom chips at 23% of the roughly 44GW of frontier-lab compute agreements for 2026 and later, AMD at 18%, Amazon Trainium at 16%, Google TPU at 14% and Cerebras at 2%."
+summary: "CleverHackがまとめたJPモルガンのデータによると、2026年以降のフロンティアAI研究機関による約44GWの計算資源契約のうち、ブロードコムのカスタムチップが23%、AMDが18%、アマゾンのTrainiumが16%、グーグルのTPUが14%、セレブラスが2%を占める。"
 externalUrl: "https://cleverhack.com/nvidia-market-position-ai-hardware-competitors"
 lang: ja
 ---
 
-The CleverHack summary of J.P. Morgan data puts Broadcom's custom chips at 23% of the roughly 44GW of frontier-lab compute agreements for 2026 and later, AMD at 18%, Amazon Trainium at 16%, Google TPU at 14% and Cerebras at 2%. Anthropic's 10 November filing showed about $900.9bn of compute and infrastructure commitments, the largest lines being Broadcom leases of $161.2bn and Google at at least $121.3bn, with no direct Nvidia compute deal (CleverHack, 21 Nov 2026).
+CleverHackがまとめたJPモルガンのデータによると、2026年以降のフロンティアAI研究機関による約44GWの計算資源契約のうち、ブロードコムのカスタムチップが23%、AMDが18%、アマゾンのTrainiumが16%、グーグルのTPUが14%、セレブラスが2%を占める。アンソロピックの11月10日の届出書では、計算資源とインフラの契約額が約9009億ドルに上り、最大の項目はブロードコムのリース1612億ドルと、少なくとも1213億ドルのグーグル向けで、エヌビディアとの直接の計算資源契約はなかった（CleverHack、2026年11月21日）。
 
-**Why it matters:** An 83% share of AI chip revenue for 2023–2025 against only 28% of forward frontier-lab compute agreements is the quantified version of the custom-silicon shift — the forward order book is far more contested than the historical revenue split.
+**なぜ重要か：** 2023〜2025年のAIチップ売上で83%のシェアを持ちながら、今後のフロンティア研究機関の計算資源契約では28%にとどまることは、カスタムシリコンへの移行を数量で示している。将来の受注は過去の売上配分よりはるかに激しく争われている。
 
-Source: CleverHack · 21 Nov 2026, 02:32 PT — [original article](https://cleverhack.com/nvidia-market-position-ai-hardware-competitors)
-
-
-
----
-
-
-
-**摩根大通数据（经CleverHack）：英伟达拿下2023–2025年AI芯片收入的83%，但在2026年以后约44GW前沿实验室算力协议中仅占28%**
-
-
-
-CleverHack汇总的摩根大通数据显示，在2026年以后约44GW的前沿实验室算力协议中，博通定制芯片占23%、AMD占18%、亚马逊Trainium占16%、谷歌TPU占14%、Cerebras占2%。Anthropic 11月10日的文件显示其算力与基础设施承诺约9,009亿美元，最大两项为博通租赁1,612亿美元与谷歌至少1,213亿美元，且没有与英伟达的直接算力交易（CleverHack，2026年11月21日）。
-
-
-
-2023–2025年AI芯片收入份额83%、而前瞻算力协议仅占28%，量化了定制芯片的迁移趋势——未来的订单簿远比历史收入结构更具竞争性。
+出典：CleverHack、2026年11月21日 02時32分（米太平洋時間） — [元記事](https://cleverhack.com/nvidia-market-position-ai-hardware-competitors)

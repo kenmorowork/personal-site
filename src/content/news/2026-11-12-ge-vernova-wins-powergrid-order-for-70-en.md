@@ -1,7 +1,7 @@
 ---
 title: "GE Vernova wins POWERGRID order for 70-plus 765kV transformers and shunt reactors in India"
 date: 2026-11-12
-sector: "Power & Optics"
+sector: "Power & Energy"
 summary: "GE Vernova said on 12 Nov it has been selected by Power Grid Corporation of India (POWERGRID) to supply more than 70 extra-high-voltage transformers and shunt reactors, all 765kV class, for renewable-energy evacuation corridors under India's tariff-based competitive bidding framework, across…"
 externalUrl: "https://energyheadlines.com/ge-vernova-secures-major-order-from-powergrid-for-advanced-high-voltage-equipment/"
 lang: en

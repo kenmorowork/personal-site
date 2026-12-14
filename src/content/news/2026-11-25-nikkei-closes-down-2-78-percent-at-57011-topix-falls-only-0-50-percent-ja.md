@@ -1,20 +1,14 @@
 ---
-title: "Nikkei closes down 2.78% at 57,011.62 as AI and chip shares reverse, while TOPIX falls only 0.50%"
+title: "日経平均は2.78%安の57,011.62で引け、AI・半導体株が反落　TOPIXは0.50%安にとどまる"
 date: 2026-11-25
 sector: "Markets"
-summary: "The Nikkei 225 closed at 57,011.62 on 25 November, down 1,633.01 points (-2.78%), while the TOPIX closed at 3,746.20, down 18.68 points (-0.50%). Advantest fell 12.43% and Tokyo Electron fell 10.86%, while Sony rose 4.42% and pharmaceutical shares each rose more than 6%. Trading volume was about 2.734 billion shares."
+summary: "11月25日の日経平均株価は前日比1,633.01円（2.78%）安の57,011.62円で取引を終え、TOPIXは18.68ポイント（0.50%）安の3,746.20だった。アドバンテストが12.43%安、東京エレクトロンが10.86%安となった一方、ソニーグループは4.42%高、医薬品株はいずれも6%超上昇した。出来高は約27億3400万株だった。"
 externalUrl: "https://www.nikkei.com/article/DGXZQOFL250G70V21C26A1000000/"
 lang: ja
 ---
 
-The Nikkei 225 closed at 57,011.62 on 25 November, down 1,633.01 points (-2.78%), while the TOPIX closed at 3,746.20, down 18.68 points (-0.50%). Advantest fell 12.43% and Tokyo Electron fell 10.86%, while Sony rose 4.42% and pharmaceutical shares each rose more than 6%. Trading volume was about 2.734 billion shares.
+11月25日の日経平均株価は前日比1,633.01円（2.78%）安の57,011.62円で取引を終え、TOPIXは18.68ポイント（0.50%）安の3,746.20だった。アドバンテストが12.43%安、東京エレクトロンが10.86%安となった一方、ソニーグループは4.42%高、医薬品株はいずれも6%超上昇した。出来高は約27億3400万株だった。
 
-**Why it matters:** The gap between the Nikkei and the TOPIX shows the fall was concentrated in AI and semiconductor names rather than spread across the market.
+**なぜ重要か：** 日経平均とTOPIXの下落率の差は、下げが市場全体ではなくAI・半導体銘柄に集中していたことを示している。
 
-Source: Nikkei · 25 Nov 2026 — [original article](https://www.nikkei.com/article/DGXZQOFL250G70V21C26A1000000/)
-
----
-
-**日经指数收盘下跌2.78%至57,011.62点，AI与半导体股回调，东证指数仅跌0.50%**
-
-日经平均指数11月25日收盘下跌1,633.01点（-2.78%），报57,011.62点；东证指数下跌18.68点（-0.50%），报3,746.20点。爱德万测试下跌12.43%，东京电子下跌10.86%，索尼上涨4.42%，医药股各上涨6%以上。成交量约为27.34亿股。
+出典：日本経済新聞、2026年11月25日 — [元記事](https://www.nikkei.com/article/DGXZQOFL250G70V21C26A1000000/)

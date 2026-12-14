@@ -1,7 +1,7 @@
 ---
 title: "ZOZO says data on 3,324 partners leaked, including bank details for 1,506"
 date: 2026-12-06
-sector: "Consumer & Retail"
+sector: "Consumer & Services"
 summary: "ZOZO disclosed on 4 December that unauthorised access to ZOZOTOWN's development system leaked information on 3,324 business partners, and that bank account details for 1,506 of them were also exposed. Names of up to about 28,000 partner staff and about 38,000 employees and others may also have leaked, on top of the up to about 5.94 million customers disclosed on 27 November."
 externalUrl: "https://finance.biggo.com/news/a8e58ade-359e-490f-a0ae-ea68b6eed66b"
 lang: en

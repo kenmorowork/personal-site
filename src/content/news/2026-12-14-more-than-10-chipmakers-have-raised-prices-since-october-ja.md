@@ -1,20 +1,14 @@
 ---
-title: "More than 10 chipmakers have raised prices since October as AI demand spills into power and mature nodes"
+title: "10月以降10社超の半導体メーカーが値上げ、AI需要がパワー半導体と成熟ノードに波及"
 date: 2026-12-14
 sector: "Semiconductors"
-summary: "Since October, more than 10 chip and component makers have issued price-hike letters, some on their third or fourth round this year. Semtech's hikes took effect on 1 December 2026 and Altera's FPGA adjustment applies from 17 January 2027."
+summary: "10月以降、10社を超える半導体・部品メーカーが値上げ通知を出しており、なかには今年3回目、4回目となる企業もある。セムテックの値上げは2026年12月1日に発効し、アルテラのFPGAの価格調整は2027年1月17日から適用される。"
 externalUrl: "https://feng.ifeng.com/c/8yodAKgxcyX"
 lang: ja
 ---
 
-Power Integrations raises prices from the first quarter of 2027, and Guokewei raised co-packaged KGD by USD 0.5 to USD 1.5 by capacity. Most increases take effect in January 2027 contracts.
+パワー・インテグレーションズは2027年第1四半期から値上げし、国科微は共同パッケージのKGDを容量に応じて0.5～1.5ドル引き上げた。値上げの大半は2027年1月の契約から適用される。
 
-**Why it matters:** The hikes are dated into 2027 annual contracts, so a higher price level is being locked in rather than spiking in the spot market.
+**なぜ重要か：** 値上げは2027年の年間契約に組み込まれる形で実施されており、スポット市場での一時的な急騰ではなく、より高い価格水準が固定されつつある。
 
-Source: https://feng.ifeng.com/c/8yodAKgxcyX
-
----
-
-**10月以来逾10家芯片厂商涨价，AI需求外溢至电源与成熟制程**
-
-10月以来，已有逾10家芯片与元器件厂商发出涨价函，部分厂商年内已涨价三至四轮。Semtech的涨价已于2026年12月1日生效，Altera的FPGA调价将于2027年1月17日起适用，多数涨价将进入2027年合同。
+出典：[元記事](https://feng.ifeng.com/c/8yodAKgxcyX)

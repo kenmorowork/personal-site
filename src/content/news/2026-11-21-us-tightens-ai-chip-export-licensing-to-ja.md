@@ -1,30 +1,14 @@
 ---
-title: "US tightens AI chip export licensing to five countries over China diversion concerns"
+title: "米国、中国への迂回懸念でAI半導体の輸出許可制を5カ国に拡大"
 date: 2026-11-21
 sector: "Semiconductors"
-summary: "BusinessToday (21 Nov) reported, citing Jefferies' 19 Nov GREED & fear note, that the US Bureau of Industry and Security introduced export licensing requirements for AI chips shipped to Malaysia, Thailand, Indonesia, Singapore and Brazil, except qualifying exports to US companies, to close overseas…"
+summary: "BusinessToday（11月21日）は、ジェフリーズの11月19日付リポート「GREED & fear」を引用し、米商務省産業安全保障局（BIS）がマレーシア、タイ、インドネシア、シンガポール、ブラジル向けに出荷されるAI半導体について、要件を満たす米国企業向けの輸出を除き、輸出許可を義務付けたと報じた。"
 externalUrl: "https://www.businesstoday.in/amp/technology/news/story/us-china-chip-war-escalates-how-new-restrictions-could-reshape-the-global-ai-industry-568890-2026-11-21"
 lang: ja
 ---
 
-BusinessToday (21 Nov) reported, citing Jefferies' 19 Nov GREED & fear note, that the US Bureau of Industry and Security introduced export licensing requirements for AI chips shipped to Malaysia, Thailand, Indonesia, Singapore and Brazil, except qualifying exports to US companies, to close overseas data-centre loopholes; Jefferies estimates up to 240,000 Nvidia AI chips may have been diverted to China since 2024.
+BusinessToday（11月21日）は、ジェフリーズの11月19日付リポート「GREED & fear」を引用し、米商務省産業安全保障局（BIS）がマレーシア、タイ、インドネシア、シンガポール、ブラジル向けに出荷されるAI半導体について、要件を満たす米国企業向けの輸出を除き、輸出許可を義務付けたと報じた。海外データセンターを経由する抜け穴を塞ぐ狙いである。ジェフリーズは、2024年以降に最大24万個のエヌビディア製AI半導体が中国に流用された可能性があると推計している。
 
-**Why it matters:** Licensing AI chip shipments to five countries extends the export-control perimeter to overseas data-centre routes into China; Jefferies' estimate of up to 240,000 diverted Nvidia chips since 2024 is the scale the rule is aimed at.
+**なぜ重要か：** 5カ国向けのAI半導体出荷を許可制にすることで、輸出規制の範囲は海外データセンターを経由する中国への経路にまで広がる。2024年以降に最大24万個のエヌビディア製チップが流用されたとするジェフリーズの推計が、この規則が狙う規模である。
 
-Source: BusinessToday · 21 Nov 2026 — [original article](https://www.businesstoday.in/amp/technology/news/story/us-china-chip-war-escalates-how-new-restrictions-could-reshape-the-global-ai-industry-568890-2026-11-21)
-
-
-
----
-
-
-
-**美国收紧对五国AI芯片出口许可，防范经海外数据中心转运中国**
-
-
-
-据BusinessToday 11月21日援引杰富瑞11月19日报告，美国工业与安全局已对运往马来西亚、泰国、印尼、新加坡和巴西的AI芯片实施出口许可要求；杰富瑞估计自2024年以来多达24万颗英伟达AI芯片可能被转运至中国。
-
-
-
-对五国AI芯片出货实施许可要求，把出口管制的边界延伸至经海外数据中心转运中国的路径；杰富瑞估计自2024年以来多达24万颗英伟达芯片被转运，正是该规则针对的规模。
+出典：BusinessToday（2026年11月21日） — [元記事](https://www.businesstoday.in/amp/technology/news/story/us-china-chip-war-escalates-how-new-restrictions-could-reshape-the-global-ai-industry-568890-2026-11-21)

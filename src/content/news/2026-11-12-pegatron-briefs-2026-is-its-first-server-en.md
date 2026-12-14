@@ -1,7 +1,7 @@
 ---
 title: "Pegatron briefs: 2026 is its first server-shipment year at ~10% of revenue; Vera Rubin shipments set for 1H27"
 date: 2026-11-12
-sector: "AIDC / Neocloud"
+sector: "AI & Data Centres"
 summary: "At its 12 Nov earnings briefing, Pegatron said 2026 will be its first year of server shipments, with servers contributing about 10% of consolidated revenue and growing severalfold in 2027 alongside entry into hyperscale CSP customers."
 externalUrl: "https://www.digitimes.com/news/a20261112PD244/pegatron-rubin-nvidia-2026-shipments.html"
 lang: en

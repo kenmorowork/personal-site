@@ -1,20 +1,14 @@
 ---
-title: "US AI stocks reverse on Tuesday morning: Nasdaq down 1.7%, Nvidia down more than 6% after Monday's 31% surge"
+title: "米AI株が火曜朝に反落　ナスダック1.7%安、エヌビディアは月曜の31%急騰後に6%超下落"
 date: 2026-11-24
 sector: "Semiconductors"
-summary: "Micron and AMD fell roughly 8%, Intel, Marvell and SK Hynix each dropped more than 5%, and the SOXX semiconductor ETF fell more than 6% in early trading on 24 Nov (Investopedia). Dell fell 9% ahead of its earnings after the close, and Nvidia remained more than 30% below its 6 October record close despite adding more than $900bn of market value on Monday."
+summary: "11月24日の取引序盤、マイクロンとAMDが約8%下落し、インテル、マーベル、SKハイニックスはそれぞれ5%超下落した。半導体ETFのSOXXも6%超下落した（Investopedia）。デルは引け後の決算発表を前に9%下落した。エヌビディアは月曜日に時価総額を9000億ドル超増やしたものの、10月6日の過去最高値（終値）をなお30%超下回っている。"
 externalUrl: "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-11242026-12275797"
 lang: ja
 ---
 
-Micron and AMD fell roughly 8%, Intel, Marvell and SK Hynix each dropped more than 5%, and the SOXX semiconductor ETF fell more than 6% in early trading on 24 Nov (Investopedia). Dell fell 9% ahead of its earnings after the close, and Nvidia remained more than 30% below its 6 October record close despite adding more than $900bn of market value on Monday.
+11月24日の取引序盤、マイクロンとAMDが約8%下落し、インテル、マーベル、SKハイニックスはそれぞれ5%超下落した。半導体ETFのSOXXも6%超下落した（Investopedia）。デルは引け後の決算発表を前に9%下落した。エヌビディアは月曜日に時価総額を9000億ドル超増やしたものの、10月6日の過去最高値（終値）をなお30%超下回っている。
 
-**Why it matters:** The round trip after Monday's surge shows positioning, not fundamentals, driving the tape into Dell's earnings after the close.
+**なぜ重要か：** 月曜日の急騰が帳消しになったことは、引け後のデル決算に向けて相場を動かしているのがファンダメンタルズではなくポジション調整であることを示している。
 
-Source: Investopedia · 24 Nov 2026 — [original article](https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-11242026-12275797)
-
----
-
-**美国AI股周二早盘回调：纳斯达克跌1.7%，英伟达在周一暴涨31%后跌超6%**
-
-11月24日早盘，美光和AMD下跌约8%，英特尔、迈威尔和SK海力士均跌超5%，SOXX半导体ETF跌超6%（Investopedia）。戴尔在收盘后财报公布前下跌9%；英伟达周一市值增加逾9000亿美元，但股价仍较10月6日的历史收盘高点低逾30%。
+出典：Investopedia・2026年11月24日 — [元記事](https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-11242026-12275797)

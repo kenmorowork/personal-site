@@ -1,7 +1,7 @@
 ---
 title: "Siemens Q4 industrial profit €3.89bn, +22% y/y; orders jump 58% to a record €34.77bn"
 date: 2026-11-12
-sector: "Power & Optics"
+sector: "Power & Energy"
 summary: "Siemens FY Q4 (to 30 Sep): industrial profit €3.89bn (+22% y/y, record) vs €3.71bn company consensus; revenue €23.68bn (+11%); orders €34.77bn (+58%), an all-time high, led by Mobility and Smart Infrastructure (data-centre electrical gear)."
 externalUrl: "https://www.reuters.com/business/siemens-posts-q4-profit-above-forecasts-raises-mid-term-guidance-2026-11-12/"
 lang: en

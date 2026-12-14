@@ -1,7 +1,7 @@
 ---
 title: "Modine starts chiller production in Texas for AI data centres — 682,000 sq ft plant, 2MW and 3MW units"
 date: 2026-11-11
-sector: "AIDC / Neocloud"
+sector: "AI & Data Centres"
 summary: "Modine announced on 11 Nov the start of commercial production at a new 682,000-square-foot Airedale chiller factory in Grand Prairie, Texas, dedicated to 2MW and 3MW chillers with free cooling for hyperscale and high-density AI computing."
 externalUrl: "https://www.unite.ai/modine-starts-chiller-production-in-texas-for-ai-data-centers/"
 lang: en

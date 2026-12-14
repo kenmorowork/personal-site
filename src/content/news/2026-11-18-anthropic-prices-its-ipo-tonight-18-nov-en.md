@@ -1,7 +1,7 @@
 ---
 title: "Anthropic prices its IPO tonight, 18 Nov, with reports of pricing above the $70-78 range"
 date: 2026-11-18
-sector: "AIDC / Neocloud"
+sector: "AI & Data Centres"
 summary: "Anthropic is due to set its final IPO price on the evening of 18 Nov US time and debut on Nasdaq as ANT on 19 Nov, offering 825 million shares at $70-78."
 externalUrl: "https://rankiapro.com/en/news/anthropic-ipo-debut-on-november-19-pricing-and-the-sustainability-question/"
 lang: en

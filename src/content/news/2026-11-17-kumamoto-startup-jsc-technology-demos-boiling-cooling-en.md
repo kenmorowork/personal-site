@@ -1,7 +1,7 @@
 ---
 title: "Kumamoto startup JSC Technology demos boiling cooling above 2kW per device in the lab"
 date: 2026-11-17
-sector: "AIDC / Neocloud"
+sector: "AI & Data Centres"
 summary: "JSC Technology, a Kumamoto University spin-out, announced on 16 Nov its 'Silent Jet' boiling-cooling technology for AI servers, developed with Professor Yasushi Koito's group: refrigerant boiling drives a jet at the heat-receiving surface with no pump on the secondary loop."
 externalUrl: "https://www.ai-chi.net/news/articles/261117-07-02/"
 lang: en

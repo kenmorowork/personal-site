@@ -1,7 +1,7 @@
 ---
 title: "Anthropic's Q3 compute bill hit $9.9bn — 58% of revenue — as short-term capacity costs surge"
 date: 2026-11-10
-sector: "AIDC / Neocloud"
+sector: "AI & Data Centres"
 summary: "Anthropic's amended S-1 (carried by CLS on 10 Nov) shows Q3 revenue of $16.96bn and compute/infrastructure expense of $9.9bn, 58% of revenue vs 48% in Q2, including $5.0bn bought on short-term commitments priced well above multi-year deals."
 externalUrl: "https://www.cls.cn/subject/9086"
 lang: en

@@ -1,7 +1,7 @@
 ---
 title: "ASICS ends its ¥70bn buyback four months early after spending ¥69.999bn on 16.42m shares"
 date: 2026-11-27
-sector: "Consumer & Retail"
+sector: "Consumer & Services"
 summary: "ASICS has completed the buyback authorised in September 2026, spending ¥69,999,384,800 of its ¥70bn ceiling on 16,423,800 shares, against a ceiling of 20,000,000 shares. The programme closed on 25 November 2026, about four months before its March 2027 deadline, with ¥53.0bn spent in November alone."
 externalUrl: "https://tokyobrief.com/articles/asics-ends-70-billion-buyback-early"
 lang: en

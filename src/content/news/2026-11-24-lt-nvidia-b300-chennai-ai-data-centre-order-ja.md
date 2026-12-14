@@ -1,20 +1,14 @@
 ---
-title: "L&T wins a large multi-year order to deploy more Nvidia B300 GPUs at its Chennai AI data centre, part of a planned 10,000-GPU cluster"
+title: "L&T、チェンナイのAIデータセンターでエヌビディアB300追加導入の複数年大型受注 — 1万基GPUクラスター計画の一環"
 date: 2026-11-24
-sector: "AI Data Centres"
-summary: "Larsen & Toubro's LTN Compute won a multi-year contract classed as a large order (L&T's category for INR 2,500-5,000 crore) to deploy additional Nvidia B300 GPUs in Chennai for an unnamed AI inference provider. The campus targets a 10,000-GPU cluster and 250 MW first-phase capacity, following a 52 MW data-centre start in October 2026. (MartechAI, 24 Nov 2026)"
+sector: "AI & Data Centres"
+summary: "ラーセン・アンド・トゥブロ（L&T）のLTN Computeは、名前非公表のAI推論事業者向けにチェンナイでエヌビディアB300 GPUを追加導入する複数年契約を獲得した。L&Tの区分で「大型受注」（250億〜500億インドルピー）に当たる。同キャンパスは1万基のGPUクラスターと第1期250MWの容量を目指しており、2026年10月の52MWのデータセンター稼働に続くものである（MartechAI、2026年11月24日）。"
 externalUrl: "https://www.martechai.com/ai-news/lt-secures-large-nvidia-b300-gpu-deployment-order-for-chennai-ai-facility-3908.html"
 lang: ja
 ---
 
-Larsen & Toubro's LTN Compute won a multi-year contract classed as a large order (L&T's category for INR 2,500-5,000 crore) to deploy additional Nvidia B300 GPUs in Chennai for an unnamed AI inference provider. The campus targets a 10,000-GPU cluster and 250 MW first-phase capacity, following a 52 MW data-centre start in October 2026. (MartechAI, 24 Nov 2026)
+ラーセン・アンド・トゥブロ（L&T）のLTN Computeは、名前非公表のAI推論事業者向けにチェンナイでエヌビディアB300 GPUを追加導入する複数年契約を獲得した。L&Tの区分で「大型受注」（250億〜500億インドルピー）に当たる。同キャンパスは1万基のGPUクラスターと第1期250MWの容量を目指しており、2026年10月の52MWのデータセンター稼働に続くものである（MartechAI、2026年11月24日）。
 
-**Why it matters:** India's AI factory build-out is moving from announcements to multi-year GPU deployment contracts with named power capacity.
+**なぜ重要か：** インドのAIファクトリー構築は、発表の段階から、電力容量を明示した複数年のGPU導入契約の段階へと移りつつある。
 
-Source: MartechAI · 24 Nov 2026 — [original article](https://www.martechai.com/ai-news/lt-secures-large-nvidia-b300-gpu-deployment-order-for-chennai-ai-facility-3908.html)
-
----
-
-**L&T获得多年期大额订单，在金奈AI数据中心部署更多英伟达B300 GPU，规划建设万卡集群**
-
-拉森图博旗下LTN Compute获得一份多年期合同，属于其“大额订单”类别（25亿至50亿卢比），将在金奈为一家未具名的AI推理服务商部署更多英伟达B300 GPU。该园区规划建设10,000块GPU集群，一期容量目标为250兆瓦，此前52兆瓦数据中心已于2026年10月开工。
+出典：MartechAI・2026年11月24日 — [元記事](https://www.martechai.com/ai-news/lt-secures-large-nvidia-b300-gpu-deployment-order-for-chennai-ai-facility-3908.html)

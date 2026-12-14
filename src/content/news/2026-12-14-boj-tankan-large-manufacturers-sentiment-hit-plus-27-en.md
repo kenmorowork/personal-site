@@ -1,7 +1,7 @@
 ---
 title: "BOJ Tankan: large manufacturers' sentiment hit +27, the highest since 1991"
 date: 2026-12-14
-sector: "Economy"
+sector: "Macro & Policy"
 summary: "The Bank of Japan's December Tankan put large manufacturers' business conditions DI at plus 27, up 3 points from September, a seventh straight improvement and the highest since May 1991. Large non-manufacturers rose 1 point to plus 36, general-purpose machinery scored plus 56, and large firms plan an 11.4% capex increase for fiscal 2026."
 externalUrl: "https://www.boj.or.jp/statistics/tk/yoshi/tk2612.htm"
 lang: en

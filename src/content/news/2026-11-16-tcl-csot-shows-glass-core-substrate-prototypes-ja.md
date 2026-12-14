@@ -1,30 +1,14 @@
 ---
-title: "TCL CSOT shows glass-core substrate prototypes as Chinese panel makers push into chip packaging"
+title: "TCL CSOT、ガラスコア基板の試作品を公開　中国パネル各社が半導体パッケージングに進出"
 date: 2026-11-16
-sector: "China / Taiwan"
-summary: "TCL CSOT displayed three glass-core substrate prototypes for semiconductor packaging at its DTC 2026 event in Wuhan on 13 Nov, as Chinese panel makers including BOE test whether glass-processing expertise can be carried into advanced packaging substrates."
+sector: "China & Taiwan"
+summary: "TCL CSOTは11月13日、武漢で開いたDTC 2026で、半導体パッケージング向けのガラスコア基板の試作品3点を展示した。BOEを含む中国のパネルメーカーは、ガラス加工の専門技術を先端パッケージング基板に応用できるかを試している。"
 externalUrl: "https://www.digitimes.com/news/a20261116VL205/tcl-csot-glass-substrate-panel-packaging.html"
 lang: ja
 ---
 
-TCL CSOT displayed three glass-core substrate prototypes for semiconductor packaging at its DTC 2026 event in Wuhan on 13 Nov, as Chinese panel makers including BOE test whether glass-processing expertise can be carried into advanced packaging substrates. No production timetable or customer was disclosed. Source: Digitimes, 16 Nov 2026.
+TCL CSOTは11月13日、武漢で開いたDTC 2026で、半導体パッケージング向けのガラスコア基板の試作品3点を展示した。BOEを含む中国のパネルメーカーは、ガラス加工の専門技術を先端パッケージング基板に応用できるかを試している。生産計画や顧客は開示されていない。出典：Digitimes、2026年11月16日。
 
-**Why it matters:** Panel makers testing glass-core substrates would widen the advanced-packaging substrate contest beyond incumbent suppliers; with no timetable or customer disclosed, prototypes are the only verified step.
+**なぜ重要か：** パネルメーカーがガラスコア基板を試せば、先端パッケージング基板の競争は既存サプライヤーの枠を超えて広がる。時期も顧客も開示されていないため、確認できた進展は試作品だけである。
 
-Source: Digitimes · 16 Nov 2026, 11:17 JST — [original article](https://www.digitimes.com/news/a20261116VL205/tcl-csot-glass-substrate-panel-packaging.html)
-
-
-
----
-
-
-
-**TCL华星展示玻璃芯基板原型，中国面板厂商进军芯片封装**
-
-
-
-TCL华星于11月13日在武汉举行的DTC 2026活动上展示了三款用于半导体封装的玻璃芯基板原型；包括京东方在内的中国面板厂商正测试能否将玻璃加工技术延伸至先进封装基板。未披露量产时间表或客户。来源：Digitimes，2026年11月16日。
-
-
-
-面板厂商试水玻璃芯基板，将使先进封装基板的竞争超出既有供应商；由于未披露时间表或客户，原型展示是目前唯一已核实的进展。
+出典：Digitimes（2026年11月16日 11:17 JST） — [元記事](https://www.digitimes.com/news/a20261116VL205/tcl-csot-glass-substrate-panel-packaging.html)

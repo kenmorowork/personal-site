@@ -1,20 +1,14 @@
 ---
-title: "US jobless claims fall to 189,000 while durable goods orders rise just 0.2% in October"
+title: "米新規失業保険申請件数は18万9000件に減少、10月の耐久財受注は0.2%増にとどまる"
 date: 2026-11-26
 sector: "Macro & Policy"
-summary: "US initial jobless claims fell 13,000 to 189,000 in the week ended 21 November, below forecasts of about 200,000, and continuing claims fell to 1.697 million. Durable goods orders rose 0.2% month on month in October to $346.7bn, below the 0.6% forecast, after a revised 2.0% rise in September."
+summary: "11月21日終了週の米新規失業保険申請件数は1万3000件減の18万9000件と、予想の約20万件を下回り、継続受給者数は169万7000人に減少した。10月の耐久財受注は前月比0.2%増の3467億ドルと予想の0.6%増を下回った。9月は修正後で2.0%増だった。"
 externalUrl: "https://www.myfxbook.com/news/us-weekly-jobless-claims-fall-much-more-than-expected/56954"
 lang: ja
 ---
 
-US initial jobless claims fell 13,000 to 189,000 in the week ended 21 November, below forecasts of about 200,000 and down from a revised 202,000 the previous week. The four-week average dipped to 196,000 and continuing claims fell to 1.697 million. Durable goods orders rose 0.2% month on month in October to $346.7bn, below the 0.6% forecast, after an upwardly revised 2.0% rise in September; orders excluding transport rose 0.5%.
+11月21日終了週の米新規失業保険申請件数は1万3000件減の18万9000件と、予想の約20万件を下回り、前週の修正値20万2000件から減少した。4週移動平均は19万6000件に下がり、継続受給者数は169万7000人に減少した。10月の耐久財受注は前月比0.2%増の3467億ドルと予想の0.6%増を下回った。9月は上方修正後で2.0%増だった。輸送機器を除く受注は0.5%増だった。
 
-**Why it matters:** Claims at 189,000 say layoffs are not rising, while the orders miss sits in the headline rather than the core capital-goods line.
+**なぜ重要か：** 申請件数が18万9000件ということは、解雇は増えていないことを示している。一方、受注の下振れは総合値に表れたもので、コア資本財の項目ではない。
 
-Source: RTTNews / US Department of Labor · 25 Nov 2026 — [original article](https://www.myfxbook.com/news/us-weekly-jobless-claims-fall-much-more-than-expected/56954)
-
----
-
-**美国初请失业金降至18.9万，10月耐用品订单仅增长0.2%**
-
-截至11月21日的一周，美国初次申请失业救济人数减少1.3万至18.9万，低于约20万的预期，前一周修正值为20.2万。四周平均值降至19.6万，持续申领人数降至169.7万。10月耐用品订单环比增长0.2%至3,467亿美元，低于0.6%的预期，9月修正后增长2.0%；扣除运输的订单增长0.5%。
+出典：RTTNews／米労働省・2026年11月25日 — [元記事](https://www.myfxbook.com/news/us-weekly-jobless-claims-fall-much-more-than-expected/56954)

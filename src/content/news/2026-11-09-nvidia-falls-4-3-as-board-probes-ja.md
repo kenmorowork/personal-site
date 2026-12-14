@@ -1,30 +1,14 @@
 ---
-title: "Nvidia falls ~4.3% as board probes reports CEO was targeted by foreign intelligence"
+title: "エヌビディア株が約4.3%下落、CEOが外国情報機関の標的になったとの報道を取締役会が調査"
 date: 2026-11-09
 sector: "Semiconductors"
-summary: "Shares erased ~$192bn on Monday and are down ~25% from the October peak, even as the wider market rallied. The board says it has no reason to believe secrets or national security were compromised. Earnings on 17 Nov are now both a demand test and a governance test."
+summary: "同社株は月曜日に時価総額約1920億ドルを失い、市場全体が上昇するなかでも10月の高値から約25%下落している。取締役会は、機密や国家安全保障が損なわれたと考える理由はないとしている。11月17日の決算は、需要とガバナンスの両面を試す場となった。"
 externalUrl: "https://www.cnn.com/2026/11/09/investing/nvidia-stock-huang-investigation?cid=external-feeds_iluminar_meta"
 lang: ja
 ---
 
-Shares erased ~$192bn on Monday and are down ~25% from the October peak, even as the wider market rallied. The board says it has no reason to believe secrets or national security were compromised. Earnings on 17 Nov are now both a demand test and a governance test.
+同社株は月曜日に時価総額約1920億ドルを失い、市場全体が上昇するなかでも10月の高値から約25%下落している。取締役会は、機密や国家安全保障が損なわれたと考える理由はないとしている。11月17日の決算は、需要とガバナンスの両面を試す場となった。
 
-**Why it matters:** Watch: Q3 guide (~$108bn), Blackwell / Rubin demand, and any 10-Q disclosure on the investigation.
+**なぜ重要か：** 注目点は、第3四半期のガイダンス（約1080億ドル）、Blackwell／Rubinの需要、そして調査に関する10-Qでの開示の有無である。
 
-Source: CNN / Reuters · 9 Nov — [original article](https://www.cnn.com/2026/11/09/investing/nvidia-stock-huang-investigation?cid=external-feeds_iluminar_meta)
-
-
-
----
-
-
-
-**英伟达跌约4.3%，董事会调查CEO被外国情报盯上的报道**
-
-
-
-周一市值蒸发约1920亿美元，较10月高点跌约25%，而大盘却在上涨。董事会称没有理由相信机密或国家安全已受损。11月17日的财报如今既是需求检验，也是公司治理检验。
-
-
-
-关注：三季度指引（约1080亿美元）、Blackwell/Rubin需求、以及10-Q中对调查的披露。
+出典：CNN／ロイター・2026年11月9日 — [元記事](https://www.cnn.com/2026/11/09/investing/nvidia-stock-huang-investigation?cid=external-feeds_iluminar_meta)

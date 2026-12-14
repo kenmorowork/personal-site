@@ -1,20 +1,14 @@
 ---
-title: "Japan life insurers' profits climb 20% in the first half as premium income rises 11% to ¥22.8tn"
+title: "国内生保の上期利益は20%増、保険料収入は11%増の22兆8000億円"
 date: 2026-11-25
 sector: "Macro & Policy"
-summary: "Profits rose at 12 of 15 major Japanese life insurers in the April-September half, Nikkei's survey showed. Premium income totalled about ¥22.8tn ($143bn), up 11% year on year, and core operating profit jumped 22% to ¥2.9tn; Sumitomo Life's profit rose 54% and Meiji Yasuda's operating profit rose 32%."
+summary: "日本経済新聞の調査によると、国内大手生命保険15社のうち12社が4～9月期に増益となった。保険料収入は合計約22兆8000億円（1430億ドル）と前年比11%増え、基礎利益は22%増の2兆9000億円となった。住友生命の利益は54%増、明治安田生命の営業利益は32%増だった。"
 externalUrl: "https://asia.nikkei.com/business/insurance/japan-life-insurers-profits-climb-20-on-strong-investment-returns"
 lang: ja
 ---
 
-Profits rose at 12 of 15 major Japanese life insurers in the April-September half, Nikkei's survey showed. Premium income totalled about ¥22.8tn ($143bn), up 11% year on year, and core operating profit jumped 22% to ¥2.9tn; Sumitomo Life's profit rose 54% and Meiji Yasuda's operating profit rose 32%.
+日本経済新聞の調査によると、国内大手生命保険15社のうち12社が4～9月期に増益となった。保険料収入は合計約22兆8000億円（1430億ドル）と前年比11%増え、基礎利益は22%増の2兆9000億円となった。住友生命の利益は54%増、明治安田生命の営業利益は32%増だった。
 
-**Why it matters:** Insurers raised promised yields to customers — Sumitomo Life to the highest since 1998 — and investment returns still outpaced the higher payments.
+**なぜ重要か：** 生保各社は契約者への予定利率を引き上げ、住友生命は1998年以来の高水準としたが、運用収益はなお増加した支払いを上回った。
 
-Source: Nikkei Asia · 25 Nov 2026 — [original article](https://asia.nikkei.com/business/insurance/japan-life-insurers-profits-climb-20-on-strong-investment-returns)
-
----
-
-**日本寿险公司上半年利润增长20%，保费收入增长11%至22.8万亿日元**
-
-日经调查显示，15家日本主要寿险公司中，有12家在4月至9月实现利润增长。保费收入合计约22.8万亿日元（1,430亿美元），同比增长11%，基础利润增长22%至2.9万亿日元；住友生命利润增长54%，明治安田营业利润增长32%。
+出典：日経アジア 2026年11月25日 — [元記事](https://asia.nikkei.com/business/insurance/japan-life-insurers-profits-climb-20-on-strong-investment-returns)

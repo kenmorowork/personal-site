@@ -1,7 +1,7 @@
 ---
 title: "Fujikura H1 lands: operating profit ¥235.0bn, +160.6% y/y — but full-year OP trimmed to ¥429bn"
 date: 2026-11-10
-sector: "Power & Optics"
+sector: "Power & Energy"
 summary: "H1 (Apr–Sep 2026) sales ¥867.4bn (+55.2% y/y), operating profit ¥235.0bn (+160.6%), net income ¥180.3bn (+168.5%); Info & Comms operating profit ¥217.7bn on sales ¥581.5bn (+91.6%)."
 externalUrl: "https://news.jp/i/1492763368306098450"
 lang: en

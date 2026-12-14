@@ -1,20 +1,14 @@
 ---
-title: "The renminbi midpoint hit a four-year high at 6.7052, while manufacturing PMI stayed below 50"
+title: "人民元の基準値は6.7052で4年ぶりの高値、製造業PMIは50を下回ったまま"
 date: 2026-12-05
-sector: "China / Taiwan"
-summary: "The renminbi central parity rose to 6.7052 per dollar on 3 December 2026, its highest since July 2022, and printed 6.7050 on 4 December. China's manufacturing PMI for November was 49.4, below the 50 threshold, with the composite output index at 50.0."
+sector: "China & Taiwan"
+summary: "人民元の対ドル基準値は2026年12月3日に1ドル＝6.7052元と2022年7月以来の高値に上昇し、12月4日は6.7050元だった。中国の11月の製造業PMIは49.4と節目の50を下回り、総合産出指数は50.0だった。"
 externalUrl: "https://news.ifeng.com/c/8ybdkMAzRmt"
 lang: ja
 ---
 
-The renminbi's central parity against the US dollar was set at 6.7052 on 3 December 2026, up 27 pips and the highest since 11 July 2022, and at 6.7050 on 4 December. Across November the midpoint gained only 58 pips (0.086%), after the People's Bank of China raised the FX reserve requirement ratio by 2 points in early November. The National Bureau of Statistics put November manufacturing PMI at 49.4, up 0.1 point, non-manufacturing business activity at 49.7, and the composite output index at 50.0. The review attributed the currency's strength to exports growing above 30% and large net foreign-exchange settlement by exporters.
+人民元の対ドル基準値は2026年12月3日に6.7052元に設定され、27ピップスの元高で2022年7月11日以来の高値となった。12月4日は6.7050元だった。11月を通じた基準値の上昇幅は58ピップス（0.086%）にとどまった。中国人民銀行は11月上旬に外貨預金準備率を2ポイント引き上げていた。国家統計局によると、11月の製造業PMIは49.4と0.1ポイント上昇し、非製造業の商務活動指数は49.7、総合産出指数は50.0だった。同レビューは、人民元高の要因として30%を超える輸出の伸びと、輸出企業による大規模な外貨の純決済を挙げている。
 
-**Why it matters:** The currency is setting four-year highs while the manufacturing survey stays below 50 — external strength and domestic softness are running in parallel.
+**なぜ重要か：** 通貨は4年ぶりの高値を更新する一方で、製造業の景況感調査は50を下回ったままである。対外面の強さと国内の弱さが並行して進んでいる。
 
-Source: PBOC / NBS via Ifeng · 5 Dec 2026 — [original article](https://news.ifeng.com/c/8ybdkMAzRmt)
-
----
-
-**人民币中间价升至6.7052创四年多新高，制造业PMI仍低于50**
-
-人民币对美元中间价12月3日报6.7052，创2022年7月以来新高，4日再报6.7050。与此同时，中国11月制造业PMI为49.4，仍低于50荣枯线，综合PMI产出指数为50.0。
+出典：中国人民銀行／国家統計局（鳳凰網経由）・2026年12月5日 — [元記事](https://news.ifeng.com/c/8ybdkMAzRmt)

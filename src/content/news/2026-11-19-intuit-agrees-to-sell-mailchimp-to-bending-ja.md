@@ -1,30 +1,14 @@
 ---
-title: "Intuit agrees to sell Mailchimp to Bending Spoons for $3.68bn ($3.31bn cash plus $368m in Bending Spoons stock); Intuit shares fell 12.8% on Friday after it cut its annual revenue growth forecast"
+title: "インテュイット、メールチンプをベンディング・スプーンズに36億8000万ドルで売却合意（現金33億1000万ドルと株式3億6800万ドル） — 年間売上高成長率予想の下方修正で株価は金曜に12.8%下落"
 date: 2026-11-19
 sector: "Macro & Policy"
-summary: "The deal was signed on 19 November 2026 (Intuit 8-K and release) and is expected to close in early calendar 2027. Intuit bought Mailchimp in 2021 for roughly $12bn, per TechCrunch; the Friday share fall of 12.8% followed the cut to its annual revenue growth forecast (Reuters via Moneycontrol)."
+summary: "契約は2026年11月19日に締結され（インテュイットの8-Kとリリース）、2027年初めの完了を見込む。TechCrunchによると、インテュイットは2021年にメールチンプを約120億ドルで買収していた。金曜の12.8%の株価下落は、年間売上高成長率予想の引き下げを受けたものである（Moneycontrol経由のロイター）。"
 externalUrl: "https://investors.intuit.com/news-events/press-releases/detail/1331/intuit-reports-first-quarter-results-and-enters-agreement-to-sell-mailchimp-to-bending-spoons"
 lang: ja
 ---
 
-The deal was signed on 19 November 2026 (Intuit 8-K and release) and is expected to close in early calendar 2027. Intuit bought Mailchimp in 2021 for roughly $12bn, per TechCrunch; the Friday share fall of 12.8% followed the cut to its annual revenue growth forecast (Reuters via Moneycontrol).
+契約は2026年11月19日に締結され（インテュイットの8-Kとリリース）、2027年初めの完了を見込む。TechCrunchによると、インテュイットは2021年にメールチンプを約120億ドルで買収していた。金曜の12.8%の株価下落は、年間売上高成長率予想の引き下げを受けたものである（Moneycontrol経由のロイター）。
 
-**Why it matters:** Selling Mailchimp for $3.68bn against a roughly $12bn purchase price in 2021 crystallises the write-down on Intuit's marketing-platform bet; the 12.8% Friday fall shows investors reacting to the guidance cut as much as to the disposal.
+**なぜ重要か：** 2021年に約120億ドルで買ったメールチンプを36億8000万ドルで売却することで、インテュイットのマーケティング・プラットフォームへの賭けの評価損が確定する。金曜の12.8%下落は、投資家が売却と同じくらい業績予想の引き下げに反応したことを示している。
 
-Source: Intuit release / SEC 8-K · 19 Nov 2026 — [original article](https://investors.intuit.com/news-events/press-releases/detail/1331/intuit-reports-first-quarter-results-and-enters-agreement-to-sell-mailchimp-to-bending-spoons)
-
-
-
----
-
-
-
-**Intuit同意以36.8亿美元将Mailchimp出售给Bending Spoons（33.1亿美元现金加3.68亿美元股票）；Intuit周五股价下跌12.8%，此前下调全年营收增速预期**
-
-
-
-该交易于2026年11月19日签署（Intuit 8-K文件与公告），预计2027年初完成交割。Intuit于2021年以约120亿美元收购Mailchimp（TechCrunch）；周五股价下跌12.8%，此前公司下调了全年营收增速预期（路透，经Moneycontrol）。
-
-
-
-以36.8亿美元出售2021年约120亿美元买入的Mailchimp，坐实了Intuit在营销平台押注上的减值；周五12.8%的跌幅显示，投资者对指引下调的反应不亚于对出售本身。
+出典：インテュイットのリリース／SEC 8-K・2026年11月19日 — [元記事](https://investors.intuit.com/news-events/press-releases/detail/1331/intuit-reports-first-quarter-results-and-enters-agreement-to-sell-mailchimp-to-bending-spoons)

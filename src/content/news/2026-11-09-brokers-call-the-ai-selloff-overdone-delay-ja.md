@@ -1,30 +1,14 @@
 ---
-title: "Brokers call the AI selloff overdone — delay to 2029, not a derailed capex story"
+title: "証券各社、AI売りは行き過ぎと指摘 — 設備投資は頓挫ではなく2029年への後ずれ"
 date: 2026-11-09
-sector: "AIDC / Neocloud"
-summary: "Morgan Stanley and UBS argue Democrat regulation risk is unlikely to play out in extreme form. MS sees ~5GW of 2028 US capacity pushed to 2029 rather than cancelled, and flags Nvidia, Broadcom, Seagate, Western Digital, Coherent and Lumentum. HSBC is adding equity exposure into the correction."
+sector: "AI & Data Centres"
+summary: "モルガン・スタンレーとUBSは、民主党による規制リスクが極端な形で顕在化する可能性は低いと主張している。MSは2028年の米国容量約5GWが中止ではなく2029年に後ずれするとみて、エヌビディア、ブロードコム、シーゲイト、ウエスタンデジタル、コヒレント、ルメンタムを挙げた。HSBCは調整局面で株式エクスポージャーを積み増している。"
 externalUrl: "https://www.reuters.com/business/finance/wall-st-brokerages-say-ai-selloff-overdone-downplay-democrat-regulation-risks-2026-11-09/"
 lang: ja
 ---
 
-Morgan Stanley and UBS argue Democrat regulation risk is unlikely to play out in extreme form. MS sees ~5GW of 2028 US capacity pushed to 2029 rather than cancelled, and flags Nvidia, Broadcom, Seagate, Western Digital, Coherent and Lumentum. HSBC is adding equity exposure into the correction.
+モルガン・スタンレーとUBSは、民主党による規制リスクが極端な形で顕在化する可能性は低いと主張している。MSは2028年の米国容量約5GWが中止ではなく2029年に後ずれするとみて、エヌビディア、ブロードコム、シーゲイト、ウエスタンデジタル、コヒレント、ルメンタムを挙げた。HSBCは調整局面で株式エクスポージャーを積み増している。
 
-**Why it matters:** Interview angle: is push-out bullish for pricing (tighter supply) or the first crack in hyperscaler budgets?
+**なぜ重要か：** インタビューの切り口：後ずれは（供給がタイトになるため）価格にとって強気材料なのか、それともハイパースケーラーの予算に入った最初の亀裂なのか。
 
-Source: Reuters · 9 Nov — [original article](https://www.reuters.com/business/finance/wall-st-brokerages-say-ai-selloff-overdone-downplay-democrat-regulation-risks-2026-11-09/)
-
-
-
----
-
-
-
-**券商称AI抛售过度——只是推迟到2029年，并非资本开支故事脱轨**
-
-
-
-摩根士丹利与瑞银认为，民主党监管风险不太可能以极端形式出现。大摩预计约5吉瓦原定2028年的美国产能将推迟至2029年而非取消，并点名英伟达、博通、希捷、西部数据、Coherent和Lumentum。汇丰正逢低增加股票敞口。
-
-
-
-采访角度：推迟究竟因供应收紧而利好定价，还是超大规模厂商预算的第一道裂缝？
+出典：ロイター・2026年11月9日 — [元記事](https://www.reuters.com/business/finance/wall-st-brokerages-say-ai-selloff-overdone-downplay-democrat-regulation-risks-2026-11-09/)

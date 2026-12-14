@@ -1,30 +1,14 @@
 ---
-title: "Rapidus slips on 2nm: SRAM bitcell delays push commercial output to early 2028 as TSMC holds a $30,000 wafer rate"
+title: "ラピダス、2nmで遅れ　SRAMビットセルの検証難航で商業生産は2028年初めに、TSMCはウェハー1枚3万ドルを維持"
 date: 2026-11-15
 sector: "Semiconductors"
-summary: "Rapidus reaffirmed on 14 Nov that it is targeting commercial 2nm wafer output by early 2028, after difficulties validating SRAM bitcells at its Chitose pilot line through the summer of 2026 slipped internal targets (East Asia Brief, 15 Nov 2026)."
+summary: "ラピダスは11月14日、2nmウェハーの商業生産を2028年初めに始める目標を再確認した。2026年夏にかけて千歳のパイロットラインでSRAMビットセルの検証が難航し、社内目標が後ずれしていた（East Asia Brief、2026年11月15日）。"
 externalUrl: "https://eastasiabrief.com/semiconductors/tsmc-secures-30-000-wafer-rate-while-rapidus-slips-1448"
 lang: ja
 ---
 
-Rapidus reaffirmed on 14 Nov that it is targeting commercial 2nm wafer output by early 2028, after difficulties validating SRAM bitcells at its Chitose pilot line through the summer of 2026 slipped internal targets (East Asia Brief, 15 Nov 2026). METI convenes its next semiconductor project review in December 2026 to evaluate a planned ¥400bn equity injection. TSMC prices 2nm at $30,000 per 300mm wafer, 50% above the $20,000 3nm baseline, held a record 72.5% foundry revenue share in Q2 2026, and plans first commercial 2nm deliveries in H1 2027; Apple has reserved roughly half of initial 2nm runs.
+ラピダスは11月14日、2nmウェハーの商業生産を2028年初めに始める目標を再確認した。2026年夏にかけて千歳のパイロットラインでSRAMビットセルの検証が難航し、社内目標が後ずれしていた（East Asia Brief、2026年11月15日）。経済産業省は2026年12月に次回の半導体プロジェクト審査を開き、計画されている4000億円の出資を評価する。TSMCは2nmの価格を300mmウェハー1枚あたり3万ドルとしており、3nmの基準価格2万ドルを50%上回る。TSMCは2026年第2四半期にファウンドリー売上高シェアで過去最高の72.5%を占め、2027年上半期に2nmの初の商業出荷を計画している。アップルは初期の2nm生産枠の約半分を確保している。
 
-**Why it matters:** This morning's price story (Rapidus about 30% cheaper) meets the schedule story: a cheaper wafer that arrives a year later does not contest TSMC's 2027 AI orders — the December METI review is the next dated checkpoint.
+**なぜ重要か：** 今朝の価格の記事（ラピダスは約30%安い）が、スケジュールの記事と重なった。1年遅れて届く安いウェハーでは、TSMCの2027年のAI受注に対抗できない。12月の経済産業省の審査が、日付の決まった次のチェックポイントとなる。
 
-Source: East Asia Brief · 15 Nov 2026, 04:33 EST — [original article](https://eastasiabrief.com/semiconductors/tsmc-secures-30-000-wafer-rate-while-rapidus-slips-1448)
-
-
-
----
-
-
-
-**Rapidus 2纳米再遇阻：SRAM位元验证延迟、量产推至2028年初，台积电2纳米晶圆守住3万美元**
-
-
-
-Rapidus于11月14日重申目标2028年初实现2纳米晶圆商业化生产；其千岁试点线在2026年夏季验证SRAM位元时遇到困难，内部进度落后（East Asia Brief，2026年11月15日）。经济产业省将于2026年12月召开下一次半导体项目审查会，评估计划中的4,000亿日元注资。台积电2纳米定价为每片3万美元（300mm），较3纳米的2万美元高50%，2026年二季度代工收入份额达创纪录的72.5%，计划2027年上半年开始2纳米商业交付；苹果已预订约一半的初期2纳米产能。
-
-
-
-今晨的价格故事（Rapidus便宜约三成）遇上进度故事：晚一年到货的便宜晶圆无法争夺台积电2027年的AI订单——12月的经产省审查是下一个有日期的节点。
+出典：East Asia Brief（2026年11月15日 4:33 EST） — [元記事](https://eastasiabrief.com/semiconductors/tsmc-secures-30-000-wafer-rate-while-rapidus-slips-1448)

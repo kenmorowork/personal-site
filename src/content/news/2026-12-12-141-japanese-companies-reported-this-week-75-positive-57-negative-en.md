@@ -1,7 +1,7 @@
 ---
 title: "141 Japanese companies reported this week: 75 positive, 57 negative"
 date: 2026-12-12
-sector: "Earnings"
+sector: "Markets"
 summary: "Of 141 results and revisions from 7 to 11 December, 80 were quarterly results, 26 were full-year results and 35 were forecast revisions. Readings were positive for 75 companies, neutral for 9 and negative for 57."
 externalUrl: "https://finance.yahoo.co.jp/news/detail/f59917074604f86f3f5345cd53762846a44829b9"
 lang: en

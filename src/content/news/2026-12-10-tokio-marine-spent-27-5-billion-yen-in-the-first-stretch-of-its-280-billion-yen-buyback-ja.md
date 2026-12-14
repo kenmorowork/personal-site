@@ -1,20 +1,14 @@
 ---
-title: "Tokio Marine spent JPY 27.5 billion in the first stretch of its JPY 280 billion buyback"
+title: "東京海上ホールディングス、2800億円の自社株買いの初期期間で275億円を取得"
 date: 2026-12-10
-sector: "Services"
-summary: "Tokio Marine Holdings bought 46,276,400 of its own shares for JPY 27.5 billion between 20 and 30 November 2026, using 9.8% of its JPY 280 billion authorised ceiling in the programme's first 11 days. The buying window runs to 30 April 2027."
+sector: "Consumer & Services"
+summary: "東京海上ホールディングスは2026年11月20日から30日までに自社株4627万6400株を275億円で取得し、自社株買いの開始から11日間で上限2800億円の9.8%を使った。取得期間は2027年4月30日までである。"
 externalUrl: "https://tokyobrief.com/articles/tokio-marine-buyback-27-5bn-first-status-report"
 lang: ja
 ---
 
-The board resolution of 19 November 2026 authorises up to JPY 280 billion and up to 2.7 billion shares, equal to 9.6% of issued shares excluding treasury stock. The status notice dated 8 December reports the same totals for the opening period and the cumulative position through 30 November, and gives no average purchase price.
+2026年11月19日の取締役会決議は、取得総額2800億円、取得株数27億株（自己株式を除く発行済み株式の9.6%）を上限とする。12月8日付の進捗状況の開示は、初回期間の取得と11月30日までの累計について同じ合計を示しており、平均取得価格は記載していない。
 
-**Why it matters:** Nearly a tenth of a JPY 280 billion authorisation was used in 11 days — for Japan's governance-driven buyback wave, execution pace is the measurable signal.
+**なぜ重要か：** 2800億円の取得枠のほぼ1割が11日間で使われた。ガバナンス改革を背景とする日本の自社株買いの波において、実行ペースは測定できるシグナルである。
 
-Source: Tokio Marine notice via Tokyo Brief · 8 Dec 2026 — [original article](https://tokyobrief.com/articles/tokio-marine-buyback-27-5bn-first-status-report)
-
----
-
-**东京海上在2,800亿日元回购计划初期已动用275亿日元**
-
-东京海上控股在2026年11月20日至30日期间回购了46,276,400股自家股份，总额275亿日元，在计划开始的11天内已使用2,800亿日元授权上限的9.8%。回购窗口持续至2027年4月30日。
+出典：東京海上ホールディングスの開示（Tokyo Brief経由）、2026年12月8日 — [元記事](https://tokyobrief.com/articles/tokio-marine-buyback-27-5bn-first-status-report)

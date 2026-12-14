@@ -1,7 +1,7 @@
 ---
 title: "The renminbi midpoint hit a four-year high at 6.7052, while manufacturing PMI stayed below 50"
 date: 2026-12-05
-sector: "China / Taiwan"
+sector: "China & Taiwan"
 summary: "The renminbi central parity rose to 6.7052 per dollar on 3 December 2026, its highest since July 2022, and printed 6.7050 on 4 December. China's manufacturing PMI for November was 49.4, below the 50 threshold, with the composite output index at 50.0."
 externalUrl: "https://news.ifeng.com/c/8ybdkMAzRmt"
 lang: en

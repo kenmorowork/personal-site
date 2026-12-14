@@ -1,30 +1,14 @@
 ---
-title: "SK hynix's $45bn New York NAND plan hits a China snag: Dalian equipment licence delay clouds the funding path for Solidigm's US fabs"
+title: "SKハイニックスの450億ドルのニューヨークNAND計画に中国の壁――大連工場の装置輸出許可の遅れがソリダイム米工場の資金計画に影"
 date: 2026-11-13
 sector: "Semiconductors"
-summary: "Reuters reporting carried by Sina Finance on 13 Nov says Washington has not approved equipment-export licences for SK hynix's Dalian plant, whose cash flow was meant to help fund Solidigm's planned two NAND fabs in New York (about $45bn, potentially up to $100bn)."
+summary: "新浪財経が11月13日に掲載したロイターの報道によると、米政府はSKハイニックスの大連工場向けの装置輸出許可を承認していない。同工場のキャッシュフローは、ソリダイムがニューヨークに計画する2つのNAND工場（約450億ドル、最大1000億ドルになる可能性がある）の資金の一部に充てる予定だった。"
 externalUrl: "https://k.sina.com.cn/article_7857201856_1d45362c001908unqw.html"
 lang: ja
 ---
 
-Reuters reporting carried by Sina Finance on 13 Nov says Washington has not approved equipment-export licences for SK hynix's Dalian plant, whose cash flow was meant to help fund Solidigm's planned two NAND fabs in New York (about $45bn, potentially up to $100bn).
+新浪財経が11月13日に掲載したロイターの報道によると、米政府はSKハイニックスの大連工場向けの装置輸出許可を承認していない。同工場のキャッシュフローは、ソリダイムがニューヨークに計画する2つのNAND工場（約450億ドル、最大1000億ドルになる可能性がある）の資金の一部に充てる予定だった。
 
-**Why it matters:** Export licensing for an existing China plant now sits inside the funding path for new US NAND capacity — the Dalian decision is a gating item for Solidigm's New York build.
+**なぜ重要か：** 既存の中国工場に対する輸出許可が、米国の新たなNAND生産能力の資金調達の道筋に組み込まれている。大連工場をめぐる判断は、ソリダイムのニューヨーク工場建設の可否を左右する要素である。
 
-Source: Reuters via Sina Finance · 13 Nov 2026 — [original article](https://k.sina.com.cn/article_7857201856_1d45362c001908unqw.html)
-
-
-
----
-
-
-
-**SK海力士450亿美元纽约NAND计划卡在中国环节：大连工厂设备许可延迟，Solidigm美国建厂资金路径蒙阴影**
-
-
-
-据新浪财经11月13日转载的路透报道，美国迟迟未批准SK海力士为大连工厂采购美国芯片设备的出口许可，而大连的现金流原本被期待用于支持Solidigm在纽约建设两座NAND工厂的计划（约450亿美元，最高或达1000亿美元）。
-
-
-
-一家现有中国工厂的出口许可如今卡在美国新建NAND产能的资金路径上——大连的许可决定是Solidigm纽约建厂的前置事项。
+出典：ロイター（新浪財経経由）・2026年11月13日 — [元記事](https://k.sina.com.cn/article_7857201856_1d45362c001908unqw.html)

@@ -1,30 +1,14 @@
 ---
-title: "Caixin: US midterms flip states — AI infrastructure stocks fall across the board"
+title: "財新：米中間選挙で民主党が州を奪還、AIインフラ株は軒並み下落"
 date: 2026-11-05
-sector: "China / Taiwan"
-summary: "Democrats retook both chambers and most governorships. On 4 Nov the Dow rose 3.03% and Nasdaq 1.44%, yet data-center, semiconductor, memory and optical names fell. Nvidia −3.17%; several winners had campaigned on pausing or halting data-center builds — a pledge stage, not enacted law."
+sector: "China & Taiwan"
+summary: "民主党が上下両院と知事職の過半を奪還した。11月4日、ダウ平均は3.03%、ナスダックは1.44%上昇したが、データセンター、半導体、メモリー、光通信の銘柄は下落した。エヌビディアは3.17%安となった。当選者の複数はデータセンター建設の一時停止・中止を公約に掲げていたが、これは公約の段階であり、成立した法律ではない。"
 externalUrl: "https://companies.caixin.com/2026-11-05/102501154.html"
 lang: ja
 ---
 
-Democrats retook both chambers and most governorships. On 4 Nov the Dow rose 3.03% and Nasdaq 1.44%, yet data-center, semiconductor, memory and optical names fell. Nvidia −3.17%; several winners had campaigned on pausing or halting data-center builds — a pledge stage, not enacted law.
+民主党が上下両院と知事職の過半を奪還した。11月4日、ダウ平均は3.03%、ナスダックは1.44%上昇したが、データセンター、半導体、メモリー、光通信の銘柄は下落した。エヌビディアは3.17%安となった。当選者の複数はデータセンター建設の一時停止・中止を公約に掲げていたが、これは公約の段階であり、成立した法律ではない。
 
-**Why it matters:** Policy stage check: pledge ≠ bill ≠ law. Only NY EO 62 and the Texas agency halt are in effect statewide.
+**なぜ重要か：** 政策がどの段階にあるかを確認する必要がある。公約は法案ではなく、法案は法律ではない。州全域で効力を持っているのは、ニューヨーク州の行政命令62号とテキサス州当局による停止措置だけである。
 
-Source: Caixin · 财新 · 5 Nov — [original article](https://companies.caixin.com/2026-11-05/102501154.html)
-
-
-
----
-
-
-
-**财新：美国中期选举多州“翻蓝”，AI基建股普遍下跌**
-
-
-
-民主党重夺参众两院及多数州长职位。11月4日道指涨3.03%、纳指涨1.44%，但数据中心、半导体、存储与光通信个股普遍下跌，英伟达跌3.17%。多位胜选者曾以暂停或停止数据中心建设为竞选纲领——这仍属竞选承诺阶段，并非已生效法律。
-
-
-
-政策阶段核查：承诺 ≠ 法案 ≠ 法律。全州层面生效的只有纽约EO 62与得州机构暂停令。
+出典：財新（Caixin）・2026年11月5日 — [元記事](https://companies.caixin.com/2026-11-05/102501154.html)

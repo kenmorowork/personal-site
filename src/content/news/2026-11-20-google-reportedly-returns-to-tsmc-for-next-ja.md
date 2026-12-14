@@ -1,30 +1,14 @@
 ---
-title: "Google reportedly returns to TSMC for next-gen TPU packaging as Intel EMIB-T yields lag"
+title: "グーグル、次世代TPUのパッケージングでTSMCに回帰か インテルのEMIB-Tは歩留まりが低迷"
 date: 2026-11-20
 sector: "Semiconductors"
-summary: "Intel announced an expanded Microsoft EMIB packaging partnership on 18 Nov — Microsoft is its first public external EMIB customer, for Azure in-house chips — but Google is reported to have re-approached TSMC for next-generation TPU advanced packaging after EMIB-T yields missed expectations; no…"
+summary: "インテルは11月18日、マイクロソフトとのEMIBパッケージング提携の拡大を発表した。マイクロソフトはAzure向け自社チップで同社初の公表された外部EMIB顧客となる。一方でグーグルは、EMIB-Tの歩留まりが期待に届かなかったことから、次世代TPUの先端パッケージングでTSMCに再び打診したと報じられている。受注規模は開示されていない。"
 externalUrl: "https://technews.tw/"
 lang: ja
 ---
 
-Intel announced an expanded Microsoft EMIB packaging partnership on 18 Nov — Microsoft is its first public external EMIB customer, for Azure in-house chips — but Google is reported to have re-approached TSMC for next-generation TPU advanced packaging after EMIB-T yields missed expectations; no order size was disclosed.
+インテルは11月18日、マイクロソフトとのEMIBパッケージング提携の拡大を発表した。マイクロソフトはAzure向け自社チップで同社初の公表された外部EMIB顧客となる。一方でグーグルは、EMIB-Tの歩留まりが期待に届かなかったことから、次世代TPUの先端パッケージングでTSMCに再び打診したと報じられている。受注規模は開示されていない。
 
-**Why it matters:** Advanced packaging is the contested layer of the AI stack: a Google return to TSMC would undercut Intel's EMIB foundry pitch just as its first public EMIB customer was announced.
+**なぜ重要か：** 先端パッケージングはAIスタックの中で競争が激しいレイヤーである。グーグルがTSMCに戻れば、初の公表EMIB顧客が発表されたまさにその時に、インテルのEMIBによるファウンドリー事業の売り込みが損なわれることになる。
 
-Source: TechNews Taiwan (via MoneyDJ) · 20 Nov 2026 — [original article](https://technews.tw/)
-
-
-
----
-
-
-
-**传谷歌因英特尔EMIB-T良率不及预期，下一代TPU封装重回台积电**
-
-
-
-英特尔11月18日宣布扩大与微软的EMIB封装合作，微软成为其首个公开的外部EMIB客户（用于Azure自研芯片）；但据报道，因EMIB-T良率未达预期，谷歌已就下一代TPU先进封装重新接洽台积电，报道未披露订单规模。
-
-
-
-先进封装是AI供应链中争夺最激烈的一环：若谷歌重回台积电，将在英特尔刚公布首个公开EMIB客户之际削弱其EMIB代工主张。
+出典：TechNews（台湾、MoneyDJ経由）・2026年11月20日 — [元記事](https://technews.tw/)

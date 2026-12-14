@@ -1,20 +1,14 @@
 ---
-title: "The Nikkei fell 3.2% by the morning close to 57,888 on AI financing fears"
+title: "日経平均は前引けで3.2%安の5万7888円、AIの資金調達懸念で"
 date: 2026-12-11
 sector: "Markets"
-summary: "The Nikkei 225 closed the morning session on 11 December at 57,888.12, down 1,925.92 points or 3.2%, falling below 58,000 for the first time in two weeks. TOPIX fell 2.5% to 3,797.34, about 80% of Prime shares declined, and Advantest fell about 7% intraday after the Dow fell 3.13% and the SOX index fell 4.69% in New York."
+summary: "12月11日の日経平均株価は前場を1925円92銭（3.2%）安の5万7888円12銭で終え、2週間ぶりに5万8000円を下回った。TOPIXは2.5%安の3797.34で、プライム市場の銘柄の約8割が下落した。ニューヨーク市場でダウ平均が3.13%、SOX指数が4.69%下落したことを受け、アドバンテストは一時約7%下落した。"
 externalUrl: "https://www.nikkei.com/article/DGXZQOUB180HY0Y6A111C2000000/"
 lang: ja
 ---
 
-Traders cited sticky US inflation in the November CPI, speculation of a further Federal Reserve hike in January, and Nscale's pause at its West Virginia data centre for Anthropic, which revived questions over AI financing. The day was also the December SQ settlement day, ahead of the Bank of Japan meeting on 17–18 December.
+市場関係者は、11月の消費者物価指数（CPI）に表れた米国のインフレの根強さ、1月の追加利上げ観測、そしてNscaleがアンソロピック向けのウェストバージニア州のデータセンターを一時停止したことを挙げた。最後の点は、AIの資金調達をめぐる疑問を再燃させた。この日は12月の特別清算指数（SQ）算出日でもあり、12月17〜18日の日銀金融政策決定会合を控えていた。
 
-**Why it matters:** Tokyo is now pricing the financing layer of the AI build-out, not only chip demand.
+**なぜ重要か：** 東京市場は、チップ需要だけでなく、AIインフラ構築の資金調達レイヤーも織り込み始めている。
 
-Source: Nikkei · 11 Dec 2026 — [original article](https://www.nikkei.com/article/DGXZQOUB180HY0Y6A111C2000000/)
-
----
-
-**受AI融资担忧影响，日经指数上午收盘下跌3.2%至57,888点**
-
-12月11日，日经225指数上午收盘报57,888.12点，下跌1,925.92点，跌幅3.2%，两周来首次跌破58,000点。TOPIX下跌2.5%至3,797.34点，约八成Prime股票下跌；此前道琼斯指数下跌3.13%，费城半导体指数下跌4.69%，爱德万测试盘中一度下跌约7%。
+出典：日本経済新聞・2026年12月11日 — [元記事](https://www.nikkei.com/article/DGXZQOUB180HY0Y6A111C2000000/)

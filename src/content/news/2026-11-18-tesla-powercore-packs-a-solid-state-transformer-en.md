@@ -1,7 +1,7 @@
 ---
 title: "Tesla Powercore packs a solid-state transformer, inverter and switchgear into one 7.4MW unit"
 date: 2026-11-18
-sector: "Power & Optics"
+sector: "Power & Energy"
 summary: "At RE+ 2026 in Las Vegas Tesla launched Powercore, a single enclosure combining an inverter, switchgear and a solid-state transformer, accepting 800-2,000V DC and delivering 10-34.5kV AC at up to 7.4MW (9MVA)."
 externalUrl: "https://gazewire.com/energy-climate/renewables-and-nuclear/tesla-packs-transformer-switchgear-and-inverter-into-one-medium-voltage-unit"
 lang: en

@@ -1,30 +1,14 @@
 ---
-title: "Japan's September core machinery orders fell 0.3% m/m to ¥1.0662 trillion, a smaller drop than the 0.5% fall forecast, while the Oct-Dec outlook rose 4.3% q/q to ¥3.287 trillion"
+title: "9月の機械受注（船舶・電力除く民需）は前月比0.3%減の1兆662億円、予想の0.5%減より小幅　10-12月期見通しは前期比4.3%増の3兆2870億円"
 date: 2026-11-19
 sector: "Macro & Policy"
-summary: "Cabinet Office data released 19 Nov at 08:50 JST: core private-sector orders ex ships and electric power fell 0.3% m/m in September to ¥1,066.2bn (+13.4% y/y), the first fall in two months; manufacturing rose 3.9% m/m to ¥547.6bn and non-manufacturing ex ships/power rose 1.1%; the Cabinet Office…"
+summary: "内閣府が11月19日午前8時50分に発表したデータによると、9月の船舶・電力を除く民需は前月比0.3%減の1兆662億円（前年同月比13.4%増）となり、2カ月ぶりに減少した。製造業は前月比3.9%増の5476億円、船舶・電力を除く非製造業は1.1%増だった。"
 externalUrl: "https://finance.biggo.com/news/8aa9c147-4e34-474b-b7a5-1273dab617f4"
 lang: ja
 ---
 
-Cabinet Office data released 19 Nov at 08:50 JST: core private-sector orders ex ships and electric power fell 0.3% m/m in September to ¥1,066.2bn (+13.4% y/y), the first fall in two months; manufacturing rose 3.9% m/m to ¥547.6bn and non-manufacturing ex ships/power rose 1.1%; the Cabinet Office kept its assessment at "showing signs of picking up" and the Oct-Dec forecast is +4.3% q/q to ¥3,287.0bn.
+内閣府が11月19日午前8時50分に発表したデータによると、9月の船舶・電力を除く民需は前月比0.3%減の1兆662億円（前年同月比13.4%増）となり、2カ月ぶりに減少した。製造業は前月比3.9%増の5476億円、船舶・電力を除く非製造業は1.1%増だった。内閣府は基調判断を「持ち直しの動きがみられる」に据え置き、10-12月期の見通しは前期比4.3%増の3兆2870億円である。
 
-**Why it matters:** Machinery orders are the leading capex gauge for Japan's machine-tool and FA names: a smaller-than-forecast September dip alongside a firmer Oct-Dec outlook keeps the domestic capex recovery story intact into year-end.
+**なぜ重要か：** 機械受注は、国内の工作機械・FA銘柄にとって設備投資の先行指標である。9月の減少が予想より小さく、10-12月期の見通しが底堅いことで、国内設備投資の回復シナリオは年末に向けて維持される。
 
-Source: BigGo Finance (Cabinet Office) · 19 Nov 2026, 09:35 JST — [original article](https://finance.biggo.com/news/8aa9c147-4e34-474b-b7a5-1273dab617f4)
-
-
-
----
-
-
-
-**日本9月核心机械订单环比下降0.3%至1.0662万亿日元，10-12月展望环比增长4.3%**
-
-
-
-内阁府11月19日8:50公布：9月除船舶电力外民间核心订单环比-0.3%至10,662亿日元，同比+13.4%，为两个月来首次下降；制造业环比+3.9%，10-12月展望环比+4.3%至32,870亿日元，基调判断维持"出现回暖动向"。
-
-
-
-机械订单是日本工作机械与FA厂商的先行资本开支指标：9月降幅小于预期、10-12月展望走强，意味着国内资本开支复苏逻辑在年末前保持完好。
+出典：BigGo Finance（内閣府）・2026年11月19日 9:35（日本時間） — [元記事](https://finance.biggo.com/news/8aa9c147-4e34-474b-b7a5-1273dab617f4)

@@ -1,30 +1,14 @@
 ---
-title: "Applied Materials posts record Q4 revenue of $10.41bn, +53% y/y — Q1 guide of $11.1bn beats the $10.89bn consensus"
+title: "アプライド・マテリアルズ、第4四半期売上高は53%増の104億1000万ドルで過去最高　第1四半期見通し111億ドルは市場予想108億9000万ドルを上回る"
 date: 2026-11-13
 sector: "Semiconductors"
-summary: "Applied Materials' fiscal Q4 2026 (Aug–Oct, reported 12 Nov US) revenue hit a record $10.41bn, +53% y/y, with adjusted EPS of $4.16 (+92%) beating the $4.06 consensus and net income up 43% to $2.72bn (BigGo Finance, 13 Nov)."
+summary: "アプライド・マテリアルズの2026年度第4四半期（8～10月、米国時間11月12日発表）の売上高は前年同期比53%増の104億1000万ドルと過去最高だった。調整後EPSは4.16ドル（92%増）で市場予想の4.06ドルを上回り、純利益は43%増の27億2000万ドルだった（BigGo Finance、11月13日）。"
 externalUrl: "https://finance.biggo.com/news/US_AMAT_2026-11-12"
 lang: ja
 ---
 
-Applied Materials' fiscal Q4 2026 (Aug–Oct, reported 12 Nov US) revenue hit a record $10.41bn, +53% y/y, with adjusted EPS of $4.16 (+92%) beating the $4.06 consensus and net income up 43% to $2.72bn (BigGo Finance, 13 Nov). Semiconductor Systems revenue surged 64% to $8.0bn and non-GAAP gross margin widened 250bp to 50.6%; full-year revenue was a record $34.45bn (+21%). Q1 FY27 guidance is $11.1bn ±$0.5bn vs the $10.89bn consensus, with adjusted EPS of $4.35.
+アプライド・マテリアルズの2026年度第4四半期（8～10月、米国時間11月12日発表）の売上高は前年同期比53%増の104億1000万ドルと過去最高だった。調整後EPSは4.16ドル（92%増）で市場予想の4.06ドルを上回り、純利益は43%増の27億2000万ドルだった（BigGo Finance、11月13日）。半導体システム部門の売上高は64%増の80億ドルに急増し、非GAAPの売上総利益率は250bp改善して50.6%となった。通期売上高は21%増の344億5000万ドルで過去最高である。2027年度第1四半期の売上高見通しは111億ドル±5億ドルで、市場予想の108億9000万ドルを上回り、調整後EPS見通しは4.35ドルである。
 
-**Why it matters:** The largest WFE maker says 2027 WFE demand grows more than 30% and demand exceeds supply in leading-edge logic and DRAM — a direct read-across for Tokyo Electron, SCREEN and Japan's equipment chain into Nvidia's 17 Nov print.
+**なぜ重要か：** 最大のウエハー製造装置（WFE）メーカーが、2027年のWFE需要は30%超伸び、最先端ロジックとDRAMでは需要が供給を上回っているとしている。11月17日のエヌビディア決算を前に、東京エレクトロン、SCREENホールディングスなど日本の装置サプライチェーンへの直接的な示唆となる。
 
-Source: BigGo Finance · 13 Nov 2026 09:04 JST — [original article](https://finance.biggo.com/news/US_AMAT_2026-11-12)
-
-
-
----
-
-
-
-**应用材料Q4营收创纪录达104.1亿美元，同比+53%——Q1指引111亿美元高于市场预期的108.9亿美元**
-
-
-
-应用材料2026财年Q4（8–10月，美国时间11月12日发布）营收创纪录达104.1亿美元，同比+53%，调整后EPS为4.16美元（+92%），高于市场预期的4.06美元，净利润同比+43%至27.2亿美元（BigGo Finance，11月13日）。半导体系统营收同比+64%至80亿美元，非GAAP毛利率扩大250个基点至50.6%；全年营收创纪录达344.5亿美元（+21%）。2027财年Q1指引为111亿±5亿美元，高于市场预期的108.9亿美元，调整后EPS指引为4.35美元。
-
-
-
-全球最大半导体设备商称2027年WFE需求将增长30%以上，先进逻辑与DRAM供不应求——对东京电子、SCREEN等日本设备链、以及11月17日英伟达财报都是直接的先行指标。
+出典：BigGo Finance、2026年11月13日 9時04分（日本時間） — [元記事](https://finance.biggo.com/news/US_AMAT_2026-11-12)

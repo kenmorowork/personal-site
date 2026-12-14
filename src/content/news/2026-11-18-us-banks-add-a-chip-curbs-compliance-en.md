@@ -1,7 +1,7 @@
 ---
 title: "US banks add a chip-curbs compliance clause to Bridge Data Centres' upsized $6.6bn loan, Bloomberg Law reports"
 date: 2026-11-18
-sector: "AIDC / Neocloud"
+sector: "AI & Data Centres"
 summary: "Citigroup and JPMorgan Chase have added language to the financing documents for a potential upsized $6.6bn loan sought by Bain Capital-owned Bridge Data Centres making it the borrower's responsibility to comply with US export controls and the BIS Entity List restrictions, Bloomberg Law reported on…"
 externalUrl: "https://news.bloomberglaw.com/banking-law/us-banks-seek-chip-curbs-clause-on-loan-to-bain-data-center-firm"
 lang: en

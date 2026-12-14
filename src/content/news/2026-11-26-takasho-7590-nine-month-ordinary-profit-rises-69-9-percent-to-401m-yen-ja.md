@@ -1,20 +1,14 @@
 ---
-title: "Takasho (7590) nine-month ordinary profit rises 69.9% to ¥401m as operating profit more than triples to ¥460m on sales of ¥15,924m"
+title: "タカショー（7590）、9カ月の経常利益は69.9%増の4億100万円　売上高159億2400万円で営業利益は3倍超の4億6000万円"
 date: 2026-11-26
-sector: "Consumer"
-summary: "Takasho's nine-month sales were ¥15,924m, operating profit was ¥460m, more than triple a year earlier, and ordinary profit rose 69.9% to ¥401m, reaching 77.1% of the unchanged ¥520m full-year plan. The standalone third-quarter ordinary loss narrowed to ¥62m from ¥113m, and an FX loss of ¥44m was booked as a non-operating expense."
+sector: "Consumer & Services"
+summary: "タカショーの9カ月累計の売上高は159億2400万円、営業利益は前年同期の3倍超となる4億6000万円、経常利益は69.9%増の4億100万円で、据え置いた通期計画5億2000万円に対する進捗率は77.1%に達した。第3四半期単独の経常損失は1億1300万円から6200万円に縮小し、為替差損4400万円を営業外費用に計上した。"
 externalUrl: "https://minkabu.jp/news/4672690"
 lang: ja
 ---
 
-Ordinary profit progress of 77.1% compares with a 32.9% progress rate a year earlier. Disclosure coverage named higher value-added products, digital transformation, expansion in the non-residential sector, reported up 118.1%, and stronger overseas initiatives as drivers. The shares closed at ¥383 on November 26, down 1.54%, before the after-close release.
+経常利益の進捗率77.1%は、前年同期の32.9%を大きく上回る。開示に関する報道では、高付加価値商品、デジタルトランスフォーメーション、118.1%増と報じられた非住宅分野の拡大、海外展開の強化が要因として挙げられた。株価は引け後の発表を前に、11月26日に1.54%安の383円で引けた。
 
-**Why it matters:** Ordinary profit at 77.1% of plan after nine months, against 32.9% a year earlier, shows the recovery is in the cumulative numbers even though the standalone quarter is still loss-making at the ordinary line.
+**なぜ重要か：** 9カ月で経常利益が計画の77.1%に達し、前年同期の32.9%を上回ったことは、第3四半期単独では経常段階でなお赤字であるものの、累計の数字では回復が表れていることを示す。
 
-Source: Minkabu / Kabutan · 26 Nov 2026 — [original article](https://minkabu.jp/news/4672690)
-
----
-
-**Takasho（7590）前三季度经常利润增长69.9%至4.01亿日元，营业利润增至三倍以上达4.60亿日元，销售额159.24亿日元**
-
-Takasho前三季度销售额为159.24亿日元，营业利润为4.60亿日元，同比增至三倍以上，经常利润增长69.9%至4.01亿日元，达到未调整的全年5.20亿日元计划的77.1%。第三季度单季经常亏损由1.13亿日元收窄至6200万日元，并计入4400万日元汇兑损失为营业外费用。
+出典：みんかぶ／株探（2026年11月26日） — [元記事](https://minkabu.jp/news/4672690)

@@ -1,20 +1,14 @@
 ---
-title: "Nikkei futures rebounded 1.41% to 58,580 in night trade"
+title: "日経平均先物、夜間取引で1.41%高の5万8580円に反発"
 date: 2026-12-12
 sector: "Markets"
-summary: "Osaka Nikkei 225 futures for March 2027 ended the night session at 58,580, up 820 points or 1.41%, against a cash close of 57,564.61. Hang Seng futures rose 184 points to 22,394 and TAIEX futures rose 779 points."
+summary: "大阪取引所の日経225先物2027年3月限は、夜間取引を820円（1.41%）高の5万8580円で終えた。現物の終値は5万7564円61銭だった。ハンセン指数先物は184ポイント高の2万2394、加権指数（TAIEX）先物は779ポイント上昇した。"
 externalUrl: "https://www.tradingview.com/news/binance_news:1ae7a9b5b094b:0-asia-night-session-nikkei-taiex-futures-rebound-in-night-trade-after-friday-selloff/"
 lang: ja
 ---
 
-Asian futures recovered part of Friday's losses in night trade, after the TAIEX fell 5.31% and the KOSPI 5.36% on Friday and US chip stocks then rebounded 4.24%.
+金曜に加権指数が5.31%、KOSPIが5.36%下落した後、米半導体株が4.24%反発したことを受け、アジアの株価指数先物は夜間取引で金曜の下落分の一部を取り戻した。
 
-**Why it matters:** The night-session gain of 820 points recovers only part of Friday's cash fall, so Monday's open will test whether the chip rebound carries into Tokyo cash trading.
+**なぜ重要か：** 夜間取引での820円の上昇は金曜の現物の下落分の一部を取り戻したにすぎず、月曜の寄り付きでは、半導体株の反発が東京の現物市場にも波及するかが試される。
 
-Source: https://www.tradingview.com/news/binance_news:1ae7a9b5b094b:0-asia-night-session-nikkei-taiex-futures-rebound-in-night-trade-after-friday-selloff/
-
----
-
-**日经期货夜盘反弹1.41%至58,580点**
-
-大阪日经225期货3月合约夜盘收于58,580点，上涨820点、涨幅1.41%，现货周五收于57,564.61点。恒生期货上涨184点至22,394点，台湾加权期货上涨779点。
+出典：[元記事](https://www.tradingview.com/news/binance_news:1ae7a9b5b094b:0-asia-night-session-nikkei-taiex-futures-rebound-in-night-trade-after-friday-selloff/)

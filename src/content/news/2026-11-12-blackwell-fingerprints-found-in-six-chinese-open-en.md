@@ -1,7 +1,7 @@
 ---
 title: "Blackwell fingerprints found in six Chinese open-weight models — export-control evidence, not yet proof of smuggling"
 date: 2026-11-12
-sector: "China / Taiwan"
+sector: "China & Taiwan"
 summary: "A checkpoint-forensics report by Unemployment Labs (released 12 Nov, validated across the industry 13–14 Nov; summarised in Kimkj's 15 Nov briefing) identifies weight-initialisation fingerprints of export-controlled Nvidia Blackwell GPUs in six open-weight models from four Chinese labs released…"
 externalUrl: "https://kimkj.com/en/daily-briefing-en/?mod=document&uid=21717"
 lang: en

@@ -1,30 +1,14 @@
 ---
-title: "XPENG Q3 revenue hits a record RMB24.28bn; IRON humanoids enter stores in Q1 2027"
+title: "小鵬汽車の第3四半期売上高は過去最高の242億8000万元　ヒューマノイド「IRON」は2027年第1四半期に店舗へ"
 date: 2026-11-16
-sector: "Heavy Equipment"
-summary: "XPENG reported third-quarter revenue of RMB24.28bn, a record high, up 23.0% quarter on quarter, with record deliveries of 118,390 vehicles (up 15% quarter on quarter) and a cash position of RMB45.41bn. Overseas sales reached 13,000 units in October, with Q4 targeted above 40,000."
+sector: "Machinery & Heavy Industry"
+summary: "小鵬汽車（XPENG）の第3四半期売上高は過去最高の242億8000万元で、前四半期比23.0%増となった。納車台数も過去最高の11万8390台（前四半期比15%増）で、現金ポジションは454億1000万元だった。10月の海外販売は1万3000台に達し、第4四半期は4万台超を目標とする。"
 externalUrl: "https://www.globenewswire.com/news-release/2026/11/16/3404225/0/en/xpeng-reports-q3-2026-results-both-deliveries-and-revenue-reach-record-highs-overseas-market-2026-full-year-sales-target-exceeds-100-000-units.html"
 lang: ja
 ---
 
-XPENG reported third-quarter revenue of RMB24.28bn, a record high, up 23.0% quarter on quarter, with record deliveries of 118,390 vehicles (up 15% quarter on quarter) and a cash position of RMB45.41bn. Overseas sales reached 13,000 units in October, with Q4 targeted above 40,000. Its first automated humanoid production line began operating in September with core-process automation above 80%; the first mass-produced IRON robots enter some XPENG stores for trial deployment in Q1 2027, with external commercial customers from Q2 2027. Source: XPENG Q3 release via GlobeNewswire, 16 Nov 2026.
+小鵬汽車（XPENG）の第3四半期売上高は過去最高の242億8000万元で、前四半期比23.0%増となった。納車台数も過去最高の11万8390台（前四半期比15%増）で、現金ポジションは454億1000万元だった。10月の海外販売は1万3000台に達し、第4四半期は4万台超を目標とする。同社初のヒューマノイド自動生産ラインは9月に稼働し、中核工程の自動化率は80%を超える。量産第1弾のIRONロボットは2027年第1四半期に一部の小鵬汽車の店舗で試験導入され、2027年第2四半期からは社外の商用顧客に提供される。出所：小鵬汽車の第3四半期決算発表（GlobeNewswire経由）、2026年11月16日。
 
-**Why it matters:** XPENG is funding its humanoid line from a record car quarter and has now dated the commercial sequence — store trials in Q1 2027, external customers in Q2 2027 — a concrete humanoid timeline from a listed Chinese maker.
+**なぜ重要か：** 小鵬汽車は過去最高となった自動車事業の四半期でヒューマノイド事業を賄い、商用化の日程も示した。2027年第1四半期に店舗での試験導入、2027年第2四半期に社外顧客への提供という、中国の上場メーカーによる具体的なヒューマノイドのタイムラインである。
 
-Source: GlobeNewswire · 16 Nov 2026 — [original article](https://www.globenewswire.com/news-release/2026/11/16/3404225/0/en/xpeng-reports-q3-2026-results-both-deliveries-and-revenue-reach-record-highs-overseas-market-2026-full-year-sales-target-exceeds-100-000-units.html)
-
-
-
----
-
-
-
-**小鹏第三季度收入创纪录达242.8亿元；IRON人形机器人2027年第一季度进店**
-
-
-
-小鹏公布第三季度收入242.8亿元，创历史新高，环比增长23.0%；交付量达118,390辆，创纪录，环比增长15%；现金储备454.1亿元。海外销量10月达到13,000辆，第四季度目标超过40,000辆。其首条人形机器人自动化产线已于9月投产，核心工序自动化率超过80%；首批量产IRON机器人将于2027年第一季度进入部分小鹏门店试部署，2027年第二季度起面向外部商业客户。来源：小鹏第三季度公告（经GlobeNewswire），2026年11月16日。
-
-
-
-小鹏正以创纪录的汽车季度业绩为人形机器人产线提供资金，并已给出明确的商业化时序——2027年第一季度进店试部署、第二季度面向外部客户——这是来自一家中国上市厂商的具体人形机器人时间表。
+出典：GlobeNewswire（2026年11月16日） — [元記事](https://www.globenewswire.com/news-release/2026/11/16/3404225/0/en/xpeng-reports-q3-2026-results-both-deliveries-and-revenue-reach-record-highs-overseas-market-2026-full-year-sales-target-exceeds-100-000-units.html)

@@ -1,7 +1,7 @@
 ---
 title: "DyDo (2590) nine-month operating profit more than doubles to ¥11.21bn on sales down 1.4% to ¥182.36bn, as domestic beverages return to profit"
 date: 2026-11-26
-sector: "Consumer"
+sector: "Consumer & Services"
 summary: "DyDo Group's nine-month sales fell 1.4% to ¥182.36bn while operating profit rose 114.8% to ¥11.21bn and ordinary profit rose 164.6% to ¥8.22bn. Overseas Beverage earned ¥7.24bn and Domestic Beverage returned to ¥5.09bn of profit from a ¥1.21bn loss, with SG&A cut by ¥3.75bn; the full-year forecast was unchanged, with operating profit progress at 91.1%."
 externalUrl: "https://www.ir-tracker.com/en/articles/2590-2027-Q3"
 lang: en

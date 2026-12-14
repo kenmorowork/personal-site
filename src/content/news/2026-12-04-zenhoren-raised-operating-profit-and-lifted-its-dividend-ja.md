@@ -1,20 +1,14 @@
 ---
-title: "Zenhoren raised operating profit 11.3% and lifted its dividend"
+title: "全保連、営業利益予想を11.3%引き上げ増配へ"
 date: 2026-12-04
-sector: "Financials"
-summary: "Zenhoren raised its FY3/2027 operating profit forecast from ¥4.0bn to ¥4.45bn, up 40.2% year on year, and lifted its year-end dividend forecast from ¥54 to ¥58, versus ¥40 a year earlier. Lower credit costs from its AI screening system and expansion of higher-value plans drove the upgrade."
+sector: "Consumer & Services"
+summary: "全保連は2027年3月期の営業利益予想を40億円から44億5000万円（前期比40.2%増）に引き上げ、期末配当予想も54円から58円（前期は40円）に増やした。AI審査システムによる与信コストの低下と、高付加価値プランの拡大が上方修正の要因である。"
 externalUrl: "https://jp.tradingview.com/news/dzh_financial:f15b07d0f8457:0/"
 lang: ja
 ---
 
-The company cited MUFG-backed credit standing in winning quality customers, growth in higher-value products including the MUFG Card plan, an improved cost structure, and credit-cost cuts from its own AI screening system improving assessment and collection, alongside digitalisation of operations.
+同社は、三菱UFJフィナンシャル・グループ（MUFG）を背景とする信用力による優良顧客の獲得、MUFGカードプランを含む高付加価値商品の伸び、コスト構造の改善、そして審査と回収を改善した自社のAI審査システムによる与信コストの削減を挙げ、あわせて業務のデジタル化も進めたとしている。
 
-**Why it matters:** The upgrade rests on credit-cost reduction, which is cyclical; the dividend rise from ¥40 to ¥58 in a year is the hard number in the release.
+**なぜ重要か：** 上方修正は景気循環の影響を受ける与信コストの削減に支えられている。1年で配当を40円から58円に引き上げたことが、この発表の中で確かな数字である。
 
-Source: TradingView / DZH Financial Research · 4 Dec 2026 — [original article](https://jp.tradingview.com/news/dzh_financial:f15b07d0f8457:0/)
-
----
-
-****全保连上调营业利润并提高分红****
-
-全保连将2027年3月期营业利润预期从40亿日元上调至44.5亿日元，同比增长40.2%，并将期末分红从54日元提高到58日元。其AI审查系统提升审查与回收效率，使信用成本下降。
+出典：TradingView／DZH Financial Research・2026年12月4日 — [元記事](https://jp.tradingview.com/news/dzh_financial:f15b07d0f8457:0/)

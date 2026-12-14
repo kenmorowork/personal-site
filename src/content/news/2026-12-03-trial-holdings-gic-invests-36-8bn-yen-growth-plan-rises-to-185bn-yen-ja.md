@@ -1,20 +1,14 @@
 ---
-title: "Trial Holdings (141A): GIC invests ¥36.8bn as growth plan rises to ¥185bn"
+title: "トライアルホールディングス（141A）、GICが368億円を出資　成長投資計画は1850億円に拡大"
 date: 2026-12-03
-sector: "Consumer & Retail"
-summary: "Singapore's GIC will invest ¥36.8bn in Trial Holdings through preferred shares, plus about ¥0.2bn in stock acquisition rights, in a deal expected to close on 29 January 2027. Trial raised its three-year growth investment to June 2029 from ¥130bn to ¥185bn, its FY2029 EBITDA target from ¥100bn to ¥108bn and its net profit target from ¥27bn to ¥41.5bn."
+sector: "Consumer & Services"
+summary: "シンガポールのGICは、優先株を通じてトライアルホールディングスに368億円を出資するほか、約2億円の新株予約権を取得する。払い込みは2027年1月29日の予定である。トライアルは2029年6月までの3年間の成長投資を1300億円から1850億円に、2029年度のEBITDA目標を1000億円から1080億円に、純利益目標を270億円から415億円に引き上げた。"
 externalUrl: "http://www.dealstreetasia.com/stories/gic-to-invest-237m-in-japans-trial-holdings-to-fund-expansion-502835"
 lang: ja
 ---
 
-Trial will allot 100,000 non-voting Class A preferred shares to a GIC affiliate. Of the revised ¥185bn growth investment, ¥120bn is allocated to new store openings and renovations, up from ¥78.9bn, and the target for new Super Center openings rose to 50 from 35. GIC has backed Trial since its IPO, and Trial bought Seiyu in 2025.
+トライアルは無議決権のA種優先株式10万株をGICの関連会社に割り当てる。修正後の成長投資1850億円のうち1200億円（従来は789億円）を新規出店と改装に充て、スーパーセンターの新規出店目標を35店から50店に引き上げた。GICはトライアルの上場時から出資しており、トライアルは2025年に西友を買収した。
 
-**Why it matters:** This is the financing side of Trial's expansion after the Seiyu acquisition: long-term sovereign capital is funding a larger store programme and higher FY2029 profit targets.
+**なぜ重要か：** これは西友買収後のトライアルの拡大における資金調達面の動きである。長期のソブリン資本が、より大規模な出店計画と2029年度の利益目標の引き上げを支える。
 
-Source: DealStreetAsia · 2 Dec 2026 — [original article](http://www.dealstreetasia.com/stories/gic-to-invest-237m-in-japans-trial-holdings-to-fund-expansion-502835)
-
----
-
-**Trial Holdings（141A）：GIC投资368亿日元，增长投资计划升至1,850亿日元**
-
-新加坡主权财富基金GIC将通过优先股向Trial Holdings投资368亿日元，另有约2亿日元的股票认购权，交易预计于2027年1月29日完成。Trial将截至2029年6月的三年增长投资从1,300亿日元上调至1,850亿日元，并将2029财年EBITDA目标从1,000亿日元上调至1,080亿日元，净利润目标从270亿日元上调至415亿日元。
+出典：DealStreetAsia（2026年12月2日） — [元記事](http://www.dealstreetasia.com/stories/gic-to-invest-237m-in-japans-trial-holdings-to-fund-expansion-502835)

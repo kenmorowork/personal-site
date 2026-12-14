@@ -1,30 +1,14 @@
 ---
-title: "US close, 13 Nov: Nasdaq -0.91% at 25,136.27 as the chip unwind completes — SOX -3.4%, AMD -8.8%, Nvidia -2.0% at $162.85 and below $4tn in market value"
+title: "米国市場13日終値：ナスダックは0.91%安の25,136.27　SOXは3.4%安、AMDは8.8%安、エヌビディアは2.0%安の162.85ドルで時価総額4兆ドル割れ"
 date: 2026-11-14
 sector: "Macro & Policy"
-summary: "The Dow rose +0.10% to 52,347.55 and the S&P 500 fell -0.40% to 7,561.67 (Business Times, 13 Nov close); the S&P technology sector fell -1.7%, the worst of the 11 sectors, Cisco fell -6.24% despite beating expectations, and data-centre names IREN (-6.7%) and Applied Digital (-5.8%) also closed…"
+summary: "ダウ平均は0.10%高の52,347.55、S&P500は0.40%安の7,561.67で引けた（ビジネス・タイムズ、13日終値）。S&Pのテクノロジーセクターは1.7%下落して11セクター中最悪となり、シスコは予想を上回る決算にもかかわらず6.24%下落した。データセンター関連のIREN（6.7%安）とApplied Digital（5.8%安）も下落して引けた。"
 externalUrl: "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-stocks-nasdaq-end-lower-nvidia-uncertainty-weighs-tech-shares"
 lang: ja
 ---
 
-The Dow rose +0.10% to 52,347.55 and the S&P 500 fell -0.40% to 7,561.67 (Business Times, 13 Nov close); the S&P technology sector fell -1.7%, the worst of the 11 sectors, Cisco fell -6.24% despite beating expectations, and data-centre names IREN (-6.7%) and Applied Digital (-5.8%) also closed lower.
+ダウ平均は0.10%高の52,347.55、S&P500は0.40%安の7,561.67で引けた（ビジネス・タイムズ、13日終値）。S&Pのテクノロジーセクターは1.7%下落して11セクター中最悪となり、シスコは予想を上回る決算にもかかわらず6.24%下落した。データセンター関連のIREN（6.7%安）とApplied Digital（5.8%安）も下落して引けた。
 
-**Why it matters:** This is the closing print for the morning run's intraday unwind story: the week's rotation out of Nvidia ended the week lower, with the selling concentrated in chips and AI infrastructure rather than the broader market.
+**なぜ重要か：** これは朝の配信で取り上げた日中の巻き戻しの終値である。今週のエヌビディアからのローテーションは週末に下落で終わり、売りは市場全体ではなく半導体とAIインフラに集中した。
 
-Source: Business Times / Reuters · 14 Nov 2026 07:37 SGT — [original article](https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-stocks-nasdaq-end-lower-nvidia-uncertainty-weighs-tech-shares)
-
-
-
----
-
-
-
-**美股11月13日收盘：纳指跌0.91%至25136.27点，芯片股反转完成——费城半导体指数跌3.4%，AMD跌8.8%，英伟达跌2.0%至162.85美元、市值跌破4万亿美元**
-
-
-
-道指涨0.10%至52347.55点，标普500跌0.40%至7561.67点（Business Times，11月13日收盘）；标普科技板块跌1.7%，为11个板块中最差，思科虽业绩超预期仍跌6.24%，数据中心相关股IREN跌6.7%、Applied Digital跌5.8%。
-
-
-
-这是晨报盘中反转故事的收盘定版：本周从英伟达撤出的轮动以周线下跌收尾，抛售集中在芯片和AI基础设施，而非整个市场。
+出典：ビジネス・タイムズ／ロイター・2026年11月14日7時37分（シンガポール時間） — [元記事](https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-stocks-nasdaq-end-lower-nvidia-uncertainty-weighs-tech-shares)

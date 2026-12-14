@@ -1,7 +1,7 @@
 ---
 title: "TBS Holdings (9401) lifted its profit forecast, dividend and buyback in one package"
 date: 2026-12-04
-sector: "Telecom & Media"
+sector: "Consumer & Services"
 summary: "TBS Holdings raised its net profit forecast for the year to March 2027 by 8.2% to ¥52.5bn on a ¥33.5bn gain from selling five listed shareholdings, with sales guidance unchanged at ¥435bn. The annual dividend forecast rose from ¥100 to ¥120 and the buyback cap from ¥36bn to ¥48bn, with 2.5 million shares to be bought via ToSTNeT on 4 December."
 externalUrl: "https://japandisclosurewatch.substack.com/p/three-japanese-stocks-to-watch-an"
 lang: en

@@ -1,20 +1,14 @@
 ---
-title: "China's November CPI rose 0.6% and PPI slowed to 5.3%"
+title: "中国の11月CPIは0.6%上昇、PPIは5.3%上昇に減速"
 date: 2026-12-09
-sector: "China / Taiwan"
-summary: "China's consumer price index rose 0.6% year on year in November, down from 0.7% in October, and fell 0.2% month on month. The producer price index rose 5.3%, slowing from 5.7% in October in its first deceleration in four months, and fell 0.3% month on month."
+sector: "China & Taiwan"
+summary: "中国の11月の消費者物価指数（CPI）は前年同月比0.6%上昇と、10月の0.7%から伸びが縮小し、前月比では0.2%下落した。生産者物価指数（PPI）は5.3%上昇と10月の5.7%から4カ月ぶりに伸びが鈍化し、前月比では0.3%下落した。"
 externalUrl: "https://finance.biggo.com/news/50cb01c6-5940-42e4-b277-088a1d88c514"
 lang: ja
 ---
 
-China's factory-gate price growth slowed for the first time in four months in November while consumer inflation eased, the National Bureau of Statistics said on 9 December. The producer price index rose 5.3% from a year earlier, down from October's 5.7% and just above the 5.2% median forecast. The consumer price index climbed 0.6% year on year, matching expectations and decelerating from 0.7%, and fell 0.2% on the month, the first decline since September. Core inflation held at 0.8%. Food prices fell 3.7% year on year, with fresh vegetables down 23.6% and pork down 9.0%. The month-on-month PPI decline of 0.3% was attributed mainly to lower international crude oil and non-ferrous metals prices, after October's producer-price rise was the fastest in more than four years.
+中国国家統計局が12月9日に発表したところによると、11月は工場出荷価格の伸びが4カ月ぶりに鈍化し、消費者物価の伸びも縮小した。生産者物価指数は前年同月比5.3%上昇と、10月の5.7%を下回ったが、市場予想中央値の5.2%はわずかに上回った。消費者物価指数は前年同月比0.6%上昇と予想どおりで、0.7%から減速し、前月比では0.2%下落して9月以来初めてのマイナスとなった。コアインフレ率は0.8%で横ばいだった。食品価格は前年同月比3.7%下落し、生鮮野菜は23.6%、豚肉は9.0%下落した。PPIの前月比0.3%の下落は主に国際原油価格と非鉄金属価格の低下によるもので、10月の生産者物価の上昇率は4年余りで最も高かった。
 
-**Why it matters:** Consumer prices stay soft while factory prices stay high, so the margin pressure sits with downstream buyers rather than producers — a direct read-across to chemicals and materials pricing.
+**なぜ重要か：** 消費者物価が弱いままである一方で工場出荷価格は高止まりしており、利益率への圧力は生産者ではなく川下の買い手側にかかっている。化学・素材の価格動向に直接波及する材料である。
 
-Source: National Bureau of Statistics via BigGo Finance · 9 Dec 2026 — [original article](https://finance.biggo.com/news/50cb01c6-5940-42e4-b277-088a1d88c514)
-
----
-
-**中国11月CPI同比上涨0.6%，PPI涨幅放缓至5.3%**
-
-中国国家统计局12月9日公布，11月消费者价格指数同比上涨0.6%，低于10月的0.7%，环比下降0.2%。生产者价格指数同比上涨5.3%，低于10月的5.7%，为四个月来首次放缓，环比下降0.3%。食品价格同比下降3.7%。
+出典：中国国家統計局（BigGo Finance経由）・2026年12月9日 — [元記事](https://finance.biggo.com/news/50cb01c6-5940-42e4-b277-088a1d88c514)

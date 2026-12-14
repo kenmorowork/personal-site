@@ -1,20 +1,14 @@
 ---
-title: "Fast Retailing (9983): Uniqlo Japan same-store sales rise 5.3% in November"
+title: "ファーストリテイリング（9983）、国内ユニクロの11月既存店売上高は5.3%増"
 date: 2026-12-03
-sector: "Consumer & Retail"
-summary: "Domestic Uniqlo same-store sales rose 5.3% year on year in November, reversing October's 5.5% fall, as colder weather and the 20–26 November Kanshasai promotion lifted winter clothing. Customer numbers rose 2.3% and spending per customer rose 2.9%. The shares closed at ¥85,500 on 2 December, up 1.02%."
+sector: "Consumer & Services"
+summary: "国内ユニクロの11月の既存店売上高は前年比5.3%増となり、10月の5.5%減から反転した。気温の低下と11月20〜26日の感謝祭が冬物衣料を押し上げた。客数は2.3%増、客単価は2.9%増だった。株価は12月2日に1.02%高の85,500円で引けた。"
 externalUrl: "https://japandisclosurewatch.substack.com/p/three-japanese-stocks-to-watch-a-538"
 lang: ja
 ---
 
-Fast Retailing reported that domestic Uniqlo same-store sales, covering direct stores and e-commerce, rose 5.3% year on year in November 2026. Heattech and brushed-jersey wide barrel-leg trousers sold well during the promotion week. Market capitalisation is about ¥26.0tn.
+ファーストリテイリングは、直営店とEコマースを含む国内ユニクロの既存店売上高が2026年11月に前年比5.3%増になったと発表した。感謝祭の週にはヒートテックと起毛ジャージー素材のワイドバレルレッグパンツがよく売れた。時価総額は約26.0兆円である。
 
-**Why it matters:** Uniqlo's monthly sales are one of the most regular real-time reads on Japanese consumer spending, and November's rebound answers the question October's decline had raised about the winter season.
+**なぜ重要か：** ユニクロの月次売上は日本の個人消費を最も定期的かつリアルタイムに読み取れる指標の一つであり、11月の反発は、10月の減少が冬シーズンについて投げかけた疑問に答えるものとなった。
 
-Source: Fast Retailing disclosure via Japan Disclosure Watch · 2 Dec 2026 — [original article](https://japandisclosurewatch.substack.com/p/three-japanese-stocks-to-watch-a-538)
-
----
-
-**迅销（9983）：优衣库日本同店销售11月同比增长5.3%**
-
-优衣库日本同店销售（直营店加电商）11月同比增长5.3%，扭转了10月下降5.5%的局面。顾客数量增长2.3%，客单价增长2.9%。11月20日至26日的感谢祭促销与寒冷天气共同推动了冬装销售。该股12月2日收于85,500日元，上涨1.02%。
+出典：ファーストリテイリング開示資料（Japan Disclosure Watch経由）・2026年12月2日 — [元記事](https://japandisclosurewatch.substack.com/p/three-japanese-stocks-to-watch-a-538)

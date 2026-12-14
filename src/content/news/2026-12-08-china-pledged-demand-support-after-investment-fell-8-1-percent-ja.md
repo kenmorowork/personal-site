@@ -1,20 +1,14 @@
 ---
-title: "China pledged demand support after investment fell 8.1%"
+title: "中国、投資8.1%減を受けて内需下支えを表明"
 date: 2026-12-08
-sector: "China / Taiwan"
-summary: "China's Politburo pledged on 7 December to boost domestic demand and stabilise investment in 2027. Fixed-asset investment fell 8.1% year on year in January-October, with manufacturing investment down 2.9% and property investment down 21.6%."
+sector: "China & Taiwan"
+summary: "中国共産党中央政治局は12月7日、2027年に内需を拡大し投資を安定させると表明した。1〜10月の固定資産投資は前年同期比8.1%減で、製造業投資は2.9%減、不動産投資は21.6%減だった。"
 externalUrl: "https://www.aa.com.tr/en/economy/china-pledges-policy-support-to-boost-demand-stem-investment-decline-in-2027/4150224"
 lang: ja
 ---
 
-The Politburo pledged to boost domestic demand and stabilise investment in 2027, calling for more proactive fiscal policy and moderately accommodative monetary policy, Xinhua reported. Fixed-asset investment excluding rural households fell 8.1% year on year in January-October, deeper than the 7.2% fall of January-September; investment excluding real estate fell 5.1%, infrastructure fell 5.1% and manufacturing fell 2.9%. GDP rose 4.6% in January-September and the official manufacturing PMI was 49.4 in November.
+新華社によると、中央政治局は2027年に内需を拡大し投資を安定させると表明し、より積極的な財政政策と適度に緩和的な金融政策を求めた。農家を除く固定資産投資は1〜10月に前年同期比8.1%減と、1〜9月の7.2%減から落ち込みが深まった。不動産を除く投資は5.1%減、インフラ投資は5.1%減、製造業投資は2.9%減だった。1〜9月のGDPは4.6%増で、11月の公式製造業PMIは49.4だった。
 
-**Why it matters:** The pledge is the policy counterpart to the record trade surplus: exports are carrying growth while investment and property continue to contract.
+**なぜ重要か：** この表明は、過去最大の貿易黒字と表裏をなす政策対応である。輸出が成長を支える一方で、投資と不動産は縮小を続けている。
 
-Source: Xinhua via Anadolu Agency · 7 Dec 2026 — [original article](https://www.aa.com.tr/en/economy/china-pledges-policy-support-to-boost-demand-stem-investment-decline-in-2027/4150224)
-
----
-
-**中国承诺提振需求，此前投资下降8.1%**
-
-中国政治局12月7日承诺在2027年扩大内需并稳定投资。1至10月固定资产投资同比下降8.1%，制造业投资下降2.9%，房地产投资下降21.6%。
+出典：新華社（アナドル通信経由）・2026年12月7日 — [元記事](https://www.aa.com.tr/en/economy/china-pledges-policy-support-to-boost-demand-stem-investment-decline-in-2027/4150224)

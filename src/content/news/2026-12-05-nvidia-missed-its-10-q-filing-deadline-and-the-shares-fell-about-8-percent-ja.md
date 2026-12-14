@@ -1,20 +1,14 @@
 ---
-title: "Nvidia missed its 10-Q filing deadline and the shares fell about 8%"
+title: "エヌビディア、四半期報告書10-Qの提出期限に間に合わず　株価は約8%下落"
 date: 2026-12-05
 sector: "Semiconductors"
-summary: "Nvidia was expected to miss Friday's deadline to file its quarterly 10-Q for the period ended 25 October, 40 days after the quarter ended, after reporting results on 17 November without the filing. The shares fell about 7.8% on Friday, the PHLX Semiconductor Index dropped 6.40%, the Nasdaq Composite fell 2.19% and the S&P 500 fell 1.04%."
+summary: "エヌビディアは11月17日に報告書の提出なしで決算を発表した後、10月25日に終了した四半期の10-Qを、四半期末から40日後にあたる金曜日の期限までに提出できない見通しとなった。株価は金曜日に約7.8%下落し、フィラデルフィア半導体株指数は6.40%、ナスダック総合指数は2.19%、S&P500は1.04%下落した。"
 externalUrl: "https://www.channelnewsasia.com/business/stocks-slip-nvidia-filing-delay-6603886"
 lang: ja
 ---
 
-US stocks dropped on Friday on a report that Nvidia was delaying its quarterly filing, while data showing the US economy unexpectedly shed jobs in November sent Treasury yields lower. The Dow Jones Industrial Average dipped 0.13%, the S&P 500 fell 1.04% and the Nasdaq Composite dropped 2.19%; the PHLX Semiconductor Index tumbled 6.40% and Nvidia fell about 7.8%. Semafor reported that Nvidia would not file its fiscal third-quarter 10-Q by Friday's deadline — 40 calendar days after the 25 October quarter end, the limit for large accelerated filers — after CFO Colette Kress told a UBS conference on 1 December that more work was needed on risk disclosures. Under SEC Rule 12b-25, a late-filing notice is due by Monday 7 December and a filing by 9 December would be deemed on time. The report came a day after CEO Jensen Huang's Senate Banking Committee hearing on chip exports to China.
+エヌビディアが四半期報告書の提出を遅らせるとの報道を受けて米国株は金曜日に下落し、米経済が11月に予想外に雇用を減らしたことを示す統計で米国債利回りは低下した。ダウ工業株30種平均は0.13%、S&P500は1.04%、ナスダック総合指数は2.19%それぞれ下落し、フィラデルフィア半導体株指数は6.40%急落し、エヌビディアは約7.8%下げた。セマフォーによると、エヌビディアは第3四半期の10-Qを金曜日の期限までに提出しない。期限は大規模早期提出会社に認められる上限である10月25日の四半期末から40暦日後である。コレット・クレスCFOは12月1日のUBSの会議で、リスク開示についてさらに作業が必要だと述べていた。SECの規則12b-25の下では、提出遅延の通知は12月7日（月）が期限で、12月9日までに提出すれば期限内とみなされる。この報道は、ジェンスン・フアンCEOが対中半導体輸出をめぐり上院銀行委員会の公聴会に出席した翌日に出た。
 
-**Why it matters:** The delay is about disclosure and controls, not the reported numbers — but for the market's largest AI name, a missing attestation lands in the same week as congressional scrutiny of its China exposure.
+**なぜ重要か：** 遅延の原因は発表済みの数字ではなく開示と内部統制にある。しかし市場最大のAI銘柄にとって、証明の欠如が、中国関連のエクスポージャーに対する議会の追及と同じ週に重なった。
 
-Source: Reuters via CNA / Barron's · 4 Dec 2026 — [original article](https://www.channelnewsasia.com/business/stocks-slip-nvidia-filing-delay-6603886)
-
----
-
-**英伟达错过10-Q提交期限，股价下跌约8%**
-
-有报道称英伟达将错过周五提交季度报告10-Q的期限，该文件对应截至10月25日的季度，公司已于11月17日公布业绩但未同步提交。英伟达股价周五下跌约7.8%，费城半导体指数重挫6.40%，纳斯达克综合指数下跌2.19%，标普500指数下跌1.04%。根据SEC规则，公司可在12月9日前补交并视为按时提交。
+出典：ロイター（CNA／バロンズ経由）・2026年12月4日 — [元記事](https://www.channelnewsasia.com/business/stocks-slip-nvidia-filing-delay-6603886)

@@ -1,7 +1,7 @@
 ---
 title: "Oracle says its OpenAI infrastructure contract is fully funded after a final $20bn capital raise; shares rise 3.3% after hours"
 date: 2026-11-20
-sector: "AIDC / Neocloud"
+sector: "AI & Data Centres"
 summary: "Oracle said on Friday that the financing outlined at its investor day, including vendor financing, is in place for the five-year, roughly $300bn OpenAI computing agreement, after a final raise of about $20bn split roughly evenly between stock and debt."
 externalUrl: "https://finance.biggo.com/news/21dc133e-29cc-4e48-880d-0d10195069ca"
 lang: en

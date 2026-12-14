@@ -1,30 +1,14 @@
 ---
-title: "India's capital goods market could reach $1-1.2 trillion by 2047, CII-BCG says"
+title: "インドの資本財市場、2047年に1兆〜1兆2000億ドル規模も　CII・BCG報告"
 date: 2026-11-21
 sector: "Macro & Policy"
-summary: "A CII-BCG report released 21 Nov at the CII Capital Goods Summit projects India's capital goods market at $1-1.2 trillion by 2047; annual capex in electronics, semiconductors and data centres is projected to rise nearly fourfold, from Rs 30,000 crore in FY23-25 to Rs 1.2 lakh crore in FY27-29,…"
+summary: "11月21日のCII資本財サミットで公表されたインド工業連盟（CII）とボストン コンサルティング グループ（BCG）の報告書は、インドの資本財市場が2047年までに1兆〜1兆2000億ドルに達すると予測した。電子機器、半導体、データセンターの年間設備投資は、2023〜25年度の3万クロールルピーから2027〜29年度には1.2ラククロールルピーへと約4倍に増えると見込む。"
 externalUrl: "https://www.etvbharat.com/en/business/indias-ai-chip-and-defence-push-could-fuel-us$-1-dot-2-trillion-machinery-market-by-2047-cii-bcg-report-enn26112105373"
 lang: ja
 ---
 
-A CII-BCG report released 21 Nov at the CII Capital Goods Summit projects India's capital goods market at $1-1.2 trillion by 2047; annual capex in electronics, semiconductors and data centres is projected to rise nearly fourfold, from Rs 30,000 crore in FY23-25 to Rs 1.2 lakh crore in FY27-29, driving demand for transformers, switchgear and cooling, while imports still supply about 36% of domestic demand.
+11月21日のCII資本財サミットで公表されたインド工業連盟（CII）とボストン コンサルティング グループ（BCG）の報告書は、インドの資本財市場が2047年までに1兆〜1兆2000億ドルに達すると予測した。電子機器、半導体、データセンターの年間設備投資は、2023〜25年度の3万クロールルピーから2027〜29年度には1.2ラククロールルピーへと約4倍に増えると見込む。これが変圧器、開閉装置、冷却設備の需要を押し上げる一方、国内需要の約36%はなお輸入でまかなわれている。
 
-**Why it matters:** A near-fourfold rise in annual electronics, semiconductor and data-centre capex by FY27-29 is the demand line for transformers, switchgear and cooling in India; imports at about 36% of domestic demand mark the local-content opportunity.
+**なぜ重要か：** 2027〜29年度までに電子機器、半導体、データセンターの年間設備投資が約4倍に増えることは、インドにおける変圧器、開閉装置、冷却設備の需要の柱となる。国内需要の約36%を輸入が占めていることは、現地調達の余地を示している。
 
-Source: ETV Bharat · 21 Nov 2026 — [original article](https://www.etvbharat.com/en/business/indias-ai-chip-and-defence-push-could-fuel-us$-1-dot-2-trillion-machinery-market-by-2047-cii-bcg-report-enn26112105373)
-
-
-
----
-
-
-
-**CII-BCG报告：印度资本货物市场2047年或达1万亿至1.2万亿美元**
-
-
-
-印度工业联合会与BCG 11月21日发布的报告预计，印度资本货物市场到2047年将达1万亿至1.2万亿美元；电子、半导体与数据中心年资本开支预计近乎四倍增长，带动变压器与开关设备需求。
-
-
-
-到FY27-29电子、半导体与数据中心年资本开支近乎四倍增长，是印度变压器、开关设备与冷却需求的增长线；进口仍占国内需求约36%，标示着本地化供应的空间。
+出典：ETV Bharat・2026年11月21日 — [元記事](https://www.etvbharat.com/en/business/indias-ai-chip-and-defence-push-could-fuel-us$-1-dot-2-trillion-machinery-market-by-2047-cii-bcg-report-enn26112105373)

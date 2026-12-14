@@ -1,20 +1,14 @@
 ---
-title: "Asian shares dipped about 1% as Nvidia and Fed uncertainty weighed"
+title: "アジア株が約1%下落　エヌビディアとFRBをめぐる不透明感が重荷"
 date: 2026-12-09
 sector: "Markets"
-summary: "Japan's Nikkei and South Korea's Kospi each weakened about 1% on 9 December and Taiwanese shares dropped 0.4%, as uncertainty around Nvidia and the AI spending boom overshadowed a modest Wall Street rebound. Samsung Electronics and SK Hynix were each about 2% lower, and the dollar held at 160.9 yen."
+summary: "12月9日、日経平均と韓国総合株価指数（KOSPI）はいずれも約1%下落し、台湾株は0.4%下落した。エヌビディアとAI投資ブームをめぐる不透明感が、米国株の小幅な反発を打ち消した。サムスン電子とSKハイニックスはそれぞれ約2%下落し、ドルは160.9円で推移した。"
 externalUrl: "https://live.euronext.com/en/financial-news/asian-shares-dip-tech-losses-nvidia-fed-jitters-weigh"
 lang: ja
 ---
 
-Asian markets edged lower on Wednesday 9 December, Reuters reported, as uncertainty around Nvidia and the AI spending boom overshadowed a modest Wall Street rebound ahead of the Federal Reserve decision. Japan's Nikkei and South Korea's Kospi both weakened about 1%, and Taiwanese shares dropped 0.4%. The Nikkei was down 0.92% at 59,458.59 as of 0221 GMT, with Tokyo Electron down more than 7%, while Samsung Electronics and SK Hynix were each about 2% lower. The dollar held at 160.9 yen, just off a four-month peak of 161.475 touched the previous week, hovering near the intervention zone.
+ロイターによると、12月9日水曜日のアジア市場は小幅に下落した。FRBの政策決定を控え、エヌビディアとAI投資ブームをめぐる不透明感が、米国株の小幅な反発を打ち消した。日経平均と韓国総合株価指数（KOSPI）はいずれも約1%下落し、台湾株は0.4%下落した。日経平均は日本時間11時21分（GMT 2時21分）時点で0.92%安の5万9458円59銭となり、東京エレクトロンは7%超下落した。サムスン電子とSKハイニックスはそれぞれ約2%下落した。ドルは160.9円で推移し、前週につけた4カ月ぶり高値の161.475円をわずかに下回り、介入警戒水準の近くにとどまった。
 
-**Why it matters:** The sell-off was regional and chip-led rather than Japan-specific, and with the dollar near 161 yen the exchange rate, not the index level, is the policy variable into tonight's Fed decision.
+**なぜ重要か：** 売りは日本固有ではなく、地域全体で半導体主導のものだった。ドルが161円近くにあるなか、今夜のFRBの決定に向けて政策上の変数となるのは、株価指数の水準ではなく為替レートである。
 
-Source: Reuters · 9 Dec 2026 — [original article](https://live.euronext.com/en/financial-news/asian-shares-dip-tech-losses-nvidia-fed-jitters-weigh)
-
----
-
-**亚洲股市下跌约1%，英伟达与美联储不确定性拖累**
-
-12月9日亚洲市场走低，日经指数与韩国KOSPI各下跌约1%，台湾股市下跌0.4%。三星电子与SK海力士各下跌约2%，东京电子跌超7%。美元兑日元报160.9，接近上周触及的四个月高点161.475。
+出典：ロイター・2026年12月9日 — [元記事](https://live.euronext.com/en/financial-news/asian-shares-dip-tech-losses-nvidia-fed-jitters-weigh)

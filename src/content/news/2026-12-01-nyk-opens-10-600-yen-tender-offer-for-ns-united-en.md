@@ -1,7 +1,7 @@
 ---
 title: "NYK opens its ¥10,600 tender offer for NS United as Nippon Steel sells into a ¥7,676 buyback"
 date: 2026-12-01
-sector: "Services"
+sector: "Consumer & Services"
 summary: "NYK's tender offer for NS United opened on 1 December at ¥10,600 a share, running to 4 January 2027 with no upper limit, aiming to take the company private. Nippon Steel will sell 20.03% into a separate buyback at ¥7,676 and keep 13.33%."
 externalUrl: "https://tokyobrief.com/articles/nyk-ns-united-tender-offer-nippon-steel-buyback"
 lang: en

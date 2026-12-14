@@ -1,20 +1,14 @@
 ---
-title: "Nikkei closes up 0.46% at 60,632.73 for a fifth straight gain"
+title: "日経平均、0.46%高の6万632円73銭で5日続伸"
 date: 2026-12-02
 sector: "Markets"
-summary: "The Nikkei 225 closed up 0.46% at 60,632.73 on 2 December, a fifth straight gain, after rising as much as 2.33% earlier in the session. The Topix rose 0.31% to 3,917.10. Ibiden ended about 3% higher and Tokyo Electron gained 2%, while Nissan fell 7.97% and Mazda dropped 3.41%."
+summary: "日経平均株価は12月2日、0.46%高の6万632円73銭で取引を終え、5日続伸となった。取引時間中には一時2.33%上昇していた。TOPIXは0.31%高の3917.10だった。イビデンは約3%高、東京エレクトロンは2%高で引けた一方、日産自動車は7.97%安、マツダは3.41%安となった。"
 externalUrl: "https://www.fananews.com/language/en/japans-nikkei-closes-slightly-higher/"
 lang: ja
 ---
 
-The Nikkei 225 closed up 0.46% at 60,632.73, extending its rally to five straight sessions after paring an intraday gain of as much as 2.33%. The Topix climbed 0.31% to 3,917.10. Ibiden ended about 3% higher after surging as much as 12.3% intraday, while Nissan was the largest percentage loser, down 7.97%.
+日経平均株価は0.46%高の6万632円73銭で取引を終え、5営業日連続で上昇した。取引時間中には一時2.33%上昇していたが、その上げ幅を縮めた。TOPIXは0.31%高の3917.10だった。イビデンは一時12.3%急伸した後、約3%高で引けた。一方、日産自動車は7.97%安と、値下がり率が最も大きかった。
 
-**Why it matters:** The index held its fifth straight gain, but most of the intraday advance was given back as chip enthusiasm faded.
+**なぜ重要か：** 指数は5日続伸を保ったが、半導体株への熱気が冷めるにつれ、取引時間中の上昇分の大半を吐き出した。
 
-Source: Fana News / QNA · 2 Dec 2026 — [original article](https://www.fananews.com/language/en/japans-nikkei-closes-slightly-higher/)
-
----
-
-**日经指数收涨0.46%至60,632.73点，连续第五日上涨**
-
-日经225指数12月2日收涨0.46%，报60,632.73点，连续第五个交易日上涨，盘中涨幅一度达到2.33%。东证指数上涨0.31%至3,917.10点。Ibiden收涨约3%，东京电子上涨2%，而日产汽车下跌7.97%，马自达下跌3.41%。
+出典：Fana News／QNA・2026年12月2日 — [元記事](https://www.fananews.com/language/en/japans-nikkei-closes-slightly-higher/)

@@ -1,30 +1,14 @@
 ---
-title: "US banks add a chip-curbs compliance clause to Bridge Data Centres' upsized $6.6bn loan, Bloomberg Law reports"
+title: "米銀、ブリッジ・データ・センターズの66億ドルへの増額融資に半導体規制の遵守条項 — ブルームバーグ・ロー報道"
 date: 2026-11-18
-sector: "AIDC / Neocloud"
-summary: "Citigroup and JPMorgan Chase have added language to the financing documents for a potential upsized $6.6bn loan sought by Bain Capital-owned Bridge Data Centres making it the borrower's responsibility to comply with US export controls and the BIS Entity List restrictions, Bloomberg Law reported on…"
+sector: "AI & Data Centres"
+summary: "シティグループとJPモルガン・チェースは、ベインキャピタル傘下のブリッジ・データ・センターズが求める66億ドルへの増額融資の融資書類に、米国の輸出管理とBISのエンティティ・リストの規制を遵守する責任を借り手に負わせる文言を加えた。ブルームバーグ・ローが11月18日、協議に詳しい関係者の話として報じた。"
 externalUrl: "https://news.bloomberglaw.com/banking-law/us-banks-seek-chip-curbs-clause-on-loan-to-bain-data-center-firm"
 lang: ja
 ---
 
-Citigroup and JPMorgan Chase have added language to the financing documents for a potential upsized $6.6bn loan sought by Bain Capital-owned Bridge Data Centres making it the borrower's responsibility to comply with US export controls and the BIS Entity List restrictions, Bloomberg Law reported on 18 Nov, citing people familiar with the talks. Bridge previously sold computing power to Megaspeed International, the Singapore neocloud under US investigation over alleged chip smuggling to China.
+シティグループとJPモルガン・チェースは、ベインキャピタル傘下のブリッジ・データ・センターズが求める66億ドルへの増額融資の融資書類に、米国の輸出管理とBISのエンティティ・リストの規制を遵守する責任を借り手に負わせる文言を加えた。ブルームバーグ・ローが11月18日、協議に詳しい関係者の話として報じた。ブリッジは以前、中国への半導体密輸の疑いで米国の調査を受けているシンガポールのネオクラウド、Megaspeed Internationalに計算能力を販売していた。
 
-**Why it matters:** Export controls are now being priced into data-centre debt itself: lenders are shifting chip-curb liability to borrowers, which raises the cost and slows the financing of non-US neocloud capacity.
+**なぜ重要か：** 輸出規制がデータセンターの負債そのものに織り込まれ始めた。貸し手は半導体規制に関する責任を借り手に移しており、米国外のネオクラウド容量の資金調達コストを押し上げ、そのペースを鈍らせる。
 
-Source: Bloomberg Law · 18 Nov 2026, 17:02 JST — [original article](https://news.bloomberglaw.com/banking-law/us-banks-seek-chip-curbs-clause-on-loan-to-bain-data-center-firm)
-
-
-
----
-
-
-
-**据彭博法律报道，美国银行在Bridge Data Centres增额至66亿美元的贷款中加入芯片管制合规条款**
-
-
-
-据彭博法律11月18日援引知情人士报道，花旗与摩根大通已在贝恩资本旗下Bridge Data Centres拟增额至66亿美元的贷款文件中加入条款，要求借款方自行负责遵守美国出口管制及BIS实体清单限制。Bridge此前曾向兆速国际出售算力，后者是因涉嫌向中国走私芯片而受美国调查的新加坡新云厂商。
-
-
-
-出口管制如今被直接定价进数据中心债务本身：贷款方将芯片管制责任转移给借款方，这将抬高非美新云产能的融资成本并拖慢其融资进度。
+出典：ブルームバーグ・ロー・2026年11月18日 17:02 JST — [元記事](https://news.bloomberglaw.com/banking-law/us-banks-seek-chip-curbs-clause-on-loan-to-bain-data-center-firm)

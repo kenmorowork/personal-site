@@ -1,20 +1,14 @@
 ---
-title: "TBS Holdings (9401) lifted its profit forecast, dividend and buyback in one package"
+title: "TBSホールディングス（9401）、利益予想・配当・自社株買いをまとめて引き上げ"
 date: 2026-12-04
-sector: "Telecom & Media"
-summary: "TBS Holdings raised its net profit forecast for the year to March 2027 by 8.2% to ¥52.5bn on a ¥33.5bn gain from selling five listed shareholdings, with sales guidance unchanged at ¥435bn. The annual dividend forecast rose from ¥100 to ¥120 and the buyback cap from ¥36bn to ¥48bn, with 2.5 million shares to be bought via ToSTNeT on 4 December."
+sector: "Consumer & Services"
+summary: "TBSホールディングスは、保有する上場株式5銘柄の売却益335億円を理由に、2027年3月期の純利益予想を8.2%増の525億円に引き上げた。売上高予想は4350億円で据え置いた。年間配当予想は100円から120円に、自社株買いの上限は360億円から480億円に引き上げ、12月4日にToSTNeTで250万株を買い付ける。"
 externalUrl: "https://japandisclosurewatch.substack.com/p/three-japanese-stocks-to-watch-an"
 lang: ja
 ---
 
-In disclosures after the Tokyo close on 3 December, TBS Holdings (9401) raised its full-year net profit forecast from ¥48.5bn to ¥52.5bn, an increase of 8.2%, driven by a ¥33.5bn special gain expected from the sale of five listed shareholdings; the sales forecast of ¥435bn was left unchanged. The annual dividend forecast was raised from ¥100 to ¥120 per share, against the previous year's actual ¥84, and the buyback framework was expanded from 6.5 million shares and ¥36bn to 9.0 million shares and ¥48bn, with the deadline extended to 31 March 2027. Of the expanded programme, 2.5 million shares are to be bought on 4 December through ToSTNeT off-auction trading, and 4,732,800 shares had already been acquired for ¥28,821,019,700 as of 30 November.
+TBSホールディングス（9401）は12月3日の東京市場の取引終了後の開示で、通期の純利益予想を485億円から525億円へ8.2%引き上げた。保有する上場株式5銘柄の売却で335億円の特別利益を見込むことが要因で、売上高予想の4350億円は据え置いた。年間配当予想は1株100円から120円に引き上げ、前期実績は84円だった。自社株買いの枠は650万株・360億円から900万株・480億円に拡大し、期限を2027年3月31日まで延長した。拡大した枠のうち250万株は12月4日にToSTNeTの立会外取引で買い付ける予定で、11月30日時点ですでに473万2800株を288億2101万9700円で取得している。
 
-**Why it matters:** An upgrade, a dividend hike and a buyback expansion arrived together, but the profit raise rests entirely on a one-off securities-sale gain while the operating forecasts did not move — the return package and the recurring earnings tell different stories.
+**なぜ重要か：** 上方修正、増配、自社株買いの拡大が同時に発表されたが、利益の引き上げは一過性の有価証券売却益にすべて依存しており、営業面の予想は変わっていない。還元策と経常的な収益力は異なる内容を語っている。
 
-Source: TDnet via Japan Disclosure Watch · 3 Dec 2026 — [original article](https://japandisclosurewatch.substack.com/p/three-japanese-stocks-to-watch-an)
-
----
-
-**TBS控股上调利润预期、股息与回购规模**
-
-TBS控股将截至2027年3月财年的净利润预期上调8.2%至525亿日元，原因是出售五只上市股票带来335亿日元特别收益；销售额预期维持4,350亿日元不变。年度股息预期从100日元上调至120日元，回购上限从360亿日元扩大至480亿日元，其中250万股将于12月4日通过ToSTNeT买入。
+出典：TDnet（Japan Disclosure Watch経由）、2026年12月3日 — [元記事](https://japandisclosurewatch.substack.com/p/three-japanese-stocks-to-watch-an)

@@ -1,20 +1,14 @@
 ---
-title: "Nikkei fell 574 points by the morning close as Tokyo Electron dropped more than 7%"
+title: "日経平均は前引けで574円安、東京エレクトロンが7%超下落"
 date: 2026-12-09
 sector: "Markets"
-summary: "The Nikkei 225 closed the morning of 9 December at 59,438.66, down 573.67 points (0.96%), while TOPIX fell 12.15 points to 3,881.09. Tokyo Electron fell more than 7% after Morgan Stanley MUFG Securities cut its rating on 8 December, making it the biggest drag on the index."
+summary: "12月9日の日経平均株価は前日比573円67銭（0.96%）安の5万9438円66銭で前場を終え、TOPIXは12.15ポイント安の3,881.09だった。東京エレクトロンは、モルガン・スタンレーMUFG証券が12月8日に投資判断を引き下げたことを受けて7%超下落し、指数の最大の押し下げ要因となった。"
 externalUrl: "https://finance.biggo.com/news/5edb60aa-5689-4362-ac98-5d0c08d70c12"
 lang: ja
 ---
 
-Tokyo stocks fell in morning trading on 9 December, with the Nikkei 225 at 59,438.66 at the morning close, down 573.67 points (0.96%) from the previous close of 60,012.33. TOPIX fell 12.15 points to 3,881.09. The three major US indexes rose in the prior session, but the Philadelphia Semiconductor Index (SOX) slipped 0.64%, and AI and semiconductor shares were sold in Tokyo. Tokyo Electron (8035) tumbled more than 7% after Morgan Stanley MUFG Securities cut its investment rating on the stock on 8 December, making it the biggest drag on the Nikkei.
+12月9日の東京株式市場は前場に下落し、日経平均株価は前日終値の6万12円33銭から573円67銭（0.96%）安い5万9438円66銭で前引けとなった。TOPIXは12.15ポイント安の3,881.09だった。前日の米国市場では主要3指数がそろって上昇したものの、フィラデルフィア半導体株指数（SOX）は0.64%下落し、東京市場ではAI・半導体株が売られた。東京エレクトロン（8035）は、モルガン・スタンレーMUFG証券が12月8日に同社株の投資判断を引き下げたことを受けて7%超急落し、日経平均の最大の押し下げ要因となった。
 
-**Why it matters:** A single rating cut on the index's largest semiconductor weight more than reversed the previous day's 388.97-point gain, showing how concentrated the Nikkei's chip exposure has become.
+**なぜ重要か：** 指数で最大の半導体ウエートを占める銘柄への1件の格下げが、前日の388円97銭高を上回る下げをもたらした。日経平均の半導体へのエクスポージャーがいかに集中しているかを示している。
 
-Source: BigGo Finance (Nikkei) · 9 Dec 2026 — [original article](https://finance.biggo.com/news/5edb60aa-5689-4362-ac98-5d0c08d70c12)
-
----
-
-**日经指数上午收盘下跌574点，东京电子跌超7%**
-
-12月9日上午，日经225指数收于59,438.66点，下跌573.67点（跌幅0.96%），东证指数下跌12.15点至3,881.09点。东京电子在摩根士丹利MUFG证券于12月8日下调其投资评级后下跌超过7%，成为拖累指数的最大因素。
+出典：BigGo Finance（日本経済新聞）（2026年12月9日） — [元記事](https://finance.biggo.com/news/5edb60aa-5689-4362-ac98-5d0c08d70c12)

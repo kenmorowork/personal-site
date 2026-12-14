@@ -1,7 +1,7 @@
 ---
 title: "TCL CSOT shows glass-core substrate prototypes as Chinese panel makers push into chip packaging"
 date: 2026-11-16
-sector: "China / Taiwan"
+sector: "China & Taiwan"
 summary: "TCL CSOT displayed three glass-core substrate prototypes for semiconductor packaging at its DTC 2026 event in Wuhan on 13 Nov, as Chinese panel makers including BOE test whether glass-processing expertise can be carried into advanced packaging substrates."
 externalUrl: "https://www.digitimes.com/news/a20261116VL205/tcl-csot-glass-substrate-panel-packaging.html"
 lang: en

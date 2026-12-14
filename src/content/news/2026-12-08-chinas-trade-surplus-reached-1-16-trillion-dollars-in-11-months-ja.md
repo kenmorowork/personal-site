@@ -1,20 +1,14 @@
 ---
-title: "China's trade surplus reached $1.16 trillion in 11 months"
+title: "中国の貿易黒字、1〜11月で1兆1600億ドルに"
 date: 2026-12-08
-sector: "China / Taiwan"
-summary: "China's exports rose 30.2% year on year in November to $429.7 billion and imports rose 41.8% to $312.2 billion, leaving a monthly surplus of $117.54 billion. The January-November surplus reached $1.16 trillion, close to last year's full-year record of about $1.2 trillion."
+sector: "China & Taiwan"
+summary: "中国の11月の輸出は前年同月比30.2%増の4297億ドル、輸入は41.8%増の3122億ドルで、月間の貿易黒字は1175億4000万ドルだった。1〜11月の黒字は1兆1600億ドルに達し、昨年通年の過去最高だった約1兆2000億ドルに迫った。"
 externalUrl: "https://www.straitstimes.com/business/chinas-trade-surplus-hits-record-us1-16-trillion-as-exports-stay-strong"
 lang: ja
 ---
 
-China's exports rose 30.2% year on year in November in dollar terms to $429.7 billion, just below the 30.5% forecast and down from October's 35.2% rise, while imports rose 41.8% to $312.2 billion, above the 40% forecast. The November surplus was $117.54 billion, up from $105.28 billion in October. In yuan terms, January-November two-way trade reached ¥49.8 trillion, up 20.8%, and imports from South Korea surged 81.7% on semiconductor and high-tech purchases.
+中国の11月の輸出はドル建てで前年同月比30.2%増の4297億ドルとなり、予想の30.5%増をわずかに下回り、10月の35.2%増から伸びが鈍化した。輸入は41.8%増の3122億ドルで、予想の40%増を上回った。11月の黒字は1175億4000万ドルで、10月の1052億8000万ドルから拡大した。人民元建てでは1〜11月の貿易総額が20.8%増の49兆8000億元に達し、韓国からの輸入は半導体やハイテク製品の購入で81.7%急増した。
 
-**Why it matters:** A record-scale surplus built on exports, while domestic investment falls, is the two-speed structure behind China's trade position and its friction with partners.
+**なぜ重要か：** 国内投資が落ち込むなかで、輸出に支えられて記録的な規模の黒字が積み上がっている。これが中国の貿易ポジションと貿易相手国との摩擦の背景にある二層構造である。
 
-Source: Reuters via The Straits Times · 8 Dec 2026 — [original article](https://www.straitstimes.com/business/chinas-trade-surplus-hits-record-us1-16-trillion-as-exports-stay-strong)
-
----
-
-**中国前11个月贸易顺差达到1.16万亿美元**
-
-中国11月出口同比增长30.2%至4,297亿美元，进口增长41.8%至3,122亿美元，当月顺差为1,175.4亿美元。1至11月累计顺差达到1.16万亿美元，接近去年全年约1.2万亿美元的纪录。
+出典：ロイター（ストレーツ・タイムズ経由）（2026年12月8日） — [元記事](https://www.straitstimes.com/business/chinas-trade-surplus-hits-record-us1-16-trillion-as-exports-stay-strong)

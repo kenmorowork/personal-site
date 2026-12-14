@@ -1,20 +1,14 @@
 ---
-title: "Hagihara's operating profit rose 63.3% to ¥2,397 million"
+title: "萩原工業の営業利益は63.3%増の23億9700万円"
 date: 2026-12-07
-sector: "Machinery"
-summary: "Hagihara Industries (7856) reported full-year operating profit up 63.3% year on year to ¥2,397 million, on sales up 8.0% to a record ¥34,509 million. Ordinary profit rose 46.8% to ¥2,666 million, net profit was flat at ¥1,792 million, and next year's sales plan is ¥37,500 million."
+sector: "Machinery & Heavy Industry"
+summary: "萩原工業（7856）の通期営業利益は前年比63.3%増の23億9700万円、売上高は8.0%増の345億900万円で過去最高だった。経常利益は46.8%増の26億6600万円、純利益は横ばいの17億9200万円で、来期の売上高計画は375億円である。"
 externalUrl: "https://www.nikkei.com/article/DGXZQOCC0723A0X01C26A2000000/"
 lang: ja
 ---
 
-Hagihara Industries (7856) reported results for the year ended October 2026 after the release at 12:40 on 7 December. Sales were ¥34,509 million, up 8.0% year on year and a record, operating profit was ¥2,397 million, up 63.3%, ordinary profit was ¥2,666 million, up 46.8%, and net profit was ¥1,792 million, flat year on year, with a dividend of ¥75 against ¥65 a year earlier. Price revisions passed through raw-material costs, and BarChip concrete fibre sales grew in South America. The plan for the year to October 2027 is sales of ¥37,500 million, up 9%, operating profit of ¥2,600 million, ordinary profit of ¥2,700 million, up 1.3%, and net profit of ¥1,900 million, up 6%, with the dividend held at ¥75.
+萩原工業（7856）は12月7日12時40分の開示で2026年10月期決算を発表した。売上高は前年比8.0%増の345億900万円で過去最高、営業利益は63.3%増の23億9700万円、経常利益は46.8%増の26億6600万円、純利益は前年並みの17億9200万円で、配当は前期の65円に対し75円とした。価格改定で原材料コストを転嫁し、南米でコンクリート補強繊維「バルチップ」の販売が伸びた。2027年10月期の計画は、売上高が9%増の375億円、営業利益が26億円、経常利益が1.3%増の27億円、純利益が6%増の19億円で、配当は75円に据え置く。
 
-**Why it matters:** An 8.0% sales rise became a 63.3% operating profit rise through price pass-through, while the new plan guides ordinary profit growth of only 1.3%, which is the gap the market traded on.
+**なぜ重要か：** 8.0%の増収が価格転嫁によって63.3%の営業増益につながった一方、新計画が示す経常利益の伸びはわずか1.3%にとどまる。市場が反応したのはこの差である。
 
-Source: Nikkei · 7 Dec 2026 — [original article](https://www.nikkei.com/article/DGXZQOCC0723A0X01C26A2000000/)
-
----
-
-**萩原工业营业利润增长63.3%，达到23.97亿日元**
-
-萩原工业（7856）全年营业利润同比增长63.3%，达到23.97亿日元，销售额增长8.0%至创纪录的345.09亿日元。经常利润增长46.8%至26.66亿日元，净利润为17.92亿日元，与上年基本持平。下一年度的销售额计划为375亿日元。
+出典：日本経済新聞、2026年12月7日 — [元記事](https://www.nikkei.com/article/DGXZQOCC0723A0X01C26A2000000/)

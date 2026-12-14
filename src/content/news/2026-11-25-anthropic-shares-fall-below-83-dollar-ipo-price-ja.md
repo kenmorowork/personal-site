@@ -1,20 +1,14 @@
 ---
-title: "Anthropic shares fall 6.54% to $81.91, below the $83 IPO price a week after debut"
+title: "アンソロピック株、6.54%安の81.91ドル　上場から1週間で公開価格83ドルを割り込む"
 date: 2026-11-25
-sector: "AI & Semiconductors"
-summary: "Anthropic's shares fell 6.54% to $81.91, below the $83 IPO price, after reaching $111 on the market debut on 19 November 2026. The report cited heightened scrutiny of AI-related firms and concerns over elevated capital expenditure. On the same day Dell fell 11.83% in the regular session and Hewlett Packard Enterprise fell 16.31%, despite both beating earnings estimates."
+sector: "AI & Data Centres"
+summary: "アンソロピックの株価は6.54%下落して81.91ドルとなり、公開価格の83ドルを下回った。2026年11月19日の上場初日には111ドルをつけていた。報道はAI関連企業への監視の強まりと設備投資の高止まりへの懸念を理由に挙げた。同日、デルは通常取引で11.83%、ヒューレット・パッカード・エンタープライズは16.31%下落した。両社とも決算は予想を上回っていた。"
 externalUrl: "https://www.equiti.com/sc-en/news/market-news/ai-scrutiny-weighs-on-anthropic-dell-and-hpe-fall-despite-solid-earnings/"
 lang: ja
 ---
 
-Anthropic's shares fell 6.54% to $81.91, below the $83 IPO price, after reaching $111 on the market debut on 19 November 2026. The report cited heightened scrutiny of AI-related firms and concerns over elevated capital expenditure. On the same day Dell fell 11.83% in the regular session and Hewlett Packard Enterprise fell 16.31%, despite both beating earnings estimates.
+アンソロピックの株価は6.54%下落して81.91ドルとなり、公開価格の83ドルを下回った。2026年11月19日の上場初日には111ドルをつけていた。報道はAI関連企業への監視の強まりと設備投資の高止まりへの懸念を理由に挙げた。同日、デルは通常取引で11.83%、ヒューレット・パッカード・エンタープライズは16.31%下落した。両社とも決算は予想を上回っていた。
 
-**Why it matters:** A recent AI listing trading below its IPO price within a week marks how quickly sentiment toward the AI complex has turned.
+**なぜ重要か：** 上場したばかりのAI企業が1週間で公開価格を下回ったことは、AI関連銘柄群に対する市場心理がいかに速く反転したかを示している。
 
-Source: Equiti · 25 Nov 2026 — [original article](https://www.equiti.com/sc-en/news/market-news/ai-scrutiny-weighs-on-anthropic-dell-and-hpe-fall-despite-solid-earnings/)
-
----
-
-**Anthropic股价下跌6.54%至81.91美元，上市一周后跌破83美元发行价**
-
-Anthropic股价下跌6.54%至81.91美元，跌破83美元的IPO发行价，此前在2026年11月19日上市首日曾升至111美元。报道提到，市场对AI相关企业的审查加强，并担忧高额资本支出。同一天，戴尔在常规交易中下跌11.83%，慧与下跌16.31%，尽管两家公司的业绩均好于预期。
+出典：Equiti、2026年11月25日 — [元記事](https://www.equiti.com/sc-en/news/market-news/ai-scrutiny-weighs-on-anthropic-dell-and-hpe-fall-despite-solid-earnings/)

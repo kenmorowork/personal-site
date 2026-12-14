@@ -1,0 +1,51 @@
+---
+// The newest morning and evening editions, shown at the top of the news page.
+import type { Lang } from '../data/site';
+import { fmtLong } from './labels';
+import { digestEditions, digestHref, digestItems, slotLabel } from './digest';
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const isJa = lang === 'ja';
+const base = isJa ? '/ja' : '/en';
+const editions = (await digestEditions(lang)).slice(0, 2);
+const cards = await Promise.all(editions.map(async (ed) => ({ ed, items: (await digestItems(ed)).slice(0, 3) })));
+---
+
+{
+  cards.length > 0 && (
+    <section class="mt-10" aria-labelledby="digest-latest">
+      <div class="flex items-end justify-between gap-4 border-b-2 border-neutral-900 pb-2 dark:border-neutral-300">
+        <h2 id="digest-latest" class="text-base font-semibold">{isJa ? '朝夕のまとめ' : 'Morning and evening briefings'}</h2>
+        <a href={`${base}/news/digest/`} class="text-[13px] font-semibold text-navy hover:underline dark:text-sky">
+          {isJa ? 'すべてのまとめ →' : 'All briefings →'}
+        </a>
+      </div>
+      <div class="mt-4 grid gap-4 md:grid-cols-2">
+        {
+          cards.map(({ ed, items }) => (
+            <a
+              href={digestHref(ed.id, lang)}
+              class="flex flex-col gap-2 border border-l-4 border-neutral-200 border-l-navy p-5 hover:border-neutral-300 dark:border-neutral-800 dark:border-l-sky"
+            >
+              <span class="text-xs text-neutral-500 dark:text-neutral-400">
+                {slotLabel(ed.data.slot, lang)} ・ {fmtLong(ed.data.date, lang)}
+              </span>
+              <span class="text-[17px] leading-snug font-semibold">{ed.data.title}</span>
+              <ol class="mt-1 list-decimal space-y-1 pl-5 text-[13.5px] leading-relaxed text-neutral-600 dark:text-neutral-300">
+                {items.map(({ entry }) => (
+                  <li>{entry.data.title}</li>
+                ))}
+              </ol>
+              <span class="mt-1 text-[13px] font-semibold text-navy dark:text-sky">
+                {isJa ? `${ed.data.items.length}本をすべて読む →` : `Read all ${ed.data.items.length} →`}
+              </span>
+            </a>
+          ))
+        }
+      </div>
+    </section>
+  )
+}

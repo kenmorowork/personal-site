@@ -1,20 +1,14 @@
 ---
-title: "Mitsubishi Logistics prices the Hankyu Hanshin Express deal at 18.4x EV/EBITDA, with EPS accretion only in FY2033 including interest"
+title: "三菱倉庫、阪急阪神エクスプレス買収はEV/EBITDA18.4倍　支払利息込みのEPS押し上げは2033年度から"
 date: 2026-11-29
-sector: "Services"
-summary: "Mitsubishi Logistics disclosed the price anatomy of its Hankyu Hanshin Express acquisition on 27 November: a ¥120.1bn share price, ¥17.9bn of net cash across the 36 target companies, ¥102.2bn of enterprise value and ¥5.54bn of EBITDA, for an 18.4x EV/EBITDA multiple. Including borrowing interest, the deal lifts EPS only from FY2033 (FY2029 excluding interest), and combined forwarding sales of ¥168.8bn would rank fourth in Japan."
+sector: "Consumer & Services"
+summary: "三菱倉庫は11月27日、阪急阪神エクスプレス買収の価格の内訳を開示した。株式価値は1201億円、対象36社のネットキャッシュは179億円、企業価値は1022億円、EBITDAは55億4000万円で、EV/EBITDA倍率は18.4倍となる。借入金利息を含めると、買収がEPSを押し上げるのは2033年度からとなる（利息を除けば2029年度から）。両社のフォワーディング売上高を合算すると1688億円となり、国内4位の規模となる。"
 externalUrl: "https://jpjj.jp/articles/mitsubishi-logistics-hankyu-hanshin-express-price-rationale/"
 lang: ja
 ---
 
-Mitsubishi Logistics disclosed the price anatomy of its Hankyu Hanshin Express acquisition on 27 November: a ¥120.1bn share price, ¥17.9bn of net cash across the 36 target companies, ¥102.2bn of enterprise value and ¥5.54bn of EBITDA, for an 18.4x EV/EBITDA multiple. Including borrowing interest, the deal lifts EPS only from FY2033 (FY2029 excluding interest), and combined forwarding sales of ¥168.8bn would rank fourth in Japan.
+三菱倉庫は11月27日、阪急阪神エクスプレス買収の価格の内訳を開示した。株式価値は1201億円、対象36社のネットキャッシュは179億円、企業価値は1022億円、EBITDAは55億4000万円で、EV/EBITDA倍率は18.4倍となる。借入金利息を含めると、買収がEPSを押し上げるのは2033年度からとなる（利息を除けば2029年度から）。両社のフォワーディング売上高を合算すると1688億円となり、国内4位の規模となる。
 
-**Why it matters:** The company has put a full multiple and a seven-year payback in writing — the synergy figures, due only at closing, are now the test of the 18.4x price.
+**なぜ重要か：** 同社は倍率の全容と7年の回収期間を文書で示した。クロージング時にようやく示されるシナジーの数値が、18.4倍という価格の妥当性を測る試金石となる。
 
-Source: Mitsubishi Logistics supplementary disclosure via JPJJ · 27 Nov 2026 — [original article](https://jpjj.jp/articles/mitsubishi-logistics-hankyu-hanshin-express-price-rationale/)
-
----
-
-**三菱仓库将阪急阪神国际货运收购定价为EV/EBITDA 18.4倍，计入利息后2033财年才增厚EPS**
-
-三菱仓库于11月27日披露阪急阪神国际货运收购的价格构成：股权价格1201亿日元，36家目标公司合计净现金179亿日元，企业价值1022亿日元，EBITDA 55.4亿日元，对应EV/EBITDA 18.4倍。计入借款利息后，该交易要到2033财年才增厚每股收益（不计利息为2029财年）。两家公司的货运代理销售额简单合计为1688亿日元，将位居日本第四。
+出典：三菱倉庫の補足開示（JPJJ経由）・2026年11月27日 — [元記事](https://jpjj.jp/articles/mitsubishi-logistics-hankyu-hanshin-express-price-rationale/)

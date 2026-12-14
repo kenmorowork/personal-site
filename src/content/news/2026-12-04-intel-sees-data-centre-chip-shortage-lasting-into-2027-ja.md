@@ -1,20 +1,14 @@
 ---
-title: "Intel sees data-centre chip shortage lasting into 2027"
+title: "インテル、データセンター向け半導体の不足は2027年まで続くと予想"
 date: 2026-12-04
 sector: "Semiconductors"
-summary: "Intel CFO Dave Zinsner said data-centre supply constraints will persist through the first half of 2027, with improvement expected in 2028. Granite Rapids capacity is limited, finished-goods inventory is depleted, and Ireland wafer output is set to nearly double."
+summary: "インテルのデイブ・ジンスナーCFOは、データセンター向けの供給制約が2027年上半期まで続き、2028年に改善するとの見通しを示した。Granite Rapidsの生産能力は限られ、完成品在庫は底をついており、アイルランドのウェハー生産量はほぼ倍増する見込みである。"
 externalUrl: "https://www.thecerbatgem.com/2026/12/04/intel-sees-data-center-chip-shortage-lasting-into-2027-despite-capacity-push.html"
 lang: ja
 ---
 
-Zinsner expects the PC market to fall 12% in units in 2026 and a further 10% in 2027, with data-centre growth weighted to the second half of 2027. Intel holds more than $50bn in cash plus a $15bn revolving credit facility, and guides 2027 incremental margins at 40% to 60%.
+ジンスナー氏は、PC市場が台数ベースで2026年に12%、2027年にさらに10%縮小すると予想しており、データセンターの成長は2027年下半期に偏るとみている。インテルは500億ドル超の現金に加えて150億ドルのリボルビング・クレジット・ファシリティを持ち、2027年の増分利益率を40〜60%と見込んでいる。
 
-**Why it matters:** The shortage is spreading across the server bill of materials — CPUs now join GPUs and power chips — while the market's expected 30% server unit growth is one Intel would not commit to matching.
+**なぜ重要か：** 不足はサーバーの部品表全体に広がっており、GPUと電源チップにCPUも加わった。一方、市場が見込むサーバー台数30%増について、インテルはそれに見合う供給を確約しなかった。
 
-Source: The Cerbat Gem, reporting Intel CFO remarks at a UBS event · 4 Dec 2026 — [original article](https://www.thecerbatgem.com/2026/12/04/intel-sees-data-center-chip-shortage-lasting-into-2027-despite-capacity-push.html)
-
----
-
-****英特尔预计数据中心芯片短缺将持续到2027年****
-
-英特尔CFO Dave Zinsner表示，数据中心供应限制将持续到2027年上半年，预计2028年改善。Granite Rapids产能有限，成品库存已经耗尽，爱尔兰工厂的晶圆产量将接近翻倍。PC市场预计2026年出货量下降12%，2027年再降10%。
+出典：The Cerbat Gem（UBSイベントでのインテルCFOの発言を報道）（2026年12月4日） — [元記事](https://www.thecerbatgem.com/2026/12/04/intel-sees-data-center-chip-shortage-lasting-into-2027-despite-capacity-push.html)

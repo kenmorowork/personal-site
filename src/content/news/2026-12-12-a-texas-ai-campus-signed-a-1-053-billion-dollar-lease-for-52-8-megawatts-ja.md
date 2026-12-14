@@ -1,20 +1,14 @@
 ---
-title: "A Texas AI campus signed a $1.053 billion lease for 52.8 MW"
+title: "テキサス州のAIキャンパス、52.8MWで10億5300万ドルの賃貸借契約を締結"
 date: 2026-12-12
-sector: "AI data centres"
-summary: "Soluna Holdings and Applied Digital closed their Project Dorothy 3 joint venture near Silverton, Texas, on 11 December 2026, with Applied holding 51% and Soluna 49%. A venture subsidiary signed a 10-year triple-net lease with a ChronoScale Holdings subsidiary for 52.8 MW of critical IT capacity, worth about $1.053 billion in base rent over the initial term."
+sector: "AI & Data Centres"
+summary: "Soluna HoldingsとApplied Digitalは2026年12月11日、テキサス州シルバートン近郊のProject Dorothy 3の合弁事業を完了した。出資比率はApplied Digitalが51%、Solunaが49%である。合弁の子会社はChronoScale Holdingsの子会社と、52.8MWのクリティカルIT容量について10年間のトリプルネット・リース契約を結び、当初期間の基本賃料は約10億5300万ドルとなる。"
 externalUrl: "https://www.prnewswire.com/news-releases/soluna-and-applied-digital-close-dorothy-3-joint-venture-chronoscale-signs-1-billion-lease-for-52-mw-ai-data-center-302964303.html"
 lang: ja
 ---
 
-The lease is the first with an AI tenant at Dorothy 3 and replaces the letter of intent announced in October, with two optional five-year extensions. The campus is planned for up to 300 MW, beside the 150 MW Briscoe Wind Farm Soluna bought in April and a 397-acre site bought in August, and ChronoScale is expected to serve a US hyperscaler running Nvidia systems.
+この賃貸借契約はDorothy 3で初めてのAIテナントとの契約で、10月に発表した基本合意書に代わるものであり、5年間の延長オプションが2回付く。キャンパスは最大300MWを計画しており、Solunaが4月に買収した150MWのブリスコー風力発電所と、8月に取得した397エーカーの用地に隣接する。ChronoScaleは、エヌビディアのシステムを運用する米ハイパースケーラーにサービスを提供する見通しである。
 
-**Why it matters:** In a week when other projects paused on financing and grid access, this one reached a signed rent contract — contracted rent, not yet cash, is what separates it.
+**なぜ重要か：** ほかのプロジェクトが資金調達や送電網への接続で停止した週に、このプロジェクトは賃料契約の締結にこぎ着けた。差をつけているのは、まだ現金ではなく契約上の賃料である。
 
-Source: PR Newswire / Soluna · 11 Dec 2026 — [original article](https://www.prnewswire.com/news-releases/soluna-and-applied-digital-close-dorothy-3-joint-venture-chronoscale-signs-1-billion-lease-for-52-mw-ai-data-center-302964303.html)
-
----
-
-**得克萨斯AI园区签下10.53亿美元、52.8兆瓦租约**
-
-2026年12月11日，Soluna与Applied Digital完成得克萨斯州Silverton附近Dorothy 3合资项目，Applied持股51%，Soluna持股49%。合资子公司与ChronoScale子公司签下10年三净租约，租用52.8兆瓦关键IT容量，初始租期基本租金总额约为10.53亿美元。
+出典：PR Newswire／Soluna・2026年12月11日 — [元記事](https://www.prnewswire.com/news-releases/soluna-and-applied-digital-close-dorothy-3-joint-venture-chronoscale-signs-1-billion-lease-for-52-mw-ai-data-center-302964303.html)

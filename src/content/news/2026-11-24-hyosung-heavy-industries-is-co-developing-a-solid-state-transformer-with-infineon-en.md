@@ -1,7 +1,7 @@
 ---
 title: "Hyosung Heavy Industries is co-developing a solid-state transformer with Infineon for AI data centres — still at prototype stage"
 date: 2026-11-24
-sector: "Power & Optics"
+sector: "Power & Energy"
 summary: "Korea's Hyosung Heavy Industries is jointly developing a solid-state transformer (SST) for AI data centres with Infineon, pairing its grid-equipment experience with Infineon's power devices for the 800V DC shift. Hyosung says the SST remains at prototype stage and is not yet commercialised."
 externalUrl: "https://www.aicorefrontier.com/news/21004.html"
 lang: en

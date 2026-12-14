@@ -1,7 +1,7 @@
 ---
 title: "Samsung wants to sell the whole AI factory, not just the chips: SDS in early tenant talks with Anthropic and OpenAI"
 date: 2026-11-15
-sector: "AIDC / Neocloud"
+sector: "AI & Data Centres"
 summary: "The Financial Times (15 Nov) reports Samsung is assembling a one-stop AI-infrastructure offer — Samsung C&T builds the data centres, Samsung SDS operates them, Samsung SDI supplies energy storage and Samsung Electronics supplies memory — and that SDS is in early-stage talks to sign Anthropic and…"
 externalUrl: "https://fourweekmba.com/ai-samsung-sds-courts-anthropic-openai-analysts-see-6x-sales/"
 lang: en

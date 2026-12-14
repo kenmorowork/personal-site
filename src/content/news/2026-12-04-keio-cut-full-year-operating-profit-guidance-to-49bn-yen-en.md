@@ -1,7 +1,7 @@
 ---
 title: "Keio (9008) cut full-year operating profit guidance to ¥49.0bn"
 date: 2026-12-04
-sector: "Services"
+sector: "Consumer & Services"
 summary: "Keio Corporation cut its FY2026 full-year operating profit guidance to ¥49.0bn. First-half revenue rose 1.3% year on year, but operating profit fell 11.5% as railway costs rose and life services weakened. The company also plans a ¥10bn share buyback."
 externalUrl: "https://www.tradingview.com/news/urn:summary_document_slides:quartr.com:4273917:0-keio-revenue-grew-but-rising-costs-and-booking-disruption-lowered-profit-guidance-to-49-0b/"
 lang: en

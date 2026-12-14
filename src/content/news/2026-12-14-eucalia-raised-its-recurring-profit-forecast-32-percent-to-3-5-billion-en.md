@@ -1,7 +1,7 @@
 ---
 title: "Eucalia raised its recurring profit forecast 32.2% to JPY 3.5 billion, a record high"
 date: 2026-12-14
-sector: "Services"
+sector: "Consumer & Services"
 summary: "Eucalia (286A) raised its fiscal 2026 recurring profit forecast from JPY 2,648 million to JPY 3,500 million, up 32.2%, lifting year-on-year growth to 63.7% and marking a record high for the first time in two years. Net profit was raised to JPY 2,400 million."
 externalUrl: "https://finance.yahoo.co.jp/news/detail/88b6eedf021023a971851d2047453ee7de3b57fe"
 lang: en

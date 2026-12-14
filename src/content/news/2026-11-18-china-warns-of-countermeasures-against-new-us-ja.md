@@ -1,30 +1,14 @@
 ---
-title: "China warns of countermeasures against new US AI chip curbs on offshore data centres"
+title: "中国、海外データセンターを対象とする米国の新たなAI半導体規制に対抗措置を警告"
 date: 2026-11-18
-sector: "China / Taiwan"
-summary: "China's commerce ministry warned it could take countermeasures against new US rules, effective 19 Nov, that require licences for advanced chips and servers used in overseas data centres above 12 million aggregate TPP serving designated entities."
+sector: "China & Taiwan"
+summary: "中国商務省は、11月19日に発効する米国の新規則に対し、対抗措置を取る可能性があると警告した。新規則は、指定事業体にサービスを提供する海外データセンターで使われる、総TPPが1200万を超える先端チップとサーバーについて許可取得を義務付ける。"
 externalUrl: "https://www.morningstar.com/news/dow-jones/202611181933/china-warns-of-countermeasures-against-new-us-ai-chip-curbs"
 lang: ja
 ---
 
-China's commerce ministry warned it could take countermeasures against new US rules, effective 19 Nov, that require licences for advanced chips and servers used in overseas data centres above 12 million aggregate TPP serving designated entities. The rules target Singapore, Malaysia, Thailand, Indonesia and Brazil as diversion risks, with a 90-day compliance window.
+中国商務省は、11月19日に発効する米国の新規則に対し、対抗措置を取る可能性があると警告した。新規則は、指定事業体にサービスを提供する海外データセンターで使われる、総TPPが1200万を超える先端チップとサーバーについて許可取得を義務付ける。規則はシンガポール、マレーシア、タイ、インドネシア、ブラジルを迂回リスクのある国として対象とし、90日間の遵守猶予期間を設けている。
 
-**Why it matters:** This is Beijing's answer to the 16 Nov BIS offshore-data-centre rule: it takes effect 19 Nov with a 90-day compliance window, and the countermeasure warning puts the Southeast Asian AIDC build-out — Singapore, Malaysia, Thailand, Indonesia — in the middle of the licensing fight.
+**なぜ重要か：** これは11月16日に米商務省産業安全保障局（BIS）が出した海外データセンター規則に対する中国側の回答である。規則は11月19日に発効して90日間の遵守猶予期間があり、対抗措置の警告によって、シンガポール、マレーシア、タイ、インドネシアという東南アジアのAIDC整備が許可を巡る争いの渦中に置かれる。
 
-Source: Morningstar / Dow Jones Newswires · 18 Nov 2026, 19:02 JST — [original article](https://www.morningstar.com/news/dow-jones/202611181933/china-warns-of-countermeasures-against-new-us-ai-chip-curbs)
-
-
-
----
-
-
-
-**中国警告将对美国针对离岸数据中心的新AI芯片限制采取反制**
-
-
-
-中国商务部警告，可能对美国新规采取反制；新规自11月19日起生效，对在超过1,200万总处理性能的海外数据中心为指定实体提供算力的先进芯片与服务器要求许可证。新规将新加坡、马来西亚、泰国、印度尼西亚和巴西列为转运风险地区，并设90天合规期。
-
-
-
-这是北京对11月16日BIS离岸数据中心规则的回应：新规11月19日生效并设90天合规期，反制警告使新加坡、马来西亚、泰国、印尼等东南亚AIDC建设被置于许可之争的中心。
+出典：モーニングスター／ダウ・ジョーンズ・ニューズワイヤーズ・2026年11月18日19時02分（日本時間） — [元記事](https://www.morningstar.com/news/dow-jones/202611181933/china-warns-of-countermeasures-against-new-us-ai-chip-curbs)

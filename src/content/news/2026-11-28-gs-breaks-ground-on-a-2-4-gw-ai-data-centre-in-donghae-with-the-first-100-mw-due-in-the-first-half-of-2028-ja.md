@@ -1,20 +1,14 @@
 ---
-title: "GS breaks ground on a 2.4-GW AI data centre in Donghae, with the first 100 MW due in the first half of 2028"
+title: "GSグループ、東海市で2.4GWのAIデータセンターに着工 最初の100MWは2028年上半期に稼働予定"
 date: 2026-11-28
-sector: "AI data centres"
-summary: "GS Group broke ground on 28 November on a 2.4 GW AI data centre campus in Donghae, Gangwon Province, in two phases of 1.2 GW each. The first 100 MW is permitted and targeted for the first half of 2028, and planned investment is ₩30tn, or up to ₩120tn (US$89.79bn) including GPU and memory costs."
+sector: "AI & Data Centres"
+summary: "GSグループは11月28日、江原道東海市で2.4GWのAIデータセンターキャンパスに着工した。各1.2GWの2期に分けて建設する。最初の100MWは許認可を取得済みで2028年上半期の稼働を目指しており、計画投資額は30兆ウォン、GPUとメモリーの費用を含めると最大120兆ウォン（897億9000万米ドル）となる。"
 externalUrl: "https://en.yna.co.kr/view/AEN20261128001552315"
 lang: ja
 ---
 
-GS Group broke ground on 28 November on a 2.4 GW AI data centre campus in Donghae, Gangwon Province, in two phases of 1.2 GW each. The first 100 MW is permitted and targeted for the first half of 2028, and planned investment is ₩30tn, or up to ₩120tn (US$89.79bn) including GPU and memory costs.
+GSグループは11月28日、江原道東海市で2.4GWのAIデータセンターキャンパスに着工した。各1.2GWの2期に分けて建設する。最初の100MWは許認可を取得済みで2028年上半期の稼働を目指しており、計画投資額は30兆ウォン、GPUとメモリーの費用を含めると最大120兆ウォン（897億9000万米ドル）となる。
 
-**Why it matters:** The scale is in the phases, not the opening — 100 MW is permitted and dated; the remaining 2.3 GW rests on roadmap dates that differ by a year between reports.
+**なぜ重要か：** 規模の大きさは開業時点ではなく各期の計画にある。100MWは許認可と時期が確定しているが、残る2.3GWは、報道によって1年ずれるロードマップ上の日程に依存している。
 
-Source: Yonhap · 28 Nov 2026 — [original article](https://en.yna.co.kr/view/AEN20261128001552315)
-
----
-
-**GS在东海市动工建设2.4吉瓦AI数据中心，首期100兆瓦计划于2028年上半年完工**
-
-GS集团11月28日在江原道东海市北坪第二一般产业园区为2.4吉瓦AI数据中心举行了动工仪式。项目分两期建设，每期1.2吉瓦；首期100兆瓦已取得许可，目标2028年上半年完工，第一期目标2029年投入运营。投资额为30万亿韩元，计入GPU和存储芯片后最高可达120万亿韩元（约897.9亿美元）。
+出典：聯合ニュース・2026年11月28日 — [元記事](https://en.yna.co.kr/view/AEN20261128001552315)

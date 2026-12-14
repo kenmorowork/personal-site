@@ -1,20 +1,14 @@
 ---
-title: "Nikkei 225 closes the morning up 754.18 points at 59,465.29, after coming close to 60,000"
+title: "日経平均、前引けは754円18銭高の5万9465円29銭――6万円に迫る場面も"
 date: 2026-11-30
 sector: "Markets"
-summary: "The Nikkei 225 closed the morning session up 754.18 points, or 1.28%, at 59,465.29, after coming within about 140 points of 60,000. US chip stocks rose 4.7% on Friday, and Kioxia, Advantest and Tokyo Electron led in Tokyo. Morning turnover on the Prime market was about ¥3.79tn, with 836 advancers against 675 decliners."
+summary: "日経平均株価は前場を754円18銭（1.28%）高の5万9465円29銭で終え、一時は6万円まで約140円に迫った。金曜に米半導体株が4.7%上昇し、東京市場ではキオクシアホールディングス、アドバンテスト、東京エレクトロンが相場をけん引した。東証プライム市場の前場の売買代金は約3兆7900億円で、値上がり銘柄数は836、値下がりは675だった。"
 externalUrl: "https://minkabu.jp/news/4674575"
 lang: ja
 ---
 
-The Nikkei 225 closed the morning session up 754.18 points, or 1.28%, at 59,465.29, after coming within about 140 points of 60,000. US chip stocks rose 4.7% on Friday, and Kioxia, Advantest and Tokyo Electron led in Tokyo. Morning turnover on the Prime market was about ¥3.79tn, with 836 advancers against 675 decliners.
+日経平均株価は前場を754円18銭（1.28%）高の5万9465円29銭で終え、一時は6万円まで約140円に迫った。金曜に米半導体株が4.7%上昇し、東京市場ではキオクシアホールディングス、アドバンテスト、東京エレクトロンが相場をけん引した。東証プライム市場の前場の売買代金は約3兆7900億円で、値上がり銘柄数は836、値下がりは675だった。
 
-**Why it matters:** Breadth was only about 54% advancers at the break, so the index level overstated how broad the morning's rise was.
+**なぜ重要か：** 前引け時点で値上がり銘柄は約54%にとどまっており、指数の水準ほど前場の上昇は広がっていなかった。
 
-Source: Minkabu · 30 Nov 2026 — [original article](https://minkabu.jp/news/4674575)
-
----
-
-**日经225指数上午收涨754.18点至59,465.29点，一度逼近60,000点**
-
-日经225指数上午收涨754.18点，涨幅1.28%，报59,465.29点，一度距离60,000点只差约140点。美国芯片股周五上涨4.7%，铠侠、爱德万测试和东京电子在东京领涨。上午Prime市场成交额约3.79万亿日元，上涨836只、下跌675只。
+出典：みんかぶ・2026年11月30日 — [元記事](https://minkabu.jp/news/4674575)

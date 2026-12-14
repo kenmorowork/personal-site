@@ -1,20 +1,14 @@
 ---
-title: "Yamaichi Electric sets a ¥2bn buyback for up to 400,000 shares, 2.16% of shares outstanding"
+title: "山一電機、上限20億円・40万株の自社株買い　発行済み株式の2.16%"
 date: 2026-11-29
 sector: "Semiconductors"
-summary: "Yamaichi Electric (6941) resolved on 27 November to buy back up to 400,000 shares, 2.16% of shares outstanding excluding treasury stock, for up to ¥2.0bn by market purchase from 1 December 2026 to 31 March 2027. The connector and test-socket maker holds 18,464,832 shares outstanding excluding 2,064,943 treasury shares, and framed the move as flexible capital policy under its medium-term plan."
+summary: "山一電機（6941）は11月27日、自己株式を除く発行済み株式の2.16%にあたる最大40万株、総額20億円を上限とする自社株買いを決議した。取得期間は2026年12月1日から2027年3月31日まで、市場買い付けで行う。"
 externalUrl: "https://www.nikkei.com/nkd/disclosure/tdnr/20261127587280/"
 lang: ja
 ---
 
-Yamaichi Electric (6941) resolved on 27 November to buy back up to 400,000 shares, 2.16% of shares outstanding excluding treasury stock, for up to ¥2.0bn by market purchase from 1 December 2026 to 31 March 2027. The connector and test-socket maker holds 18,464,832 shares outstanding excluding 2,064,943 treasury shares, and framed the move as flexible capital policy under its medium-term plan.
+山一電機（6941）は11月27日、自己株式を除く発行済み株式の2.16%にあたる最大40万株、総額20億円を上限とする自社株買いを決議した。取得期間は2026年12月1日から2027年3月31日まで、市場買い付けで行う。コネクターとテストソケットを手がける同社の発行済み株式数は、自己株式206万4943株を除いて1846万4832株であり、中期経営計画のもとでの機動的な資本政策と位置づけている。
 
-**Why it matters:** The ¥2.0bn ceiling over 400,000 shares implies the board is willing to buy at up to ¥5,000 a share.
+**なぜ重要か：** 40万株に対し上限20億円という枠は、取締役会が1株5000円まで買う用意があることを意味する。
 
-Source: Company disclosure via Nikkei · 27 Nov 2026 — [original article](https://www.nikkei.com/nkd/disclosure/tdnr/20261127587280/)
-
----
-
-**山一电机决定回购至多40万股，占已发行股份的2.16%，总额上限20亿日元**
-
-山一电机（6941）于11月27日决定，从2026年12月1日至2027年3月31日通过市场买入回购至多40万股，占已发行股份（不含库存股）的2.16%，总额上限20亿日元。这家连接器和测试插座制造商已发行股份（不含库存股）为18,464,832股，持有库存股2,064,943股，并将此举定位为中期经营计划下的灵活资本政策。
+出典：会社開示（日本経済新聞経由）、2026年11月27日 — [元記事](https://www.nikkei.com/nkd/disclosure/tdnr/20261127587280/)

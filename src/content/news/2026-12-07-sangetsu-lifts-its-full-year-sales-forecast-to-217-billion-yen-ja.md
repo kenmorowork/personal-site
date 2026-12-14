@@ -1,20 +1,14 @@
 ---
-title: "Sangetsu lifts its full-year sales forecast to ¥217 billion"
+title: "サンゲツ、通期売上高予想を2170億円に引き上げ"
 date: 2026-12-07
-sector: "Consumer & Retail"
-summary: "Sangetsu (8130) raised its full-year forecast for the year to March 2027 to sales of ¥217.0 billion, operating profit of ¥21.5 billion and net profit of ¥16.0 billion, after first-half sales and profits reached record highs. The domestic interiors forecast was raised, domestic exteriors held and the overseas segment lowered."
+sector: "Consumer & Services"
+summary: "サンゲツ（8130）は上期の売上高と利益が過去最高となったことを受け、2027年3月期の通期予想を売上高2170億円、営業利益215億円、純利益160億円に引き上げた。国内インテリア事業の予想を引き上げ、国内エクステリア事業は据え置き、海外事業は引き下げた。"
 externalUrl: "https://finance.logmi.jp/articles/386036"
 lang: ja
 ---
 
-Sangetsu (8130) reported record first-half sales and profits for the year to March 2027 and raised its full-year forecast to sales of ¥217.0 billion, operating profit of ¥21.5 billion and net profit attributable to owners of ¥16.0 billion. The May plan had left Middle East cost effects out as not reasonably estimable; the revision reflects first-half progress and segment outlooks on stated assumptions. Against the initial plan, domestic interiors was revised up, domestic exteriors was unchanged and the overseas segment was revised down. The annual dividend forecast was held at ¥155 at the interim stage, to be judged again towards the year-end.
+サンゲツ（8130）は2027年3月期上期に過去最高の売上高と利益を計上し、通期予想を売上高2170億円、営業利益215億円、親会社株主に帰属する当期純利益160億円に引き上げた。5月の計画では中東情勢によるコスト影響を合理的に見積もれないとして織り込んでいなかった。今回の修正は、上期の進捗と、示された前提に基づく各セグメントの見通しを反映している。当初計画に対し、国内インテリア事業は上方修正、国内エクステリア事業は据え置き、海外事業は下方修正となった。年間配当予想は中間段階では155円に据え置き、期末に向けて改めて判断する。
 
-**Why it matters:** The raise is carried by one segment: domestic interiors was lifted while overseas was cut, so the full-year figure depends on that segment holding its first-half pace.
+**なぜ重要か：** 上方修正を担っているのは1つのセグメントだけである。国内インテリア事業が引き上げられた一方で海外事業は引き下げられたため、通期の数字は国内インテリア事業が上期のペースを維持できるかにかかっている。
 
-Source: Sangetsu via Logmi Finance · 25 Nov 2026 briefing — [original article](https://finance.logmi.jp/articles/386036)
-
----
-
-**Sangetsu将全年销售额预期上调至2170亿日元**
-
-Sangetsu（8130）将截至2027年3月的全年销售额预期上调至2170亿日元，营业利润为215亿日元，净利润为160亿日元。上半年销售额和各项利润均创历史新高。与最初计划相比，国内室内装饰部门上调，国内室外部门维持不变，海外部门下调。
+出典：サンゲツ（ログミーファイナンス経由）2026年11月25日の説明会 — [元記事](https://finance.logmi.jp/articles/386036)

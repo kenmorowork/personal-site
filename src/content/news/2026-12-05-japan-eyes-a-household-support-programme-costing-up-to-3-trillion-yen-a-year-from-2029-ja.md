@@ -1,20 +1,14 @@
 ---
-title: "Japan eyes a household support programme costing up to ¥3 trillion a year from 2029"
+title: "政府、2029年から年最大3兆円の家計支援制度を検討"
 date: 2026-12-05
 sector: "Macro & Policy"
-summary: "Japan's government is considering an income-linked support programme for low- and middle-income households costing ¥2.5 trillion to nearly ¥3 trillion a year, the Nikkei reported. The programme, planned for 2029, would pay up to ¥100,000 a year per worker plus ¥40,000 per child, covering about 34 million workers, and would become the permanent successor to the planned two-year cut in the food consumption tax."
+summary: "日本政府は、低・中所得世帯を対象に年2兆5000億円から3兆円近くを要する所得連動型の支援制度を検討していると日本経済新聞が報じた。2029年導入予定の同制度は、就労者1人当たり年最大10万円に加え、子ども1人当たり4万円を支給し、約3400万人の就労者を対象とする。食料品の消費税を2年間引き下げる計画の恒久的な後継制度と位置づけられる。"
 externalUrl: "https://www.reuters.com/markets/asia/japan-eyes-household-support-programme-up-188-billion-year-nikkei-says-2026-12-05/"
 lang: ja
 ---
 
-Japan's government is considering an income-linked support programme for low- and middle-income households costing from ¥2.5 trillion to nearly ¥3 trillion a year ($15.7 billion to nearly $18.8 billion), the Nikkei reported. The programme, to be introduced in 2029, would provide up to ¥100,000 a year per worker and an additional ¥40,000 per child. It would cover about 34 million workers, or 60% of Japan's workforce, with eligibility beginning at annual income of around ¥560,000 and tapering off to a maximum of about ¥4.8 million. The programme is intended to become the permanent successor to relief from the planned cut in the consumption tax on food to 1% from 8%, due to take effect in April 2027 for two years; that cut is estimated to forgo ¥4.3 trillion a year in tax revenue. Ahead of the full programme, the government plans advance payments of up to ¥25,000 a year per worker and ¥5,000 per child in fiscal 2027 and 2028. The Prime Minister's Office could not be reached for comment.
+日本政府は、低・中所得世帯を対象に年2兆5000億円から3兆円近く（157億ドルから188億ドル近く）を要する所得連動型の支援制度を検討していると日本経済新聞が報じた。2029年に導入する同制度は、就労者1人当たり年最大10万円に加え、子ども1人当たり4万円を支給する。対象は約3400万人の就労者で、日本の労働力の60%に当たる。支給対象は年収約56万円から始まり、上限の約480万円にかけて逓減する。同制度は、食料品の消費税を8%から1%に引き下げる措置（2027年4月から2年間実施予定）の救済策を恒久的に引き継ぐものと位置づけられる。この減税による税収減は年4兆3000億円と見積もられている。本格導入に先立ち、政府は2027年度と2028年度に就労者1人当たり年最大2万5000円、子ども1人当たり5000円の先行給付を計画している。首相官邸からはコメントを得られなかった。
 
-**Why it matters:** The programme would cost less than the ¥4.3 trillion tax cut it replaces while targeting about 60% of workers — a permanent, income-linked design rather than a temporary price measure.
+**なぜ重要か：** 同制度は、置き換える4兆3000億円の減税より低コストでありながら、就労者の約60%を対象とする。一時的な物価対策ではなく、恒久的な所得連動型の設計である。
 
-Source: Reuters · 5 Dec 2026 — [original article](https://www.reuters.com/markets/asia/japan-eyes-household-support-programme-up-188-billion-year-nikkei-says-2026-12-05/)
-
----
-
-**日本考虑推出每年最高约3万亿日元的家庭收入支持计划，拟于2029年实施**
-
-据日经报道，日本政府正考虑推出与收入挂钩的低收入和中等收入家庭支持计划，每年成本为2.5万亿至近3万亿日元。该计划拟于2029年实施，每位劳动者每年最高可获10万日元，每个孩子另加4万日元，覆盖约3,400万劳动者，并将成为食品消费税减税的永久替代措施。
+出典：ロイター・2026年12月5日 — [元記事](https://www.reuters.com/markets/asia/japan-eyes-household-support-programme-up-188-billion-year-nikkei-says-2026-12-05/)

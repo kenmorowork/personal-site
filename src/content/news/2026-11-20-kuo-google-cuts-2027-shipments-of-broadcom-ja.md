@@ -1,30 +1,14 @@
 ---
-title: "Kuo: Google cuts 2027 shipments of Broadcom-designed TPU 8i by about 1 million units, roughly 20%, and plans more MediaTek-designed TPU 8t"
+title: "クオ氏：グーグル、ブロードコム設計のTPU 8iの2027年出荷を約100万個（約20%）削減、メディアテック設計のTPU 8tを増やす計画"
 date: 2026-11-20
 sector: "Semiconductors"
-summary: "TF International analyst Ming-Chi Kuo's industry survey, posted on X on 20 November, puts the cut mainly in the higher-priced 8i Max (Whalefish); the size of the offsetting 8t increase is not final."
+summary: "TFインターナショナルのアナリスト、ミンチー・クオ（郭明錤）氏が11月20日にXに投稿した業界調査によると、削減は主に高価格の8i Max（Whalefish）に集中している。相殺する8tの増加幅はまだ確定していない。"
 externalUrl: "https://www.barrons.com/articles/broadcom-stock-google-ai-chips-e75d888d"
 lang: ja
 ---
 
-TF International analyst Ming-Chi Kuo's industry survey, posted on X on 20 November, puts the cut mainly in the higher-priced 8i Max (Whalefish); the size of the offsetting 8t increase is not final. Broadcom fell about 11% on Friday; neither Google nor Broadcom has commented, and Broadcom reports fiscal Q4 results on 9 December (Barron's, 2026-11-20; analyst survey, not a company disclosure).
+TFインターナショナルのアナリスト、ミンチー・クオ（郭明錤）氏が11月20日にXに投稿した業界調査によると、削減は主に高価格の8i Max（Whalefish）に集中している。相殺する8tの増加幅はまだ確定していない。ブロードコム株は金曜に約11%下落した。グーグルとブロードコムはいずれもコメントしておらず、ブロードコムは12月9日に第4四半期決算を発表する（バロンズ、2026年11月20日。会社開示ではなくアナリストの調査による）。
 
-**Why it matters:** A roughly 20% cut to 2027 TPU 8i shipments, concentrated in the higher-priced 8i Max and offset by an unquantified 8t increase, shifts the Google ASIC mix between Broadcom and MediaTek; Broadcom's fiscal Q4 results on 9 December are the next checkpoint.
+**なぜ重要か：** 2027年のTPU 8i出荷の約20%削減は、高価格の8i Maxに集中し、規模未定の8t増加で相殺されるもので、グーグルのASICにおけるブロードコムとメディアテックの比率を動かす。次のチェックポイントは12月9日のブロードコム第4四半期決算である。
 
-Source: Barron's · 20 Nov 2026 — [original article](https://www.barrons.com/articles/broadcom-stock-google-ai-chips-e75d888d)
-
-
-
----
-
-
-
-**郭明錤：谷歌将2027年博通设计TPU 8i出货量削减约100万颗、约20%，并计划增加联发科设计的TPU 8t**
-
-
-
-天风国际分析师郭明錤11月20日在X上发布的产业调查显示，削减主要集中在价格较高的8i Max（Whalefish）；联发科8t的增量规模尚未确定。博通股价周五下跌约11%；谷歌与博通均未置评，博通将于12月9日公布财年第四季度业绩（Barron's，2026-11-20；为分析师调查，非公司披露）。
-
-
-
-2027年TPU 8i出货量削减约20%、且集中于价格较高的8i Max，8t的对冲增量尚未量化，谷歌ASIC订单在博通与联发科之间的配比正在变化；博通12月9日的财年第四季度业绩是下一个检验点。
+出典：バロンズ・2026年11月20日 — [元記事](https://www.barrons.com/articles/broadcom-stock-google-ai-chips-e75d888d)

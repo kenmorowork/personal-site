@@ -1,7 +1,7 @@
 ---
 title: "SemiAnalysis: SpaceX's Memphis campus to reach 2.4GW of IT capacity by end-2026 — six times January, with a 300MW-plus power gap to close"
 date: 2026-11-14
-sector: "AIDC / Neocloud"
+sector: "AI & Data Centres"
 summary: "SemiAnalysis estimates SpaceX's Memphis–Mississippi AI campus will grow from 0.4GW of IT capacity in January 2026 to 2.4GW by year-end across five sites (X thread, 14 Nov 2026; estimates from its paid datacentre model, satellite imagery and local filings — SpaceX does not publish site capacity)."
 externalUrl: "https://fourweekmba.com/ai-semianalysis-spacex-memphis-campus-to-hit-2-4gw-6x-january/"
 lang: en

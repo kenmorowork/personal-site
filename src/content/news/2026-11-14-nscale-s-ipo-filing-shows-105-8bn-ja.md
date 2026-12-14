@@ -1,30 +1,14 @@
 ---
-title: "Nscale's IPO filing shows $105.8bn of take-or-pay contracts — against only about 50,000 GPUs actually operating"
+title: "Nscale、IPO申請書で1058億ドルのテイク・オア・ペイ契約を開示　実際に稼働するGPUは約5万基にとどまる"
 date: 2026-11-14
-sector: "AIDC / Neocloud"
-summary: "UK AI cloud builder Nscale's IPO filing, summarised in Sina Finance's WhiteLine Daily (14 Nov 2026), shows about 50,000 GPUs operating — double the roughly 25,000 at end-August — against operating-plus-contracted capacity of about 461,000 GPUs (about 1.37GW), with take-or-pay contracts totalling…"
+sector: "AI & Data Centres"
+summary: "英国のAIクラウド事業者Nscaleの上場申請書を新浪財経のWhiteLine Daily（2026年11月14日）が要約したところ、稼働中のGPUは約5万基で8月末の約2万5000基から倍増した。稼働分と契約分を合わせた容量は約46万1000基（約1.37GW）で、テイク・オア・ペイ契約の総額は1058億ドルに上る。"
 externalUrl: "https://www.sohu.com/a/1101609232_122014422"
 lang: ja
 ---
 
-UK AI cloud builder Nscale's IPO filing, summarised in Sina Finance's WhiteLine Daily (14 Nov 2026), shows about 50,000 GPUs operating — double the roughly 25,000 at end-August — against operating-plus-contracted capacity of about 461,000 GPUs (about 1.37GW), with take-or-pay contracts totalling $105.8bn. The same daily confirms Applied Materials' record Q4 revenue of $10.41bn, up 53% y/y, already carried on this board on 13 Nov.
+英国のAIクラウド事業者Nscaleの上場申請書を新浪財経のWhiteLine Daily（2026年11月14日）が要約したところ、稼働中のGPUは約5万基で、8月末の約2万5000基から倍増した。稼働分と契約分を合わせた容量は約46万1000基（約1.37GW）で、テイク・オア・ペイ契約の総額は1058億ドルに上る。同紙はアプライド・マテリアルズの第4四半期売上高が前年比53%増の104億1000万ドルと過去最高だったことも確認しており、これはこのボードで11月13日にすでに取り上げている。
 
-**Why it matters:** The neocloud question in one ratio: contracted GPUs are about nine times operating GPUs, so delivery pace — power, buildings, chips — is the whole investment case, as with CoreWeave and Nebius on this board.
+**なぜ重要か：** ネオクラウドの論点は1つの比率に集約される。契約GPUは稼働GPUの約9倍であり、電力・建屋・チップといった引き渡しのペースが投資ストーリーのすべてである。このボードで扱ったコアウィーブやネビウスと同じ構図である。
 
-Source: WhiteLine Daily via Sohu / Sina Finance · 14 Nov 2026 — [original article](https://www.sohu.com/a/1101609232_122014422)
-
-
-
----
-
-
-
-**Nscale的IPO文件显示照付不议合同总额1,058亿美元——而实际运营的GPU只有约5万块**
-
-
-
-据新浪财经《白线日报》（2026年11月14日）对英国AI云厂商Nscale的IPO文件的梳理，该公司实际运营的GPU约5万块，较8月底的约2.5万块翻倍；而运营加已签约容量约为46.1万块GPU（约1.37GW），照付不议合同总额达1,058亿美元。同一日报确认应用材料第四季度营收创纪录达104.1亿美元、同比增长53%，该消息已于11月13日载于本看板。
-
-
-
-新云厂商的问题浓缩为一个比率：已签约GPU约为实际运营的九倍，因此交付速度——电力、厂房、芯片——就是全部投资逻辑，与本看板的CoreWeave和Nebius相同。
+出典：WhiteLine Daily（捜狐／新浪財経経由）、2026年11月14日 — [元記事](https://www.sohu.com/a/1101609232_122014422)

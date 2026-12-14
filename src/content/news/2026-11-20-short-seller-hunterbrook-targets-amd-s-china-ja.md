@@ -1,30 +1,14 @@
 ---
-title: "Short seller Hunterbrook targets AMD's China exposure; shares fell nearly 9% intraday"
+title: "空売り投資家ハンターブルック、AMDの中国エクスポージャーを標的に　株価は一時9%近く下落"
 date: 2026-11-20
 sector: "Semiconductors"
-summary: "The short report alleges entity-listed IEIT Systems built at least six AMD firmware updates after its March 2025 listing, and puts AMD's 2025 China + Hong Kong revenue at $7.75bn, 22% of the $34.6bn total; AMD denies any non-compliance."
+summary: "空売りリポートは、エンティティーリストに掲載されたIEIT Systemsが2025年3月の掲載後に少なくとも6回AMDのファームウエア更新を構築したと主張し、AMDの2025年の中国・香港向け売上高を77億5000万ドルと試算した。これは総売上高346億ドルの22%にあたる。AMDは規制違反を否定している。"
 externalUrl: "https://technews.tw/"
 lang: ja
 ---
 
-The short report alleges entity-listed IEIT Systems built at least six AMD firmware updates after its March 2025 listing, and puts AMD's 2025 China + Hong Kong revenue at $7.75bn, 22% of the $34.6bn total; AMD denies any non-compliance. The claims are allegations from a disclosed short position, not a regulatory finding.
+空売りリポートは、エンティティーリストに掲載されたIEIT Systemsが2025年3月の掲載後に少なくとも6回AMDのファームウエア更新を構築したと主張し、AMDの2025年の中国・香港向け売上高を77億5000万ドルと試算した。これは総売上高346億ドルの22%にあたる。AMDは規制違反を否定している。これらは空売りポジションを開示した投資家による主張であり、規制当局の認定ではない。
 
-**Why it matters:** These are allegations from a disclosed short position, not a regulatory finding — but the size put on AMD's China exposure (22% of revenue) makes the entity-list compliance question one investors now have to price.
+**なぜ重要か：** これらは空売りポジションを開示した投資家による主張であり、規制当局の認定ではない。ただ、AMDの中国エクスポージャーとして示された規模（売上高の22%）は大きく、エンティティーリスト順守の問題は投資家が株価に織り込まざるを得ない論点となった。
 
-Source: TechNews Taiwan · 20 Nov 2026 — [original article](https://technews.tw/)
-
-
-
----
-
-
-
-**做空机构Hunterbrook狙击AMD中国业务敞口，股价盘中重挫近9%**
-
-
-
-报告指控已被列入实体清单的浪潮信息（IEIT）在2025年3月列入后仍至少六次将AMD固件纳入更新，并称AMD 2025年中国及香港收入为77.5亿美元、占346亿美元总收入的22%；AMD否认存在违规。以上为做空方的指控，并非监管结论。
-
-
-
-以上为已披露空头头寸方的指控，并非监管结论——但报告给AMD中国敞口定出的规模（占收入22%）使实体清单合规问题成为投资者必须计价的因素。
+出典：TechNews（台湾）、2026年11月20日 — [元記事](https://technews.tw/)

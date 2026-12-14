@@ -1,20 +1,14 @@
 ---
-title: "DISCO built two tools for 300mm silicon carbide wafers"
+title: "ディスコ、300mm炭化ケイ素ウエハー向けの装置2機種を開発"
 date: 2026-12-09
 sector: "Semiconductors"
-summary: "DISCO (6146) has developed the DAP8161 automatic polisher and the DKL7460 laser saw for 300mm silicon carbide wafers. Both will be shown at SEMICON Japan on 9–11 December, with sales planned after April 2027."
+summary: "ディスコ（6146）は、300mm炭化ケイ素（SiC）ウエハー向けの自動研磨装置DAP8161とレーザーソーDKL7460を開発した。両機種は12月9〜11日のSEMICON Japanに出展し、2027年4月以降に販売を始める予定である。"
 externalUrl: "https://www.powersemiconductorsweekly.com/2026/12/03/disco-develops-polishing-and-laser-slicing-equipment-for-300-mm-sic-wafer-manufacturing/"
 lang: ja
 ---
 
-DISCO announced on 3 December the DAP8161, an automatic polisher for chemical mechanical polishing of 300mm silicon carbide and other compound wafers, and the DKL7460, a laser saw supporting its KABRA ingot-slicing process with a next-generation laser head for thinner separation layers and more wafers per ingot. Both systems will be exhibited at SEMICON Japan on 9–11 December at Tokyo Big Sight. The company is accepting test-cut requests, and sales are planned after April 2027.
+ディスコは12月3日、300mmの炭化ケイ素（SiC）などの化合物ウエハーを化学機械研磨（CMP）する自動研磨装置DAP8161と、同社のインゴットスライス工法KABRAに対応するレーザーソーDKL7460を発表した。DKL7460は次世代レーザーヘッドを搭載し、剥離層を薄くしてインゴット1本当たりのウエハー取れ数を増やす。両機種は12月9〜11日に東京ビッグサイトで開かれるSEMICON Japanに出展される。同社はテストカットの依頼を受け付けており、2027年4月以降に販売を始める予定である。
 
-**Why it matters:** Two dedicated tools at once for the same 300mm silicon carbide transition show the equipment layer moving with the wafer diameter shift in power semiconductors.
+**なぜ重要か：** 同じ300mm炭化ケイ素への移行に向けて専用装置を2機種同時に投入したことは、パワー半導体のウエハー大口径化に合わせて装置のレイヤーも動いていることを示している。
 
-Source: Power Semiconductors Weekly · 3 Dec 2026 — [original article](https://www.powersemiconductorsweekly.com/2026/12/03/disco-develops-polishing-and-laser-slicing-equipment-for-300-mm-sic-wafer-manufacturing/)
-
----
-
-**DISCO推出两款300mm碳化硅晶圆设备**
-
-DISCO开发了用于300mm碳化硅晶圆的自动研磨装置DAP8161和激光锯DKL7460，将于12月9日至11日在SEMICON Japan展出，计划2027年4月后开始销售。
+出典：Power Semiconductors Weekly・2026年12月3日 — [元記事](https://www.powersemiconductorsweekly.com/2026/12/03/disco-develops-polishing-and-laser-slicing-equipment-for-300-mm-sic-wafer-manufacturing/)

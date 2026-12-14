@@ -1,20 +1,14 @@
 ---
-title: "Inaba Denki Sangyo (9934) sets a ¥4.5bn buyback and lifts the annual dividend to ¥105"
+title: "因幡電機産業（9934）、45億円の自社株買いを決定　年間配当は105円に増配"
 date: 2026-11-30
-sector: "Power & Optics"
-summary: "Inaba Denki Sangyo will buy back up to 1.7 million shares (1.5%) for up to ¥4.5bn between 1 December 2026 and 31 March 2027, including a ¥1.09bn ToSTNeT-3 tranche on 1 December. The year-end dividend rises to ¥65 including a ¥20 special dividend, taking the annual payout to ¥105, a sixth straight increase."
+sector: "Power & Energy"
+summary: "因幡電機産業は、最大170万株（1.5%）を上限45億円で2026年12月1日から2027年3月31日まで買い付ける。このうち10億9000万円分は12月1日にToSTNeT-3で取得する。期末配当は20円の特別配当を含めて65円に引き上げ、年間配当は105円となり、6期連続の増配となる。"
 externalUrl: "https://filingreader.com/news-wire/tokyo/2026-11-30/inaba-denki-sangyo-raises-dividend-and-announces-share-buyback"
 lang: ja
 ---
 
-Inaba Denki Sangyo will buy back up to 1.7 million shares (1.5%) for up to ¥4.5bn between 1 December 2026 and 31 March 2027, including a ¥1.09bn ToSTNeT-3 tranche on 1 December. The year-end dividend rises to ¥65 including a ¥20 special dividend, taking the annual payout to ¥105, a sixth straight increase.
+因幡電機産業は、最大170万株（1.5%）を上限45億円で2026年12月1日から2027年3月31日まで買い付ける。このうち10億9000万円分は12月1日にToSTNeT-3で取得する。期末配当は20円の特別配当を含めて65円に引き上げ、年間配当は105円となり、6期連続の増配となる。
 
-**Why it matters:** A quarter of the buyback ceiling is executed through ToSTNeT-3 on the first morning, before the open-market period starts.
+**なぜ重要か：** 自社株買いの上限額の4分の1が、市場買付の期間が始まる前の初日朝にToSTNeT-3で実行される。
 
-Source: TDnet disclosure via FilingReader · 30 Nov 2026 — [original article](https://filingreader.com/news-wire/tokyo/2026-11-30/inaba-denki-sangyo-raises-dividend-and-announces-share-buyback)
-
----
-
-**因幡电产（9934）推出45亿日元回购，全年股息升至105日元**
-
-因幡电产将于2026年12月1日至2027年3月31日回购至多170万股（占1.5%），金额上限45亿日元，其中12月1日早盘通过ToSTNeT-3执行10.9亿日元。期末股息提高至65日元，包括20日元特别股息，全年股息达到105日元，连续第六年增加。
+出典：TDnet開示（FilingReader経由）・2026年11月30日 — [元記事](https://filingreader.com/news-wire/tokyo/2026-11-30/inaba-denki-sangyo-raises-dividend-and-announces-share-buyback)

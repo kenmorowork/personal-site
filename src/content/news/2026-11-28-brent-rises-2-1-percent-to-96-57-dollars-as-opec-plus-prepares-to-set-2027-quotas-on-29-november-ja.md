@@ -1,20 +1,14 @@
 ---
-title: "Brent rises 2.1% to $96.57 as OPEC+ prepares to set 2027 quotas on 29 November, with MUFG seeing $88.75 for 2027"
+title: "ブレント原油は2.1%高の96.57ドル　OPECプラスが11月29日に2027年の生産枠を決定へ、MUFGは2027年を88.75ドルと予想"
 date: 2026-11-28
-sector: "Energy"
-summary: "Brent crude rose 2.1% to $96.57 a barrel, up about 8% in three sessions, with WTI close to $86, as OPEC+ ministers prepare to set 2027 quotas on 29 November with about 2 million barrels a day of cuts in place. MUFG forecasts Brent to average $88.75 in 2027, down from $93 in 2026."
+sector: "Power & Energy"
+summary: "ブレント原油は2.1%上昇して1バレル96.57ドルとなり、3営業日で約8%上昇した。WTIは86ドル近辺である。OPECプラスの閣僚は日量約200万バレルの減産を維持したまま、11月29日に2027年の生産枠を決める準備を進めている。三菱UFJフィナンシャル・グループ（MUFG）は、ブレントの2027年の平均を88.75ドルと予想しており、2026年の93ドルから低下するとみている。"
 externalUrl: "https://hangingcontext.com/stories/2026-11-27/opec-plus-meets-surplus-waits-2027/"
 lang: ja
 ---
 
-Brent crude rose 2.1% to $96.57 a barrel, up about 8% in three sessions, with WTI close to $86, as OPEC+ ministers prepare to set 2027 quotas on 29 November with about 2 million barrels a day of cuts in place. MUFG forecasts Brent to average $88.75 in 2027, down from $93 in 2026.
+ブレント原油は2.1%上昇して1バレル96.57ドルとなり、3営業日で約8%上昇した。WTIは86ドル近辺である。OPECプラスの閣僚は日量約200万バレルの減産を維持したまま、11月29日に2027年の生産枠を決める準備を進めている。三菱UFJフィナンシャル・グループ（MUFG）は、ブレントの2027年の平均を88.75ドルと予想しており、2026年の93ドルから低下するとみている。
 
-**Why it matters:** Brent is up 8% in three sessions into a quota meeting whose bank forecasts point lower for 2027, so the premium is event risk.
+**なぜ重要か：** ブレントは生産枠を決める会合を前に3営業日で8%上昇したが、銀行の予想は2027年の下落を示している。したがって、上乗せ分はイベントリスクである。
 
-Source: Hanging Context / MUFG · 27 Nov 2026 — [original article](https://hangingcontext.com/stories/2026-11-27/opec-plus-meets-surplus-waits-2027/)
-
----
-
-**布伦特原油上涨2.1%至每桶96.57美元，OPEC+将于11月29日制定2027年配额**
-
-布伦特原油上涨2.1%至每桶96.57美元，三个交易日累计上涨约8%，WTI接近每桶86美元。OPEC+部长将于11月29日制定2027年配额，目前约200万桶/日的减产仍在实施。三菱日联预计2027年布伦特均价为88.75美元，低于2026年的93美元。
+出典：Hanging Context／MUFG、2026年11月27日 — [元記事](https://hangingcontext.com/stories/2026-11-27/opec-plus-meets-surplus-waits-2027/)

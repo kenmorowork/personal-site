@@ -1,7 +1,7 @@
 ---
 title: "Daifuku raises its full-year guide and adds a ¥40bn buyback — 9M sales ¥553.8bn, +13.9%"
 date: 2026-11-11
-sector: "AIDC / Neocloud"
+sector: "AI & Data Centres"
 summary: "Daifuku (6383) reported the nine months to September on 11 Nov: sales ¥553.78bn, +13.9% y/y; operating profit ¥83.49bn, +11.0%; net profit ¥63.28bn, +8.2%."
 externalUrl: "https://www.daifuku.com/ir/policy/message/"
 lang: en

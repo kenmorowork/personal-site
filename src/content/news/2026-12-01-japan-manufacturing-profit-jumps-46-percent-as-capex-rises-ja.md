@@ -1,20 +1,14 @@
 ---
-title: "Japan's manufacturing profit jumps 46.1% in July-September as capex rises 5.4%"
+title: "日本の製造業利益、7〜9月期は46.1%増――設備投資は5.4%増"
 date: 2026-12-01
 sector: "Macro & Policy"
-summary: "Ministry of Finance data show manufacturing recurring profit rose 46.1% year on year to ¥14.61tn in July-September, the second-highest on record, while all-industry capital spending rose 5.4% to ¥14.55tn for a seventh straight increase. Non-manufacturing profit fell 7.5%, its first decline in 23 quarters."
+summary: "財務省のデータによると、7〜9月期の製造業の経常利益は前年同期比46.1%増の14兆6100億円で過去2番目の高水準となり、全産業の設備投資は5.4%増の14兆5500億円と7四半期連続で増加した。非製造業の経常利益は7.5%減と、23四半期ぶりに減少した。"
 externalUrl: "https://www.reuters.com/markets/asia/japan-q3-corporate-capex-up-54-yy-finance-ministry-says-2026-11-30/"
 lang: ja
 ---
 
-Ministry of Finance data show manufacturing recurring profit rose 46.1% year on year to ¥14.61tn in July-September, the second-highest on record, while all-industry capital spending rose 5.4% to ¥14.55tn for a seventh straight increase. Manufacturing sales hit a record ¥126.54tn, while non-manufacturing profit fell 7.5%, its first decline in 23 quarters.
+財務省のデータによると、7〜9月期の製造業の経常利益は前年同期比46.1%増の14兆6100億円で過去2番目の高水準となり、全産業の設備投資は5.4%増の14兆5500億円と7四半期連続で増加した。製造業の売上高は過去最高の126兆5400億円となった一方、非製造業の経常利益は7.5%減と、23四半期ぶりに減少した。
 
-**Why it matters:** The profit and investment gains are concentrated in manufacturing, led by semiconductor and data-centre spending, while services profit falls for the first time since 2020.
+**なぜ重要か：** 利益と投資の伸びは、半導体とデータセンター関連の支出を中心とする製造業に集中しており、サービス業の利益は2020年以来初めて減少した。
 
-Source: Ministry of Finance via Reuters · 1 Dec 2026 — [original article](https://www.reuters.com/markets/asia/japan-q3-corporate-capex-up-54-yy-finance-ministry-says-2026-11-30/)
-
----
-
-**日本制造业利润7—9月大增46.1%，设备投资增长5.4%**
-
-日本财务省数据显示，7—9月制造业经常利润同比增长46.1%，达到14.61万亿日元，为历史第二高。全行业设备投资增长5.4%，达到14.55万亿日元，连续第七个季度增长。制造业销售额达到126.54万亿日元，创历史新高。非制造业经常利润则下降7.5%，为23个季度以来首次下降。
+出典：財務省（ロイター経由）・2026年12月1日 — [元記事](https://www.reuters.com/markets/asia/japan-q3-corporate-capex-up-54-yy-finance-ministry-says-2026-11-30/)

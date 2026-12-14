@@ -2,6 +2,7 @@
 // shown (labels, names, number format); the content files are untouched.
 import companyMeta from '../data/company-meta.json';
 import type { Lang } from '../data/site';
+import { NEWS_SECTORS, toCanonicalSector } from '../data/news-sectors';
 
 type Meta = Record<string, { nameJa?: string }>;
 const META = companyMeta as Meta;
@@ -26,24 +27,6 @@ export const companyName = (name: string, lang: Lang): string => {
   if (name.startsWith('Global Markets')) return '週次マーケットレポート';
   const ja = META[companySlug(name)]?.nameJa;
   return ja ? ja.replace(/^株式会社\s*|\s*株式会社$/g, '') : name;
-};
-
-const NEWS_JA: Record<string, string> = {
-  Semiconductors: '半導体',
-  'Macro & Policy': 'マクロ・政策',
-  'AIDC / Neocloud': 'AIデータセンター',
-  'AI data centres': 'AIデータセンター',
-  'AI Data Centres': 'AIデータセンター',
-  'AI & Semiconductors': 'AI・半導体',
-  'Power & Optics': '電力・光',
-  'China / Taiwan': '中国・台湾',
-  'Heavy Equipment': '重機・設備',
-  Robotics: 'ロボティクス',
-  Markets: '市場',
-  Services: 'サービス',
-  'Consumer & Retail': '消費・小売',
-  Machinery: '機械',
-  'Telecom & Media': '通信・メディア',
 };
 
 const SECTOR_JA: Record<string, string> = {
@@ -81,7 +64,11 @@ const SECTOR_JA: Record<string, string> = {
   'Construction & Mining Equipment': '建設・鉱山機械',
 };
 
-export const newsSector = (s: string, lang: Lang) => (lang === 'ja' ? (NEWS_JA[s] ?? s) : s);
+export const newsSector = (s: string, lang: Lang) => {
+  const c = toCanonicalSector(s);
+  if (!c) return s;
+  return lang === 'ja' ? NEWS_SECTORS[c] : c;
+};
 export const reportSector = (s: string, lang: Lang) => (lang === 'ja' ? (SECTOR_JA[s] ?? s) : s);
 
 /** Kinds of analyst report, read from the company line of each entry. */

@@ -1,30 +1,14 @@
 ---
-title: "Ebara (6361) Q3 operating profit +69.0% y/y in the single quarter; full-year guide held, ¥5bn buyback"
+title: "荏原製作所（6361）、7〜9月期単独の営業利益は前年同期比69.0%増――通期予想は据え置き、50億円の自社株買い"
 date: 2026-11-13
 sector: "Semiconductors"
-summary: "Ebara's July–September operating profit rose 69.0% y/y, helped by semiconductor-related demand (CMP and dry vacuum pumps), while the full-year guide was left unchanged and a buyback of up to ¥5bn was announced. Hirata (6258) also raised its full-year ordinary profit guide by 23.6% the same day."
+summary: "荏原製作所の7〜9月期の営業利益は、半導体関連需要（CMP装置とドライ真空ポンプ）に支えられて前年同期比69.0%増となった。一方で通期予想は据え置き、上限50億円の自社株買いを発表した。同日、平田機工（6258）も通期の経常利益予想を23.6%引き上げた。"
 externalUrl: "https://kabukarin.net/fiscal/11451/"
 lang: ja
 ---
 
-Ebara's July–September operating profit rose 69.0% y/y, helped by semiconductor-related demand (CMP and dry vacuum pumps), while the full-year guide was left unchanged and a buyback of up to ¥5bn was announced. Hirata (6258) also raised its full-year ordinary profit guide by 23.6% the same day.
+荏原製作所の7〜9月期の営業利益は、半導体関連需要（CMP装置とドライ真空ポンプ）に支えられて前年同期比69.0%増となった。一方で通期予想は据え置き、上限50億円の自社株買いを発表した。同日、平田機工（6258）も通期の経常利益予想を23.6%引き上げた。
 
-**Why it matters:** Semiconductor process demand (CMP and dry vacuum pumps) drove a +69.0% single-quarter profit rise while the full-year guide was held — that conservatism, plus Hirata's same-day raise, marks the breadth of equipment demand.
+**なぜ重要か：** 半導体プロセス向けの需要（CMP装置とドライ真空ポンプ）が四半期単独で69.0%の増益をもたらしたにもかかわらず、通期予想は据え置かれた。この保守的な姿勢と、同日の平田機工の上方修正は、装置需要の広がりを示している。
 
-Source: Kabukarin · 13 Nov 2026 (13 Nov disclosures) — [original article](https://kabukarin.net/fiscal/11451/)
-
-
-
----
-
-
-
-**荏原制作所（6361）三季度单季营业利润同比+69.0%，全年指引维持不变并宣布50亿日元回购**
-
-
-
-荏原制作所7–9月单季营业利润同比增长69.0%，受益于半导体相关需求（CMP设备与干式真空泵），全年指引维持不变，并宣布最高50亿日元回购。同日，平田机工（6258）也将全年经常利润指引上调23.6%。
-
-
-
-半导体工艺需求（CMP设备与干式真空泵）推动单季利润增长69.0%，而全年指引维持不变——这份保守加上平田机工同日上调，显示出设备需求的广度。
+出典：Kabukarin・2026年11月13日（11月13日開示分） — [元記事](https://kabukarin.net/fiscal/11451/)

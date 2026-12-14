@@ -1,20 +1,14 @@
 ---
-title: "Green Energy lifted its record profit forecast by 3.2%"
+title: "グリーンエナジー＆カンパニー、最高益予想を3.2%上方修正"
 date: 2026-12-08
-sector: "Energy"
-summary: "Green Energy & Company (1436) reported first-half ordinary profit of ¥700 million, 2.9 times the year-earlier level, and raised its full-year forecast from ¥1.55 billion to ¥1.6 billion. That is a 55.5% rise on last year's ¥1.02 billion."
+sector: "Power & Energy"
+summary: "グリーンエナジー＆カンパニー（1436）の上期経常利益は7億円と前年同期の2.9倍になり、通期予想を15億5000万円から16億円に引き上げた。前期の10億2000万円に対して55.5%の増加となる。"
 externalUrl: "https://finance.yahoo.co.jp/news/detail/d8d3d2fee306b47020c1a0cd57d02a7d5e2fdfb4"
 lang: ja
 ---
 
-Green Energy & Company reported first-half (May to October) ordinary profit of ¥700 million, 2.9 times the year-earlier level, alongside its second-quarter results on 8 December. The company raised its full-year ordinary profit forecast by 3.2%, from ¥1.55 billion to ¥1.6 billion, which is a 55.5% rise on last year's ¥1.02 billion and extends a forecast for the first record profit in 12 years.
+グリーンエナジー＆カンパニーは12月8日、第2四半期決算とあわせて上期（5～10月）の経常利益が7億円と前年同期の2.9倍になったと発表した。通期の経常利益予想は15億5000万円から16億円へ3.2%引き上げた。前期の10億2000万円に対して55.5%の増加で、12期ぶりの最高益更新予想をさらに上乗せした。
 
-**Why it matters:** A first half at 2.9 times last year against a full-year forecast raised by only 3.2% leaves the second-half assumption conservative on its face.
+**なぜ重要か：** 上期が前年の2.9倍だったのに対し、通期予想の引き上げは3.2%にとどまっており、下期の前提は見かけ上保守的である。
 
-Source: Kabutan via Yahoo Finance Japan · 8 Dec 2026 — [original article](https://finance.yahoo.co.jp/news/detail/d8d3d2fee306b47020c1a0cd57d02a7d5e2fdfb4)
-
----
-
-**Green Energy将创纪录利润预测上调3.2%**
-
-Green Energy & Company（1436）上半年经常利润为7亿日元，约为去年同期的2.9倍，并将全年预测从15.5亿日元上调至16亿日元。这比去年增长55.5%，延续了12年来首次创纪录利润的预测。
+出典：株探（Yahoo!ファイナンス経由）2026年12月8日 — [元記事](https://finance.yahoo.co.jp/news/detail/d8d3d2fee306b47020c1a0cd57d02a7d5e2fdfb4)

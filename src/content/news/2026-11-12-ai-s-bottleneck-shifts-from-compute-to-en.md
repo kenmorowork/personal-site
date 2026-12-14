@@ -1,7 +1,7 @@
 ---
 title: "AI's bottleneck shifts from compute to power — electronica panel sees power semiconductors as the next shortage"
 date: 2026-11-12
-sector: "Power & Optics"
+sector: "Power & Energy"
 summary: "At the opening panel of electronica 2026 in Munich on 10 Nov, industry leaders agreed that the primary bottleneck in AI is shifting from computing power to energy delivery, and the European supply chain sees power semiconductors as the next shortage, Digitimes reported on 12 Nov."
 externalUrl: "http://www.digitimes.com/news/a20261112PD214/2026-panel-supply-chain-power-semiconductors-data.html"
 lang: en

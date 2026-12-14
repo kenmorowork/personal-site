@@ -1,30 +1,14 @@
 ---
-title: "Nvidia unveils Vera CPU rack-scale platform for scientific computing at SC26"
+title: "エヌビディア、SC26で科学計算向けVera CPUラックスケール基盤を発表"
 date: 2026-11-17
 sector: "Semiconductors"
-summary: "Nvidia announced the Vera CPU rack-scale platform on 16 Nov, combining its first fully custom-designed data-centre CPU with HPC networking for scientific modelling, simulation and agentic science."
+summary: "エヌビディアは11月16日、Vera CPUラックスケール・プラットフォームを発表した。同社初の完全カスタム設計のデータセンター向けCPUとHPCネットワーキングを組み合わせ、科学的なモデリング、シミュレーション、エージェント型サイエンスに対応する。"
 externalUrl: "https://physicalainews.jp/news/nvidia-kagakukeisan-muke-vera-cpu-rakkusukeeru-kiban-wo-happ-e441c9"
 lang: ja
 ---
 
-Nvidia announced the Vera CPU rack-scale platform on 16 Nov, combining its first fully custom-designed data-centre CPU with HPC networking for scientific modelling, simulation and agentic science. The announcement materials disclosed no CPU specifications, per-rack configuration, performance figures, power or availability timing. Source: Nvidia announcement via Physical AI News Japan, 17 Nov 2026, 02:49 JST.
+エヌビディアは11月16日、Vera CPUラックスケール・プラットフォームを発表した。同社初の完全カスタム設計のデータセンター向けCPUとHPCネットワーキングを組み合わせ、科学的なモデリング、シミュレーション、エージェント型サイエンスに対応する。発表資料では、CPUの仕様、ラック当たりの構成、性能値、消費電力、提供時期は開示されなかった。出典：エヌビディアの発表（Physical AI News Japan経由）、2026年11月17日2時49分（日本時間）。
 
-**Why it matters:** Vera extends Nvidia's rack-scale push from GPUs to its own data-centre CPU for HPC; with no specs, power or timing disclosed, the next checkpoint is detail, not the announcement.
+**なぜ重要か：** Veraは、エヌビディアのラックスケール戦略をGPUから自社のHPC向けデータセンターCPUにまで広げるものである。仕様、電力、時期が開示されていないため、次の確認点は発表そのものではなく詳細の開示である。
 
-Source: Physical AI News Japan (Nvidia announcement) · 17 Nov 2026, 02:49 JST — [original article](https://physicalainews.jp/news/nvidia-kagakukeisan-muke-vera-cpu-rakkusukeeru-kiban-wo-happ-e441c9)
-
-
-
----
-
-
-
-**英伟达在SC26发布面向科学计算的Vera CPU机架级平台**
-
-
-
-英伟达于11月16日发布Vera CPU机架级平台，将其首款完全定制设计的数据中心CPU与HPC网络结合，面向科学建模、仿真与智能体科学。发布材料未披露CPU规格、单机架配置、性能数值、功耗或供货时间。来源：英伟达发布（经日本物理AI新闻），2026年11月17日02:49（日本时间）。
-
-
-
-Vera将英伟达的机架级布局从GPU延伸至自研数据中心CPU；在规格、功耗与时间均未披露的情况下，下一个检验点是细节而非发布本身。
+出典：Physical AI News Japan（エヌビディアの発表）・2026年11月17日2時49分（日本時間） — [元記事](https://physicalainews.jp/news/nvidia-kagakukeisan-muke-vera-cpu-rakkusukeeru-kiban-wo-happ-e441c9)

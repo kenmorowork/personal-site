@@ -1,20 +1,14 @@
 ---
-title: "Isle's first-quarter profit reached 58.9% of its half-year plan"
+title: "アイル、第1四半期の経常利益が上半期計画の58.9%に到達"
 date: 2026-12-07
-sector: "Services"
-summary: "Isle (3854) reported first-quarter ordinary profit of ¥1,428 million, up 6.9% year on year, reaching 58.9% of its half-year plan of ¥2,425 million against a five-year average progress rate of 45.9%. Sales rose 9.1% to ¥5,527 million and net profit rose 11.3% to ¥1,017 million."
+sector: "Consumer & Services"
+summary: "アイル（3854）の第1四半期の経常利益は前年同期比6.9%増の14億2800万円で、上半期計画24億2500万円に対する進捗率は58.9%と、過去5年平均の45.9%を上回った。売上高は9.1%増の55億2700万円、純利益は11.3%増の10億1700万円だった。"
 externalUrl: "https://s.kabutan.jp/stocks/3854/news/k202612070005/"
 lang: ja
 ---
 
-Isle (3854) reported first-quarter results for the year to July 2027 after the close on 7 December. Sales for August–October were ¥5,527 million, up 9.1% year on year, operating profit was ¥1,412 million, up 6.6%, ordinary profit was ¥1,428 million, up 6.9%, and net profit was ¥1,017 million, up 11.3%. Ordinary profit reached 58.9% of the half-year plan of ¥2,425 million, above the five-year average progress rate of 45.9%. The quarter's sales operating margin was 25.5%, down from 26.2% a year earlier. The half-year plan itself assumes ordinary profit down 14.9% year on year, and the full-year plan is sales of ¥22,800 million with a dividend of ¥70, up from ¥67.
+アイル（3854）は12月7日の取引終了後に2027年7月期第1四半期決算を発表した。8〜10月の売上高は前年同期比9.1%増の55億2700万円、営業利益は6.6%増の14億1200万円、経常利益は6.9%増の14億2800万円、純利益は11.3%増の10億1700万円だった。経常利益は上半期計画24億2500万円の58.9%に達し、過去5年平均の進捗率45.9%を上回った。四半期の売上高営業利益率は25.5%で、前年同期の26.2%から低下した。上半期計画自体は経常利益の前年同期比14.9%減を見込んでおり、通期計画は売上高228億円、配当は67円から増配の70円である。
 
-**Why it matters:** A first quarter covering 58.9% of a half-year plan that assumes a profit decline frames the second quarter as the test of how conservative the plan is.
+**なぜ重要か：** 減益を前提とする上半期計画に対して第1四半期で58.9%を達成したことで、第2四半期は計画がどれほど保守的かを確かめる試金石となる。
 
-Source: Kabutan News · 7 Dec 2026 — [original article](https://s.kabutan.jp/stocks/3854/news/k202612070005/)
-
----
-
-**Isle第一季度利润达到上半年计划的58.9%**
-
-Isle（3854）第一季度（8月至10月）销售额为55.27亿日元，同比增长9.1%，经常利润为14.28亿日元，同比增长6.9%，达到上半年计划24.25亿日元的58.9%，而五年平均进度为45.9%。净利润增长11.3%至10.17亿日元。本季度销售营业利润率为25.5%，低于上年同期的26.2%。
+出典：株探ニュース・2026年12月7日 — [元記事](https://s.kabutan.jp/stocks/3854/news/k202612070005/)

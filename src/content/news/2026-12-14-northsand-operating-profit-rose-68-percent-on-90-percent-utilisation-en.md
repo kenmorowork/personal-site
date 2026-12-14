@@ -1,7 +1,7 @@
 ---
 title: "Northsand's operating profit rose 68.0% on 90%-plus consultant utilisation"
 date: 2026-12-14
-sector: "Services"
+sector: "Consumer & Services"
 summary: "Northsand (446A) reported nine months to October 2026 revenue of JPY 29,291 million, up 59.5%, operating profit of JPY 6,241 million, up 68.0%, and net profit of JPY 4,626 million, up 79.1%, as consultant headcount grew and utilisation stayed above 90%."
 externalUrl: "https://minkabu.jp/news/4683941"
 lang: en

@@ -1,7 +1,7 @@
 ---
 title: "Hitachi Energy wins ESB Networks contract for 400kV series compensation on three Irish grid projects"
 date: 2026-11-17
-sector: "Power & Optics"
+sector: "Power & Energy"
 summary: "Hitachi Energy has signed a contract with ESB Networks to supply Thyristor Controlled Series Compensation (TCSC) systems for three projects on Ireland's 400kV transmission network, covering design, supply, installation, commissioning and long-term lifecycle support."
 externalUrl: "https://transformer-magazine.com/news/hitachi-energy-upgrades-irelands-400-kv-grid/"
 lang: en

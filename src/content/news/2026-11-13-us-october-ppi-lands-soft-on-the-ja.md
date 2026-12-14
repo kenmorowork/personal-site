@@ -1,30 +1,14 @@
 ---
-title: "US October PPI lands soft on the month, hot on the year: +0.3% m/m vs +0.4% consensus, but +6.5% y/y — the largest annual rise since November 2022"
+title: "米10月PPI、前月比0.3%上昇と予想の0.4%を下回るも前年比は6.5%上昇――2022年11月以来の大きな伸び"
 date: 2026-11-13
 sector: "Macro & Policy"
-summary: "Final-demand goods rose +10.2% y/y (BLS, October 2026, released 13 Nov); core PPI ex food/energy was +5.0% y/y, and economists estimated core PCE at +0.3% m/m for October."
+summary: "最終需要財は前年比10.2%上昇した（米労働統計局、2026年10月分、11月13日発表）。食品・エネルギーを除くコアPPIは前年比5.0%上昇で、エコノミストは10月のコアPCEを前月比0.3%上昇と推計した。"
 externalUrl: "https://www.bls.gov/news.release/ppi.htm"
 lang: ja
 ---
 
-Final-demand goods rose +10.2% y/y (BLS, October 2026, released 13 Nov); core PPI ex food/energy was +5.0% y/y, and economists estimated core PCE at +0.3% m/m for October.
+最終需要財は前年比10.2%上昇した（米労働統計局、2026年10月分、11月13日発表）。食品・エネルギーを除くコアPPIは前年比5.0%上昇で、エコノミストは10月のコアPCEを前月比0.3%上昇と推計した。
 
-**Why it matters:** As the last inflation print before the December Fed meeting, a soft monthly reading alongside the largest annual rise since November 2022 sets the rate backdrop for US multiples into year-end.
+**なぜ重要か：** 12月のFOMC（米連邦公開市場委員会）前の最後のインフレ指標として、前月比の弱い数字と2022年11月以来最大の前年比上昇が併存したことは、年末にかけての米国株のバリュエーションを左右する金利環境を形づくる。
 
-Source: Reuters / U.S. Bureau of Labor Statistics · 13 Nov 2026 22:30 JST — [original article](https://www.bls.gov/news.release/ppi.htm)
-
-
-
----
-
-
-
-**美国10月PPI环比温和、同比火热：环比+0.3%低于预期的+0.4%，但同比+6.5%为2022年11月以来最大年度涨幅**
-
-
-
-最终需求商品同比+10.2%（美国劳工统计局，2026年10月，11月13日发布）；核心PPI同比+5.0%，经济学家估计10月核心PCE环比+0.3%。
-
-
-
-作为美联储12月会议前最后一份通胀数据，环比温和与同比创2022年11月以来最大涨幅并存，为年末美股估值定下利率背景。
+出典：ロイター／米労働統計局・2026年11月13日 22:30（日本時間） — [元記事](https://www.bls.gov/news.release/ppi.htm)

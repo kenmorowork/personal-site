@@ -1,30 +1,14 @@
 ---
-title: "Atlas gets its first job outside cars: GlobalFoundries to test Boston Dynamics' Atlas humanoids in chip factories from early 2027"
+title: "Atlasが自動車以外で初の仕事　グローバルファウンドリーズが2027年初めからボストン・ダイナミクスのヒューマノイドを半導体工場で試験"
 date: 2026-11-22
-sector: "Heavy Equipment"
-summary: "The Week 47 robotics roundup also notes Hyundai completed its purchase of the rest of Boston Dynamics the same week, XPENG's IRON faces a live audience on 25 November ahead of mass production due 1 January 2027, and UBTECH's U1 companion humanoid has over 13,000 orders (Elia Robotics, 16–22 Nov…"
+sector: "Machinery & Heavy Industry"
+summary: "第47週のロボット関連まとめは、同じ週に現代自動車（ヒョンデ）がボストン・ダイナミクスの残りの株式の取得を完了したこと、XPENG（小鵬汽車）のIRONが2027年1月1日予定の量産を前に11月25日に観客の前で披露されること、UBTECH（優必選）のコンパニオン型ヒューマノイドU1の受注が1万3000台を超えたことも伝えている（Elia Robotics、2026年11月16～22日）。"
 externalUrl: "https://eliarobotics.com/weekly/2026-w47/"
 lang: ja
 ---
 
-The Week 47 robotics roundup also notes Hyundai completed its purchase of the rest of Boston Dynamics the same week, XPENG's IRON faces a live audience on 25 November ahead of mass production due 1 January 2027, and UBTECH's U1 companion humanoid has over 13,000 orders (Elia Robotics, 16–22 Nov 2026).
+第47週のロボット関連まとめは、同じ週に現代自動車（ヒョンデ）がボストン・ダイナミクスの残りの株式の取得を完了したこと、XPENG（小鵬汽車）のIRONが2027年1月1日予定の量産を前に11月25日に観客の前で披露されること、UBTECH（優必選）のコンパニオン型ヒューマノイドU1の受注が1万3000台を超えたことも伝えている（Elia Robotics、2026年11月16～22日）。
 
-**Why it matters:** Atlas moving into chip factories — a high-value setting outside Hyundai's car plants — is the first named industrial deployment test for the platform; the early-2027 start at GlobalFoundries sites is the checkpoint.
+**なぜ重要か：** Atlasが現代自動車の自動車工場の外、付加価値の高い半導体工場に入ることは、このプラットフォームにとって初めて具体名の出た産業用の導入試験である。グローバルファウンドリーズの拠点での2027年初めの開始が節目となる。
 
-Source: Elia Robotics · Week 47, 16–22 Nov 2026 — [original article](https://eliarobotics.com/weekly/2026-w47/)
-
-
-
----
-
-
-
-**Atlas获汽车业外首份工作：格芯将于2027年初起在其芯片工厂测试波士顿动力Atlas人形机器人**
-
-
-
-第47周机器人综述还提到：现代汽车同周完成了对波士顿动力剩余股权的收购；小鹏IRON将于11月25日面向现场观众展示，量产定于2027年1月1日；优必选U1陪伴人形机器人订单已超过13,000台（Elia Robotics，2026年11月16–22日）。
-
-
-
-Atlas进入芯片工厂——现代汽车工厂之外的高价值环境——是该平台首个具名的工业部署测试；2027年初在格芯工厂的启动是检验点。
+出典：Elia Robotics 第47週（2026年11月16～22日） — [元記事](https://eliarobotics.com/weekly/2026-w47/)

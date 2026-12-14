@@ -1,7 +1,7 @@
 ---
 title: "Malaysia orders its data-centre operators to comply with US AI chip rules as they take effect on 19 Nov — 117 approved projects"
 date: 2026-11-18
-sector: "AIDC / Neocloud"
+sector: "AI & Data Centres"
 summary: "Malaysia's Investment, Trade and Industry Minister Johari Abdul Ghani said on 18 Nov that all data-centre operators in the country must comply with the new US export restrictions on advanced AI chips, which take effect on 19 Nov (Bernama via Crypto Briefing)."
 externalUrl: "https://cryptobriefing.com/malaysia-data-centres-us-ai-chip-rules/"
 lang: en

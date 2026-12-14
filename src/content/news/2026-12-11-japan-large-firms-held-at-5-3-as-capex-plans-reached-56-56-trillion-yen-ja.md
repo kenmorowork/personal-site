@@ -1,20 +1,14 @@
 ---
-title: "Japan large firms held at 5.3 as capex plans reached JPY 56.56 trillion"
+title: "大企業の景況判断指数は5.3で横ばい、設備投資計画は56兆5600億円"
 date: 2026-12-11
 sector: "Macro & Policy"
-summary: "Japan's Business Outlook Survey put large-firm business conditions at 5.3 points in October to December, unchanged from the previous quarter, with manufacturers at 7.5. Capital spending plans for fiscal 2026 rose 9.8% to JPY 56.56 trillion, with sales forecast up 5.1% and recurring profit up 6.4%."
+summary: "財務省の法人企業景気予測調査で、10-12月期の大企業の景況判断指数は前期と同じ5.3となり、製造業は7.5だった。2026年度の設備投資計画は9.8%増の56兆5600億円で、売上高は5.1%増、経常利益は6.4%増の見通しである。"
 externalUrl: "https://www.mof.go.jp/english/pri/reference/bos/e1c202603.htm"
 lang: ja
 ---
 
-Small firms improved to -3.9 from -10.9, and large firms reported staff shortages for a 62nd straight quarter, with an employment index of 28.1. Large firms expect conditions of 4.0 in January to March 2027, and the next survey is due on 11 March 2027.
+中小企業は-10.9から-3.9に改善した。大企業は62四半期連続で人手不足を報告し、従業員数の判断指数は28.1だった。大企業は2027年1-3月期の景況判断を4.0と見込んでおり、次回調査の公表は2027年3月11日である。
 
-**Why it matters:** The survey is the last broad sentiment and capex read before the Bank of Japan meeting on 17–18 December, and spending plans held up better than the mood.
+**なぜ重要か：** この調査は、12月17-18日の日銀会合前に出る最後の幅広い景況感と設備投資の指標である。設備投資計画は景況感よりも底堅かった。
 
-Source: Ministry of Finance Business Outlook Survey · 10 Dec 2026 — [original article](https://www.mof.go.jp/english/pri/reference/bos/e1c202603.htm)
-
----
-
-**日本大企业景气判断持平于5.3，设备投资计划达56.56万亿日元**
-
-日本法人企业景气预测调查显示，10至12月大企业景气判断为5.3点，与上季度持平，制造业为7.5点。2026年度设备投资计划同比增长9.8%，至56.56万亿日元，销售额预计增长5.1%，经常利润预计增长6.4%。
+出典：財務省「法人企業景気予測調査」・2026年12月10日 — [元記事](https://www.mof.go.jp/english/pri/reference/bos/e1c202603.htm)

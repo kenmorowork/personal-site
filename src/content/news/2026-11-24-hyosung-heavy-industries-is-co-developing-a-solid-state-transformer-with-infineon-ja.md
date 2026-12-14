@@ -1,21 +1,14 @@
 ---
-title: "Hyosung Heavy Industries is co-developing a solid-state transformer with Infineon for AI data centres — still at prototype stage"
+title: "暁星重工業、インフィニオンとAIデータセンター向け固体変圧器を共同開発　まだ試作段階"
 date: 2026-11-24
-sector: "Power & Optics"
-summary: "Korea's Hyosung Heavy Industries is jointly developing a solid-state transformer (SST) for AI data centres with Infineon, pairing its grid-equipment experience with Infineon's power devices for the 800V DC shift. Hyosung says the SST remains at prototype stage and is not yet commercialised."
+sector: "Power & Energy"
+summary: "韓国の暁星重工業はインフィニオンと共同で、AIデータセンター向けの固体変圧器（SST）を開発している。自社の電力系統機器の経験とインフィニオンのパワー半導体を組み合わせ、800V DCへの移行に対応する。暁星はSSTは試作段階にとどまり、まだ商用化していないとしている。"
 externalUrl: "https://www.aicorefrontier.com/news/21004.html"
 lang: ja
 ---
 
-Korea's Hyosung Heavy Industries is jointly developing a solid-state transformer (SST) for AI data centres with Infineon, pairing its grid-equipment experience with Infineon's power devices for the 800V DC shift. Hyosung says the SST remains at prototype stage and is not yet commercialised. Figures: company comments reported by The Elec, 23 Nov 2026.
+韓国の暁星重工業はインフィニオンと共同で、AIデータセンター向けの固体変圧器（SST）を開発している。自社の電力系統機器の経験とインフィニオンのパワー半導体を組み合わせ、800V DCへの移行に対応する。暁星はSSTは試作段階にとどまり、まだ商用化していないとしている。数値はThe Elecが報じた同社のコメント（2026年11月23日）による。
 
-**Why it matters:** Another grid-equipment incumbent is buying its way into the SST race through a chip partner — the same 800V DC contest as Jereh's PowerVEGA and TBEA's mass production.
+**なぜ重要か：** 電力系統機器の既存大手がまた1社、半導体パートナーを通じてSST競争に参入した。JerehのPowerVEGAやTBEA（特変電工）の量産と同じ、800V DCをめぐる争いである。
 
-Source: The Elec via AICore Power Frontier · 23 Nov 2026 — [original article](https://www.aicorefrontier.com/news/21004.html)
-
-
----
-
-**晓星重工与英飞凌联合开发AI数据中心固态变压器，目前仍处于原型阶段**
-
-韩国晓星重工正与英飞凌联合开发面向AI数据中心的固态变压器（SST），将自身的电网装备经验与英飞凌的功率器件结合，应对800V直流供电的转变。晓星表示该产品仍停留在原型开发阶段，尚未进入商业化。
+出典：The Elec（AICore Power Frontier経由）2026年11月23日 — [元記事](https://www.aicorefrontier.com/news/21004.html)

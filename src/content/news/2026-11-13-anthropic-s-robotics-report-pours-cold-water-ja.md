@@ -1,30 +1,14 @@
 ---
-title: "Anthropic's robotics report pours cold water on humanoid economics: units at $50,000–$100,000-plus, deployment costs still above human labour"
+title: "アンソロピックのロボティクス報告書、ヒューマノイドの採算に冷や水　本体価格は5万〜10万ドル超、導入コストはなお人件費を上回る"
 date: 2026-11-13
-sector: "Heavy Equipment"
-summary: "The report, covered on 13 Nov, finds robots will not replace human workers at scale for years because total deployment cost — hardware plus maintenance, training and integration — remains far above the cost of human labour."
+sector: "Machinery & Heavy Industry"
+summary: "11月13日に報じられた同報告書は、ハードウエアに保守・訓練・統合を加えた総導入コストが人間の労働コストを大きく上回ったままであるため、ロボットが人間の労働者を大規模に置き換えるのは何年も先だと結論づけている。"
 externalUrl: "https://www.yeetmagazine.com/will-robots-replace-human-workers-what-the-anthropic-robotics-report-boston-dynamics-and-figure-ai-actually-show/"
 lang: ja
 ---
 
-The report, covered on 13 Nov, finds robots will not replace human workers at scale for years because total deployment cost — hardware plus maintenance, training and integration — remains far above the cost of human labour.
+11月13日に報じられた同報告書は、ハードウエアに保守・訓練・統合を加えた総導入コストが人間の労働コストを大きく上回ったままであるため、ロボットが人間の労働者を大規模に置き換えるのは何年も先だと結論づけている。
 
-**Why it matters:** Set against this week's production forecasts and channel orders, the report prices the other side of the humanoid trade: deployment cost, not unit demand, is the constraint it names.
+**なぜ重要か：** 今週の生産予測や流通チャネルの受注と並べると、この報告書はヒューマノイド取引の反対側を値踏みするものだ。同報告書が制約として挙げるのは、台数需要ではなく導入コストである。
 
-Source: Anthropic Robotics Report via YEET Magazine · 13 Nov 2026 — [original article](https://www.yeetmagazine.com/will-robots-replace-human-workers-what-the-anthropic-robotics-report-boston-dynamics-and-figure-ai-actually-show/)
-
-
-
----
-
-
-
-**Anthropic机器人报告给人形机器人经济学泼冷水：单机5万–10万美元以上，部署成本仍高于人力**
-
-
-
-11月13日报道的该报告认为，由于硬件加维护、培训与集成的总部署成本仍远高于人力成本，机器人多年内不会大规模替代人类劳动者。
-
-
-
-与本周的产量预测和渠道订单相对照，该报告为机器人交易的另一面定价：它点名的约束是部署成本，而非单位需求。
+出典：Anthropic Robotics Report（YEET Magazine経由、2026年11月13日） — [元記事](https://www.yeetmagazine.com/will-robots-replace-human-workers-what-the-anthropic-robotics-report-boston-dynamics-and-figure-ai-actually-show/)

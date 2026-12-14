@@ -1,20 +1,14 @@
 ---
-title: "TSMC adds another $100 billion to its US investment, taking the total to $365 billion"
+title: "TSMC、米国投資を1000億ドル上積みし総額3650億ドルに"
 date: 2026-12-05
 sector: "Semiconductors"
-summary: "TSMC will invest an additional $100 billion in the United States, on top of the $265 billion already planned, CEO C.C. Wei said at the groundbreaking for the fifth phase of the Phoenix campus. The campus is planned to comprise 12 fabrication and advanced packaging facilities plus an R&D centre, with the first three phases creating 6,000 direct jobs."
+summary: "TSMCは、これまでに計画している2650億ドルに加えて、米国に1000億ドルを追加投資する。魏哲家（C.C.ウェイ）CEOがフェニックス拠点の第5期工事の起工式で明らかにした。拠点は12の製造・先端パッケージング施設と研究開発センターで構成される計画で、最初の3期で6000人の直接雇用を生む。"
 externalUrl: "https://www.reuters.com/world/asia-pacific/tsmc-invest-additional-100-billion-us-2026-12-04/"
 lang: ja
 ---
 
-Taiwanese chipmaker TSMC will invest an additional $100 billion in the US, on top of the $265 billion announced so far, CEO C.C. Wei said on Friday during the groundbreaking ceremony for the fifth phase of the company's Phoenix campus, which President Trump attended. Including existing and planned projects, the Arizona operations will comprise 12 fabrication and advanced packaging facilities as well as a research and development centre. The campus's first three phases will result in 6,000 direct jobs, and media reports say the expansion is expected to result in over 10,000 direct jobs. TSMC secured up to $6.6 billion in direct grants and up to $5 billion in federal loans under the CHIPS Act, and its second Arizona fab is scheduled to begin mass production in the third quarter of 2027. Nvidia is TSMC's biggest customer, closely followed by Apple.
+台湾の半導体メーカーTSMCは、これまでに発表した2650億ドルに加えて、米国に1000億ドルを追加投資する。魏哲家（C.C.ウェイ）CEOが金曜日、トランプ大統領も出席したフェニックス拠点の第5期工事の起工式で明らかにした。既存および計画中の案件を含め、アリゾナの事業は12の製造・先端パッケージング施設と研究開発センターで構成される。拠点の最初の3期で6000人の直接雇用が生まれ、報道によれば今回の拡張で直接雇用は1万人を超える見込みである。TSMCはCHIPS法に基づき最大66億ドルの直接補助金と最大50億ドルの連邦融資を確保しており、アリゾナの第2工場は2027年第3四半期に量産を始める予定である。TSMCの最大の顧客はエヌビディアで、アップルがそれに僅差で続く。
 
-**Why it matters:** A single supplier's US commitment reaching $365 billion turns Arizona capacity into a structural variable for the whole AI supply chain, including the Japanese equipment and materials names that sell into TSMC's fabs.
+**なぜ重要か：** 1社のサプライヤーによる米国へのコミットメントが3650億ドルに達したことで、アリゾナの生産能力は、TSMCの工場に製品を販売する日本の装置・材料銘柄を含め、AIサプライチェーン全体にとっての構造的な変数となる。
 
-Source: Reuters · 4 Dec 2026 — [original article](https://www.reuters.com/world/asia-pacific/tsmc-invest-additional-100-billion-us-2026-12-04/)
-
----
-
-**台积电再追加1,000亿美元美国投资，总额升至3,650亿美元**
-
-台积电首席执行官魏哲家周五在凤凰城园区第五期动工仪式上表示，公司将在已宣布的2,650亿美元基础上，再追加1,000亿美元美国投资，特朗普总统出席了仪式。亚利桑那园区规划包括12座晶圆厂与先进封装设施及一座研发中心，前三期将创造6,000个直接就业岗位，第二座工厂计划于2027年第三季度量产。
+出典：ロイター・2026年12月4日 — [元記事](https://www.reuters.com/world/asia-pacific/tsmc-invest-additional-100-billion-us-2026-12-04/)

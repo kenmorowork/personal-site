@@ -1,20 +1,14 @@
 ---
-title: "Kioxia buys more land next to its Kitakami NAND plant"
+title: "キオクシア、北上のNAND工場隣接地を追加取得"
 date: 2026-12-07
 sector: "Semiconductors"
-summary: "Kioxia Holdings (285A) plans to spend ¥1.9 billion (about $11.8 million) to acquire 15.3 hectares of industrial land adjacent to its NAND flash memory plant in Kitakami, north-eastern Japan, DIGITIMES reported on 4 December, under a headline of NAND expansion."
+summary: "キオクシアホールディングス（285A）は19億円（約1180万ドル）を投じ、東北地方の北上にあるNAND型フラッシュメモリー工場に隣接する15.3ヘクタールの工業用地を取得する計画だと、DIGITIMESが12月4日にNAND増強の見出しで報じた。"
 externalUrl: "https://www.digitimes.com/tag/japan/0011682.html"
 lang: ja
 ---
 
-Kioxia plans to spend ¥1.9 billion (approximately US$11.8 million) to acquire 15.3 hectares of industrial land adjacent to its NAND flash memory plant in Kitakami, in north-eastern Japan, according to DIGITIMES on 4 December. The report frames the purchase as land for NAND expansion; it gives no construction timing or capacity figures.
+キオクシアは19億円（約1180万ドル）を投じ、東北地方の北上にあるNAND型フラッシュメモリー工場に隣接する15.3ヘクタールの工業用地を取得する計画だと、DIGITIMESが12月4日に報じた。報道は今回の取得をNAND増強のための用地と位置づけているが、建設時期や生産能力の数字は示していない。
 
-**Why it matters:** The land price is small, but securing 15.3 hectares beside the operating Kitakami fab gives Kioxia expansion ground in place before any new fab announcement.
+**なぜ重要か：** 用地の価格は小さいが、稼働中の北上工場の隣に15.3ヘクタールを確保したことで、キオクシアは新工場を発表する前に拡張用地を手当てしたことになる。
 
-Source: DIGITIMES · 4 Dec 2026 — [original article](https://www.digitimes.com/tag/japan/0011682.html)
-
----
-
-**铠侠收购北上NAND工厂旁土地**
-
-据DIGITIMES 12月4日报道，铠侠计划斥资19亿日元（约1180万美元），收购其位于日本东北部北上市的NAND闪存工厂旁15.3公顷工业用地，报道将其定位于NAND扩产。报道未给出建设时间和产能数字。
+出典：DIGITIMES、2026年12月4日 — [元記事](https://www.digitimes.com/tag/japan/0011682.html)

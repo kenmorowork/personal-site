@@ -1,21 +1,14 @@
 ---
-title: "Hitachi Energy's Thailand transformer plant sees 2026 sales doubling to about $200m on data-centre demand"
+title: "日立エナジーのタイ変圧器工場、データセンター需要で2026年の売上高が倍増し約2億ドルへ"
 date: 2026-11-24
-sector: "Power & Optics"
-summary: "Hitachi Energy expects sales at its Thai transformer plant to double year on year to about $200m (about ¥31.7bn) in 2026 as AI data-centre expansion lifts transformer demand. The plant is investing THB 455m (about $14m) to lift production capacity by 60%, with the expanded lines due to start in February 2027. (NNA Asia, 24 Nov 2026)"
+sector: "Power & Energy"
+summary: "日立エナジーは、AIデータセンターの拡大で変圧器需要が伸びていることから、タイの変圧器工場の2026年の売上高が前年比で倍増し、約2億ドル（約317億円）になると見込んでいる。同工場は4億5500万バーツ（約1400万ドル）を投じて生産能力を60%引き上げ、増強したラインは2027年2月に稼働する予定である（NNA、2026年11月24日）。"
 externalUrl: "https://www.nna.jp/news/2990812"
 lang: ja
 ---
 
-Hitachi Energy expects sales at its Thai transformer plant to double year on year to about $200m (about ¥31.7bn) in 2026 as AI data-centre expansion lifts transformer demand. The plant is investing THB 455m (about $14m) to lift production capacity by 60%, with the expanded lines due to start in February 2027. (NNA Asia, 24 Nov 2026)
+日立エナジーは、AIデータセンターの拡大で変圧器需要が伸びていることから、タイの変圧器工場の2026年の売上高が前年比で倍増し、約2億ドル（約317億円）になると見込んでいる。同工場は4億5500万バーツ（約1400万ドル）を投じて生産能力を60%引き上げ、増強したラインは2027年2月に稼働する予定である（NNA、2026年11月24日）。
 
-**Why it matters:** Transformer supply stays the long pole in the AI buildout — a Southeast Asian plant doubling sales shows the capacity race moving beyond the US and Japan.
+**なぜ重要か：** 変圧器の供給はAIインフラ整備で最も時間のかかる工程であり続けている。東南アジアの工場で売上高が倍増していることは、生産能力の競争が米国と日本の外にも広がっていることを示している。
 
-Source: NNA Asia · 24 Nov 2026 — [original article](https://www.nna.jp/news/2990812)
-
-
----
-
-**日立能源泰国变压器工厂2026年销售额预计翻倍至约2亿美元，数据中心需求是主因**
-
-日立能源预计其泰国变压器工厂2026年销售额同比翻倍至约2亿美元（约317亿日元），AI数据中心扩张推高了变压器需求。该厂正投资4.55亿泰铢（约1400万美元）将产能提升60%，扩产产线计划于2027年2月投产。（NNA Asia，2026年11月24日）
+出典：NNA・2026年11月24日 — [元記事](https://www.nna.jp/news/2990812)

@@ -1,7 +1,7 @@
 ---
 title: "Firebird's Armenia AI campus: about $5bn, 70,000-plus GPUs and 300MW — a third of the country's power"
 date: 2026-11-15
-sector: "AIDC / Neocloud"
+sector: "AI & Data Centres"
 summary: "US-Armenian venture Firebird is building a large AI data centre at Hrasdan, Armenia, with investment of almost $5bn — about 20% of the country's GDP — according to NZZ am Sonntag (15 Nov 2026)."
 externalUrl: "https://www.nzz.ch/international/washington-und-der-tech-riese-nvidia-treiben-in-armenien-ein-grosses-ki-rechenzentrum-voran-dort-gibt-es-keinen-widerstand-dafuer-sehnsucht-nach-frieden-ld.10054018?locale=de_CH&mktcid=smsh&mktcval=Facebook"
 lang: en

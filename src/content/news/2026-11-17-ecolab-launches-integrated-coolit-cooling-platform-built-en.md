@@ -1,7 +1,7 @@
 ---
 title: "Ecolab launches integrated CoolIT cooling platform built around a 3MW CDU; High-Tech sales target is $4bn by 2030"
 date: 2026-11-17
-sector: "AIDC / Neocloud"
+sector: "AI & Data Centres"
 summary: "Ecolab has launched an integrated AI data-centre cooling platform combining CoolIT's direct liquid cooling hardware with its 3D TRASAR real-time monitoring, integrated into the new CoolIT CHx 3000, a 3-megawatt coolant distribution unit."
 externalUrl: "https://www.zacks.com/stock/news/3031301/ecolab-launches-integrated-cooling-platform-to-tap-ai-growth"
 lang: en

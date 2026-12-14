@@ -1,7 +1,7 @@
 ---
 title: "AM Intelligence adds binding orders for 20,000 more Nvidia Vera Rubin GPUs, taking committed Rubin capacity to about 29,000 GPUs and nearly 100 MW across India and Malaysia"
 date: 2026-11-21
-sector: "AIDC / Neocloud"
+sector: "AI & Data Centres"
 summary: "The two new orders add about 70 MW for delivery in Q2 2027, on top of the 9,000 GPUs committed in August for its first Hyderabad AI factory."
 externalUrl: "https://home.kingsoft.jp/news/pr/businesswire/20261005671746.html?from=recent_v2_pr"
 lang: en

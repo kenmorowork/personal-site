@@ -1,7 +1,7 @@
 ---
 title: "India approves first 1,150 kV transmission project worth ₹68,816 crore; Hitachi Energy India jumps 12%"
 date: 2026-11-13
-sector: "Power & Optics"
+sector: "Power & Energy"
 summary: "India's National Committee on Transmission approved the Raigarh–Kotra–Rourkela–Kolaghat 1,150 kV corridor worth ₹68,816 crore (about six years to complete), evacuating 12 GW of renewables at Bhadla-IV and Ramgarh-II plus storage."
 externalUrl: "https://www.business-standard.com/amp/markets/news/power-index-rises-1-siemens-energy-ge-vernova-rally-up-to-5-here-s-why-126111300489_1.html"
 lang: en

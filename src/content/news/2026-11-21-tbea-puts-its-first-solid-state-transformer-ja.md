@@ -1,30 +1,14 @@
 ---
-title: "TBEA puts its first solid-state transformer into mass production in Tianjin"
+title: "特変電工（TBEA）、初の固体変圧器を天津で量産開始"
 date: 2026-11-21
-sector: "Power & Optics"
-summary: "At a new power systems conference in Tianjin on 21 Nov, TBEA unveiled its Ruiyu-series solid-state transformer and said it has entered mass production at its Tianjin base with annual capacity of 200 units, targeting AI computing centres, heavy-truck supercharging and new-energy sites; 29 TBEA…"
+sector: "Power & Energy"
+summary: "特変電工（TBEA）は11月21日に天津で開かれた新型電力システムの会議で、Ruiyuシリーズの固体変圧器を発表し、天津拠点で年産能力200台の量産に入ったと述べた。AI計算センター、大型トラックの超急速充電、新エネルギー拠点を対象とする。同日、同社の29製品が国の鑑定に合格し、うち18製品が国際トップレベルと評価された。"
 externalUrl: "https://cxuossbid.zuripalpitehouse.com/a/20261121/9256346.html"
 lang: ja
 ---
 
-At a new power systems conference in Tianjin on 21 Nov, TBEA unveiled its Ruiyu-series solid-state transformer and said it has entered mass production at its Tianjin base with annual capacity of 200 units, targeting AI computing centres, heavy-truck supercharging and new-energy sites; 29 TBEA products passed a national appraisal the same day, 18 rated internationally leading.
+特変電工（TBEA）は11月21日に天津で開かれた新型電力システムの会議で、Ruiyuシリーズの固体変圧器を発表し、天津拠点で年産能力200台の量産に入ったと述べた。AI計算センター、大型トラックの超急速充電、新エネルギー拠点を対象とする。同日、同社の29製品が国の鑑定に合格し、うち18製品が国際トップレベルと評価された。
 
-**Why it matters:** Mass production — 200 units a year at Tianjin — moves TBEA's solid-state transformer from unveiling to supply, with AI computing centres among the named target markets as the SST field widens beyond the established names.
+**なぜ重要か：** 天津での年200台の量産により、特変電工の固体変圧器は発表段階から供給段階へ移る。名指しされた対象市場にはAI計算センターが含まれており、固体変圧器の分野が既存の有力企業以外にも広がっている。
 
-Source: Tianjin Daily via Shenzhen Digital Economy news · 21 Nov 2026 — [original article](https://cxuossbid.zuripalpitehouse.com/a/20261121/9256346.html)
-
-
-
----
-
-
-
-**特变电工首款固态变压器在天津量产，年产能200台**
-
-
-
-特变电工11月21日在天津发布睿驭系列固态变压器并宣布量产，年产能200台，覆盖人工智能算力中心、重卡超充与新能源场站等场景；同日其29项产品通过国家级鉴定，其中18项达到国际领先水平。
-
-
-
-天津基地年产能200台的量产，使特变电工的固态变压器从发布走向供货，人工智能算力中心是其点名的目标市场之一，固态变压器竞争格局进一步扩围。
+出典：天津日報（Shenzhen Digital Economy news経由）・2026年11月21日 — [元記事](https://cxuossbid.zuripalpitehouse.com/a/20261121/9256346.html)

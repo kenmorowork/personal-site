@@ -1,7 +1,7 @@
 ---
 title: "Korea scraps transformer diversion for Honam chip cluster — new orders instead, 4GW of power by 2029"
 date: 2026-11-11
-sector: "Power & Optics"
+sector: "Power & Energy"
 summary: "South Korea's climate minister Kim Sung-hwan said on 11 Nov the government will drop its plan to divert transformers earmarked for substations in Daegu, Geoje, Yeosu and Busan to the Honam semiconductor cluster in Gwangju, and will order new transformers instead."
 externalUrl: "https://m.mk.co.kr/amp/12205355"
 lang: en

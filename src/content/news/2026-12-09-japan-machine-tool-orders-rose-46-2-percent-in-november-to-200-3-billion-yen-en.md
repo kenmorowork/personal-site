@@ -1,7 +1,7 @@
 ---
 title: "Japan machine-tool orders rose 46.2% in November to JPY 200.3 billion"
 date: 2026-12-09
-sector: "Machine tools"
+sector: "Machinery & Heavy Industry"
 summary: "Japan machine-tool orders rose 46.2% year on year in November to JPY 200,309 million, a 17th straight rise, according to the Japan Machine Tool Builders' Association. Domestic orders rose 72.4% to JPY 55,137 million and overseas orders rose 38.2% to JPY 145,172 million."
 externalUrl: "https://www.nikkei.com/article/DGXZQOUC039WN0T01C26A2000000/"
 lang: en

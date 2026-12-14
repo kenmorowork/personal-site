@@ -1,30 +1,14 @@
 ---
-title: "BOJ Summary of Opinions: members urge faster move to neutral — December 1.50% firms up"
+title: "日銀「主な意見」、中立金利への早期移行を求める声――12月の1.50%への利上げ観測が強まる"
 date: 2026-11-10
 sector: "Macro & Policy"
-summary: "From the 29–30 Oct meeting (hold at 1.25%, 8–1, Takata dissenting for 1.50%). Several members backed Takata's faster-to-neutral line; one sees neutral 'considerably above 1%'. Board judged underlying inflation broadly consistent with the 2% target."
+summary: "10月29〜30日の会合（政策金利1.25%で据え置き、賛成8・反対1、高田委員は1.50%への引き上げを主張して反対）の内容である。複数の委員が高田委員の中立金利への早期移行論を支持し、1人は中立金利が「1%をかなり上回る」とみている。政策委員会は、基調的な物価上昇率が2%目標とおおむね整合的だと判断した。"
 externalUrl: "https://srnnews.com/some-in-boj-called-for-faster-rate-hikes-october-summary-shows/"
 lang: ja
 ---
 
-From the 29–30 Oct meeting (hold at 1.25%, 8–1, Takata dissenting for 1.50%). Several members backed Takata's faster-to-neutral line; one sees neutral 'considerably above 1%'. Board judged underlying inflation broadly consistent with the 2% target. Summary is anonymous — speakers cannot be identified.
+10月29〜30日の会合（政策金利1.25%で据え置き、賛成8・反対1、高田委員は1.50%への引き上げを主張して反対）の内容である。複数の委員が高田委員の中立金利への早期移行論を支持し、1人は中立金利が「1%をかなり上回る」とみている。政策委員会は、基調的な物価上昇率が2%目標とおおむね整合的だと判断した。主な意見は匿名であり、発言者は特定できない。
 
-**Why it matters:** For your names: a faster BOJ path lifts funding costs for leveraged AIDC / neocloud borrowers first.
+**なぜ重要か：** カバー銘柄にとっては、日銀の利上げペースが速まれば、レバレッジの高いAIDC（AIデータセンター）／ネオクラウド事業者の資金調達コストがまず上昇する。
 
-Source: Reuters via SRN · 10 Nov 08:50 JST — [original article](https://srnnews.com/some-in-boj-called-for-faster-rate-hikes-october-summary-shows/)
-
-
-
----
-
-
-
-**日银意见摘要：委员呼吁更快迈向中性利率——12月加息至1.50%预期升温**
-
-
-
-来自10月29–30日会议（维持1.25%，8比1，高田 dissent 主张1.50%）。多位委员支持高田“加速迈向中性”的主张；一位认为中性利率“显著高于1%”。政策委员会判断潜在通胀总体与2%目标一致。摘要为匿名，无法识别发言者。
-
-
-
-对你的覆盖：日银加速加息将首先抬高杠杆型AIDC/新云厂商的融资成本。
+出典：ロイター（SRN経由）・2026年11月10日 8:50（日本時間） — [元記事](https://srnnews.com/some-in-boj-called-for-faster-rate-hikes-october-summary-shows/)

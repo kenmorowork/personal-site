@@ -1,7 +1,7 @@
 ---
 title: "Kanamoto posts record sales and profit for the year to October 2026 and raises its mid-term target"
 date: 2026-12-05
-sector: "Heavy Equipment"
+sector: "Machinery & Heavy Industry"
 summary: "Kanamoto (9678) reported full-year results for the year ended October 2026 with sales of ¥219.5 billion, up 3% year on year, operating profit of ¥21.8 billion, up 26%, and net profit of ¥14.1 billion, up 29% — all record highs, with operating and net profit above the company's own forecasts. The annual dividend rises to ¥120 per share, and the mid-term operating profit target for the year ending October 2029 was raised from ¥21.0 billion to ¥26.5 billion."
 externalUrl: "https://japandisclosurewatch.substack.com/p/three-japanese-stocks-to-watch-a-591"
 lang: en

@@ -1,20 +1,14 @@
 ---
-title: "Taiwan's four foundries grew November revenue 61%, as AI demand spilled into mature nodes"
+title: "台湾ファウンドリー4社の11月売上高は61%増、AI需要が成熟ノードにも波及"
 date: 2026-12-13
 sector: "Semiconductors"
-summary: "Taiwan's four foundries grew combined November revenue 61% year on year. PSMC rose 103.11% to a third straight record, TSMC rose 63.5% to NT$561.91 billion, VIS rose 41.20% and UMC rose 17.50%, as AI server peripheral chips lifted mature nodes."
+summary: "台湾のファウンドリー4社の11月の合計売上高は前年同月比61%増となった。力積電（PSMC）は103.11%増で3カ月連続の過去最高、TSMCは63.5%増の5619億1000万台湾ドル、世界先進（VIS）は41.20%増、聯華電子（UMC）は17.50%増だった。AIサーバーの周辺チップが成熟ノードを押し上げた。"
 externalUrl: "https://www.myhousing.com.tw/l/l09/319357/"
 lang: ja
 ---
 
-TSMC's January–November revenue passed NT$5 trillion for the first time, up 45.3%. UMC's January–November revenue of NT$254.16 billion already exceeds its full-year 2025 revenue, with fourth-quarter utilisation expected at 91–93%, and VIS guided fourth-quarter average selling prices up 3–5% quarter on quarter.
+TSMCの1〜11月の売上高は初めて5兆台湾ドルを超え、45.3%増となった。聯華電子の1〜11月の売上高は2541億6000万台湾ドルと、すでに2025年通年の売上高を上回っており、第4四半期の稼働率は91〜93%と見込まれている。世界先進は第4四半期の平均販売価格が前四半期比3〜5%上昇するとの見通しを示した。
 
-**Why it matters:** The AI cycle's second layer is in the numbers — dozens of power, sensing and buffer chips per server are made on the mature nodes these four contest.
+**なぜ重要か：** AIサイクルの第2の層が数字に表れている。サーバー1台当たり数十個の電源、センシング、バッファー用チップが、この4社が競う成熟ノードで製造されている。
 
-Source: https://www.myhousing.com.tw/l/l09/319357/
-
----
-
-**台湾四大晶圆代工厂11月营收同比增长61%，AI需求外溢至成熟制程**
-
-台湾四大晶圆代工厂11月合计营收同比增长61%。力积电增长103.11%，连续第三个月创历史新高；台积电增长63.5%至5,619亿新台币；世界先进增长41.20%；联电增长17.50%。AI服务器周边芯片的需求正在拉动成熟制程。
+出典：[元記事](https://www.myhousing.com.tw/l/l09/319357/)

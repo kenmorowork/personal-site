@@ -1,30 +1,14 @@
 ---
-title: "Tokyo morning close: Nikkei −4.49% to 56,775.04 as AI and chip names lead a broad sell-off"
+title: "東京市場前引け：日経平均4.49%安の5万6775円04銭　AI・半導体株主導で全面安"
 date: 2026-11-20
 sector: "Macro & Policy"
-summary: "TOPIX fell 3.12% to 3,703.30 and the intraday Nikkei drop topped 2,800 points to a roughly seven-month low; TSE Prime turnover was ¥4.19tn with decliners outnumbering advancers 1,402 to 127."
+summary: "TOPIXは3.12%安の3703.30となり、日経平均は一時2800円超下げて約7カ月ぶりの安値をつけた。東証プライムの売買代金は4兆1900億円で、値下がり銘柄数は1402と値上がりの127を大きく上回った。"
 externalUrl: "https://www.nikkei.com/"
 lang: ja
 ---
 
-TOPIX fell 3.12% to 3,703.30 and the intraday Nikkei drop topped 2,800 points to a roughly seven-month low; TSE Prime turnover was ¥4.19tn with decliners outnumbering advancers 1,402 to 127. Advantest was the largest single drag (about −631 points) and SoftBank Group fell more than 16% intraday, below ¥3,000 for the first time since August 2025.
+TOPIXは3.12%安の3703.30となり、日経平均は一時2800円超下げて約7カ月ぶりの安値をつけた。東証プライムの売買代金は4兆1900億円で、値下がり銘柄数は1402と値上がりの127を大きく上回った。日経平均の押し下げ要因として最大だったのはアドバンテスト（約631円）で、ソフトバンクグループは一時16%超下落し、2025年8月以来初めて3000円を割り込んだ。
 
-**Why it matters:** Breadth confirms the move: 1,402 decliners against 127 advancers on Prime, with the two biggest AI-linked index weights — Advantest and SoftBank Group — doing the damage; the seven-month low sets the tone into the US session.
+**なぜ重要か：** 騰落の広がりが今回の動きを裏付けている。プライム市場で値下がり1402に対し値上がり127であり、AI関連で指数寄与の大きい2銘柄、アドバンテストとソフトバンクグループが下げを主導した。7カ月ぶりの安値が米国市場に向けた地合いを決める。
 
-Source: Nikkei · 20 Nov 2026, 11:51 JST — [original article](https://www.nikkei.com/)
-
-
-
----
-
-
-
-**东京午间收盘：日经指数下跌4.49%至56,775.04点，AI与半导体股领跌**
-
-
-
-东证指数下跌3.12%至3,703.30点，日经盘中跌幅一度超过2,800点，创约七个月低点；Prime市场成交额4.19万亿日元，下跌家数1,402家、上涨仅127家。爱德万测试拖累指数约631点，软银集团盘中跌幅超过16%，自2025年8月以来首次跌破3,000日元。
-
-
-
-市场广度印证了跌势：Prime市场下跌1,402家、上涨仅127家，两大AI相关权重股——爱德万测试与软银集团——是主要拖累；七个月低点为美股时段定下基调。
+出典：日本経済新聞、2026年11月20日 11時51分（日本時間） — [元記事](https://www.nikkei.com/)

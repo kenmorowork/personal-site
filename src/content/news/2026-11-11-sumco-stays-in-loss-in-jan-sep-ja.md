@@ -1,30 +1,14 @@
 ---
-title: "SUMCO stays in loss in Jan–Sep despite AI wafer growth — sales ¥332.5bn, operating loss ¥4.4bn"
+title: "SUMCO、AI向けウエハー伸長でも1-9月期は赤字継続、売上高3325億円・営業損失44億円"
 date: 2026-11-11
 sector: "Semiconductors"
-summary: "SUMCO (3436) reported Jan–Sep on 11 Nov: sales ¥332.5bn, +9.2% y/y, as strong AI and data-centre demand lifted wafer shipments — yet the operating result swung to a ¥4.40bn loss from a ¥5.87bn profit a year earlier, with an ordinary loss of ¥9.89bn and a net loss of ¥7.42bn (from ¥1.00bn)."
+summary: "SUMCO（3436）は11月11日に1-9月期決算を発表した。AI・データセンター需要の強さでウエハー出荷が伸び、売上高は前年同期比9.2%増の3325億円となった。一方、営業損益は前年同期の58億7000万円の黒字から44億円の赤字に転落し、経常損失は98億9000万円、純損失は74億2000万円（前年同期は10億円）だった。"
 externalUrl: "https://finance.yahoo.co.jp/quote/3436.T/financials"
 lang: ja
 ---
 
-SUMCO (3436) reported Jan–Sep on 11 Nov: sales ¥332.5bn, +9.2% y/y, as strong AI and data-centre demand lifted wafer shipments — yet the operating result swung to a ¥4.40bn loss from a ¥5.87bn profit a year earlier, with an ordinary loss of ¥9.89bn and a net loss of ¥7.42bn (from ¥1.00bn). The revised full-year forecast is sales of ¥439.5bn (+7.3%), an operating loss of ¥3.3bn and a net loss of ¥3.4bn; the ¥20 annual dividend forecast is unchanged. The shares had closed up 9.31% at ¥2,089 on 11 Nov, before the release. Figures: SUMCO Q3 filing summary, 11 Nov 2026.
+SUMCO（3436）は11月11日に1-9月期決算を発表した。AI・データセンター需要の強さでウエハー出荷が伸び、売上高は前年同期比9.2%増の3325億円となった。一方、営業損益は前年同期の58億7000万円の黒字から44億円の赤字に転落し、経常損失は98億9000万円、純損失は74億2000万円（前年同期は10億円）だった。修正後の通期予想は売上高4395億円（7.3%増）、営業損失33億円、純損失34億円で、年間配当予想20円は据え置いた。株価は発表前の11月11日に9.31%高の2,089円で引けていた。数値の出所：SUMCO第3四半期決算短信、2026年11月11日。
 
-**Why it matters:** Volume is not the constraint — price and cost are. SUMCO is the wafer-side counterpoint to TSMC's record October revenue on this same page.
+**なぜ重要か：** 制約は数量ではなく、価格とコストにある。SUMCOは、同じページに載るTSMCの10月過去最高売上高に対する、ウエハー側の対照例である。
 
-Source: SUMCO Q3 filing summary via Yahoo Finance Japan · 11 Nov — [original article](https://finance.yahoo.co.jp/quote/3436.T/financials)
-
-
-
----
-
-
-
-**SUMCO前三季度仍亏损——尽管AI晶圆出货增长，销售额3325亿日元、营业亏损44亿日元**
-
-
-
-SUMCO（3436）11月11日公布1–9月业绩：销售额3325亿日元，同比+9.2%，AI与数据中心需求强劲带动晶圆出货增加；但营业损益从上年同期盈利58.7亿日元转为亏损44.0亿日元，经常亏损98.9亿日元，净利润亏损74.2亿日元（上年同期亏损10.0亿日元）。修订后的全年预测：销售额4395亿日元（+7.3%）、营业亏损33亿日元、净亏损34亿日元；全年每股股息预测20日元不变。发布前，该股11月11日收盘上涨9.31%至2089日元。数据来源：SUMCO三季度决算短信摘要，2026年11月11日。
-
-
-
-约束不在出货量，而在价格与成本。SUMCO与本页台积电10月营收纪录形成晶圆供需两侧的对照。
+出典：SUMCO第3四半期決算短信（Yahoo!ファイナンス経由）・2026年11月11日 — [元記事](https://finance.yahoo.co.jp/quote/3436.T/financials)

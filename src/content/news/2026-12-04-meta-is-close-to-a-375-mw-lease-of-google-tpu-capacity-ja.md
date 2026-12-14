@@ -1,20 +1,14 @@
 ---
-title: "Meta is close to a 375 MW lease of Google TPU capacity"
+title: "メタ、グーグルTPU容量375MWのリース契約締結が近い"
 date: 2026-12-04
-sector: "AI data centres"
-summary: "Meta is close to a five-year lease of about 375 MW of Google TPU capacity from Crux AI, a Blackstone-backed neocloud run by former Google engineers, with a similar-sized Google Cloud deal also in the works. Both are put at tens of billions of dollars and are unsigned. Crux plans 500 MW in 2027 and has asked banks to lift its loan from $22bn to $29bn."
+sector: "AI & Data Centres"
+summary: "メタは、元グーグルのエンジニアが運営しブラックストーンが支援するネオクラウドのCrux AIから、約375MWのグーグルTPU容量を5年間リースする契約の締結に近づいている。同規模のグーグル・クラウドとの契約も進んでいる。いずれも数百億ドル規模とされ、まだ締結されていない。Cruxは2027年に500MWを計画しており、銀行に融資額を220億ドルから290億ドルへ引き上げるよう求めている。"
 externalUrl: "https://compute.world/brief"
 lang: ja
 ---
 
-Google separately committed $17bn to a new Columbia County, Georgia campus. The Crux route would put Google silicon inside a rival hyperscaler's capacity through a third party rather than only through Google Cloud. The same brief noted CoreWeave's $4.3bn GPU loan, backed by Meta, drew over $8bn of orders.
+グーグルは別途、ジョージア州コロンビア郡の新キャンパスに170億ドルを投じることを決めた。Cruxを通じたルートでは、グーグルのシリコンがグーグル・クラウドだけでなく、第三者を介して競合ハイパースケーラーの容量の中にも入ることになる。同じブリーフは、メタが裏付けるコアウィーブの43億ドルのGPU融資に80億ドルを超える応募が集まったことも伝えた。
 
-**Why it matters:** If signed, TPU capacity becomes rentable outside Google Cloud, which changes who captures the margin on Google's silicon.
+**なぜ重要か：** 契約が締結されれば、TPU容量はグーグル・クラウドの外でも借りられるようになり、グーグルのシリコンの利益を誰が取るかが変わる。
 
-Source: Bloomberg via Compute Brief · 3 Dec 2026 — [original article](https://compute.world/brief)
-
----
-
-****Meta接近租用375兆瓦Google TPU容量****
-
-据报道，Meta接近与Crux AI达成五年协议，租用约375兆瓦的Google TPU容量，金额达数百亿美元，尚未签署。Crux计划2027年达到500兆瓦，并寻求将贷款从220亿美元提高到290亿美元。
+出典：ブルームバーグ（Compute Brief経由）・2026年12月3日 — [元記事](https://compute.world/brief)

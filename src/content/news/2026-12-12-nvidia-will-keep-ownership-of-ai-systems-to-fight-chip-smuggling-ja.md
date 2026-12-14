@@ -1,20 +1,14 @@
 ---
-title: "Nvidia will keep ownership of AI systems to fight chip smuggling"
+title: "エヌビディア、チップ密輸対策でAIシステムの所有権を保持へ"
 date: 2026-12-12
 sector: "Semiconductors"
-summary: "Nvidia chief executive Jensen Huang told a closed House Intelligence Committee hearing on 10 December 2026 that the company will retain ownership of hardware supplied to regional cloud providers, track chip locations with Fleet Intelligence, and carry out periodic physical inspections. The Justice Department charged three individuals on Monday with smuggling Nvidia chips to China on behalf of Megaspeed and others."
+summary: "エヌビディアのジェンスン・フアンCEOは2026年12月10日、非公開の下院情報特別委員会の公聴会で、地域のクラウド事業者に供給するハードウェアの所有権を同社が保持し、Fleet Intelligenceでチップの所在を追跡し、定期的に現地での物理的な検査を行うと述べた。司法省は月曜日、Megaspeedなどのためにエヌビディアのチップを中国へ密輸したとして3人を起訴した。"
 externalUrl: "https://siliconangle.com/2026/12/10/jensen-huang-pledges-to-tackle-chip-smuggling-in-latest-congressional-hearing/"
 lang: ja
 ---
 
-Regional cloud providers will be required to install Fleet Intelligence on servers using the latest Vera Rubin architecture, and to disclose end users and obtain Commerce Department licences before providing access. The measures do not apply to hyperscalers, which account for much of Nvidia's revenue.
+地域のクラウド事業者は、最新のVera Rubinアーキテクチャーを用いるサーバーにFleet Intelligenceを導入し、アクセスを提供する前にエンドユーザーを開示して商務省の許可を得ることが求められる。これらの措置は、エヌビディアの売上高の多くを占めるハイパースケーラーには適用されない。
 
-**Why it matters:** Nvidia is moving from selling systems to owning and policing them, which makes export compliance part of the product for regional clouds.
+**なぜ重要か：** エヌビディアはシステムを売る立場から、システムを所有し監視する立場へと移りつつあり、地域クラウドにとって輸出規制の順守が製品の一部になる。
 
-Source: SiliconANGLE · 11 Dec 2026 — [original article](https://siliconangle.com/2026/12/10/jensen-huang-pledges-to-tackle-chip-smuggling-in-latest-congressional-hearing/)
-
----
-
-**英伟达将保留AI系统所有权，以打击芯片走私**
-
-英伟达首席执行官黄仁勋在2026年12月10日的众议院情报委员会闭门听证会上表示，公司将保留向地区云服务商供应的硬件的所有权，使用Fleet Intelligence追踪芯片位置，并定期进行实地检查。美国司法部本周一起诉三人，指其代表Megaspeed等机构向中国走私英伟达芯片。
+出典：SiliconANGLE・2026年12月11日 — [元記事](https://siliconangle.com/2026/12/10/jensen-huang-pledges-to-tackle-chip-smuggling-in-latest-congressional-hearing/)

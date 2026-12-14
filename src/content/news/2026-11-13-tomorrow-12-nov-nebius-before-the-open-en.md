@@ -1,7 +1,7 @@
 ---
 title: "Tomorrow, 12 Nov: Nebius before the open, Cisco and Applied Materials after the close — the consensus numbers"
 date: 2026-11-13
-sector: "AIDC / Neocloud"
+sector: "AI & Data Centres"
 summary: "Nebius reports Q3 before the US open on 12 Nov: consensus revenue $907.2m, EPS −$0.61, against its reaffirmed 2026 revenue guide of $3.0–$3.4bn. Cisco reports fiscal Q1 after the close: consensus EPS $1.33 on $18.11bn revenue, inside its $18.0–$18.2bn guide."
 externalUrl: "https://tickeron.com/trading-investing-101/q3-2026-earnings-preview-november-913-2026--csco-amat-ttwo-crwv-kkr-ceg-nu-oxy/"
 lang: en

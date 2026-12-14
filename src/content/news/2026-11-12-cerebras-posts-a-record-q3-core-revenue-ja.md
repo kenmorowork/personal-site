@@ -1,30 +1,14 @@
 ---
-title: "Cerebras posts a record Q3: core revenue $230.9m, +70% y/y — Microsoft signs as third hyperscaler, 700 MW under contract, RPO $26.1bn"
+title: "セレブラス7～9月期は最高、コア売上高70%増の2億3090万ドル　マイクロソフトが3社目のハイパースケーラー、契約700MW・RPO261億ドル"
 date: 2026-11-12
-sector: "AIDC / Neocloud"
-summary: "Full-year 2026 core revenue guidance was raised to $940–960m and Q4 is guided at $310–330m; Microsoft cloud revenue starts in Q1 2027, while OpenAI capacity deliveries wait on land, power and construction (Cerebras Q3 results, 12 Nov 2026)."
+sector: "AI & Data Centres"
+summary: "2026年通期のコア売上高予想は9億4000万～9億6000万ドルに引き上げられ、第4四半期の予想は3億1000万～3億3000万ドルだ。マイクロソフトのクラウド向け売上は2027年第1四半期に始まる一方、OpenAI向け能力の引き渡しは用地・電力・建設を待っている（セレブラス第3四半期決算、2026年11月12日）。"
 externalUrl: "https://www.badsignal.ai/?tab=news&story=cerebras-q3-2026-record-revenue-microsoft-deal"
 lang: ja
 ---
 
-Full-year 2026 core revenue guidance was raised to $940–960m and Q4 is guided at $310–330m; Microsoft cloud revenue starts in Q1 2027, while OpenAI capacity deliveries wait on land, power and construction (Cerebras Q3 results, 12 Nov 2026).
+2026年通期のコア売上高予想は9億4000万～9億6000万ドルに引き上げられ、第4四半期の予想は3億1000万～3億3000万ドルだ。マイクロソフトのクラウド向け売上は2027年第1四半期に始まる一方、OpenAI向け能力の引き渡しは用地・電力・建設を待っている（セレブラス第3四半期決算、2026年11月12日）。
 
-**Why it matters:** A third hyperscaler and raised full-year guidance validate the challenger-silicon model — but OpenAI deliveries still wait on land, power and construction, the same constraints as the GPU chain.
+**なぜ重要か：** 3社目のハイパースケーラー獲得と通期予想の上方修正は、挑戦者側の半導体モデルの正しさを裏付けるものだ。ただしOpenAI向けの引き渡しは依然として用地・電力・建設待ちであり、GPUのサプライチェーンと同じ制約を抱えている。
 
-Source: Cerebras Q3 2026 results via CNBC / Reuters · 12 Nov 2026 — [original article](https://www.badsignal.ai/?tab=news&story=cerebras-q3-2026-record-revenue-microsoft-deal)
-
-
-
----
-
-
-
-**Cerebras三季度创纪录：核心营收2.309亿美元同比+70%——微软成为第三家超大规模客户，签约容量700MW，RPO达261亿美元**
-
-
-
-2026全年核心营收指引上调至9.40–9.60亿美元，四季度指引3.10–3.30亿美元；微软云收入将于2027年一季度开始确认，OpenAI产能交付则受土地、电力与建设进度制约（Cerebras三季度业绩，2026年11月12日）。
-
-
-
-第三家超大规模客户与上调的全年指引验证了挑战者芯片模式——但OpenAI交付仍受土地、电力与建设制约，与GPU产业链面临相同的约束。
+出典：セレブラス2026年第3四半期決算（CNBC／ロイター経由）2026年11月12日 — [元記事](https://www.badsignal.ai/?tab=news&story=cerebras-q3-2026-record-revenue-microsoft-deal)

@@ -1,7 +1,7 @@
 ---
 title: "AirTrunk plans about $20 billion and 900 MW of data centres in Japan"
 date: 2026-12-05
-sector: "AI data centres"
+sector: "AI & Data Centres"
 summary: "AirTrunk plans about $20 billion for around 900 MW of data centres in Japan: more than 130 MW in Osaka, more than 360 MW in Greater Tokyo, and a 400 MW first phase in a GX regional cluster, with first capacity from 2029."
 externalUrl: "https://compute.world/brief"
 lang: en

@@ -1,30 +1,14 @@
 ---
-title: "ADEKA and Entegris to collaborate on materials for 3D semiconductor devices in Japan"
+title: "ADEKAとインテグリス、3D半導体デバイス向け材料の国内生産で協業"
 date: 2026-11-16
 sector: "Semiconductors"
-summary: "ADEKA and Entegris agreed on 16 Nov to collaborate on domestic production in Japan of advanced semiconductor materials and related products for 3D semiconductor devices, aimed at strengthening the supply chain for AI infrastructure and data centres."
+summary: "ADEKAとインテグリスは11月16日、3D半導体デバイス向けの先端半導体材料と関連製品の日本国内での生産で協業することで合意した。AIインフラとデータセンター向けのサプライチェーン強化が狙いである。"
 externalUrl: "https://www.nikkei.com/article/DGXZRSP715305_W6A111C2000000/"
 lang: ja
 ---
 
-ADEKA and Entegris agreed on 16 Nov to collaborate on domestic production in Japan of advanced semiconductor materials and related products for 3D semiconductor devices, aimed at strengthening the supply chain for AI infrastructure and data centres. ADEKA is building production facilities at its Kashima chemical plant in Kamisu, Ibaraki, with completion planned for June 2027 and commercial operation from October 2027. Source: ADEKA / Entegris press release via Nikkei, 16 Nov 2026.
+ADEKAとインテグリスは11月16日、3D半導体デバイス向けの先端半導体材料と関連製品の日本国内での生産で協業することで合意した。AIインフラとデータセンター向けのサプライチェーン強化が狙いである。ADEKAは茨城県神栖市の鹿島工場に生産設備を建設しており、2027年6月の完成、2027年10月の商業運転開始を予定している。出所：ADEKA／インテグリスのプレスリリース（日本経済新聞経由）、2026年11月16日。
 
-**Why it matters:** Domestic production of 3D-device materials in Japan ties ADEKA's Kashima build to the AI supply chain, with June 2027 completion and October 2027 operation as the checkpoints.
+**なぜ重要か：** 3Dデバイス向け材料の国内生産は、ADEKAの鹿島での設備建設をAIサプライチェーンに結び付けるものであり、2027年6月の完成と2027年10月の稼働が確認ポイントとなる。
 
-Source: Nikkei (ADEKA / Entegris press release) · 16 Nov 2026 — [original article](https://www.nikkei.com/article/DGXZRSP715305_W6A111C2000000/)
-
-
-
----
-
-
-
-**ADEKA与Entegris将在日本合作生产3D半导体器件材料**
-
-
-
-ADEKA与Entegris于11月16日达成协议，将在日本合作国产化面向3D半导体器件的先进半导体材料及相关产品，以强化AI基础设施与数据中心的供应链。ADEKA正在其位于茨城县神栖市的鹿岛化学品工厂建设生产设备，计划2027年6月完工、2027年10月开始商业运营。来源：ADEKA／Entegris新闻稿（经日经），2026年11月16日。
-
-
-
-3D器件材料在日本国产化，将ADEKA鹿岛工厂建设与AI供应链相连，2027年6月完工与10月投产是两个检验点。
+出典：日本経済新聞（ADEKA／インテグリスのプレスリリース）・2026年11月16日 — [元記事](https://www.nikkei.com/article/DGXZRSP715305_W6A111C2000000/)

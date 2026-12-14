@@ -1,7 +1,7 @@
 ---
 title: "SMC (6273) raises full-year ordinary profit guide by 36.0%, above consensus, with a ¥50bn buyback"
 date: 2026-11-13
-sector: "Heavy Equipment"
+sector: "Machinery & Heavy Industry"
 summary: "SMC raised its FY ordinary profit forecast by 36.0% on 13 Nov, taking it above consensus, and announced a buyback of up to ¥50bn. The move adds factory-automation weight to a week of upward revisions across Japanese machinery and electronics names."
 externalUrl: "https://kabukarin.net/fiscal/11451/"
 lang: en

@@ -1,7 +1,7 @@
 ---
 title: "Oracle default protection rose to 406 basis points"
 date: 2026-12-11
-sector: "AI data centres"
+sector: "AI & Data Centres"
 summary: "The cost of insuring Oracle's debt for five years rose to 406 basis points on 9 December 2026, from 118 basis points a year earlier, on a single reported trade. Oracle disclosed $288 billion of data-centre lease commitments at 31 August and $664 billion of remaining performance obligations, of which only about 13% is due to be recognised in the next 12 months, while S&P still rates the company BBB-."
 externalUrl: "https://www.moneycontrol.com/news/business/markets/as-ai-goes-on-a-borrowing-binge-credit-markets-aren-t-waiting-for-downgrades-14101677.html"
 lang: en

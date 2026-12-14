@@ -1,20 +1,14 @@
 ---
-title: "TSMC's foundry share rose to 74% as the top-10 total hit a record USD 60.9 billion"
+title: "TSMCのファウンドリーシェアが74%に上昇、上位10社合計は過去最高の609億ドル"
 date: 2026-12-13
 sector: "Semiconductors"
-summary: "TrendForce put Q3 2026 top-10 foundry revenue at USD 60.94 billion, up 13.9% quarter on quarter. TSMC took USD 46.7 billion of it, up 16.2%, lifting its share from 72.5% to 74.0%, while Samsung Foundry fell to 5.4%."
+summary: "トレンドフォースによると、2026年第3四半期のファウンドリー上位10社の売上高は前四半期比13.9%増の609億4000万ドルだった。TSMCはこのうち467億ドル（16.2%増）を占め、シェアは72.5%から74.0%に上昇した一方、サムスン・ファウンドリーは5.4%に低下した。"
 externalUrl: "https://news.nextapple.com/finance/20261213/E49017B43CD4FD4ED267EAAC9263FCCF"
 lang: ja
 ---
 
-SMIC ranked third with USD 3.19 billion, up 6.1%, and UMC fourth with USD 2.32 billion, up 6.7%. Taiwan's four foundries together held 79.2% of the top-10 total, up from 78.0%, and the gap between TSMC and Samsung widened to 68.6 points.
+3位のSMICは6.1%増の31億9000万ドル、4位のUMCは6.7%増の23億2000万ドルだった。台湾のファウンドリー4社の合計シェアは上位10社合計の78.0%から79.2%に上昇し、TSMCとサムスンの差は68.6ポイントに広がった。
 
-**Why it matters:** The market set a record and still concentrated — one supplier now takes almost three quarters of foundry revenue.
+**なぜ重要か：** 市場は過去最高を記録しつつ、集中も進んだ。いまや1社がファウンドリー売上高の4分の3近くを占めている。
 
-Source: https://news.nextapple.com/finance/20261213/E49017B43CD4FD4ED267EAAC9263FCCF
-
----
-
-**台积电晶圆代工份额升至74%，前十大厂商总产值创609亿美元新高**
-
-TrendForce统计，2026年第三季度全球前十大晶圆代工厂总产值达609.4亿美元，环比增长13.9%。台积电营收超过467亿美元，环比增长16.2%，份额从72.5%升至74.0%，与三星的差距扩大到68.6个百分点。
+出典：[元記事](https://news.nextapple.com/finance/20261213/E49017B43CD4FD4ED267EAAC9263FCCF)

@@ -1,7 +1,7 @@
 ---
 title: "XieChuang Data (300857.SZ) discloses a compute-cloud deal with an estimated ceiling of ¥37.49bn — an estimate, not booked revenue"
 date: 2026-11-18
-sector: "China / Taiwan"
+sector: "China & Taiwan"
 summary: "Shenzhen-listed XieChuang Data said its wholly owned subsidiary signed a compute cloud services agreement in October with an unnamed customer, with a total amount estimated at no more than ¥37.49bn based on the service term, capacity and monthly prices, subject to actual settlement (company…"
 externalUrl: "http://cdn.businesstimeschina.com.cn/articles/633591.html"
 lang: en

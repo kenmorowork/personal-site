@@ -1,30 +1,14 @@
 ---
-title: "US closes the cloud loophole: AI chip shipments to five countries now need a licence"
+title: "米国がクラウドの抜け穴を封じる、5カ国向けAIチップ出荷に許可が必要に"
 date: 2026-11-16
-sector: "AIDC / Neocloud"
-summary: "The US Commerce Department's Bureau of Industry and Security issued an interim final rule on Monday 16 Nov requiring licences for exports of advanced AI chips to Indonesia, Malaysia, Singapore, Thailand and Brazil, and requiring data centres to obtain a licence before giving companies headquartered…"
+sector: "AI & Data Centres"
+summary: "米商務省産業安全保障局（BIS）は11月16日（月）、インドネシア、マレーシア、シンガポール、タイ、ブラジル向けの先端AIチップの輸出に許可を義務付ける暫定最終規則を公表した。あわせて、中国などの規制対象地域に本社を置く企業に先端チップへのリモートアクセスを提供する前に、データセンターが許可を取得することも義務付けた。"
 externalUrl: "https://www.nextgov.com/artificial-intelligence/2026/11/commerce-department-moves-close-ai-chip-loophole/417255/"
 lang: ja
 ---
 
-The US Commerce Department's Bureau of Industry and Security issued an interim final rule on Monday 16 Nov requiring licences for exports of advanced AI chips to Indonesia, Malaysia, Singapore, Thailand and Brazil, and requiring data centres to obtain a licence before giving companies headquartered in China or other restricted destinations remote access to advanced chips. Data centres already serving such companies have 90 days from the rule's effective date to obtain a licence; comments are due in 60 days. The rule also formally rescinds the Biden-era AI Diffusion Rule. A separate summary of the BIS rule text puts the remote-access threshold at more than 12 million aggregate TPP of compute — roughly 760 H100s or about 330 B200s. Sources: Nextgov, 16 Nov 2026; BIS rule summary via Beri, 16 Nov 2026.
+米商務省産業安全保障局（BIS）は11月16日（月）、インドネシア、マレーシア、シンガポール、タイ、ブラジル向けの先端AIチップの輸出に許可を義務付ける暫定最終規則を公表した。あわせて、中国などの規制対象地域に本社を置く企業に先端チップへのリモートアクセスを提供する前に、データセンターが許可を取得することも義務付けた。すでにそうした企業にサービスを提供しているデータセンターは、規則の発効日から90日以内に許可を取得する必要があり、意見公募の期限は60日後である。この規則はバイデン政権時代のAI拡散規則も正式に撤回する。BISの規則本文を別途要約した資料によれば、リモートアクセスの基準は演算能力の合計TPPが1200万超で、H100で約760基、B200で約330基に相当する。出所：Nextgov、2026年11月16日。Beri経由のBIS規則要約、2026年11月16日。
 
-**Why it matters:** The control now follows the compute, not just the chip: Southeast Asian data-centre build-outs — a core AIDC demand pool — face licensing friction, and the 90-day clock is the first dated checkpoint.
+**なぜ重要か：** 規制の対象がチップだけでなく演算能力そのものに及ぶようになった。AIデータセンター（AIDC）需要の中核である東南アジアのデータセンター整備は許可取得の手間に直面し、90日の期限が最初の明確な確認ポイントとなる。
 
-Source: Nextgov (US Commerce Dept / BIS) · 16 Nov 2026 — [original article](https://www.nextgov.com/artificial-intelligence/2026/11/commerce-department-moves-close-ai-chip-loophole/417255/)
-
-
-
----
-
-
-
-**美国堵上云端漏洞：向五国出口AI芯片今后需要许可证**
-
-
-
-美国商务部工业与安全局于11月16日（周一）发布临时最终规则：向印度尼西亚、马来西亚、新加坡、泰国和巴西出口先进AI芯片需要许可证；数据中心在向总部位于中国或其他受限目的地的公司提供先进芯片远程访问之前也需要许可证。已经在为这类公司提供服务的数据中心须在规则生效后90天内取得许可证；意见征求期为60天。该规则还正式废除了拜登时期的《AI扩散规则》。另一份对BIS规则文本的梳理将远程访问门槛定为总计超过1,200万TPP的算力，约相当于760块H100或约330块B200。来源：Nextgov，2026年11月16日；BIS规则摘要（经Beri），2026年11月16日。
-
-
-
-管制现在跟随算力而不只是芯片：东南亚数据中心建设这一AIDC核心需求池将面临许可摩擦，90天期限是第一个有日期的检验点。
+出典：Nextgov（米商務省／BIS）・2026年11月16日 — [元記事](https://www.nextgov.com/artificial-intelligence/2026/11/commerce-department-moves-close-ai-chip-loophole/417255/)

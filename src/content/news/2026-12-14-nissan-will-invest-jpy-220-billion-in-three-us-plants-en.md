@@ -1,7 +1,7 @@
 ---
 title: "Nissan will invest JPY 220 billion in three US plants to build more hybrids"
 date: 2026-12-14
-sector: "Machinery"
+sector: "Machinery & Heavy Industry"
 summary: "Nissan will invest USD 1.4 billion (JPY 220 billion) across three US plants, about USD 700 million each for Tennessee and Mississippi. The gasoline Rogue starts at Smyrna in summer 2027 and the hybrid Rogue in summer 2028."
 externalUrl: "https://www.nikkei.com/article/DGXZQOUC119TH0R11C26A2000000/"
 lang: en

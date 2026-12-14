@@ -1,20 +1,14 @@
 ---
-title: "SMBC half-year profit rises to ¥903.5bn as domestic loan income jumps ¥293.6bn and credit costs return at ¥29.4bn"
+title: "三井住友銀行、上期純利益は9035億円に増加 — 国内資金利益が2936億円増、与信費用は294億円で再び発生"
 date: 2026-11-27
 sector: "Macro & Policy"
-summary: "Sumitomo Mitsui Banking Corporation's net profit rose to ¥903.5bn in the six months to September 2026, with net business profit up ¥202.2bn to ¥1.17tn. Domestic funds income rose ¥293.6bn to ¥606.5bn as the average domestic loan yield reached 1.86%, while credit costs returned at ¥29.4bn and the CET1 ratio fell to 11.77%."
+summary: "三井住友銀行の2026年9月までの6カ月間の純利益は9035億円に増加し、業務純益は2022億円増の1兆1700億円となった。国内貸出平均利回りが1.86%に達し、国内資金利益は2936億円増の6065億円となった。一方、与信費用は294億円と再び発生し、CET1比率は11.77%に低下した。"
 externalUrl: "https://tokyobrief.com/articles/sumitomo-mitsui-banking-corporation-half-year-profit-credit-costs"
 lang: ja
 ---
 
-Sumitomo Mitsui Banking Corporation's net profit rose to ¥903.5bn in the six months to September 2026, with net business profit up ¥202.2bn to ¥1.17tn. Domestic funds income rose ¥293.6bn to ¥606.5bn as the average domestic loan yield reached 1.86%, while credit costs returned at ¥29.4bn and the CET1 ratio fell to 11.77%.
+三井住友銀行の2026年9月までの6カ月間の純利益は9035億円に増加し、業務純益は2022億円増の1兆1700億円となった。国内貸出平均利回りが1.86%に達し、国内資金利益は2936億円増の6065億円となった。一方、与信費用は294億円と再び発生し、CET1比率は11.77%に低下した。
 
-**Why it matters:** Profit rose on loan pricing rather than loan growth: the yield rose 0.35 points to 1.86% while consolidated loans fell ¥409.0bn from March.
+**なぜ重要か：** 増益をもたらしたのは貸出の伸びではなく貸出金利である。利回りは0.35ポイント上昇して1.86%となったが、連結貸出金は3月末から4090億円減った。
 
-Source: Tokyo Brief · 27 Nov 2026 — [original article](https://tokyobrief.com/articles/sumitomo-mitsui-banking-corporation-half-year-profit-credit-costs)
-
----
-
-**三井住友银行上半年净利润增至9035亿日元，国内贷款收入增加2936亿日元，信用成本回升至294亿日元**
-
-三井住友银行截至2026年9月的上半年净利润增至9035亿日元，业务纯益增加2022亿日元至1.17万亿日元。国内资金收益增加2936亿日元至6065亿日元，国内贷款平均收益率升至1.86%，而信用成本回升至294亿日元，CET1比率降至11.77%。
+出典：Tokyo Brief・2026年11月27日 — [元記事](https://tokyobrief.com/articles/sumitomo-mitsui-banking-corporation-half-year-profit-credit-costs)

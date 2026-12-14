@@ -1,20 +1,14 @@
 ---
-title: "Astroscale sales rose 41.2%, but the interim net loss was JPY 6.06 billion"
+title: "アストロスケール、売上高は41.2%増だが中間純損失は60億6000万円"
 date: 2026-12-13
-sector: "Space"
-summary: "Astroscale Holdings (186A) reported revenue of JPY 3.70 billion, up 41.2%, for the six months to October 2026, with an operating loss of JPY 5.56 billion and a net loss of JPY 6.06 billion. Financial costs rose to JPY 1.27 billion from JPY 0.31 billion a year earlier."
+sector: "Machinery & Heavy Industry"
+summary: "アストロスケールホールディングス（186A）の2026年10月までの6カ月間の売上高は41.2%増の37億円、営業損失は55億6000万円、純損失は60億6000万円だった。金融費用は前年同期の3億1000万円から12億7000万円に増えた。"
 externalUrl: "https://note.com/factory_lab_jp/n/n4240cdbdff99"
 lang: ja
 ---
 
-Operating cash flow was negative JPY 7.73 billion, while cash stood at JPY 27.30 billion after a raise of about JPY 30.6 billion in June. The equity ratio was 19.2%, and the full-year net loss forecast of JPY 9.6 billion to JPY 10.6 billion was maintained.
+営業キャッシュフローは77億3000万円のマイナスだった一方、6月に約306億円を調達した後の現金は273億円だった。自己資本比率は19.2%で、通期の純損失予想96億～106億円は据え置いた。
 
-**Why it matters:** Revenue growth of 41.2% is real, but the financing line decided this half's result — cash raised in June is funding the current burn rate.
+**なぜ重要か：** 41.2%の増収は本物だが、この半期の結果を決めたのは資金調達の動向である。6月に調達した資金が現在の資金燃焼を賄っている。
 
-Source: https://note.com/factory_lab_jp/n/n4240cdbdff99
-
----
-
-**Astroscale销售额增长41.2%，但中期净亏损达60.6亿日元**
-
-Astroscale（186A）截至2026年10月的六个月销售额为37.0亿日元，同比增长41.2%，营业亏损55.6亿日元，净亏损60.6亿日元。财务费用由3.1亿日元增至12.7亿日元，6月融资后现金为273.0亿日元。
+出典：[元記事](https://note.com/factory_lab_jp/n/n4240cdbdff99)

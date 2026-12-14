@@ -1,20 +1,14 @@
 ---
-title: "The Nikkei fell more than 1,000 points intraday, then recovered"
+title: "日経平均、一時1,000円超下落した後に持ち直す"
 date: 2026-12-08
 sector: "Markets"
-summary: "The Nikkei 225 closed the morning of 8 December down 0.45% at 59,357.21, after falling 1,014.66 points intraday to 58,608.70. The TOPIX fell 22.20 points to 3,870.68, with 1,064 stocks down and 428 up on the Prime Market."
+summary: "12月8日の日経平均は、取引時間中に1,014.66円安の58,608.70まで下落した後、前引けは0.45%安の59,357.21となった。TOPIXは22.20ポイント安の3,870.68で、プライム市場の値下がり銘柄数は1,064、値上がりは428だった。"
 externalUrl: "https://www.nikkei.com/article/DGXZQOFL07BTS0X01C26A2000000/"
 lang: ja
 ---
 
-The Nikkei 225 opened down 542.58 points at 59,080.78 and fell as much as 1,014.66 points to 58,608.70 before recovering to close the morning at its morning high of 59,357.21, down 266.15 points or 0.45%. The TOPIX fell 22.20 points to 3,870.68. Advantest and Kioxia were soft while Tokyo Electron, SoftBank Group, Lasertec and Disco rose. Morning volume on the Prime Market was about 1.097 billion shares for turnover of about ¥3.845 trillion.
+日経平均は542.58円安の59,080.78で寄り付き、一時1,014.66円安の58,608.70まで下落した後に持ち直し、前場の高値である59,357.21（266.15円安、0.45%安）で前引けとなった。TOPIXは22.20ポイント安の3,870.68だった。アドバンテストとキオクシアホールディングスが軟調だった一方、東京エレクトロン、ソフトバンクグループ、レーザーテック、ディスコは上昇した。プライム市場の前場の売買高は約10億9700万株、売買代金は約3兆8450億円だった。
 
-**Why it matters:** Tokyo took its lead from overnight US selling in Nvidia and Tesla rather than from domestic news, and the intraday recovery pattern separates dip-buying from capitulation ahead of the FOMC decision and the 11 December major SQ.
+**なぜ重要か：** 東京市場は国内のニュースではなく、前夜の米国市場でのエヌビディアとテスラの売りに追随した。取引時間中の持ち直しの形は、FOMCの決定と12月11日のメジャーSQを前に、押し目買いと投げ売りを見分ける材料となる。
 
-Source: Nikkei · 8 Dec 2026 — [original article](https://www.nikkei.com/article/DGXZQOFL07BTS0X01C26A2000000/)
-
----
-
-**日经指数盘中一度下跌超过1000点，随后回升**
-
-日经225指数12月8日上午收盘下跌0.45%，报59,357.21点，盘中一度下跌1,014.66点至58,608.70点。东证股价指数下跌22.20点至3,870.68点，主板市场有1,064只股票下跌、428只上涨。
+出典：日本経済新聞・2026年12月8日 — [元記事](https://www.nikkei.com/article/DGXZQOFL07BTS0X01C26A2000000/)

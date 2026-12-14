@@ -1,20 +1,14 @@
 ---
-title: "Sumitomo Chemical (4005) invests over ¥50bn in photoresists, capacity to double by 2030"
+title: "住友化学（4005）、フォトレジストに500億円超を投資 2030年までに生産能力を倍増"
 date: 2026-12-02
 sector: "Semiconductors"
-summary: "Sumitomo Chemical will invest more than ¥50bn (about $313m) over three years to expand semiconductor photoresist equipment and capacity, with advanced photoresist capacity targeted to double by 2030 versus 2026. The plan centres on the Osaka site, where a technology centre is targeted for completion by the end of FY2027, and photoresist revenue is projected to grow at an average of about 25% a year from FY2024 to FY2026."
+summary: "住友化学は3年間で500億円超（約3億1300万ドル）を投じて半導体用フォトレジストの設備と生産能力を拡大し、先端フォトレジストの生産能力を2030年までに2026年比で倍増させることを目指す。計画の中心は大阪の拠点で、技術センターは2027年度末までの完成を目指しており、フォトレジストの売上高は2024年度から2026年度にかけて年平均約25%成長すると見込まれている。"
 externalUrl: "https://cryptobriefing.com/sumitomo-chemical-photoresist-expansion-ai-chips/"
 lang: ja
 ---
 
-Sumitomo Chemical will invest more than ¥50bn over three years in photoresist equipment and capacity for the grades used in HBM and next-generation 3D DRAM. Advanced photoresist capacity is targeted at twice the 2026 level by 2030, research and development headcount in advanced areas is projected to rise 1.5-fold by 2030, and the Osaka technology centre is targeted for completion by the end of FY2027.
+住友化学は3年間で500億円超を投じ、HBMや次世代3D DRAMに使われるグレードのフォトレジストの設備と生産能力を拡大する。先端フォトレジストの生産能力は2030年までに2026年の2倍とすることを目指し、先端分野の研究開発人員は2030年までに1.5倍に増える見通しで、大阪の技術センターは2027年度末までの完成を目指している。
 
-**Why it matters:** AI semiconductor investment has now reached the patterning-materials tier, alongside the equipment-parts and substrate programmes announced in the same week.
+**なぜ重要か：** AI半導体への投資は、同じ週に発表された装置部品や基板の投資計画と並んで、パターニング材料の階層にまで及んできた。
 
-Source: Sumitomo Chemical briefing via Crypto Briefing · 1 Dec 2026 — [original article](https://cryptobriefing.com/sumitomo-chemical-photoresist-expansion-ai-chips/)
-
----
-
-**住友化学投资超500亿日元扩产光刻胶，2030年产能翻倍**
-
-住友化学将在三年内投资超过500亿日元（约3.13亿美元），扩充半导体光刻胶的设备与产能，先进光刻胶产能目标是到2030年达到2026年的两倍。建设以大阪基地为中心，技术中心计划在2027财年末完工，光刻胶收入预计在2024财年至2026财年年均增长约25%。
+出典：住友化学の説明会（Crypto Briefing経由）・2026年12月1日 — [元記事](https://cryptobriefing.com/sumitomo-chemical-photoresist-expansion-ai-chips/)

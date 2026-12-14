@@ -1,30 +1,14 @@
 ---
-title: "Terafab asks Japanese equipment makers for delivery 'within months' — 1m wafers a month targeted after 2032"
+title: "Terafab、日本の装置メーカーに「数カ月以内」の納入を要請　2032年以降に月100万枚のウエハー生産を目標"
 date: 2026-11-09
 sector: "Semiconductors"
-summary: "Nikkei reported on 9 Nov that Terafab, the Tesla–SpaceX chip project in Texas, sent a procurement team to Japan in early November and asked some equipment makers for delivery dates only a few months away, to hold a target of volume production in H2 2028 (first test chip at the Austin research site…"
+summary: "日本経済新聞は11月9日、テスラとスペースXが米テキサス州で進める半導体プロジェクトTerafabが11月上旬に調達チームを日本へ派遣し、2028年下期の量産開始目標を守るため、一部の装置メーカーに数カ月先という短い納期を求めたと報じた（オースティンの研究拠点での初の試作チップは2027年5〜6月）。"
 externalUrl: "https://finance.biggo.com/news/3834d93f-f69a-45b4-9536-b56ba32c1279"
 lang: ja
 ---
 
-Nikkei reported on 9 Nov that Terafab, the Tesla–SpaceX chip project in Texas, sent a procurement team to Japan in early November and asked some equipment makers for delivery dates only a few months away, to hold a target of volume production in H2 2028 (first test chip at the Austin research site in May–June 2027). Terafab has informally told suppliers it targets 1m wafers a month after 2032 — about 700,000 for memory and over 300,000 for logic — with Phase 1 investment in Grimes County put at $16.8bn. The targets are supplier briefings reported by Nikkei, not a Terafab confirmation. Figures: Nikkei via BigGo Finance, 9 Nov 2026.
+日本経済新聞は11月9日、テスラとスペースXが米テキサス州で進める半導体プロジェクトTerafabが11月上旬に調達チームを日本へ派遣し、2028年下期の量産開始目標を守るため、一部の装置メーカーに数カ月先という短い納期を求めたと報じた（オースティンの研究拠点での初の試作チップは2027年5〜6月）。Terafabはサプライヤーに対し、2032年以降に月100万枚のウエハー生産（メモリー約70万枚、ロジック30万枚超）を目指すと非公式に伝えており、グライムズ郡での第1期投資額は168億ドルとされる。これらの目標は日本経済新聞が報じたサプライヤー向けの説明に基づくもので、Terafabが確認したものではない。数値の出所：日本経済新聞（BigGo Finance経由）、2026年11月9日。
 
-**Why it matters:** A 1m-wafer ambition is about 40 times Rapidus's 25,000-a-month Chitose plan — even a fraction of it reshuffles order books for Japanese toolmakers.
+**なぜ重要か：** 月100万枚という構想は、ラピダスが千歳で計画する月2万5000枚の約40倍にあたる。その一部が実現するだけでも、日本の装置メーカーの受注構成は塗り替わる。
 
-Source: Nikkei · 9 Nov 2026, via BigGo Finance — [original article](https://finance.biggo.com/news/3834d93f-f69a-45b4-9536-b56ba32c1279)
-
-
-
----
-
-
-
-**Terafab要求日本设备厂商“数月内交付”——2032年后目标月产100万片晶圆**
-
-
-
-日经11月9日报道，特斯拉与SpaceX在得州的芯片项目Terafab于11月初派采购团队赴日，要求部分设备厂商在数月内交付，以守住2028年下半年量产目标（奥斯汀研发布2027年5–6月产出首颗测试芯片）。Terafab已非正式告知供应商，2032年后目标月产100万片晶圆——约70万片为存储、30余万片为逻辑；Grimes县一期投资为168亿美元。上述目标为日经报道的供应商简报，并非Terafab官方确认。数据来源：日经，经BigGo Finance，2026年11月9日。
-
-
-
-月产100万片约为Rapidus千岁厂2.5万片的40倍——即使只实现一部分，也会重排日本设备厂商的订单簿。
+出典：日本経済新聞（2026年11月9日、BigGo Finance経由） — [元記事](https://finance.biggo.com/news/3834d93f-f69a-45b4-9536-b56ba32c1279)

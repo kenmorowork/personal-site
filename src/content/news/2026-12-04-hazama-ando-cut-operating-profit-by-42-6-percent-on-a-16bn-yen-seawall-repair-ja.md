@@ -1,20 +1,14 @@
 ---
-title: "Hazama Ando (1719) cut operating profit by 42.6% on a ¥16bn seawall repair"
+title: "安藤ハザマ（1719）、防潮堤の補修費160億円で営業利益予想を42.6%下方修正"
 date: 2026-12-04
-sector: "Construction"
-summary: "Hazama Ando cut its FY3/2027 operating profit forecast from ¥37.6bn to ¥21.6bn, down 35.7% year on year, after a defect at the Tokai No.2 power station seawall brought about ¥16bn of additional repair costs. Sales were cut from ¥480.0bn to ¥468.0bn, while net profit was raised from ¥26.9bn to ¥27.6bn on a gain from selling investment securities."
+sector: "Machinery & Heavy Industry"
+summary: "安藤ハザマは2027年3月期の営業利益予想を376億円から216億円（前期比35.7%減）に引き下げた。東海第二発電所の防潮堤の不具合で約160億円の追加補修費が生じるためである。売上高予想は4800億円から4680億円に下げた一方、純利益予想は投資有価証券の売却益により269億円から276億円に引き上げた。"
 externalUrl: "https://minkabu.jp/news/4678401"
 lang: ja
 ---
 
-Hazama Ando revised its full-year forecast before the open on 4 December. The joint venture it leads found a defect in the seawall and related works at the Tokai No.2 power station in Tokai village, Ibaraki; with the repair and reinforcement plan fixed, about ¥16bn of additional cost is expected, including a reduction of revenue booked in prior years. Operating profit falls to ¥21.6bn, while a securities sale gain lifts net profit to ¥27.6bn. The shares were ¥1,784 at 10:26, down 1.81%.
+安藤ハザマは12月4日の取引開始前に通期業績予想を修正した。同社が幹事を務める共同企業体（JV）が、茨城県東海村の東海第二発電所で防潮堤と関連工事の不具合を確認した。補修・補強計画が固まったことで、過年度に計上した売上高の減額を含め、約160億円の追加費用を見込む。営業利益は216億円に減る一方、有価証券の売却益により純利益は276億円に増える。株価は10時26分時点で1.81%安の1784円だった。
 
-**Why it matters:** The operating and bottom lines moved in opposite directions: sales were cut only ¥12.0bn, so almost the entire repair cost fell through to operating profit, cutting the implied margin from 7.8% to 4.6%.
+**なぜ重要か：** 営業利益と最終利益が逆方向に動いた。売上高の減額は120億円にとどまるため、補修費のほぼ全額が営業利益に直接響き、想定される営業利益率は7.8%から4.6%に下がる。
 
-Source: Minkabu · 4 Dec 2026 — [original article](https://minkabu.jp/news/4678401)
-
----
-
-****安藤间下调营业利润42.6%，防潮堤修复费用约160亿日元****
-
-安藤间将2027年3月期营业利润预期从376亿日元下调至216亿日元，同比下降35.7%。东海第二核电站防潮堤工程缺陷将带来约160亿日元的修复费用。销售额预期从4,800亿日元降至4,680亿日元，而净利润因出售投资证券收益从269亿日元上调至276亿日元。
+出典：みんかぶ、2026年12月4日 — [元記事](https://minkabu.jp/news/4678401)

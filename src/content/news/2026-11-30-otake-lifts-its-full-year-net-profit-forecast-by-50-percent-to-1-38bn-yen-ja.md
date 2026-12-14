@@ -1,20 +1,14 @@
 ---
-title: "Otake (7434) lifts its full-year net profit forecast by 50% to ¥1,380m"
+title: "オータケ（7434）、通期純利益予想を50%上方修正し13億8000万円に"
 date: 2026-11-30
-sector: "Machinery"
-summary: "Otake raised its net profit forecast for the year ending May 2027 from ¥920m to ¥1,380m (+50.0%), on an expected extraordinary gain of about ¥718m from a fixed-asset transfer. The sales forecast of ¥36,000m and the operating profit forecast of ¥1,130m are unchanged, with the property handover set for 25 December 2026."
+sector: "Machinery & Heavy Industry"
+summary: "オータケは2027年5月期の純利益予想を9億2000万円から13億8000万円（50.0%増）に引き上げた。固定資産の譲渡で約7億1800万円の特別利益を見込むためである。売上高予想360億円と営業利益予想11億3000万円は据え置き、物件の引き渡しは2026年12月25日の予定だ。"
 externalUrl: "https://japanir.jp/en/company/company-7434/ir/7434-20261127-02_wp_financial_summary/"
 lang: ja
 ---
 
-Otake raised its net profit forecast for the year ending May 2027 from ¥920m to ¥1,380m (+50.0%), on an expected extraordinary gain of about ¥718m from a fixed-asset transfer. The sales forecast of ¥36,000m and the operating profit forecast of ¥1,130m are unchanged, with the property handover set for 25 December 2026.
+オータケは2027年5月期の純利益予想を9億2000万円から13億8000万円（50.0%増）に引き上げた。固定資産の譲渡で約7億1800万円の特別利益を見込むためである。売上高予想360億円と営業利益予想11億3000万円は据え置き、物件の引き渡しは2026年12月25日の予定だ。
 
-**Why it matters:** With sales and operating profit forecasts unchanged, the entire revision comes from the asset transfer, as the filing's own numbers show.
+**なぜ重要か：** 売上高と営業利益の予想が据え置かれており、開示資料の数字そのものが示すとおり、修正分はすべて資産譲渡によるものである。
 
-Source: TDnet disclosure via Japan IR · 30 Nov 2026 — [original article](https://japanir.jp/en/company/company-7434/ir/7434-20261127-02_wp_financial_summary/)
-
----
-
-**大竹（7434）因资产出售收益将全年净利润预期上调50%**
-
-大竹将截至2027年5月的财年净利润预期从9.2亿日元上调至13.8亿日元，增幅50%，原因是预计录入约7.18亿日元的固定资产转让收益。销售额预期360亿日元和营业利润预期11.3亿日元均未调整，物业交付定于2026年12月25日。
+出典：TDnet開示（Japan IR経由）2026年11月30日 — [元記事](https://japanir.jp/en/company/company-7434/ir/7434-20261127-02_wp_financial_summary/)

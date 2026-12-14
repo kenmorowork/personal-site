@@ -1,30 +1,14 @@
 ---
-title: "SANY to debut AI agents and robotic machinery at its largest-ever bauma CHINA showcase"
+title: "三一集団（SANY）、過去最大のbauma CHINA出展でAIエージェントとロボット機械を初披露へ"
 date: 2026-11-16
-sector: "Heavy Equipment"
-summary: "SANY Group announced on 16 Nov it will mark its 40th anniversary with its largest-ever exhibition at bauma CHINA 2026 (23–27 Nov, Shanghai, two venues), presenting more than 40 machines — predominantly electrified, including multiple new launches — across 9,797 sq m, configured as five integrated…"
+sector: "Machinery & Heavy Industry"
+summary: "三一集団（SANY）は11月16日、創業40周年を記念してbauma CHINA 2026（11月23〜27日、上海、2会場）に過去最大規模で出展すると発表した。9797平方メートルの会場で、電動機を中心に複数の新製品を含む40台超の機械を、鉱山、道路建設、港湾作業などに向けた5つの統合ソリューションとして展示する。"
 externalUrl: "https://english.kyodonews.net/articles/-/91632"
 lang: ja
 ---
 
-SANY Group announced on 16 Nov it will mark its 40th anniversary with its largest-ever exhibition at bauma CHINA 2026 (23–27 Nov, Shanghai, two venues), presenting more than 40 machines — predominantly electrified, including multiple new launches — across 9,797 sq m, configured as five integrated solutions for mining, road construction, port operations and other applications. For the first time SANY will dedicate a full hall to intelligent technologies, with AI agents and robotic machinery operating as an integrated system; the full lineup is unveiled when the stand opens on 24 Nov. Source: SANY Group via PR Newswire / Kyodo News, 16 Nov 2026.
+三一集団（SANY）は11月16日、創業40周年を記念してbauma CHINA 2026（11月23〜27日、上海、2会場）に過去最大規模で出展すると発表した。9797平方メートルの会場で、電動機を中心に複数の新製品を含む40台超の機械を、鉱山、道路建設、港湾作業などに向けた5つの統合ソリューションとして展示する。SANYは初めてホール1つをまるごとインテリジェント技術に充て、AIエージェントとロボット機械を一体のシステムとして稼働させる。全ラインナップは11月24日のブース公開時に明らかにされる。出典：三一集団（PRニュースワイヤー／共同通信経由、2026年11月16日）。
 
-**Why it matters:** China's largest construction-machinery maker is framing its next decade around AI agents and robotic machines — the competitive backdrop for Komatsu and Caterpillar autonomy programmes into the 24 Nov reveal.
+**なぜ重要か：** 中国最大の建設機械メーカーが、次の10年をAIエージェントとロボット機械を軸に描いている。11月24日の公開を前に、小松製作所やキャタピラーの自律化計画にとっての競争環境を示すものである。
 
-Source: SANY Group via PR Newswire / Kyodo · 16 Nov 2026 — [original article](https://english.kyodonews.net/articles/-/91632)
-
-
-
----
-
-
-
-**三重工将在其史上最大规模bauma CHINA展会上首发AI智能体与机器人机械**
-
-
-
-三重工于11月16日宣布，将以其史上最大规模参展bauma CHINA 2026（11月23–27日，上海，双场馆）庆祝成立40周年：在9,797平方米展位上展出40多台设备，以电动化为主、含多款新品，组成面向矿山、道路施工、港口作业等应用的五大一体化解决方案。三重工将首次设立整馆智能技术展区，展示作为一体化系统运行的AI智能体与机器人机械；完整阵容将于11月24日展位开放时揭晓。来源：三重工（经PR Newswire／共同社），2026年11月16日。
-
-
-
-中国最大的工程机械制造商将下一个十年定位于AI智能体与机器人机械，这构成了小松与卡特彼勒自动驾驶计划在11月24日揭晓前的竞争背景。
+出典：三一集団（PRニュースワイヤー／共同通信経由）、2026年11月16日 — [元記事](https://english.kyodonews.net/articles/-/91632)

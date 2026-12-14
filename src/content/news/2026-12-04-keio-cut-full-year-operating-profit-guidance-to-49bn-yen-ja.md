@@ -1,20 +1,14 @@
 ---
-title: "Keio (9008) cut full-year operating profit guidance to ¥49.0bn"
+title: "京王電鉄（9008）、通期営業利益予想を490億円に引き下げ"
 date: 2026-12-04
-sector: "Services"
-summary: "Keio Corporation cut its FY2026 full-year operating profit guidance to ¥49.0bn. First-half revenue rose 1.3% year on year, but operating profit fell 11.5% as railway costs rose and life services weakened. The company also plans a ¥10bn share buyback."
+sector: "Consumer & Services"
+summary: "京王電鉄は2026年度の通期営業利益予想を490億円に引き下げた。上期の営業収益は前年比1.3%増えたが、鉄道のコスト増と生活サービスの不振で営業利益は11.5%減った。同社は100億円の自社株買いも予定している。"
 externalUrl: "https://www.tradingview.com/news/urn:summary_document_slides:quartr.com:4273917:0-keio-revenue-grew-but-rising-costs-and-booking-disruption-lowered-profit-guidance-to-49-0b/"
 lang: ja
 ---
 
-The downgrade is a cost story, not a demand story: the top line grew while the profit line fell by double digits, and the planned ¥10bn buyback equals about a fifth of the revised operating profit.
+今回の下方修正は需要ではなくコストの問題だ。売上は増えた一方で利益は2桁減となり、予定する100億円の自社株買いは修正後営業利益の約5分の1に相当する。
 
-**Why it matters:** Keio cut guidance on costs on the same day Tokyo money rotated into domestic-demand shares — the rotation bought the sector, not this profit line.
+**なぜ重要か：** 京王電鉄は、東京市場の資金が内需株に向かったのと同じ日に、コストを理由に予想を引き下げた。資金の循環が買ったのはセクターであり、この利益水準ではない。
 
-Source: Keio Corporation slides release via TradingView · 4 Dec 2026 — [original article](https://www.tradingview.com/news/urn:summary_document_slides:quartr.com:4273917:0-keio-revenue-grew-but-rising-costs-and-booking-disruption-lowered-profit-guidance-to-49-0b/)
-
----
-
-****京王电铁（9008）将全年营业利润预期下调至490亿日元****
-
-京王电铁将2026财年全年营业利润预期下调至490亿日元。上半年营收同比增长1.3%，但受铁路成本上升和生活服务业务走弱影响，营业利润下降11.5%。公司还计划回购100亿日元股份。
+出典：京王電鉄の説明資料（TradingView経由）2026年12月4日 — [元記事](https://www.tradingview.com/news/urn:summary_document_slides:quartr.com:4273917:0-keio-revenue-grew-but-rising-costs-and-booking-disruption-lowered-profit-guidance-to-49-0b/)

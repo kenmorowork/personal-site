@@ -1,7 +1,7 @@
 ---
 title: "Trial Holdings (141A) raises net profit forecast 3.1 times to ¥32.8bn"
 date: 2026-12-02
-sector: "Retail"
+sector: "Consumer & Services"
 summary: "Trial Holdings raised its full-year net profit forecast for the year to June 2027 from ¥10.7bn to ¥32.8bn, 9.3 times the prior year, on a share-sale gain and a lower tax charge. Sales (¥1,458.2bn) and operating profit (¥39.0bn) forecasts were unchanged, and the dividend forecast rose from ¥17 to ¥20."
 externalUrl: "https://s.kabutan.jp/news/k202612010008/"
 lang: en

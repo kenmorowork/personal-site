@@ -1,7 +1,7 @@
 ---
 title: "MODEC raises guidance to $4.9 billion and adds a ¥10 billion buyback"
 date: 2026-12-06
-sector: "Energy"
+sector: "Power & Energy"
 summary: "MODEC (6269) raised its full-year revenue forecast for the year ending December 2026 from $4.6 billion to $4.9 billion (+6.5%), with operating profit up 13.0% and net income up 10.8%, and approved a buyback of up to 2 million shares and ¥10 billion on the same day. By 30 November it had already used 82.3% of the buyback ceiling, and all acquired shares will be cancelled."
 externalUrl: "https://notes.hibiki-tech.com/posts/2026-12-06-modec-6269-guidance-raise-buyback/"
 lang: en

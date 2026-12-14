@@ -1,20 +1,14 @@
 ---
-title: "Tokyo stocks are seen moving between 56,000 and 60,000 next week"
+title: "来週の東京株、日経平均は56,000〜60,000円のレンジを想定"
 date: 2026-12-12
 sector: "Markets"
-summary: "Market sources expect the Nikkei to move mainly between 56,000 and 60,000 next week, after it fell 2,380.12 points, or 3.97%, over the week to finish at 57,564.61 on 11 December 2026. The index briefly regained 60,000 during the week on bargain-hunting for AI-related stocks and dividend reinvestment, before sentiment soured after Nscale said it would temporarily suspend US data centre construction."
+summary: "市場関係者は、来週の日経平均が主に56,000〜60,000円の範囲で推移すると予想している。日経平均は今週2,380.12円（3.97%）下落し、2026年12月11日に57,564.61円で終えた。週中にはAI関連株への押し目買いと配当再投資で一時60,000円を回復したが、Nscaleが米国のデータセンター建設を一時停止すると表明したことで地合いが悪化した。"
 externalUrl: "https://jen.jiji.com/business/markets/2026121101031/"
 lang: ja
 ---
 
-A technical rally is possible at the start of the week, but an official at a Japanese asset management firm said the market cannot move higher while concerns over the AI investment outlook persist.
+週明けにはテクニカルな反発もあり得るが、国内資産運用会社の関係者は、AI投資の先行きへの懸念が続く限り相場は上値を追えないと述べた。
 
-**Why it matters:** A 4,000-point expected range, about 7% of the index level, prices volatility rather than direction into Monday's open.
+**なぜ重要か：** 想定レンジの4,000円幅は指数水準の約7%に当たり、月曜の寄り付きに向けて方向ではなく変動の大きさを織り込んでいる。
 
-Source: Jiji Press · 11 Dec 2026 — [original article](https://jen.jiji.com/business/markets/2026121101031/)
-
----
-
-**东京股市下周料在56,000至60,000点之间波动**
-
-市场人士预计下周日经平均指数主要在56,000至60,000点之间波动。该指数本周下跌2,380.12点，跌幅3.97%，于2026年12月11日收于57,564.61点。周内该指数曾因逢低买入AI相关股和股息再投资一度重返60,000点，其后因Nscale宣布暂停美国数据中心建设而情绪转弱。
+出典：時事通信・2026年12月11日 — [元記事](https://jen.jiji.com/business/markets/2026121101031/)

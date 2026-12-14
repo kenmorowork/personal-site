@@ -1,7 +1,7 @@
 ---
 title: "Naver signs a ₩2tn AI inference deal and talks a record Asia server order with Nvidia"
 date: 2026-11-12
-sector: "AIDC / Neocloud"
+sector: "AI & Data Centres"
 summary: "On its Q3 earnings call on 12 Nov, Naver CEO Choi Soo-yeon said data-centre capacity secured for its AI factory project with Nvidia and Brookfield already exceeds the target disclosed through 2028: service starts in H1 2027 at 55MW, scaling to 100MW by end-2027 and 200MW in 2028."
 externalUrl: "https://biz.chosun.com/en/en-it/2026/11/12/CSIRSRTM7NBWHEREFYBLLOWVR4/"
 lang: en

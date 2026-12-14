@@ -1,20 +1,14 @@
 ---
-title: "Rakumachi lifted its annual dividend to JPY 40, a 4.21% yield, as Q1 profit rose 18.3%"
+title: "楽待、年間配当を40円に引き上げ利回り4.21%　第1四半期の利益は18.3%増"
 date: 2026-12-14
-sector: "Services"
-summary: "Rakumachi (6037) raised its annual dividend from a planned JPY 16 to JPY 40, up JPY 27 from JPY 13 a year earlier, lifting the yield to 4.21% at the JPY 950 close. First-quarter recurring profit rose 18.3% to JPY 650 million, 28.1% of the full-year plan."
+sector: "Consumer & Services"
+summary: "楽待（6037）は年間配当を従来予定の16円から40円に引き上げた。前期の13円から27円の増配となり、終値950円での配当利回りは4.21%となる。第1四半期の経常利益は18.3%増の6億5000万円で、通期計画に対する進捗率は28.1%だった。"
 externalUrl: "https://s.kabutan.jp/news/k202612140004/"
 lang: ja
 ---
 
-The payout target rose from 20% to 50%, for a sixth straight dividend increase. The full-year plan is revenue of JPY 4,000 million, up 10.6%, and recurring profit of JPY 2,324 million, up 9.0%.
+配当性向の目標は20%から50%に引き上げられ、6期連続の増配となる。通期計画は売上高が10.6%増の40億円、経常利益が9.0%増の23億2400万円である。
 
-**Why it matters:** Tripling the dividend in one step while profit grows 18.3% means the policy ratio, not earnings growth, did most of the work.
+**なぜ重要か：** 利益が18.3%伸びるなかで配当を一度に3倍に引き上げたことは、増配の大半が利益成長ではなく配当方針の比率によるものであることを意味する。
 
-Source: Kabutan · 14 Dec 2026 — [original article](https://s.kabutan.jp/news/k202612140004/)
-
----
-
-**乐待将年度股息上调至40日元，股息率达4.21%，第一季度利润增长18.3%**
-
-乐待（6037）将年度股息从原计划的16日元上调至40日元，较上年的13日元增加27日元，按950日元股价计算股息率为4.21%。第一季度经常利润增长18.3%至6.5亿日元。分红率目标从20%上调至50%。
+出典：株探・2026年12月14日 — [元記事](https://s.kabutan.jp/news/k202612140004/)

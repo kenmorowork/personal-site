@@ -1,7 +1,7 @@
 ---
 title: "Anthropic sets IPO range at $70–$78 for 825m shares — $26bn private placement runs alongside"
 date: 2026-11-10
-sector: "AIDC / Neocloud"
+sector: "AI & Data Centres"
 summary: "Anthropic's amended S-1 on 10 Nov set an estimated IPO price of $70–$78 per share for 825m Class A shares (801.4m from the company, 23.6m from selling holders), implying gross proceeds of about $57.8–$64.4bn before discounts, listing on Nasdaq as ANT."
 externalUrl: "https://edgeconsultancykw.com/anthropic-ipo-price-range-70-78-dollars-825-million-class-a-shares-nasdaq-ant/"
 lang: en

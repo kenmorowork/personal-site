@@ -1,20 +1,14 @@
 ---
-title: "Dell raises full-year revenue guidance to $202bn as AI server backlog hits a record $132.3bn"
+title: "デル、AIサーバー受注残が過去最高の1323億ドルに　通期売上高見通しを2020億ドルに引き上げ"
 date: 2026-11-25
-sector: "AIDC / Neocloud"
-summary: "Dell reported fiscal Q3 revenue of $54.94bn, up 103% year on year and above the $49.32bn consensus, with AI-optimised server revenue up 291% to $22bn and $60.2bn of new AI orders lifting the backlog to a record $132.3bn. Fiscal 2027 revenue guidance was raised to $202bn from $192bn, AI server revenue to $78bn from $74bn, and adjusted EPS to $29.68 from $25.50."
+sector: "AI & Data Centres"
+summary: "デルの第3四半期売上高は前年同期比103%増の549億4000万ドルで、コンセンサスの493億2000万ドルを上回った。AI最適化サーバーの売上高は291%増の220億ドルとなり、602億ドルの新規AI受注により受注残は過去最高の1323億ドルに膨らんだ。2027年度の売上高見通しは1920億ドルから2020億ドルに、AIサーバー売上高は740億ドルから780億ドルに、調整後EPSは25.50ドルから29.68ドルに引き上げられた。"
 externalUrl: "https://www.reuters.com/business/dell-lifts-annual-forecasts-after-record-quarter-surging-ai-server-demand-2026-11-24/"
 lang: ja
 ---
 
-Dell reported fiscal Q3 revenue of $54.94bn, up 103% year on year and above the $49.32bn consensus, with AI-optimised server revenue up 291% to $22bn and $60.2bn of new AI orders lifting the backlog to a record $132.3bn. Fiscal 2027 revenue guidance was raised to $202bn from $192bn, AI server revenue to $78bn from $74bn, and adjusted EPS to $29.68 from $25.50.
+デルの第3四半期売上高は前年同期比103%増の549億4000万ドルで、コンセンサスの493億2000万ドルを上回った。AI最適化サーバーの売上高は291%増の220億ドルとなり、602億ドルの新規AI受注により受注残は過去最高の1323億ドルに膨らんだ。2027年度の売上高見通しは1920億ドルから2020億ドルに、AIサーバー売上高は740億ドルから780億ドルに、調整後EPSは25.50ドルから29.68ドルに引き上げられた。
 
-**Why it matters:** A $132.3bn backlog that management says is vetted for capital, land and power is the demand anchor for the whole AI data-centre supply chain.
+**なぜ重要か：** 経営陣が資金・用地・電力の裏付けを確認済みとする1323億ドルの受注残は、AIデータセンターのサプライチェーン全体にとって需要の拠り所である。
 
-Source: Reuters · 24 Nov 2026 — [original article](https://www.reuters.com/business/dell-lifts-annual-forecasts-after-record-quarter-surging-ai-server-demand-2026-11-24/)
-
----
-
-**戴尔将全年营收指引上调至2020亿美元，AI服务器订单积压创纪录达1323亿美元**
-
-戴尔第三财季营收为549.4亿美元，同比增长103%，高于493.2亿美元的市场预期。AI优化服务器营收增长291%至220亿美元，当季新增AI订单602亿美元，订单积压升至创纪录的1323亿美元。2027财年营收指引从1920亿美元上调至2020亿美元，AI服务器营收指引从740亿美元上调至780亿美元，调整后每股收益上调至29.68美元。
+出典：ロイター（2026年11月24日） — [元記事](https://www.reuters.com/business/dell-lifts-annual-forecasts-after-record-quarter-surging-ai-server-demand-2026-11-24/)

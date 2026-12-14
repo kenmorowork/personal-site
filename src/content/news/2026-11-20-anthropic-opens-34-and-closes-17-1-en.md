@@ -1,7 +1,7 @@
 ---
 title: "Anthropic opens +34% and closes +17.1% at $97.17 on its Nasdaq debut; $26bn private placement took total raised to $107bn"
 date: 2026-11-20
-sector: "AIDC / Neocloud"
+sector: "AI & Data Centres"
 summary: "ANT opened at $111.50 (+34% vs the $83 IPO price), traded as high as $115.10 — a valuation of about $2tn intraday (Reuters) — and closed at $97.17, +17.07% on the day (Finnhub, 19 Nov)."
 externalUrl: "https://asia.nikkei.com/business/markets/ipo/anthropic-opens-up-34-in-trading-debut-after-record-ipo"
 lang: en

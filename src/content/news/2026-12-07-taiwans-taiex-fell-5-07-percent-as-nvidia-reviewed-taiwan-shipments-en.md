@@ -1,7 +1,7 @@
 ---
 title: "Taiwan's Taiex fell 5.07% as Nvidia reviewed Taiwan shipments"
 date: 2026-12-07
-sector: "China / Taiwan"
+sector: "China & Taiwan"
 summary: "Taiwan's Taiex closed down 5.07% at 38,886.28, down 2,077 points, after Nvidia said it was re-evaluating controlled-product shipments in Taiwan. TSMC fell 5.3% to NT$2,140 and Foxconn fell 4.0% to NT$214."
 externalUrl: "https://www.bbntimes.com/financial/why-did-taiwan-stocks-crash-5-today-nvidia-s-shipment-review-hits-tsmc-and-asia-s-chip-giants"
 lang: en

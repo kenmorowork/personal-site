@@ -1,21 +1,14 @@
 ---
-title: "Robot AI startup Embo raises a $110m seed round led by Andreessen Horowitz to build models for intelligent robots"
+title: "ロボットAIスタートアップのEmbo、アンドリーセン・ホロウィッツ主導のシードラウンドで1億1000万ドル調達"
 date: 2026-11-24
-sector: "Robotics"
-summary: "Embo announced on 23 Nov that it raised a $110m seed round led by Andreessen Horowitz to build AI models for robots, learning physical skills from internet video and simulated practice, then fine-tuning on its own humanoid fleet. The team says it has built training infrastructure across 70,000 GPUs."
+sector: "Machinery & Heavy Industry"
+summary: "Emboは11月23日、アンドリーセン・ホロウィッツが主導するシードラウンドで1億1000万ドルを調達したと発表した。ロボット向けAIモデルを開発し、インターネット動画とシミュレーション上の練習で身体的スキルを学習させたうえで、自社の人型ロボット群で微調整する。チームは7万基のGPUにまたがる学習基盤を構築したとしている。"
 externalUrl: "https://www.unite.ai/robot-ai-startup-embo-secures-110m-seed-investment-led-by-a16z/"
 lang: ja
 ---
 
-Embo announced on 23 Nov that it raised a $110m seed round led by Andreessen Horowitz to build AI models for robots, learning physical skills from internet video and simulated practice, then fine-tuning on its own humanoid fleet. The team says it has built training infrastructure across 70,000 GPUs. Figures: company announcement, 23 Nov 2026.
+Emboは11月23日、アンドリーセン・ホロウィッツが主導するシードラウンドで1億1000万ドルを調達したと発表した。ロボット向けAIモデルを開発し、インターネット動画とシミュレーション上の練習で身体的スキルを学習させたうえで、自社の人型ロボット群で微調整する。チームは7万基のGPUにまたがる学習基盤を構築したとしている。数値の出所：同社発表、2026年11月23日。
 
-**Why it matters:** A seed round above $100m for robot foundation models shows the humanoid contest shifting toward capital-intensive training infrastructure, not only hardware.
+**なぜ重要か：** ロボット基盤モデルで1億ドルを超えるシードラウンドが成立したことは、人型ロボットをめぐる競争の軸が、ハードウェアだけでなく資本集約的な学習インフラへ移りつつあることを示す。
 
-Source: Unite.AI · 23 Nov 2026 — [original article](https://www.unite.ai/robot-ai-startup-embo-secures-110m-seed-investment-led-by-a16z/)
-
-
----
-
-**机器人AI初创公司Embo完成1.1亿美元种子轮融资，由a16z领投**
-
-Embo于11月23日宣布完成1.1亿美元种子轮融资，由Andreessen Horowitz领投，用于开发机器人AI模型，通过互联网视频和模拟练习学习物理技能，再以自家人形机器人机队的数据进行微调。该团队称已建成跨越7万块GPU的训练基础设施。
+出典：Unite.AI・2026年11月23日 — [元記事](https://www.unite.ai/robot-ai-startup-embo-secures-110m-seed-investment-led-by-a16z/)

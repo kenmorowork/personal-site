@@ -1,30 +1,14 @@
 ---
-title: "Japan machine-tool orders break the annual record in ten months — October ¥204.4bn, +42.5% y/y"
+title: "工作機械受注、10カ月で年間過去最高を更新　10月は2044億円（前年比+42.5%）"
 date: 2026-11-11
-sector: "Heavy Equipment"
-summary: "The JMTBA October flash, released 11 Nov, puts October orders at ¥204.4bn — 142.5% of a year earlier and the second-highest month on record after September's ¥223.2bn (91.6% m/m). Domestic orders were ¥52.3bn (+46.5% y/y) and foreign orders ¥152.1bn (+41.1%)."
+sector: "Machinery & Heavy Industry"
+summary: "日本工作機械工業会（日工会）が11月11日に発表した10月の速報値によると、10月の受注額は2044億円で前年同月比142.5%となり、9月の2232億円に次ぐ過去2番目の高水準だった（前月比91.6%）。内需は523億円（前年比+46.5%）、外需は1521億円（+41.1%）だった。"
 externalUrl: "https://kezuriba.net/en/articles/machine-tool-orders-2026-08/"
 lang: ja
 ---
 
-The JMTBA October flash, released 11 Nov, puts October orders at ¥204.4bn — 142.5% of a year earlier and the second-highest month on record after September's ¥223.2bn (91.6% m/m). Domestic orders were ¥52.3bn (+46.5% y/y) and foreign orders ¥152.1bn (+41.1%). The January–October total reached ¥1.8737tn, already ¥57.9bn above the full-year 2018 record of ¥1.8158tn, with two months still to run. The end-September order backlog stood at ¥1.0982tn. Figures: JMTBA flash report, 11 Nov 2026.
+日本工作機械工業会（日工会）が11月11日に発表した10月の速報値によると、10月の受注額は2044億円で前年同月比142.5%となり、9月の2232億円に次ぐ過去2番目の高水準だった（前月比91.6%）。内需は523億円（前年比+46.5%）、外需は1521億円（+41.1%）だった。1〜10月の累計は1兆8737億円に達し、2カ月を残して2018年通年の過去最高1兆8158億円をすでに579億円上回った。9月末の受注残高は1兆982億円だった。数値は日工会速報（2026年11月11日）による。
 
-**Why it matters:** The JMTBA chairman attributes this cycle to AI and data centres, semiconductor equipment, energy and aerospace — not autos, which drove the 2018 record. This is the demand backdrop for Ken's machine-tool and FA coverage.
+**なぜ重要か：** 日工会会長は今回のサイクルの要因をAI・データセンター、半導体製造装置、エネルギー、航空宇宙に求めており、2018年の過去最高をけん引した自動車ではないとしている。これはJ-Coreがカバーする工作機械・FA銘柄の需要環境である。
 
-Source: JMTBA flash via Kezuriba · 11 Nov 2026 — [original article](https://kezuriba.net/en/articles/machine-tool-orders-2026-08/)
-
-
-
----
-
-
-
-**日本工作机械订单十个月打破全年纪录——10月2044亿日元，同比+42.5%**
-
-
-
-日本工作机械工业会（JMTBA）11月11日发布的10月速报：订单额2044亿日元，为上年同期的142.5%，是仅次于9月2232亿日元纪录的历史第二高单月（环比91.6%）。国内订单523亿日元（同比+46.5%），海外订单1521亿日元（同比+41.1%）。1–10月累计达1.8737万亿日元，已比2018年全年纪录1.8158万亿日元高出579亿日元，且还剩两个月。9月末订单积压为1.0982万亿日元。数据来源：JMTBA速报，2026年11月11日。
-
-
-
-JMTBA会长称本轮周期的驱动来自AI与数据中心、半导体设备、能源与航空航天，而非推动2018年纪录的汽车行业。这正是工作机械与工厂自动化板块的需求背景。
+出典：日工会速報（Kezuriba経由）・2026年11月11日 — [元記事](https://kezuriba.net/en/articles/machine-tool-orders-2026-08/)

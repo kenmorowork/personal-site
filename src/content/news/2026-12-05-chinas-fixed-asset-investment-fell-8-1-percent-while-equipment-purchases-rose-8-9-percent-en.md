@@ -1,7 +1,7 @@
 ---
 title: "China's fixed asset investment fell 8.1%, while equipment purchases rose 8.9%"
 date: 2026-12-05
-sector: "China / Taiwan"
+sector: "China & Taiwan"
 summary: "China's fixed asset investment fell 8.1% year on year in January–October 2026, with property development investment down 21.6%. Equipment and tool purchases rose 8.9%, intellectual property products investment rose 9.2%, and high-tech industry investment rose 4.0%."
 externalUrl: "https://news.china.com/socialgd/10000169/20261205/50005735.html"
 lang: en

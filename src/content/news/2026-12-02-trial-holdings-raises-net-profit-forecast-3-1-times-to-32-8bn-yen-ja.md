@@ -1,20 +1,14 @@
 ---
-title: "Trial Holdings (141A) raises net profit forecast 3.1 times to ¥32.8bn"
+title: "トライアルホールディングス（141A）、純利益予想を3.1倍の328億円に引き上げ"
 date: 2026-12-02
-sector: "Retail"
-summary: "Trial Holdings raised its full-year net profit forecast for the year to June 2027 from ¥10.7bn to ¥32.8bn, 9.3 times the prior year, on a share-sale gain and a lower tax charge. Sales (¥1,458.2bn) and operating profit (¥39.0bn) forecasts were unchanged, and the dividend forecast rose from ¥17 to ¥20."
+sector: "Consumer & Services"
+summary: "トライアルホールディングスは2027年6月期の通期純利益予想を107億円から328億円に引き上げた。前期の9.3倍で、株式売却益と税負担の減少による。売上高予想（1兆4582億円）と営業利益予想（390億円）は据え置き、配当予想は17円から20円に引き上げた。"
 externalUrl: "https://s.kabutan.jp/news/k202612010008/"
 lang: ja
 ---
 
-Trial Holdings raised its full-year net profit forecast from ¥10.7bn to ¥32.8bn, 9.3 times the prior year's ¥3.52bn. The disclosure attributes the change to an extraordinary gain of about ¥2.9bn on a related-company share sale and a lower-than-expected tax charge. Sales and operating profit forecasts were left unchanged.
+トライアルホールディングスは通期純利益予想を107億円から328億円に引き上げた。前期の35億2000万円の9.3倍となる。開示によると、関係会社株式の売却に伴う約29億円の特別利益と、想定を下回る税負担が理由である。売上高予想と営業利益予想は据え置いた。
 
-**Why it matters:** The upgrade is entirely below the operating line: the operating forecasts did not move at all.
+**なぜ重要か：** 上方修正はすべて営業利益より下の段で起きている。営業段階の予想はまったく動いていない。
 
-Source: Kabutan / Trial disclosure · 1 Dec 2026 — [original article](https://s.kabutan.jp/news/k202612010008/)
-
----
-
-**Trial Holdings将净利润预期上调至328亿日元，为原预期的3.1倍**
-
-Trial Holdings将截至2027年6月的全年净利润预期从107亿日元上调至328亿日元，为上年的9.3倍，原因是股份出售收益和税费低于预期。销售额（1.4582万亿日元）和营业利润（390亿日元）预期不变，股息预期从17日元上调至20日元。
+出典：株探／トライアル開示 2026年12月1日 — [元記事](https://s.kabutan.jp/news/k202612010008/)

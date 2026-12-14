@@ -1,20 +1,14 @@
 ---
-title: "GameStop fell 15% to $21.39 on a plan to sell up to 600 million shares"
+title: "ゲームストップ、最大6億株の売り出し計画で15%安の21.39ドル"
 date: 2026-12-12
-sector: "Consumer & Retail"
-summary: "GameStop shares fell 15% to $21.39 on 11 December 2026 after a filing set out an at-the-market offering of up to 600 million shares, against 504.9 million shares outstanding on 3 December. The filing names general corporate purposes, including a proposed eBay acquisition, among the uses of the proceeds, and eBay rose 3.1% to $104.54."
+sector: "Consumer & Services"
+summary: "ゲームストップ株は2026年12月11日、最大6億株の市場価格での株式売り出し（ATM）を盛り込んだ届け出を受けて15%下落し、21.39ドルとなった。12月3日時点の発行済み株式数は5億490万株である。届け出は資金使途として、イーベイの買収案を含む一般的な事業目的を挙げており、イーベイ株は3.1%上昇して104.54ドルとなった。"
 externalUrl: "https://www.barrons.com/articles/gamestop-stock-share-offering-09d8736f"
 lang: ja
 ---
 
-A full sale would take the share count to about 1.1 billion. GameStop's $125-a-share bid for eBay was rejected earlier this year, it holds about a 10% stake, and its quarterly report showed it sold 3,858 Bitcoin in the three months to end-October for $328.7 million.
+全額を売却すれば、発行済み株式数は約11億株になる。ゲームストップによるイーベイへの1株125ドルの買収提案は今年初めに拒否されており、同社はイーベイ株を約10%保有している。また、四半期報告書によると、10月末までの3カ月間にビットコイン3858枚を3億2870万ドルで売却した。
 
-**Why it matters:** The fall prices the ceiling of the offering, not issuance that has happened — no share in the new plan has to be sold.
+**なぜ重要か：** 株価の下落は、実際に行われた発行ではなく、売り出しの上限を織り込んだものである。新たな計画の株式は1株も売却しなければならないわけではない。
 
-Source: Barron's · 11 Dec 2026 — [original article](https://www.barrons.com/articles/gamestop-stock-share-offering-09d8736f)
-
----
-
-**GameStop拟增发至多6亿股，股价下跌15%至21.39美元**
-
-2026年12月11日，GameStop股价下跌15%，至21.39美元。此前提交的文件显示，公司拟通过市价发行方式出售至多6亿股新股，而截至12月3日的流通股约为5.049亿股。文件称募集资金将用于一般公司用途，包括拟议中的eBay收购；eBay股价上涨3.1%，至104.54美元。
+出典：バロンズ・2026年12月11日 — [元記事](https://www.barrons.com/articles/gamestop-stock-share-offering-09d8736f)

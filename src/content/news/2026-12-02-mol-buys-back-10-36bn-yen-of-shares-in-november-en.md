@@ -1,7 +1,7 @@
 ---
 title: "Mitsui O.S.K. Lines (9104) buys back ¥10.36bn of shares in November"
 date: 2026-12-02
-sector: "Services"
+sector: "Consumer & Services"
 summary: "Mitsui O.S.K. Lines bought 1,563,700 shares for ¥10,362,111,616 (about ¥10.36bn) between 10 and 30 November 2026, using about 20.7% of its ¥50bn buyback ceiling approved on 9 November. The programme remains authorised through 31 March 2027."
 externalUrl: "https://theledger.asia/mitsui-o-s-k-lines-reports-%C2%A510-36-billion-in-share-buybacks/"
 lang: en

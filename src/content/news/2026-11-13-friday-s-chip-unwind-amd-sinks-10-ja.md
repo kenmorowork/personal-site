@@ -1,30 +1,14 @@
 ---
-title: "Friday's chip unwind: AMD sinks 10.5% by midday as the week's rotation out of Nvidia reverses — Nasdaq 100 -1.7%, Nvidia -3.3% at $160.69"
+title: "金曜に半導体株が巻き戻し　AMDは昼までに10.5%安、ナスダック100は1.7%安、エヌビディアは3.3%安の160.69ドル"
 date: 2026-11-13
 sector: "Semiconductors"
-summary: "As of 12:42 ET on 13 Nov the S&amp;P 500 was -0.75% at 7,535.54 and AMD traded at $524.11, on track for its worst session since 5 Nov; the 10-year Treasury yield touched a 4-week high of 5.17% the same day (Barchart, 13 Nov)."
+summary: "11月13日の米東部時間12時42分時点で、S&P500は0.75%安の7,535.54、AMDは524.11ドルで取引され、11月5日以来最悪の取引日となる勢いだった。同日、米10年債利回りは4週間ぶりの高水準となる5.17%を付けた（Barchart、11月13日）。"
 externalUrl: "https://www.tradingview.com/news/benzinga:3c85d0745094b:0-amd-sinks-10-5-as-chip-rally-unwinds-nasdaq-100-falls-1-7-stock-market-today/"
 lang: ja
 ---
 
-As of 12:42 ET on 13 Nov the S&amp;P 500 was -0.75% at 7,535.54 and AMD traded at $524.11, on track for its worst session since 5 Nov; the 10-year Treasury yield touched a 4-week high of 5.17% the same day (Barchart, 13 Nov).
+11月13日の米東部時間12時42分時点で、S&P500は0.75%安の7,535.54、AMDは524.11ドルで取引され、11月5日以来最悪の取引日となる勢いだった。同日、米10年債利回りは4週間ぶりの高水準となる5.17%を付けた（Barchart、11月13日）。
 
-**Why it matters:** The week's rotation trade reversed in a single session, with the 10-year at a 4-week high — positioning into Nvidia's 17 Nov report is now two-sided.
+**なぜ重要か：** 今週のローテーション取引はわずか1日で反転し、10年債利回りは4週間ぶりの高水準にある。11月17日のエヌビディア決算に向けたポジションは、上下どちらにも振れうる状態になった。
 
-Source: Longbridge / Benzinga via TradingView · 13 Nov 2026 — [original article](https://www.tradingview.com/news/benzinga:3c85d0745094b:0-amd-sinks-10-5-as-chip-rally-unwinds-nasdaq-100-falls-1-7-stock-market-today/)
-
-
-
----
-
-
-
-**周五芯片股反转：AMD午盘大跌10.5%，本周从英伟达撤出的轮动逆转——纳斯达克100跌1.7%，英伟达跌3.3%至160.69美元**
-
-
-
-截至11月13日美东时间12:42，标普500指数跌0.75%至7535.54点，AMD报524.11美元，或创11月5日以来最差单日表现；同日10年期美债收益率触及5.17%的四周高位。
-
-
-
-本周的轮动交易在单个交易日内逆转，10年期收益率升至四周高位——11月17日英伟达财报前的仓位已变为双向。
+出典：Longbridge／ベンジンガ（TradingView経由）・2026年11月13日 — [元記事](https://www.tradingview.com/news/benzinga:3c85d0745094b:0-amd-sinks-10-5-as-chip-rally-unwinds-nasdaq-100-falls-1-7-stock-market-today/)

@@ -1,21 +1,15 @@
 ---
-title: "Allis Electric (1514) backlog reaches NT$13bn as AI data-centre builds and semiconductor fab expansion fill its transformer lines"
+title: "亞力電機（1514）の受注残が130億台湾ドルに　AIデータセンター建設と半導体工場増設で変圧器ラインが埋まる"
 date: 2026-11-24
-sector: "Power & Optics"
-summary: "Taiwan's Allis Electric told its 20 Nov investor conference that its order backlog has reached NT$13bn, driven by AI data-centre construction, semiconductor fab expansion at home and abroad, and Taipower's grid-resilience plan. AI/IDC orders of about NT$1.5bn have already been booked this year, versus the NT$0.5–0.6bn a year such demand used to contribute; a second transformer plant lifts transformer capacity to about NT$1.5bn. (MoneyDJ, 23 Nov 2026)"
+sector: "Power & Energy"
+summary: "台湾の亞力電機は11月20日の投資家説明会で、受注残が130億台湾ドルに達したと明らかにした。AIデータセンターの建設、国内外の半導体工場の増設、台湾電力の送電網強靭化計画が背景にある。AI／IDC関連の受注は今年すでに約15億台湾ドルを計上しており、従来こうした需要の寄与は年5億〜6億台湾ドルだった。第2変圧器工場により、変圧器の生産能力は約15億台湾ドルに高まる（MoneyDJ、2026年11月23日）。"
 externalUrl: "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=0174f7c4-5f6e-47ab-92b3-0d592812d65d"
 lang: ja
+duplicateOf: 2026-11-21-alli-electric-1514-order-backlog-reaches-nt
 ---
 
-Taiwan's Allis Electric told its 20 Nov investor conference that its order backlog has reached NT$13bn, driven by AI data-centre construction, semiconductor fab expansion at home and abroad, and Taipower's grid-resilience plan. AI/IDC orders of about NT$1.5bn have already been booked this year, versus the NT$0.5–0.6bn a year such demand used to contribute; a second transformer plant lifts transformer capacity to about NT$1.5bn. (MoneyDJ, 23 Nov 2026)
+台湾の亞力電機は11月20日の投資家説明会で、受注残が130億台湾ドルに達したと明らかにした。AIデータセンターの建設、国内外の半導体工場の増設、台湾電力の送電網強靭化計画が背景にある。AI／IDC関連の受注は今年すでに約15億台湾ドルを計上しており、従来こうした需要の寄与は年5億〜6億台湾ドルだった。第2変圧器工場により、変圧器の生産能力は約15億台湾ドルに高まる（MoneyDJ、2026年11月23日）。
 
-**Why it matters:** Even Taiwan's local electrical-equipment makers are stacking record backlogs — the grid-equipment squeeze is broadening beyond the global majors.
+**なぜ重要か：** 台湾の地場電機メーカーでさえ、過去最高水準の受注残を積み上げている。送電網機器の逼迫はグローバル大手にとどまらず広がっている。
 
-Source: MoneyDJ · 23 Nov 2026 — [original article](https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=0174f7c4-5f6e-47ab-92b3-0d592812d65d)
-
-
----
-
-**亚力电机在手订单达130亿新台币，AIDC建设与半导体扩厂带动需求**
-
-亚力电机（1514）在11月20日法说会表示，受AI数据中心建设、半导体海内外扩厂及台电强韧电网计划推动，在手订单已达130亿新台币。今年已接获电信及电子大厂约15亿新台币的AI/IDC订单，远高于过去每年约5亿至6亿的水平；变压器二厂投产后，变压器产能可提高至15亿新台币。（MoneyDJ，2026年11月23日）
+出典：MoneyDJ（2026年11月23日） — [元記事](https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=0174f7c4-5f6e-47ab-92b3-0d592812d65d)

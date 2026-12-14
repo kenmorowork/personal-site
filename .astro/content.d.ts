@@ -162,7 +162,15 @@ declare module 'astro:content' {
 	};
 
 	type DataEntryMap = {
-		"fieldnotes": Record<string, {
+		"digest": Record<string, {
+  id: string;
+  body?: string;
+  collection: "digest";
+  data: InferEntrySchema<"digest">;
+  rendered?: RenderedContent;
+  filePath?: string;
+}>;
+"fieldnotes": Record<string, {
   id: string;
   body?: string;
   collection: "fieldnotes";

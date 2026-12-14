@@ -1,30 +1,14 @@
 ---
-title: "Japan week ahead: Nvidia's 17 Nov earnings and Anthropic's 19 Nov IPO set the AI tone — at home, Q3 GDP (16 Nov), trade (18 Nov), machinery orders (19 Nov) and CPI (20 Nov)"
+title: "来週の日本市場　17日のエヌビディア決算と19日のアンソロピックIPOがAI相場の基調を決める　国内は7〜9月期GDP（16日）、貿易統計（18日）、機械受注（19日）、CPI（20日）"
 date: 2026-11-14
 sector: "Macro & Policy"
-summary: "Fisco's outlook (Zaikei, 14 Nov) notes the Nikkei closed the week at 61,142.35, up ¥3,707.58 (+6.5%), as the post-election AI-regulation selling faded and CoreWeave's results lifted AI names, while Nvidia — down about 13% on the week despite a weekend close about 9% above its 12 Nov low — reports…"
+summary: "フィスコの見通し（財経新聞、11月14日）によると、日経平均は週末を61,142.35円で終え、前週比3,707.58円高（+6.5%）となった。選挙後のAI規制をめぐる売りが一巡し、コアウィーブの決算がAI銘柄を押し上げた。一方、エヌビディアは週末終値が11月12日の安値を約9%上回ったものの週間で約13%下落しており、11月17日に決算を発表し、19日にはアンソロピックのIPOが続く。"
 externalUrl: "https://www.zaikei.co.jp/article/20261114/877606.html"
 lang: ja
 ---
 
-Fisco's outlook (Zaikei, 14 Nov) notes the Nikkei closed the week at 61,142.35, up ¥3,707.58 (+6.5%), as the post-election AI-regulation selling faded and CoreWeave's results lifted AI names, while Nvidia — down about 13% on the week despite a weekend close about 9% above its 12 Nov low — reports on 17 Nov and Anthropic's IPO follows on 19 Nov. Japan's data week: Q3 GDP on 16 Nov, October trade and visitor arrivals on 18 Nov, September machinery orders on 19 Nov, and October CPI on 20 Nov.
+フィスコの見通し（財経新聞、11月14日）によると、日経平均は週末を61,142.35円で終え、前週比3,707.58円高（+6.5%）となった。選挙後のAI規制をめぐる売りが一巡し、コアウィーブの決算がAI銘柄を押し上げた。一方、エヌビディアは週末終値が11月12日の安値を約9%上回ったものの週間で約13%下落しており、11月17日に決算を発表し、19日にはアンソロピックのIPOが続く。国内の指標は、16日に7〜9月期GDP、18日に10月の貿易統計と訪日客数、19日に9月の機械受注、20日に10月のCPIが発表される。
 
-**Why it matters:** Next week compresses the two questions hanging over Ken's coverage into five days: whether Nvidia's first post-Huang report validates AI capex, and whether Japan's machinery orders confirm the order cycle that THK, SMC and Takasago revisions pointed to this week.
+**なぜ重要か：** 来週はJ-Coreのカバレッジにかかる2つの問いが5日間に凝縮される。フアン氏退任後初となるエヌビディアの決算がAI設備投資の正当性を裏づけるか、そして国内の機械受注が、今週THK、SMC、高砂の業績修正が示した受注サイクルを確認するかである。
 
-Source: Zaikei Shimbun (Fisco) · 14 Nov 2026 14:42 JST — [original article](https://www.zaikei.co.jp/article/20261114/877606.html)
-
-
-
----
-
-
-
-**日本下周展望：英伟达11月17日财报与Anthropic 19日IPO定调AI行情——国内有三季度GDP（16日）、贸易统计（18日）、机械订单（19日）与CPI（20日）**
-
-
-
-财经新闻（Fisco，11月14日）的展望指出，日经平均本周收于61142.35点、上涨3707.58日元（+6.5%），因中选后对AI监管收紧的抛售消退、CoreWeave业绩提振AI股；英伟达本周跌约13%（但周末收盘较11月12日低点高约9%），将于17日发布财报，Anthropic的IPO随后在19日进行。日本数据周：16日三季度GDP、18日10月贸易统计与访日游客、19日9月机械订单、20日10月CPI。
-
-
-
-下周把悬在Ken覆盖之上的两个问题压缩进五天：英伟达黄仁勋离任后的首份财报能否验证AI资本开支，以及日本机械订单能否确认THK、SMC与高砂热学本周上修所指向的订单周期。
+出典：財経新聞（フィスコ）・2026年11月14日 14:42 JST — [元記事](https://www.zaikei.co.jp/article/20261114/877606.html)
