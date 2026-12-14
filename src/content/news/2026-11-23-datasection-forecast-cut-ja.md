@@ -3,7 +3,7 @@ title: "データセクション、2027年3月期の売上高予想を89.3%引�
 date: 2026-11-23
 sector: "AI & Data Centres"
 summary: "データセクション（3905）は2027年3月期の売上高予想を1622億円から173億円へと89.3%引き下げ、14億8000万円の純損失を見込むとした。799億円のAIインフラ案件が中止となり、台湾のサーバーメーカーのB200／B300受注に波及する可能性がある。"
-externalUrl: "https://www.threads.com/@moro.ken.jp"
+externalUrl: "https://s.kabutan.jp/news/k202611160072/"
 lang: ja
 ---
 

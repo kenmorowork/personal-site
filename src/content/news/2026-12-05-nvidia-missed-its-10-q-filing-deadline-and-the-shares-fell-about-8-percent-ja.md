@@ -3,7 +3,7 @@ title: "エヌビディア、四半期報告書10-Qの提出期限に間に合�
 date: 2026-12-05
 sector: "Semiconductors"
 summary: "エヌビディアは11月17日に報告書の提出なしで決算を発表した後、10月25日に終了した四半期の10-Qを、四半期末から40日後にあたる金曜日の期限までに提出できない見通しとなった。株価は金曜日に約7.8%下落し、フィラデルフィア半導体株指数は6.40%、ナスダック総合指数は2.19%、S&P500は1.04%下落した。"
-externalUrl: "https://www.channelnewsasia.com/business/stocks-slip-nvidia-filing-delay-6603886"
+externalUrl: "https://247wallst.com/investing/2026/12/05/nvidia-delays-its-10-q-and-says-past-internal-control-sign-offs-should-no-longer-be-relied-upon/"
 lang: ja
 ---
 
@@ -11,4 +11,4 @@ lang: ja
 
 **なぜ重要か：** 遅延の原因は発表済みの数字ではなく開示と内部統制にある。しかし市場最大のAI銘柄にとって、証明の欠如が、中国関連のエクスポージャーに対する議会の追及と同じ週に重なった。
 
-出典：ロイター（CNA／バロンズ経由）・2026年12月4日 — [元記事](https://www.channelnewsasia.com/business/stocks-slip-nvidia-filing-delay-6603886)
+出典：24/7 Wall St・2026年12月5日 — [元記事](https://247wallst.com/investing/2026/12/05/nvidia-delays-its-10-q-and-says-past-internal-control-sign-offs-should-no-longer-be-relied-upon/)

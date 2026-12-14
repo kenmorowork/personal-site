@@ -3,7 +3,7 @@ title: "12月4日の米国株は下落、ナスダックは2.37%安、半導体�
 date: 2026-12-05
 sector: "Markets"
 summary: "12月4日（金）の米国株は下落して引けた。ダウ工業株30種平均は0.77%安の50,760.79ドル、S&P 500は1.47%安の7,297.07、ナスダック総合指数は2.37%安の24,186.78だった。フィラデルフィア半導体株指数は6.40%下落した。11月の雇用統計の下振れ、エヌビディアの四半期報告書の提出遅れ、OpenAIの売上に関する報道が同じ日に重なった。"
-externalUrl: "https://www.channelnewsasia.com/business/stocks-slip-nvidia-filing-delay-6603886"
+externalUrl: "https://www.staradvertiser.com/2026/12/04/breaking-news/wall-street-records-sharp-drop-as-nvidia-sparks-fresh-ai-worries/"
 lang: ja
 ---
 
@@ -11,4 +11,4 @@ lang: ja
 
 **なぜ重要か：** この終値水準が月曜日の東京市場の出発点となる。下落を主導したのは市場全体ではなく、6.40%下げた半導体指数だった。
 
-出典：ロイター（CNA経由）2026年12月4日 — [元記事](https://www.channelnewsasia.com/business/stocks-slip-nvidia-filing-delay-6603886)
+出典：ロイター（Honolulu Star-Advertiser経由）・2026年12月4日 — [元記事](https://www.staradvertiser.com/2026/12/04/breaking-news/wall-street-records-sharp-drop-as-nvidia-sparks-fresh-ai-worries/)

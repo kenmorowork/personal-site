@@ -3,7 +3,7 @@ title: "メタ、グーグルTPU容量375MWのリース契約締結が近い"
 date: 2026-12-04
 sector: "AI & Data Centres"
 summary: "メタは、元グーグルのエンジニアが運営しブラックストーンが支援するネオクラウドのCrux AIから、約375MWのグーグルTPU容量を5年間リースする契約の締結に近づいている。同規模のグーグル・クラウドとの契約も進んでいる。いずれも数百億ドル規模とされ、まだ締結されていない。Cruxは2027年に500MWを計画しており、銀行に融資額を220億ドルから290億ドルへ引き上げるよう求めている。"
-externalUrl: "https://compute.world/brief"
+externalUrl: "https://www.datacenterdynamics.com/en/news/meta-negotiating-deal-with-blackstone-backed-neocloud-crux-ai-to-lease-375mw-of-tpu-capacity-report/"
 lang: ja
 ---
 
@@ -11,4 +11,4 @@ lang: ja
 
 **なぜ重要か：** 契約が締結されれば、TPU容量はグーグル・クラウドの外でも借りられるようになり、グーグルのシリコンの利益を誰が取るかが変わる。
 
-出典：ブルームバーグ（Compute Brief経由）・2026年12月3日 — [元記事](https://compute.world/brief)
+出典：ブルームバーグ（DatacenterDynamics経由）・2026年12月3日 — [元記事](https://www.datacenterdynamics.com/en/news/meta-negotiating-deal-with-blackstone-backed-neocloud-crux-ai-to-lease-375mw-of-tpu-capacity-report/)
