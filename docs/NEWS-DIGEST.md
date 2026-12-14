@@ -25,7 +25,9 @@
 ## 自動で作る仕組み
 
 `.github/workflows/digest.yml`（GitHub Actions）が毎日 07:30 と 18:30（日本時間）に動き、
-その回のまとめを作って main に push する。push で本番サイトが更新される。
+その回のまとめを作って main に push する。
+このbotのpushではCloudflareのビルドが始まらないため、push のあとにリポジトリのシークレット
+`CF_DEPLOY_HOOK`（CloudflareのDeploy HookのURL）を呼んでビルドさせる。未設定だと、次に誰かが main に push するまで本番に出ない。
 GitHub の都合で数分〜十数分遅れることがある。
 
 - その回のファイルがすでにあれば何もしない（手で作った回を上書きしない）。
