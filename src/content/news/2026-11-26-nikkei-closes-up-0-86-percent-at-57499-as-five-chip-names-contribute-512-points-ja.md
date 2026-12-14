@@ -1,20 +1,14 @@
 ---
-title: "Nikkei closes up 0.86% at 57,499.16 as five chip names contribute +512 points, more than the index gain"
+title: "日経平均0.86%高の5万7499円16銭で終了　半導体関連5銘柄の寄与度512円が指数の上げ幅を上回る"
 date: 2026-11-26
 sector: "Markets"
-summary: "The Nikkei 225 closed at 57,499.16 on November 26, up 487.54 points (+0.86%) from 57,011.62, while TOPIX rose just 0.11% to 3,750.40. Advantest contributed +234 points, SoftBank Group +160, Kioxia +61, TDK +34 and Tokyo Electron +23, a combined +512 points, and the close gave back about 753 points from the intraday high of 58,251.93."
+summary: "11月26日の日経平均株価は前日比487円54銭（0.86%）高の5万7499円16銭（前日終値5万7011円62銭）で取引を終えた。一方、TOPIXは0.11%高の3750.40にとどまった。寄与度はアドバンテストが234円、ソフトバンクグループが160円、キオクシアホールディングスが61円、TDKが34円、東京エレクトロンが23円で、合計512円となった。終値は取引時間中の高値5万8251円93銭から約753円押し戻された。"
 externalUrl: "https://www.cctvplus.com/news/20261126/8510137.shtml"
 lang: ja
 ---
 
-The Nikkei 225 opened up 417.92 points at 57,429.54, closed the morning at 57,886.95 and reached an intraday high of 58,251.93 before fading to 57,499.16. Kioxia (285A) closed up 12.57% at ¥7,762, SoftBank Group rose 7.32% to ¥2,894 and Advantest rose 4.56%, while Fast Retailing subtracted 54 points. Trading volume was about 2.24 billion shares, and US markets were closed for Thanksgiving.
+日経平均株価は417円92銭高の5万7429円54銭で寄り付き、前引けは5万7886円95銭、取引時間中の高値は5万8251円93銭をつけた後、5万7499円16銭まで伸び悩んだ。キオクシアホールディングス（285A）は12.57%高の7762円、ソフトバンクグループは7.32%高の2894円、アドバンテストは4.56%高で引けた。一方、ファーストリテイリングは指数を54円押し下げた。売買高は約22億4000万株で、米国市場は感謝祭で休場だった。
 
-**Why it matters:** The top five names contributed +512 points against an index gain of +488 — the rebound was narrower at the close than the index level suggests.
+**なぜ重要か：** 上位5銘柄の寄与度は512円で、指数の上げ幅488円を上回った。終値ベースの反発は、指数の水準が示すよりも狭い範囲にとどまっていた。
 
-Source: CCTV Plus / Kyodo · 26 Nov 2026 — [original article](https://www.cctvplus.com/news/20261126/8510137.shtml)
-
----
-
-**日经指数收涨0.86%至57,499.16点，五只芯片股合计贡献512点，超过指数涨幅**
-
-日经225指数11月26日收于57,499.16点，上涨487.54点（+0.86%），东证指数仅上涨0.11%至3,750.40点。爱德万测试贡献+234点，软银集团+160点，铠侠+61点，TDK+34点，东京电子+23点，五只股票合计贡献+512点，收盘较盘中高点58,251.93点回落约753点。
+出典：CCTV Plus／共同通信・2026年11月26日 — [元記事](https://www.cctvplus.com/news/20261126/8510137.shtml)

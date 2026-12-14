@@ -1,20 +1,14 @@
 ---
-title: "Yaoxin Micro passed its Hong Kong hearing at a RMB 4.5 billion valuation"
+title: "Yaoxin Micro、企業価値45億元で香港上場審査を通過"
 date: 2026-12-13
 sector: "Semiconductors"
-summary: "Yaoxin Micro, a Shanghai fabless chip designer, passed its Hong Kong listing hearing at a valuation of RMB 4.5 billion. First-half revenue rose 59.0% to RMB 377 million, but cumulative net losses over three and a half years reached RMB 590 million."
+summary: "上海のファブレス半導体設計会社Yaoxin Microは、企業価値45億元で香港上場の審査を通過した。上期の売上高は59.0%増の3億7700万元だったが、3年半の累積純損失は5億9000万元に達した。"
 externalUrl: "https://finance.sina.com.cn/tech/it/2026-12-13/doc-inkcxsrs4859923.shtml"
 lang: ja
 ---
 
-Power devices made up 84.4% of first-half revenue, at RMB 318 million, and the order book stood at about RMB 1 billion at the end of October, of which about RMB 350 million was automotive. Operating cash flow has been negative for three straight years, and cash was RMB 302 million at the end of June 2026.
+パワーデバイスは上期売上高の84.4%にあたる3億1800万元を占めた。10月末の受注残は約10億元で、うち約3億5000万元が車載向けである。営業キャッシュフローは3年連続でマイナスで、2026年6月末の現金は3億200万元だった。
 
-**Why it matters:** The listing is the funding event: orders of about RMB 1 billion sit against cash of RMB 302 million and a cumulative operating cash outflow of about RMB 500 million.
+**なぜ重要か：** 上場そのものが資金調達の機会である。約10億元の受注に対し、現金は3億200万元、累積の営業キャッシュアウトフローは約5億元である。
 
-Source: https://finance.sina.com.cn/tech/it/2026-12-13/doc-inkcxsrs4859923.shtml
-
----
-
-**瑶芯微以45亿元估值通过港交所聆讯**
-
-上海芯片设计公司瑶芯微通过港交所上市聆讯，估值达45亿元。2026年上半年营收同比增长59.0%至3.77亿元，但三年半累计净亏损达5.90亿元。截至10月底在手订单约10亿元，6月底现金为3.02亿元。
+出典：[元記事](https://finance.sina.com.cn/tech/it/2026-12-13/doc-inkcxsrs4859923.shtml)

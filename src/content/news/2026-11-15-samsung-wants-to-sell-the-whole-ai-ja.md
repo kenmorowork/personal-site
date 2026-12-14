@@ -1,30 +1,14 @@
 ---
-title: "Samsung wants to sell the whole AI factory, not just the chips: SDS in early tenant talks with Anthropic and OpenAI"
+title: "サムスン、チップだけでなくAI工場全体の販売を狙う　SDSがアンソロピック、OpenAIとテナント契約の初期協議"
 date: 2026-11-15
-sector: "AIDC / Neocloud"
-summary: "The Financial Times (15 Nov) reports Samsung is assembling a one-stop AI-infrastructure offer — Samsung C&T builds the data centres, Samsung SDS operates them, Samsung SDI supplies energy storage and Samsung Electronics supplies memory — and that SDS is in early-stage talks to sign Anthropic and…"
+sector: "AI & Data Centres"
+summary: "英フィナンシャル・タイムズ（11月15日）によると、サムスンはワンストップのAIインフラ提供体制を構築しており、サムスン物産がデータセンターを建設し、サムスンSDSが運営し、サムスンSDIが蓄電システムを、サムスン電子がメモリーを供給する。SDSはアンソロピックとOpenAIをデータセンターのテナントとして迎える初期段階の協議を進めているが、条件や容量はまだ合意されていない。"
 externalUrl: "https://fourweekmba.com/ai-samsung-sds-courts-anthropic-openai-analysts-see-6x-sales/"
 lang: ja
 ---
 
-The Financial Times (15 Nov) reports Samsung is assembling a one-stop AI-infrastructure offer — Samsung C&T builds the data centres, Samsung SDS operates them, Samsung SDI supplies energy storage and Samsung Electronics supplies memory — and that SDS is in early-stage talks to sign Anthropic and OpenAI as data-centre tenants; no terms or capacity have been agreed. Analysts cited by the FT expect SDS's annual data-centre revenue to reach ₩6.6tn ($4.9bn) by 2031, roughly six times current levels, and Korean press reports put SDS's AI capacity plan at about 110MW rising to over 800MW by 2031. SDS broke ground on 2 Nov on a 60MW AI-only data centre at Gumi, expandable to 120MW, and Samsung group companies committed $1bn to KKR-backed Helix Digital Infrastructure in September.
+英フィナンシャル・タイムズ（11月15日）によると、サムスンはワンストップのAIインフラ提供体制を構築しており、サムスン物産がデータセンターを建設し、サムスンSDSが運営し、サムスンSDIが蓄電システムを、サムスン電子がメモリーを供給する。SDSはアンソロピックとOpenAIをデータセンターのテナントとして迎える初期段階の協議を進めているが、条件や容量はまだ合意されていない。FTが引用したアナリストは、SDSのデータセンター年間売上高が2031年までに6兆6000億ウォン（49億ドル）と現在の約6倍に達すると予想している。韓国メディアは、SDSのAI容量計画を約110MWから2031年までに800MW超へ拡大するものと報じている。SDSは11月2日、亀尾（クミ）で120MWまで拡張可能な60MWのAI専用データセンターに着工した。サムスングループ各社は9月、KKRが出資するHelix Digital Infrastructureに10億ドルを拠出することを約束した。
 
-**Why it matters:** A memory supplier moving into tenancy competes with its own customers' landlords: the test is a signed tenant, and none exists yet — talks and analyst estimates are all that is disclosed.
+**なぜ重要か：** メモリー供給会社がテナント事業に参入すれば、自社顧客の家主と競合することになる。試金石はテナントとの契約締結だが、まだ1件もない。開示されているのは協議とアナリスト予想だけである。
 
-Source: Financial Times via FourWeekMBA · 15 Nov 2026 — [original article](https://fourweekmba.com/ai-samsung-sds-courts-anthropic-openai-analysts-see-6x-sales/)
-
-
-
----
-
-
-
-**三星要卖整座AI工厂而不只是芯片：SDS与Anthropic、OpenAI进行早期入驻洽谈**
-
-
-
-据《金融时报》11月15日报道，三星正拼凑一站式AI基础设施方案——三星物产负责建设、Samsung SDS负责运营、三星SDI供应储能、三星电子供应存储芯片——SDS正与Anthropic和OpenAI进行早期洽谈，争取其成为数据中心租户；条款与容量均未敲定。《金融时报》引用的分析师预计，SDS的数据中心年收入到2031年将达6.6万亿韩元（49亿美元），约为当前水平的六倍；韩国媒体报道其AI容量规划为从约110MW增至2031年的800MW以上。SDS已于11月2日在龟尾动工一座60MW的AI专用数据中心，可扩至120MW；三星集团多家公司9月已向KKR支持的Helix Digital Infrastructure承诺投资10亿美元。
-
-
-
-存储供应商进军数据中心租赁，等于与自家客户的房东竞争：检验标准是签约租户，而目前披露的只有洽谈与分析师估算，尚无签约。
+出典：フィナンシャル・タイムズ（FourWeekMBA経由）・2026年11月15日 — [元記事](https://fourweekmba.com/ai-samsung-sds-courts-anthropic-openai-analysts-see-6x-sales/)

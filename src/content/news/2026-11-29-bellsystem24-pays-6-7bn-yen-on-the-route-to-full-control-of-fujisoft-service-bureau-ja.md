@@ -1,20 +1,14 @@
 ---
-title: "Bellsystem24 pays ¥6.7bn for new shares on the route to full control of Fujisoft Service Bureau, a ¥16.3bn-sales public-sector BPO"
+title: "ベルシステム24、富士ソフトサービスビューロの新株引き受けに67億円　売上高163億円の公共向けBPOを完全子会社化へ"
 date: 2026-11-29
-sector: "Services"
-summary: "Bellsystem24 Holdings resolved on 25 November to subscribe to 19,442,420 new Class A shares in Fujisoft Service Bureau for ¥6.7bn, taking 75.0% of the voting rights, then 100.0% once the target buys back Fujisoft's ordinary shares. The target, a contact-centre and BPO operator serving mainly public bodies, had sales of ¥16.265bn and operating profit of ¥845m in the year to December 2025; payment is planned for 1 February 2027, conditional on Antimonopoly Act procedures."
+sector: "Consumer & Services"
+summary: "ベルシステム24ホールディングスは11月25日、富士ソフトサービスビューロのA種新株19,442,420株を67億円で引き受けることを決議した。これにより議決権の75.0%を取得し、同社が富士ソフト保有の普通株式を自己株式として取得した後は100.0%となる。対象会社は主に公共機関向けのコンタクトセンター・BPO事業者で、2025年12月期の売上高は162億6500万円、営業利益は8億4500万円だった。払込は独占禁止法上の手続きを条件に2027年2月1日を予定している。"
 externalUrl: "https://tokyobrief.com/articles/bellsystem24-fujisoft-service-bureau-share-subscription-buyback"
 lang: ja
 ---
 
-Bellsystem24 Holdings resolved on 25 November to subscribe to 19,442,420 new Class A shares in Fujisoft Service Bureau for ¥6.7bn, taking 75.0% of the voting rights, then 100.0% once the target buys back Fujisoft's ordinary shares. The target, a contact-centre and BPO operator serving mainly public bodies, had sales of ¥16.265bn and operating profit of ¥845m in the year to December 2025; payment is planned for 1 February 2027, conditional on Antimonopoly Act procedures.
+ベルシステム24ホールディングスは11月25日、富士ソフトサービスビューロのA種新株19,442,420株を67億円で引き受けることを決議した。これにより議決権の75.0%を取得し、同社が富士ソフト保有の普通株式を自己株式として取得した後は100.0%となる。対象会社は主に公共機関向けのコンタクトセンター・BPO事業者で、2025年12月期の売上高は162億6500万円、営業利益は8億4500万円だった。払込は独占禁止法上の手続きを条件に2027年2月1日を予定している。
 
-**Why it matters:** The ¥6.7bn is new money into the target, not a payment to the seller — the structure funds the buyback of Fujisoft's stake from inside the company being bought.
+**なぜ重要か：** 67億円は売り手への支払いではなく、対象会社に入る新たな資金である。この仕組みにより、買収される会社自身の内部から富士ソフト保有株の買い取り資金がまかなわれる。
 
-Source: Tokyo Brief / company disclosure · 25 Nov 2026 — [original article](https://tokyobrief.com/articles/bellsystem24-fujisoft-service-bureau-share-subscription-buyback)
-
----
-
-**Bellsystem24以67亿日元认购新股，走上完全控股富士软服务局的路径，该公司销售额为163亿日元**
-
-Bellsystem24控股于11月25日决议以67亿日元认购富士软服务局19,442,420股新发行的A类股份，取得75.0%的表决权；随后目标公司回购富士软持有的普通股后，其持股将升至100.0%。该目标公司主要为公共机构提供联络中心和业务流程外包服务，截至2025年12月的年度销售额为162.65亿日元，营业利润为8.45亿日元。付款计划于2027年2月1日进行，前提是完成反垄断法相关程序。
+出典：Tokyo Brief／会社開示資料・2026年11月25日 — [元記事](https://tokyobrief.com/articles/bellsystem24-fujisoft-service-bureau-share-subscription-buyback)

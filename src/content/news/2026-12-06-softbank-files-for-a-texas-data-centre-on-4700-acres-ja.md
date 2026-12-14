@@ -1,20 +1,14 @@
 ---
-title: "SoftBank files for a Texas data centre on 4,700 acres"
+title: "ソフトバンクグループ、テキサス州の4700エーカーの土地でデータセンターの許可を申請"
 date: 2026-12-06
-sector: "AI data centres"
-summary: "SoftBank has filed a Texas air permit for the Southridge Data Center on about 4,700 acres it acquired in June at a former Alcoa smelter site near Rockdale. The land appears to include a planned 1.2 GW natural gas plant that could start in 2028, and no formal announcement has been made."
+sector: "AI & Data Centres"
+summary: "ソフトバンクグループは、ロックデール近郊のアルコアの旧製錬所跡地で6月に取得した約4700エーカーの土地に計画するSouthridge Data Centerについて、テキサス州に大気排出許可を申請した。この土地には2028年に稼働する可能性のある1.2GWの天然ガス発電所の計画も含まれているとみられるが、正式な発表はまだない。"
 externalUrl: "https://www.datacenterdynamics.com/en/news/softbank-looks-to-develop-data-center-campus-outside-rockdale-texas/"
 lang: ja
 ---
 
-The parcel is part of the 31,000-acre Sandow Lakes Ranch, about 60 miles east of Austin, which Xebec bought from Alcoa in 2021 for $240 million; two buildings are suggested for the SoftBank site. A SoftBank spokesperson said the group is advancing plans for energy generation and AI infrastructure on the property. BitDeer and Riot are also active around Rockdale, and SoftBank's SB Energy is already developing the Freebird project in the same county.
+この区画は、オースティンの東約60マイルにある3万1000エーカーのSandow Lakes Ranchの一部である。同牧場は2021年にXebecがアルコアから2億4000万ドルで買収した。ソフトバンクグループの用地には2棟の建物が想定されている。ソフトバンクグループの広報担当者は、同グループがこの土地で発電とAIインフラの計画を進めていると述べた。ロックデール周辺ではBitDeerとRiotも事業を展開しており、ソフトバンクグループのSB Energyは同じ郡で既にFreebirdプロジェクトを開発している。
 
-**Why it matters:** This is a permit-stage positioning move, not a committed build: land and power are being assembled before capacity, customers or capital spending are disclosed.
+**なぜ重要か：** これは許可申請段階の布石であり、建設が確定したわけではない。容量、顧客、設備投資額が開示される前に、土地と電力の確保が進められている。
 
-Source: Data Center Dynamics · 4 Dec 2026 — [original article](https://www.datacenterdynamics.com/en/news/softbank-looks-to-develop-data-center-campus-outside-rockdale-texas/)
-
----
-
-**软银在得州4,700英亩土地申请建设数据中心**
-
-软银已就位于罗克代尔附近原美铝冶炼厂旧址、约4,700英亩土地上的Southridge数据中心向得州提交空气许可申请。该地块似乎包括一座计划于2028年投运的1.2吉瓦天然气发电厂，公司尚未发布正式公告。
+出典：Data Center Dynamics・2026年12月4日 — [元記事](https://www.datacenterdynamics.com/en/news/softbank-looks-to-develop-data-center-campus-outside-rockdale-texas/)

@@ -1,20 +1,14 @@
 ---
-title: "H.I.S. sales rose 4.6% to JPY 390.3 billion as net profit turned to a loss"
+title: "エイチ・アイ・エス、売上高は4.6%増の3903億円も最終損益は赤字に転落"
 date: 2026-12-11
-sector: "Services & Travel"
-summary: "H.I.S. (9603) sales rose 4.6% year on year to ¥390.34 billion in the year to October 2026, but operating profit fell 13.6% to ¥10.05 billion and the net result attributable to the parent was a loss of ¥2.09 billion, against a ¥4.72 billion profit a year earlier. Special losses of ¥7.99 billion included a ¥5.79 billion charge for ending a lease at its Guam hotel subsidiary and ¥1.71 billion of impairments."
+sector: "Consumer & Services"
+summary: "エイチ・アイ・エス（9603）の2026年10月期の売上高は前期比4.6%増の3903億4000万円となったが、営業利益は13.6%減の100億5000万円で、親会社株主に帰属する当期純損益は前期の47億2000万円の黒字に対して20億9000万円の赤字だった。特別損失79億9000万円には、グアムのホテル子会社の賃貸借契約終了に伴う57億9000万円と、減損損失17億1000万円が含まれる。"
 externalUrl: "https://www.nikkei.com/article/DGXZQOUB117TK0R11C26A2000000/"
 lang: ja
 ---
 
-Travel operating profit fell 28.1% to ¥6.92 billion as high-priced Europe and Middle East demand weakened and the yen's fall after pricing raised costs, while hotel operating profit rose to ¥4.0 billion. For the year to October 2027 the company guides to sales of ¥420 billion, operating profit of ¥12.5 billion and net profit of ¥7.0 billion.
+旅行事業の営業利益は、高単価の欧州・中東方面の需要が弱まり、価格設定後の円安で費用が膨らんだことから28.1%減の69億2000万円となった。一方、ホテル事業の営業利益は40億円に増えた。2027年10月期について、同社は売上高4200億円、営業利益125億円、純利益70億円を見込んでいる。
 
-**Why it matters:** An ¥8.0 billion special-loss line is the whole distance between a ¥10.0 billion operating profit and a ¥2.1 billion net loss.
+**なぜ重要か：** 80億円の特別損失が、100億円の営業利益と21億円の最終赤字との差をすべて説明している。
 
-Source: Nikkei / H.I.S. results · 11 Dec 2026 — [original article](https://www.nikkei.com/article/DGXZQOUB117TK0R11C26A2000000/)
-
----
-
-**H.I.S.销售额增长4.6%至3,903亿日元，净利润转为亏损**
-
-H.I.S.（9603）2026年10月期销售额同比增长4.6%至3,903.4亿日元，但营业利润下降13.6%至100.5亿日元，归母净利润为亏损20.9亿日元，上年同期为盈利47.2亿日元。特别损失79.9亿日元，其中包括关岛酒店子公司租赁解约费用57.9亿日元和减值损失17.1亿日元。
+出典：日本経済新聞／エイチ・アイ・エス決算・2026年12月11日 — [元記事](https://www.nikkei.com/article/DGXZQOUB117TK0R11C26A2000000/)

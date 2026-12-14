@@ -1,7 +1,7 @@
 ---
 title: "SMIC Q3: revenue $3.19bn (+33.9% y/y), shareholder profit +123.4% to $428.4m on AI demand"
 date: 2026-11-13
-sector: "China / Taiwan"
+sector: "China & Taiwan"
 summary: "China's largest foundry posted record Q3 revenue of $3.19bn (+33.9% y/y, +6.1% q/q) with total profit +106.3% to $650.9m; utilisation reached 97.3% and gross margin 29.9%."
 externalUrl: "https://technode.global/2026/11/13/smic-q3-profit-ai-demand-revenue/"
 lang: en

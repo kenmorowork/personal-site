@@ -1,7 +1,7 @@
 ---
 title: "Tokio Marine spent JPY 27.5 billion in the first stretch of its JPY 280 billion buyback"
 date: 2026-12-10
-sector: "Services"
+sector: "Consumer & Services"
 summary: "Tokio Marine Holdings bought 46,276,400 of its own shares for JPY 27.5 billion between 20 and 30 November 2026, using 9.8% of its JPY 280 billion authorised ceiling in the programme's first 11 days. The buying window runs to 30 April 2027."
 externalUrl: "https://tokyobrief.com/articles/tokio-marine-buyback-27-5bn-first-status-report"
 lang: en

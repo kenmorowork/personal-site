@@ -1,20 +1,14 @@
 ---
-title: "Deere posts Q4 net income of $1.05bn and guides fiscal 2027 profit of $4.50–5.25bn, below the $5.91bn Street view"
+title: "ディア、第4四半期純利益10億5000万ドル 2027年度は45億〜52億5000万ドルを予想し市場予想59億1000万ドルを下回る"
 date: 2026-11-25
-sector: "Machinery"
-summary: "Deere & Company reported fourth-quarter net income of $1.051 billion, down 1% year on year, with worldwide net sales and revenues of $12.115 billion, down 2%. For fiscal 2027 the company forecast net income of $4.50 to $5.25 billion, including a pension settlement charge of $0.25 to $0.40 billion, against a Wall Street projection of about $5.91 billion. Full-year fiscal 2026 net income was $4.860 billion on revenues of $47.704 billion, up 4%."
+sector: "Machinery & Heavy Industry"
+summary: "ディア・アンド・カンパニーの第4四半期の純利益は10億5100万ドルと前年同期比1%減、全世界の純売上高・収益は121億1500万ドルと2%減だった。2027年度の純利益は、年金清算費用2億5000万〜4億ドルを含めて45億〜52億5000万ドルと予想しており、ウォール街の予想である約59億1000万ドルを下回る。2026年度通期の純利益は48億6000万ドル、売上高・収益は4%増の477億400万ドルだった。"
 externalUrl: "https://www.wsj.com/business/earnings/deere-quarterly-profit-falls-as-large-agricultural-equipment-sales-decline-b81221d8"
 lang: ja
 ---
 
-Deere & Company reported fourth-quarter net income of $1.051 billion, down 1% year on year, with worldwide net sales and revenues of $12.115 billion, down 2%. For fiscal 2027 the company forecast net income of $4.50 to $5.25 billion, including a pension settlement charge of $0.25 to $0.40 billion, against a Wall Street projection of about $5.91 billion. Full-year fiscal 2026 net income was $4.860 billion on revenues of $47.704 billion, up 4%.
+ディア・アンド・カンパニーの第4四半期の純利益は10億5100万ドルと前年同期比1%減、全世界の純売上高・収益は121億1500万ドルと2%減だった。2027年度の純利益は、年金清算費用2億5000万〜4億ドルを含めて45億〜52億5000万ドルと予想しており、ウォール街の予想である約59億1000万ドルを下回る。2026年度通期の純利益は48億6000万ドル、売上高・収益は4%増の477億400万ドルだった。
 
-**Why it matters:** Deere’s North America outlook (large agriculture up 5 to 15%, construction equipment flat to up 5%) is a direct read-across for Japanese machinery makers.
+**なぜ重要か：** ディアの北米見通し（大型農機は5〜15%増、建設機械は横ばい〜5%増）は、日本の機械メーカーに直接示唆を与えるものである。
 
-Source: The Wall Street Journal · 25 Nov 2026 — [original article](https://www.wsj.com/business/earnings/deere-quarterly-profit-falls-as-large-agricultural-equipment-sales-decline-b81221d8)
-
----
-
-**迪尔第四季度净利润10.5亿美元，2027财年指引45亿至52.5亿美元，低于市场预期的59.1亿美元**
-
-迪尔公司第四季度净利润为10.51亿美元，同比下降1%，全球净销售额和收入为121.15亿美元，同比下降2%。公司预计2027财年净利润为45亿至52.5亿美元，其中包括2.5亿至4亿美元的养老金结算费用，低于华尔街预期的约59.1亿美元。2026财年全年净利润为48.60亿美元，收入为477.04亿美元，同比增长4%。
+出典：ウォール・ストリート・ジャーナル・2026年11月25日 — [元記事](https://www.wsj.com/business/earnings/deere-quarterly-profit-falls-as-large-agricultural-equipment-sales-decline-b81221d8)

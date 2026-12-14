@@ -1,20 +1,14 @@
 ---
-title: "ANYCOLOR raised its operating profit forecast to JPY 23 billion"
+title: "ANYCOLOR、営業利益予想を230億円に引き上げ"
 date: 2026-12-10
-sector: "Services"
-summary: "ANYCOLOR (5032) reported half-year sales of JPY 32,676 million, up 24.1% year on year, and operating profit of JPY 12,689 million, up 14.6%. It raised its full-year operating profit forecast to JPY 23,000 million from a JPY 18,000-20,000 million range and lifted the dividend forecast to JPY 80 from JPY 62."
+sector: "Consumer & Services"
+summary: "ANYCOLOR（5032）の上期の売上高は前年同期比24.1%増の326億7600万円、営業利益は14.6%増の126億8900万円だった。通期の営業利益予想を従来の180億〜200億円のレンジから230億円に引き上げ、配当予想も62円から80円に増やした。"
 externalUrl: "https://japandisclosurewatch.substack.com/p/three-japanese-stocks-to-watch-a-522"
 lang: ja
 ---
 
-In the second quarter alone, sales rose 52.1% to JPY 16,057 million and operating profit rose 54.8% to JPY 6,299 million, for an operating margin of 39.2%, above the company's own outlook. Full-year sales are now forecast at JPY 62,500 million and net profit at JPY 15,750 million, up 11.8%.
+第2四半期単独では、売上高が52.1%増の160億5700万円、営業利益が54.8%増の62億9900万円となり、営業利益率は39.2%と会社自身の見通しを上回った。通期の売上高予想は625億円、純利益予想は11.8%増の157億5000万円となった。
 
-**Why it matters:** A roughly 21% midpoint upgrade to ordinary profit, with a dividend rise attached, after the shares had halved over the past year — the revision is large relative to the base.
+**なぜ重要か：** 株価が過去1年で半減した後に、経常利益の予想がレンジの中央値から約21%引き上げられ、増配も伴った。修正幅は基準となる水準に対して大きい。
 
-Source: ANYCOLOR disclosure via Japan Disclosure Watch · 9 Dec 2026 — [original article](https://japandisclosurewatch.substack.com/p/three-japanese-stocks-to-watch-a-522)
-
----
-
-**ANYCOLOR将营业利润预期上调至230亿日元**
-
-ANYCOLOR（5032）公布上半年销售额为326.76亿日元，同比增长24.1%，营业利润为126.89亿日元，同比增长14.6%。公司将全年营业利润预期从180亿至200亿日元上调至230亿日元，并将股息预期从62日元上调至80日元。第二季度营业利润率为39.2%。
+出典：ANYCOLORの開示（Japan Disclosure Watch経由）・2026年12月9日 — [元記事](https://japandisclosurewatch.substack.com/p/three-japanese-stocks-to-watch-a-522)

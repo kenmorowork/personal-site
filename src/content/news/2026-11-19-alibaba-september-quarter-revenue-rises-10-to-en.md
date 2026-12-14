@@ -1,7 +1,7 @@
 ---
 title: "Alibaba September quarter: revenue rises 10% to ¥271.5bn as AI cloud revenue jumps 53% to ¥61.0bn; reported profit more than triples to ¥64.4bn"
 date: 2026-11-19
-sector: "China / Taiwan"
+sector: "China & Taiwan"
 summary: "AI Cloud and Compute Services revenue rose 53% y/y to ¥60.97bn, the fastest cloud growth in six years, while capex rose 60% to ¥50.48bn on AI infrastructure (Nikkei Asia / Reuters, 19 Nov)."
 externalUrl: "https://asia.nikkei.com/business/technology/alibaba-quarterly-profit-more-than-triples-as-cloud-services-boost-sales"
 lang: en

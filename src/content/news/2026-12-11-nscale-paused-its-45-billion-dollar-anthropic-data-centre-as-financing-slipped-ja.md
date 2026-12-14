@@ -1,20 +1,14 @@
 ---
-title: "Nscale paused its $45 billion Anthropic data centre as financing slipped"
+title: "Nscale、資金調達の遅れでアンソロピック向け450億ドルのデータセンター建設を一時停止"
 date: 2026-12-11
-sector: "AIDC / Neocloud"
-summary: "Nscale began a managed ramp-down at the Monarch Compute Campus in West Virginia on 9 December, with project financing now expected to close in the first quarter of 2027. Anthropic has committed $45 billion over six years and can exit if power is late, while finishing the campus needs at least $30 billion, and Nscale also pushed its IPO to 2027 and called off its $1.65 billion Anyscale acquisition."
+sector: "AI & Data Centres"
+summary: "Nscaleは12月9日、ウェストバージニア州のMonarch Compute Campusで計画的な段階縮小を始めた。プロジェクトファイナンスの完了は2027年第1四半期にずれ込む見通しである。アンソロピックは6年間で450億ドルを確約しているが、電力の供給が遅れれば契約を解除できる。キャンパスの完成には少なくとも300億ドルが必要で、NscaleはIPOも2027年に延期し、16億5000万ドルのAnyscale買収も中止した。"
 externalUrl: "https://stockanalysis.com/news/nscale-pauses-anthropic-data-center-west-virginia/"
 lang: ja
 ---
 
-Construction will resume and accelerate once financing closes, and the pause is staged rather than sitewide, with critical crews staying on for safety and compliance. Talks with Nvidia about guarantees for a bridge loan have taken longer than expected.
+資金調達が完了すれば建設は再開・加速する。停止は現場全体ではなく段階的なもので、安全とコンプライアンスのために重要な作業員は残る。ブリッジローンの保証をめぐるエヌビディアとの協議は想定より長引いている。
 
-**Why it matters:** The bottleneck in the AI build-out is moving from chips to financing and delivery timing, and this pause was the stated trigger for Tokyo's 3.2% morning fall on 11 December.
+**なぜ重要か：** AIインフラ構築のボトルネックはチップから資金調達と引き渡し時期へと移りつつある。今回の停止は、12月11日午前の東京市場の3.2%下落のきっかけとされた。
 
-Source: StockAnalysis / Nscale statement · 9 Dec 2026 — [original article](https://stockanalysis.com/news/nscale-pauses-anthropic-data-center-west-virginia/)
-
----
-
-**Nscale因融资延迟暂停450亿美元Anthropic数据中心**
-
-Nscale于12月9日开始缩减西弗吉尼亚州Monarch Compute Campus的建设，项目融资预计2027年第一季度完成。Anthropic六年承诺支出450亿美元，若电力交付延迟可退出；完成该园区至少需要300亿美元。Nscale同时将IPO推迟至2027年，并取消16.5亿美元收购Anyscale的交易。
+出典：StockAnalysis／Nscale声明、2026年12月9日 — [元記事](https://stockanalysis.com/news/nscale-pauses-anthropic-data-center-west-virginia/)

@@ -1,20 +1,14 @@
 ---
-title: "Softcreate splits its stock 1-for-2 and adopts a progressive dividend"
+title: "ソフトクリエイトホールディングス、1株を2株に分割し累進配当を導入"
 date: 2026-12-07
-sector: "Services"
-summary: "Softcreate Holdings (3371) announced a 1-for-2 stock split on 7 December, adopted a progressive dividend policy, revised its dividend forecast upward in substance and expanded its shareholder benefits. The shares closed at ¥2,131 and traded at ¥2,298 in after-hours PTS trading."
+sector: "Consumer & Services"
+summary: "ソフトクリエイトホールディングス（3371）は12月7日、1株を2株とする株式分割を発表し、累進配当方針を導入するとともに、配当予想を実質的に上方修正し、株主優待を拡充した。株価は2,131円で引け、引け後のPTS取引では2,298円を付けた。"
 externalUrl: "https://minkabu.jp/stock/3371/news/4679775"
 lang: ja
 ---
 
-Softcreate Holdings (3371) announced after the close on 7 December that it will split its stock one share into two, with a partial amendment of its articles of incorporation. At the same time the company changed its dividend policy to a progressive dividend, revised its dividend forecast upward in substance after allowing for the split, and expanded its shareholder benefit programme. The shares had closed on 7 December at ¥2,131, down 1.07% before the announcement, and traded at ¥2,298 in the PTS night session, about 7.8% above the close. On the day, the company's market capitalisation was ¥58.7 billion, with a price-earnings ratio of 12.8 times and a dividend yield of 3.14%.
+ソフトクリエイトホールディングス（3371）は12月7日の取引終了後、1株を2株とする株式分割と、定款の一部変更を発表した。同時に配当方針を累進配当に変更し、分割を考慮すると実質的な上方修正となる配当予想の修正を行い、株主優待制度を拡充した。株価は発表前の12月7日に1.07%安の2,131円で引けており、PTSの夜間取引では終値を約7.8%上回る2,298円で取引された。同日の時価総額は587億円、PERは12.8倍、配当利回りは3.14%だった。
 
-**Why it matters:** The progressive dividend is a standing commitment rather than a one-year increase, and it was announced as one package with the split and the expanded benefits.
+**なぜ重要か：** 累進配当は1年限りの増配ではなく継続的なコミットメントであり、株式分割と優待拡充とを一体のパッケージとして発表された。
 
-Source: Minkabu / Kabutan · 7 Dec 2026 — [original article](https://minkabu.jp/stock/3371/news/4679775)
-
----
-
-**Softcreate实施1拆2股票分割并引入累进分红**
-
-Softcreate控股（3371）12月7日宣布实施1拆2的股票分割，引入累进分红政策，在考虑分割后实质上调分红预期，并扩充股东优待制度。股价当日收于2131日元，盘后PTS交易价格为2298日元，比收盘价高约7.8%。当日市值为587亿日元，市盈率为12.8倍，股息率为3.14%。
+出典：みんかぶ／株探・2026年12月7日 — [元記事](https://minkabu.jp/stock/3371/news/4679775)

@@ -1,20 +1,14 @@
 ---
-title: "Samco's operating profit rose 754.5% in the first quarter"
+title: "サムコ、第1四半期の営業利益は754.5%増"
 date: 2026-12-08
 sector: "Semiconductors"
-summary: "Samco (6387) reported first-quarter sales of ¥3,839 million, up 151.5% year on year, and operating profit of ¥1,291 million, up 754.5%, for August to October 2026. Ordinary profit was ¥1,230 million, about 6.9 times the year-earlier level."
+summary: "サムコ（6387）の第1四半期（2026年8〜10月）は、売上高が前年同期比151.5%増の38億3900万円、営業利益が754.5%増の12億9100万円だった。経常利益は12億3000万円で、前年同期の約6.9倍となった。"
 externalUrl: "https://app.fisco.jp/FiscoRecruitExcerptApl/CompanyTopWeb?brndCd=0638700"
 lang: ja
 ---
 
-Samco's first quarter of the year to July 2027 (August to October 2026) delivered sales of ¥3,839 million, up 151.5% from ¥1,526 million a year earlier, operating profit of ¥1,291 million, up 754.5% from ¥151 million, and ordinary profit of ¥1,230 million, about 6.9 times the year-earlier level. The shares closed on 8 December at ¥6,470, up 2.86%, before the release. The full-year company forecast is sales of ¥14,500 million and operating profit of ¥3,880 million.
+サムコの2027年7月期第1四半期（2026年8〜10月）は、売上高が前年同期の15億2600万円から151.5%増の38億3900万円、営業利益が1億5100万円から754.5%増の12億9100万円、経常利益が12億3000万円で前年同期の約6.9倍となった。株価は発表前の12月8日に2.86%高の6470円で引けた。会社の通期予想は売上高145億円、営業利益38億8000万円である。
 
-**Why it matters:** First-quarter operating profit of ¥1,291 million is one-third of the full-year ¥3,880 million forecast, in what is usually a seasonally small quarter for the company.
+**なぜ重要か：** 第1四半期の営業利益12億9100万円は、通期予想38億8000万円の3分の1に当たる。例年は季節的に小さい四半期である。
 
-Source: FISCO / TDnet summary · 8 Dec 2026 — [original article](https://app.fisco.jp/FiscoRecruitExcerptApl/CompanyTopWeb?brndCd=0638700)
-
----
-
-**Samco第一季度营业利润增长754.5%**
-
-Samco（6387）8月至10月第一季度销售额为38.39亿日元，同比增长151.5%，营业利润为12.91亿日元，同比增长754.5%。经常利润为12.30亿日元，约为去年同期的6.9倍。
+出典：フィスコ／TDnet要約・2026年12月8日 — [元記事](https://app.fisco.jp/FiscoRecruitExcerptApl/CompanyTopWeb?brndCd=0638700)

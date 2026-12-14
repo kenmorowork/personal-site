@@ -1,7 +1,7 @@
 ---
 title: "Makino doubles large five-axis machine output at a ¥21 billion plant"
 date: 2026-12-07
-sector: "Machinery"
+sector: "Machinery & Heavy Industry"
 summary: "Makino Milling Machine (6135) has deployed a ¥21 billion ($138 million) assembly site in Fujiyoshida, Yamanashi Prefecture, doubling monthly production of large multi-axis milling machines. The facility halved assembly lead times, against an order backlog of ¥142 billion from semiconductor tooling and aerospace demand."
 externalUrl: "https://eastasiabrief.com/analysis/makino-doubles-large-five-axis-machine-output-21-billion-2085"
 lang: en

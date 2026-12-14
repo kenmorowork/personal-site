@@ -1,20 +1,14 @@
 ---
-title: "Yen falls to 160.85 per dollar as the dollar holds near a 21-month high"
+title: "円が1ドル＝160.85円に下落、ドルは21カ月ぶり高値圏で推移"
 date: 2026-12-02
 sector: "Markets"
-summary: "The yen fell to a low of 160.85 per dollar on 2 December, near a four-month low, as the dollar index held at 104.74, its strongest since March 2025. Markets raised the probability of a 50-basis-point Fed hike next week to 11.6% from 4.7%, with a 25-basis-point increase seen as a near certainty, and the US 10-year yield rose to 5.0764%."
+summary: "12月2日、円は一時1ドル＝160.85円まで下落し、4カ月ぶりの安値圏となった。ドル指数は104.74と2025年3月以来の高水準を維持した。市場は来週のFRBによる50ベーシスポイント利上げの確率を4.7%から11.6%に引き上げ、25ベーシスポイントの利上げはほぼ確実とみている。米10年債利回りは5.0764%に上昇した。"
 externalUrl: "https://www.reuters.com/business/dollar-holds-near-21-month-high-yen-faces-rising-intervention-risk-2026-12-02/"
 lang: ja
 ---
 
-The yen slid to 160.85 per dollar, crossing the 160 level, and Finance Minister Katayama said Japan's stance of readiness to take decisive action was unchanged. The dollar has added more than 3% from a November low after US job openings rose to a two-and-a-half-year high in October and manufacturing activity neared a four-year high.
+円は1ドル＝160.85円まで下落して160円台に乗せ、片山財務相は断固たる措置をとる用意があるという日本の姿勢に変わりはないと述べた。ドルは、10月の米求人件数が2年半ぶりの高水準に増え、製造業の景況感が4年ぶりの高水準に近づいたことを受け、11月の安値から3%超上昇している。
 
-**Why it matters:** The gap between a Fed priced for further hikes and a Bank of Japan still signalling a December move is what is pressing the yen through 160.
+**なぜ重要か：** 追加利上げを織り込むFRBと、なお12月の利上げを示唆する日銀との差が、円を160円台へ押し下げている。
 
-Source: Reuters · 2 Dec 2026 — [original article](https://www.reuters.com/business/dollar-holds-near-21-month-high-yen-faces-rising-intervention-risk-2026-12-02/)
-
----
-
-**日元跌至160.85，美元徘徊在21个月高位附近**
-
-12月2日日元跌至1美元兑160.85日元，接近四个月低点，美元指数报104.74，为2025年3月以来最强。市场将美联储下周加息50个基点的概率从4.7%上调至11.6%，加息25个基点被视为几乎确定，美国10年期国债收益率升至5.0764%。
+出典：ロイター・2026年12月2日 — [元記事](https://www.reuters.com/business/dollar-holds-near-21-month-high-yen-faces-rising-intervention-risk-2026-12-02/)

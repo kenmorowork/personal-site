@@ -1,20 +1,14 @@
 ---
-title: "RH swung to a loss as revenue rose 2.9% to $909 million"
+title: "RH、売上高は2.9%増の9億900万ドルも赤字転落"
 date: 2026-12-11
-sector: "Consumer & Retail"
-summary: "RH's third-quarter revenue rose 2.9% year on year to $909.12 million, missing the $932.39 million consensus by 2.5%, while adjusted earnings per share were -$0.16 against a $0.67 consensus and $1.71 a year earlier. The GAAP result was a net loss of $7.81 million, and adjusted EBITDA fell 26.1% to $115.21 million, cutting the margin to 12.7% from 17.6%."
+sector: "Consumer & Services"
+summary: "RHの第3四半期売上高は前年同期比2.9%増の9億912万ドルで、市場予想の9億3239万ドルを2.5%下回った。調整後1株利益はマイナス0.16ドルで、市場予想の0.67ドル、前年同期の1.71ドルを下回った。GAAPベースでは781万ドルの純損失となり、調整後EBITDAは26.1%減の1億1521万ドル、利益率は17.6%から12.7%に低下した。"
 externalUrl: "https://www.zacks.com/stock/news/3044227/rh-rh-reports-q3-loss-misses-revenue-estimates"
 lang: ja
 ---
 
-Operating income fell to $52.0 million, a 5.7% margin against 12.0% a year earlier, and adjusted free cash flow turned negative at -$9.8 million from +$83.0 million. RH cut its fiscal 2026 outlook to revenue growth of 2.7% to 3.2% and an adjusted EBITDA margin of 12.7% to 13.2%.
+営業利益は5200万ドルに減少し、営業利益率は前年同期の12.0%に対し5.7%だった。調整後フリーキャッシュフローはプラス8300万ドルからマイナス980万ドルに転じた。RHは2026年度の見通しを引き下げ、売上高の伸びを2.7〜3.2%、調整後EBITDA利益率を12.7〜13.2%とした。
 
-**Why it matters:** Set against Costco's 11.0% comparable-sales rise on the same day, the print shows US spending splitting between value formats and high-end, housing-linked goods.
+**なぜ重要か：** 同じ日にコストコの既存店売上高が11.0%増えたことと比べると、今回の決算は、米国の消費がバリュー型の業態と、住宅関連の高額商品とに分かれていることを示している。
 
-Source: RH Q3 FY2026 results via Zacks · 10 Dec 2026 — [original article](https://www.zacks.com/stock/news/3044227/rh-rh-reports-q3-loss-misses-revenue-estimates)
-
----
-
-**RH收入增长2.9%至9.09亿美元，但转为亏损**
-
-RH第三季度营收同比增长2.9%至9.0912亿美元，低于9.3239亿美元的市场预期2.5%；调整后每股收益为-0.16美元，预期为0.67美元，上年同期为1.71美元。按GAAP计算净亏损781万美元，调整后EBITDA下降26.1%至1.1521亿美元，利润率从17.6%降至12.7%。
+出典：RH 2026年度第3四半期決算（Zacks経由）・2026年12月10日 — [元記事](https://www.zacks.com/stock/news/3044227/rh-rh-reports-q3-loss-misses-revenue-estimates)

@@ -1,7 +1,7 @@
 ---
 title: "Google will pay its own power bill on a $17 billion Georgia campus"
 date: 2026-12-06
-sector: "AI data centres"
+sector: "AI & Data Centres"
 summary: "Google announced a $17 billion data centre campus in Columbia County, Georgia, on 2 December, and will pay 100% of its energy costs and the grid work the site needs. Georgia Power filings show a 15-year contract for 1,900 MW of load, and the plan has grown 47% from the $11.6 billion first reported in April 2025."
 externalUrl: "https://everymegawatt.com/google-17-billion-georgia-data-center-1900-mw"
 lang: en

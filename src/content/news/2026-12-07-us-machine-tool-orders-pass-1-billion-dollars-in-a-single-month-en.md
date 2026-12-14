@@ -1,7 +1,7 @@
 ---
 title: "US machine tool orders passed $1 billion in a single month, and Japan's October orders were ¥204.3 billion"
 date: 2026-12-07
-sector: "Machinery"
+sector: "Machinery & Heavy Industry"
 summary: "US metalworking machinery orders exceeded $1 billion in September 2026, a record for one month, up 101.7% year on year, the AMT reported. Japan's preliminary machine tool orders for October were ¥204.3 billion, up 42.5% year on year and the second-highest on record, with foreign orders of ¥152.0 billion rising for a 25th straight month."
 externalUrl: "https://mechanicaltimes.com/news/us-japan-machine-tool-orders-record-september-october-2026"
 lang: en

@@ -1,7 +1,7 @@
 ---
 title: "LS Electric expands its Bac Ninh plant in Vietnam; orders already cover full capacity next year"
 date: 2026-11-17
-sector: "Power & Optics"
+sector: "Power & Energy"
 summary: "LS Electric said on 17 Nov it has completed a second production building at its Bac Ninh plant in Vietnam — four floors, 7,611 square metres — with dedicated lines for ring main units, battery control panels for energy storage systems and air circuit breakers."
 externalUrl: "https://en.yna.co.kr/view/AEN20261117001800320?section=economy-finance/economy"
 lang: en

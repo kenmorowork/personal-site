@@ -1,30 +1,14 @@
 ---
-title: "US Congress summons the Nvidia affair: Senate chair asks ex-CEO Huang and Commerce Secretary Lutnick to testify, subpoena on the table"
+title: "米議会がエヌビディア問題で証言要求　上院委員長、フアン前CEOとラトニック商務長官を招致し召喚状も視野"
 date: 2026-11-13
 sector: "Semiconductors"
-summary: "Senate Banking Committee chair Tim Scott wrote on 12 Nov asking resigned Nvidia CEO Jensen Huang and Commerce Secretary Howard Lutnick to testify on the company's recent developments, saying he would consider a subpoena if Huang does not volunteer (Reuters, 12 Nov)."
+summary: "米上院銀行委員会のティム・スコット委員長は11月12日、辞任したエヌビディアのジェンスン・フアンCEOとハワード・ラトニック商務長官に対し、同社をめぐる最近の動きについて証言するよう書簡で求めた。フアン氏が自発的に応じなければ召喚状の発行を検討するとしている（ロイター、11月12日）。"
 externalUrl: "https://www.newsweekjapan.jp/articles/-/340018"
 lang: ja
 ---
 
-Senate Banking Committee chair Tim Scott wrote on 12 Nov asking resigned Nvidia CEO Jensen Huang and Commerce Secretary Howard Lutnick to testify on the company's recent developments, saying he would consider a subpoena if Huang does not volunteer (Reuters, 12 Nov). House Foreign Affairs chair Brian Mast said Huang will testify within the month; scrutiny centres on alleged chip smuggling to China via Singapore-based Megaspeed and on Commerce's refusal to blacklist dozens of Chinese firms, and Reuters reported White House officials discussing Lutnick's future.
+米上院銀行委員会のティム・スコット委員長は11月12日、辞任したエヌビディアのジェンスン・フアンCEOとハワード・ラトニック商務長官に対し、同社をめぐる最近の動きについて証言するよう書簡で求めた。フアン氏が自発的に応じなければ召喚状の発行を検討するとしている（ロイター、11月12日）。下院外交委員会のブライアン・マスト委員長は、フアン氏が今月中に証言すると述べた。焦点は、シンガポールに拠点を置くMegaspeedを経由した中国へのチップ密輸疑惑と、商務省が数十社の中国企業のブラックリスト入りを拒んだことにある。ロイターは、ホワイトハウス高官がラトニック氏の処遇を協議していると報じた。
 
-**Why it matters:** The story has moved from personnel to export-control policy: testimony this month could tighten enforcement on third-country transshipment, which is the channel Japan's equipment and materials exporters also ship through.
+**なぜ重要か：** 問題は人事から輸出管理政策へと移った。今月の証言によって第三国経由の積み替えに対する取り締まりが強まる可能性があり、それは日本の装置・材料メーカーの輸出も通る経路である。
 
-Source: Reuters via Newsweek Japan · 13 Nov 2026 11:09 JST — [original article](https://www.newsweekjapan.jp/articles/-/340018)
-
-
-
----
-
-
-
-**美国国会介入英伟达事件：参议院委员长要求前CEO黄仁勋与商务部长卢特尼克作证，不排除发出传票**
-
-
-
-参议院银行委员会主席蒂姆·斯科特11月12日致信，要求已辞职的英伟达CEO黄仁勋与商务部长卢特尼克就公司近期动态作证，并称若黄仁勋不自愿出席将考虑发出传票（路透社，11月12日）。众议院外交委员会主席马斯特表示黄仁勋将在本月内作证；焦点在于经新加坡企业Megaspeed向中国走私芯片的指控，以及商务部拒绝将数十家中国企业列入黑名单一事，路透社还报道称白宫官员正在讨论卢特尼克的去留。
-
-
-
-事件已从人事问题升级为出口管制政策问题：本月内的听证可能收紧对第三国转口的执法，而日本设备与材料厂商的出口同样经过这些渠道。
+出典：ロイター、ニューズウィーク日本版経由・2026年11月13日 11:09（日本時間） — [元記事](https://www.newsweekjapan.jp/articles/-/340018)

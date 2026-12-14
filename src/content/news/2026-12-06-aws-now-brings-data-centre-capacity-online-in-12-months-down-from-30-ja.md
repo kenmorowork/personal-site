@@ -1,20 +1,14 @@
 ---
-title: "AWS now brings data centre capacity online in 12 months, down from 30"
+title: "AWS、データセンター容量の稼働までの期間を30カ月から12カ月に短縮"
 date: 2026-12-06
-sector: "AI data centres"
-summary: "AWS has cut the time from leasing a data centre site to bringing capacity into service from about 30 months to 12 months, by switching on finished rooms instead of waiting for whole buildings. Optimisation of existing sites has also freed a further 750 MW of capacity a year."
+sector: "AI & Data Centres"
+summary: "AWSは、データセンター用地のリースから容量の稼働までの期間を約30カ月から12カ月に短縮した。建物全体の完成を待たずに、完成した部屋から順に稼働させる方式に切り替えた。既存拠点の最適化により、さらに年750MWの容量も生み出している。"
 externalUrl: "https://www.datacenterdynamics.com/en/news/aws-reduces-data-center-development-timeline-to-12-months/"
 lang: ja
 ---
 
-Speaking at re:Invent on 3 December, AWS chief AI and technology officer Matt Wood said the company brought online about 20 data centre rooms in any given week in 2026, with about half of electrical and mechanical work now done in factories in parallel with construction. AWS infrastructure vice president Prasad Kalyanaraman said the footprint at the end of 2026 will be double its size at the end of 2024, and the company is working to halve the 12-month timeline again with smaller modules.
+AWSのAI・テクノロジー担当最高責任者マット・ウッド氏は12月3日のre:Inventで、2026年は毎週約20のデータセンタールームを稼働させたと述べた。電気・機械工事の約半分は現在、建設と並行して工場で行われている。AWSのインフラ担当バイスプレジデント、プラサド・カリヤナラマン氏は、2026年末の拠点規模は2024年末の2倍になると述べ、同社はより小さなモジュールを使って12カ月の期間をさらに半減させることに取り組んでいる。
 
-**Why it matters:** Build speed itself has become the competitive variable, which pushes the binding constraint onto long-lead equipment and components.
+**なぜ重要か：** 構築スピードそのものが競争変数になっており、制約の焦点は長納期の設備や部品に移っている。
 
-Source: Data Center Dynamics · Dec 2026 — [original article](https://www.datacenterdynamics.com/en/news/aws-reduces-data-center-development-timeline-to-12-months/)
-
----
-
-**AWS将数据中心上线周期缩短至12个月**
-
-AWS通过逐间启用已完工的机房，将数据中心从租赁场地到上线运营的周期从约30个月缩短至12个月。对现有设施的优化还使每年额外释放出750兆瓦的可用容量。
+出典：データセンター・ダイナミクス・2026年12月 — [元記事](https://www.datacenterdynamics.com/en/news/aws-reduces-data-center-development-timeline-to-12-months/)

@@ -1,20 +1,14 @@
 ---
-title: "Miraial published its first full-year forecast as profit jumped"
+title: "ミライアル、利益急増で初の通期予想を公表"
 date: 2026-12-09
 sector: "Semiconductors"
-summary: "Miraial (4238) reported nine-month sales of ¥13,236 million, up 40.8% year on year, and operating profit of ¥1,242 million, 2.7 times the year-earlier level. It published its first full-year forecast, for sales of ¥19,000 million and operating profit of ¥2,250 million, and set a ¥60 dividend."
+summary: "ミライアル（4238）の9カ月間の売上高は前年同期比40.8%増の132億3600万円、営業利益は前年同期の2.7倍の12億4200万円だった。同社は初めて通期予想を公表し、売上高190億円、営業利益22億5000万円とし、配当を60円とした。"
 externalUrl: "https://japandisclosurewatch.substack.com/p/three-japanese-stocks-to-watch-a-642"
 lang: ja
 ---
 
-Miraial's nine months to October 2026 delivered sales of ¥13,236 million, up 40.8% year on year, operating profit of ¥1,242 million, 2.7 times the year-earlier level, ordinary profit of ¥1,252 million, 2.4 times, and net profit of ¥895 million, 2.3 times. The third quarter alone brought sales of ¥5,253 million, up 71.6%, and operating profit of ¥683 million, 5.2 times. The first published full-year forecast calls for sales of ¥19,000 million, operating profit of ¥2,250 million and a dividend of ¥60, up from ¥50. The shares closed on 8 December at ¥1,958, up 18.02%.
+ミライアルの2026年10月までの9カ月間は、売上高が前年同期比40.8%増の132億3600万円、営業利益が前年同期の2.7倍の12億4200万円、経常利益が2.4倍の12億5200万円、純利益が2.3倍の8億9500万円だった。第3四半期単独では売上高が71.6%増の52億5300万円、営業利益が5.2倍の6億8300万円だった。初めて公表した通期予想は売上高190億円、営業利益22億5000万円で、配当は50円から60円に増やす。株価は12月8日に18.02%高の1958円で引けた。
 
-**Why it matters:** Nine-month ordinary profit already covers 55.6% of the full-year forecast, so the first forecast the company has ever published is backed by a third quarter that carried most of the year.
+**なぜ重要か：** 9カ月間の経常利益は既に通期予想の55.6%に達しており、同社として初めて公表した予想は、年間の大半を稼いだ第3四半期に裏付けられている。
 
-Source: TDnet via Japan Disclosure Watch · 8 Dec 2026 — [original article](https://japandisclosurewatch.substack.com/p/three-japanese-stocks-to-watch-a-642)
-
----
-
-**Miraial首次公布全年预测，利润大幅增长**
-
-Miraial（4238）前三季度销售额为132.36亿日元，同比增长40.8%，营业利润为12.42亿日元，约为去年同期的2.7倍。公司首次公布全年预测，销售额为190亿日元，营业利润为22.5亿日元，并将股息定为60日元。
+出典：TDnet（Japan Disclosure Watch経由）・2026年12月8日 — [元記事](https://japandisclosurewatch.substack.com/p/three-japanese-stocks-to-watch-a-642)

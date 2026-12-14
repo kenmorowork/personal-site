@@ -1,20 +1,14 @@
 ---
-title: "Broadcom's AI chip revenue rose 245% to $22.3 billion"
+title: "ブロードコムのAI半導体売上高は245%増の223億ドル"
 date: 2026-12-10
 sector: "Semiconductors"
-summary: "Broadcom's fourth-quarter revenue rose 97% year on year to $35.4 billion, above the $34.9 billion consensus, with AI semiconductor revenue up 245% to $22.3 billion. First-quarter revenue guidance is $38.7 billion, up 100%, and the fiscal 2027 AI revenue forecast was raised to $125 billion from $115 billion."
+summary: "ブロードコムの第4四半期売上高は前年比97%増の354億ドルと市場予想の349億ドルを上回り、AI半導体の売上高は245%増の223億ドルだった。第1四半期の売上高見通しは100%増の387億ドルで、2027年度のAI売上高予想は1150億ドルから1250億ドルに引き上げられた。"
 externalUrl: "https://www.prnewswire.com/news-releases/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026-financial-results-and-quarterly-dividend-302962491.html"
 lang: ja
 ---
 
-Non-GAAP earnings per share doubled to $3.91, against $3.83 expected. AI semiconductors were 63% of total revenue, from custom chips for Google, Meta, Anthropic and OpenAI. First-quarter AI revenue is guided at $26.0 billion, with non-GAAP operating income at about 66% of revenue, and $20 billion in cash has been set aside for fiscal 2027 buybacks.
+非GAAPベースの1株当たり利益は倍増して3.91ドルとなり、予想の3.83ドルを上回った。AI半導体は総売上高の63%を占め、グーグル、メタ、Anthropic、OpenAI向けのカスタムチップが中心である。第1四半期のAI売上高見通しは260億ドル、非GAAPの営業利益率は約66%で、2027年度の自社株買いに200億ドルの現金を充てる。
 
-**Why it matters:** Custom silicon, not GPUs alone, is compounding at triple-digit rates — the AI revenue mix at Broadcom is now the benchmark the Japanese equipment chain sells into.
+**なぜ重要か：** 3桁の伸びで成長を重ねているのはGPUだけでなくカスタム半導体でもある。ブロードコムのAI売上高の構成は、いまや日本の装置サプライチェーンが販売先とする市場の指標となっている。
 
-Source: Broadcom release via PR Newswire · 9 Dec 2026 — [original article](https://www.prnewswire.com/news-releases/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026-financial-results-and-quarterly-dividend-302962491.html)
-
----
-
-**博通AI芯片收入增长245%，至223亿美元**
-
-博通第四季度收入同比增长97%，至354亿美元，高于349亿美元的市场预期，其中AI半导体收入增长245%，至223亿美元。第一季度收入指引为387亿美元，同比增长100%，2027财年AI收入预期从1,150亿美元上调至1,250亿美元。
+出典：ブロードコム発表（PRニュースワイヤー経由）2026年12月9日 — [元記事](https://www.prnewswire.com/news-releases/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026-financial-results-and-quarterly-dividend-302962491.html)

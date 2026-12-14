@@ -1,20 +1,14 @@
 ---
-title: "US payrolls fell by 6,000 in November, against a forecast of +90,000"
+title: "米11月の非農業部門雇用者数は6000人減、予想は9万人増"
 date: 2026-12-05
 sector: "Macro & Policy"
-summary: "US nonfarm payrolls fell by 6,000 in November 2026 against a consensus forecast of +90,000, while the unemployment rate fell to 4.0% from 4.1% as 178,000 people left the labour force. September and October were revised down by a combined 78,000, and hourly earnings rose 0.2% month on month to $38.10 (+3.0% year on year)."
+summary: "2026年11月の米非農業部門雇用者数は6000人減少し、コンセンサス予想の9万人増を下回った。失業率は4.1%から4.0%に低下したが、それは17万8000人が労働力人口から退出したためである。9月と10月は合計7万8000人下方修正され、時間当たり賃金は前月比0.2%増の38.10ドル（前年比3.0%増）だった。"
 externalUrl: "https://www.reuters.com/world/us/us-economy-unexpectedly-shed-jobs-november-unemployment-rate-falls-40-2026-12-04/"
 lang: ja
 ---
 
-The US economy unexpectedly shed 6,000 jobs in November, the Bureau of Labor Statistics said on Friday, against a consensus forecast of about +90,000. October was revised down to +144,000 from +165,000 and September to +3,000 from +60,000, a combined downward revision of 78,000. The unemployment rate fell to 4.0% from 4.1% — its lowest since January 2025 — but largely because about 178,000 people left the labour force; participation eased to 61.8% from 61.9%. Private payrolls added only 6,000, government cut 12,000, leisure and hospitality shed 31,000 for a second straight month, and manufacturing added 13,000. Average hourly earnings rose 0.2% month on month to $38.10, up 3.0% year on year, and the U-6 underemployment rate fell to 7.5% from 7.9%. The report is the last major reading before the Federal Reserve's 8–9 December meeting, where a rate hike is still fully priced, with only about 5% odds on a larger 50-basis-point move.
+米労働統計局（BLS）は金曜日、11月の雇用者数が予想外に6000人減少したと発表した。コンセンサス予想は約9万人増だった。10月は16万5000人増から14万4000人増に、9月は6万人増から3000人増にそれぞれ下方修正され、修正幅は合計7万8000人となった。失業率は4.1%から4.0%に低下して2025年1月以来の低水準となったが、主因は約17万8000人が労働力人口から退出したことで、労働参加率は61.9%から61.8%に低下した。民間部門の雇用増は6000人にとどまり、政府部門は1万2000人減、娯楽・接客業は2カ月連続で3万1000人減、製造業は1万3000人増だった。平均時給は前月比0.2%増の38.10ドル、前年比3.0%増で、U-6不完全雇用率は7.9%から7.5%に低下した。今回の統計は12月8〜9日のFRB会合前の最後の主要指標であり、会合での利上げは完全に織り込まれている一方、50ベーシスポイントの大幅利上げの確率は約5%にとどまる。
 
-**Why it matters:** A negative payroll print alongside a falling unemployment rate gives the Fed two opposite signals in one report; the revisions, not the headline rate, are where the slowdown actually shows.
+**なぜ重要か：** 雇用者数のマイナスと失業率の低下は、1つの統計でFRBに正反対の2つのシグナルを送っている。減速が実際に表れているのは、失業率の見出しではなく修正幅である。
 
-Source: Reuters · 4 Dec 2026 — [original article](https://www.reuters.com/world/us/us-economy-unexpectedly-shed-jobs-november-unemployment-rate-falls-40-2026-12-04/)
-
----
-
-**美国11月非农就业减少6,000人，远逊预期的增加9万人**
-
-美国劳工统计局周五公布，11月非农就业减少6,000人，市场预期为增加约9万人。10月数据由16.5万人下修至14.4万人，9月由6万人下修至3,000人，两个月合计下修7.8万人。失业率由4.1%降至4.0%，为2025年1月以来最低，但主要原因是约17.8万人退出劳动力市场，劳动参与率由61.9%降至61.8%。这是美联储12月8日至9日会议前的最后一份重要数据。
+出典：ロイター（2026年12月4日） — [元記事](https://www.reuters.com/world/us/us-economy-unexpectedly-shed-jobs-november-unemployment-rate-falls-40-2026-12-04/)

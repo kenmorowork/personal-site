@@ -1,30 +1,14 @@
 ---
-title: "Tokyo close: Nikkei plunges 5.06% (−3,007.56 points) to 56,436.65 — fifth-largest one-day drop on record, first close below 57,000 in seven months"
+title: "日経平均が5.06%（3007円56銭）急落し5万6436円65銭で大引け　過去5番目の下落、7カ月ぶり5万7000円割れ"
 date: 2026-11-20
 sector: "Macro & Policy"
-summary: "TOPIX fell 148.25 points to 3,674.22 as the US AI sell-off spilled into Tokyo; AI and semiconductor names led a near-universal decline, with decliners outnumbering advancers by more than 90% of TSE Prime issues. The Nikkei closed at the day's low."
+summary: "米国のAI関連株売りが東京市場に波及し、TOPIXは148.25ポイント下落の3674.22となった。AI・半導体株を筆頭にほぼ全面安となり、東証プライムでは値下がり銘柄が全体の9割を超えた。日経平均はこの日の安値で引けた。"
 externalUrl: "https://www.nikkei.com/article/DGXZQOFL205H00Q6A121C2000000/"
 lang: ja
 ---
 
-TOPIX fell 148.25 points to 3,674.22 as the US AI sell-off spilled into Tokyo; AI and semiconductor names led a near-universal decline, with decliners outnumbering advancers by more than 90% of TSE Prime issues. The Nikkei closed at the day's low.
+米国のAI関連株売りが東京市場に波及し、TOPIXは148.25ポイント下落の3674.22となった。AI・半導体株を筆頭にほぼ全面安となり、東証プライムでは値下がり銘柄が全体の9割を超えた。日経平均はこの日の安値で引けた。
 
-**Why it matters:** A −5.06% close at the day's low, with more than 90% of Prime issues down, turns the morning's chip-led sell-off into a broad market break — the fifth-largest one-day drop on record frames the risk into the US session and Monday's open.
+**なぜ重要か：** 日経平均が5.06%下落して安値引けとなり、プライム銘柄の9割超が値下がりしたことで、午前の半導体主導の売りは市場全体の崩れに変わった。過去5番目となる1日の下落は、米国市場と月曜日の寄り付きに向けたリスクを示している。
 
-Source: Nikkei · 20 Nov 2026, 15:35 JST — [original article](https://www.nikkei.com/article/DGXZQOFL205H00Q6A121C2000000/)
-
-
-
----
-
-
-
-**东京收盘：日经指数暴跌5.06%（下跌3,007.56点）至56,436.65点，为史上第五大单日跌幅，七个月来首次收于57,000点下方**
-
-
-
-东证股价指数下跌148.25点至3,674.22点，美国AI股抛售蔓延至东京市场；AI与半导体股领跌，东证Prime市场下跌家数占比超过九成。日经指数以全天最低点收盘。
-
-
-
-日经以全天最低点收跌5.06%、Prime市场逾九成个股下跌，使早盘由芯片股主导的抛售演变为全面的市场下挫——史上第五大单日跌幅为美股时段与周一开盘定下了风险基调。
+出典：日本経済新聞・2026年11月20日 15:35（日本時間） — [元記事](https://www.nikkei.com/article/DGXZQOFL205H00Q6A121C2000000/)

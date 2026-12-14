@@ -1,7 +1,7 @@
 ---
 title: "Osaki Electric (6644) second ransomware report: smart-meter production and shipments still halted, restart timing undetermined"
 date: 2026-11-20
-sector: "Power & Optics"
+sector: "Power & Energy"
 summary: "Second report dated 20 Nov (TDnet): the intrusion is estimated at about 01:30 on 15 Nov, presumed via a VPN-device authentication breach involving an account without multi-factor authentication."
 externalUrl: "https://japanir.jp/company/company-6644/ir/6644-20261120-01_wp_general_ir/"
 lang: en

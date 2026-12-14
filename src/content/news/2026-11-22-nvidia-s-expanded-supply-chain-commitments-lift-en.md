@@ -1,7 +1,7 @@
 ---
 title: "Nvidia's expanded supply-chain commitments lift confidence among Taiwan suppliers, analyst says; total supply commitments reach US$390bn"
 date: 2026-11-22
-sector: "China / Taiwan"
+sector: "China & Taiwan"
 summary: "CNA reported on 22 Nov 2026 that Nvidia's expanded long-term commitments to partners including TSMC, Foxconn, SPIL, Kinsus, KYEC and Unimicron are stabilising confidence after the CEO transition, according to Taiwan Institute of Economic Research analyst Liu Pei-chen."
 externalUrl: "https://focustaiwan.tw/business/202611220006"
 lang: en

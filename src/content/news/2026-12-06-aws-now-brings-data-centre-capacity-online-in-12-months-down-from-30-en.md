@@ -1,7 +1,7 @@
 ---
 title: "AWS now brings data centre capacity online in 12 months, down from 30"
 date: 2026-12-06
-sector: "AI data centres"
+sector: "AI & Data Centres"
 summary: "AWS has cut the time from leasing a data centre site to bringing capacity into service from about 30 months to 12 months, by switching on finished rooms instead of waiting for whole buildings. Optimisation of existing sites has also freed a further 750 MW of capacity a year."
 externalUrl: "https://www.datacenterdynamics.com/en/news/aws-reduces-data-center-development-timeline-to-12-months/"
 lang: en

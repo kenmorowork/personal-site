@@ -1,7 +1,7 @@
 ---
 title: "Shiseido to end production at its Shanghai factory by the end of December 2026 at a ¥3 billion one-off cost"
 date: 2026-12-05
-sector: "Consumer & Retail"
+sector: "Consumer & Services"
 summary: "Shiseido (4911) will end production at its Shanghai factory around the end of December 2026 and transfer production of skincare, make-up and promotional items for the China market to its group factories worldwide, with some products outsourced to local OEMs. The move carries a one-off cost of about ¥3 billion, already included in the November forecast revision, and its Shanghai research functions move to a new facility opening in the second half of 2027."
 externalUrl: "https://cosmeticsbusiness.com/shiseido-end-production-shanghai-china-factory"
 lang: en

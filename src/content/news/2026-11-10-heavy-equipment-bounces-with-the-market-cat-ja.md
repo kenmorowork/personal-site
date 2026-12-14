@@ -1,30 +1,14 @@
 ---
-title: "Heavy equipment bounces with the market: CAT +7.2% on 9 Nov, Komatsu back above ¥6,100 intraday"
+title: "重機株が市場とともに反発　CATは11月9日に7.2%高、小松製作所はザラ場で6,100円台を回復"
 date: 2026-11-10
-sector: "Heavy Equipment"
-summary: "CAT closed $598.88 on 9 Nov after Q3 EPS $7.20 vs $7.06 consensus (29 Oct, revenue $20.68bn). Komatsu (6301) traded ¥6,104 at 13:14 JST today after closing ¥5,971 on 9 Nov; its Q2 EPS missed slightly ($0.68 vs $0.718) on revenue ahead ($7.07bn vs $6.70bn)."
+sector: "Machinery & Heavy Industry"
+summary: "CATは11月9日に598.88ドルで引けた。10月29日発表の第3四半期EPSは7.20ドルとコンセンサスの7.06ドルを上回り、売上高は206億8000万ドルだった。小松製作所（6301）は11月9日に5,971円で引けた後、本日13時14分（日本時間）に6,104円で取引された。同社の第2四半期EPSは0.68ドルと予想（0.718ドル）をわずかに下回ったが、売上高は70億7000万ドルと予想（67億ドル）を上回った。"
 externalUrl: "https://www.marketbeat.com/compare-stocks/?Symbols=NYSE:CAT,OTCMKTS:KMTUY,OTCMKTS:LONKF,NASDAQ:ASTE"
 lang: ja
 ---
 
-CAT closed $598.88 on 9 Nov after Q3 EPS $7.20 vs $7.06 consensus (29 Oct, revenue $20.68bn). Komatsu (6301) traded ¥6,104 at 13:14 JST today after closing ¥5,971 on 9 Nov; its Q2 EPS missed slightly ($0.68 vs $0.718) on revenue ahead ($7.07bn vs $6.70bn). Both are still well below October highs — CAT −25% in a month, Komatsu −16%.
+CATは11月9日に598.88ドルで引けた。10月29日発表の第3四半期EPSは7.20ドルとコンセンサスの7.06ドルを上回り、売上高は206億8000万ドルだった。小松製作所（6301）は11月9日に5,971円で引けた後、本日13時14分（日本時間）に6,104円で取引された。同社の第2四半期EPSは0.68ドルと予想（0.718ドル）をわずかに下回ったが、売上高は70億7000万ドルと予想（67億ドル）を上回った。両社ともなお10月の高値を大きく下回っており、1カ月でCATは25%安、小松製作所は16%安となっている。
 
-**Why it matters:** AIDC construction read: rental utilisation and dealer commentary matter more than the bounce.
+**なぜ重要か：** AIデータセンター（AIDC）建設の観点では、今回の反発よりもレンタル稼働率とディーラーのコメントの方が重要である。
 
-Source: Market data · 9–10 Nov — [original article](https://www.marketbeat.com/compare-stocks/?Symbols=NYSE:CAT,OTCMKTS:KMTUY,OTCMKTS:LONKF,NASDAQ:ASTE)
-
-
-
----
-
-
-
-**重型机械随大盘反弹：卡特彼勒11月9日涨7.2%，小松盘中重回6100日元上方**
-
-
-
-卡特彼勒11月9日收于598.88美元，此前三季度EPS为7.20美元（预期7.06美元，10月29日公布，营收206.8亿美元）。小松（6301）今日13:14报6104日元，昨日收于5971日元；其二季度EPS略低于预期（0.68 vs 0.718美元），但营收超预期（70.7亿 vs 67.0亿美元）。两者仍远低于10月高点——卡特彼勒一个月跌25%，小松跌16%。
-
-
-
-AIDC建设视角：租赁利用率与经销商评论比这次反弹更重要。
+出典：市場データ・2026年11月9〜10日 — [元記事](https://www.marketbeat.com/compare-stocks/?Symbols=NYSE:CAT,OTCMKTS:KMTUY,OTCMKTS:LONKF,NASDAQ:ASTE)

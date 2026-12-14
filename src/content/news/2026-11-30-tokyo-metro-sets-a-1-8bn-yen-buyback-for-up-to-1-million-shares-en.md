@@ -1,7 +1,7 @@
 ---
 title: "Tokyo Metro sets a ¥1.8bn buyback for up to 1 million shares, 0.17% of shares outstanding"
 date: 2026-11-30
-sector: "Services"
+sector: "Consumer & Services"
 summary: "Tokyo Metro (9023) will buy back up to 1,000,000 shares, 0.17% of shares outstanding excluding treasury stock, for up to ¥1.8bn by market purchase from 1 to 18 December 2026. The shares closed at ¥1,446 on 27 November 2026."
 externalUrl: "https://minkabu.jp/news/4674155"
 lang: en

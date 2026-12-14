@@ -1,7 +1,7 @@
 ---
 title: "Oracle's default insurance hit a record 384.87 basis points"
 date: 2026-12-05
-sector: "AIDC / Neocloud"
+sector: "AI & Data Centres"
 summary: "Oracle's five-year credit default swap widened by 21.27 basis points to a record 384.87 basis points on Friday, and yields on its 2031, 2036 and 2050 bonds hit records of 8.47%, 8.91% and 8.729%. Oracle shares dropped 7.8% to their lowest in more than three years after the WSJ reported OpenAI missed an internal revenue target by nearly 20%."
 externalUrl: "https://www.reuters.com/business/oracles-five-year-cds-widens-new-peak-bond-yield-hits-record-high-2026-12-04/"
 lang: en

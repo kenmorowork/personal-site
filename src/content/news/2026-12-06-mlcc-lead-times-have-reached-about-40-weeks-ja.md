@@ -1,20 +1,14 @@
 ---
-title: "MLCC lead times have reached about 40 weeks"
+title: "MLCCのリードタイムは約40週に達した"
 date: 2026-12-06
 sector: "Semiconductors"
-summary: "Lead times for high-capacitance MLCCs for AI servers have reached about 40 weeks, more than three times the typical 12 weeks and about five weeks longer than a month earlier, according to TrendForce. The shortage is expected to last at least through the first half of 2027, with most new capacity pushed to 2028 or later."
+summary: "TrendForceによると、AIサーバー向け高容量MLCCのリードタイムは約40週に達し、通常の12週の3倍超、1カ月前より約5週長くなった。供給不足は少なくとも2027年上半期まで続く見通しで、新規能力の大半は2028年以降にずれ込む。"
 externalUrl: "https://www.mt.co.kr/en/industry/2026/12/02/2026120214001652082"
 lang: ja
 ---
 
-TrendForce said the shortage has expanded from high-capacitance parts on GPU motherboards to components in the power circuits around server CPUs, while global server CPU shipments are expected to grow more than 40% next year. Consumer-grade MLCC orders from ODMs fell 20–25% quarter on quarter in the fourth quarter, and AI-grade contract prices are expected to rise in the first quarter of 2027. Murata says it holds about 40% of the global MLCC market, and Samsung Electro-Mechanics says it holds more than 40% of the AI-server MLCC market.
+TrendForceによると、供給不足はGPUマザーボード向けの高容量品から、サーバーCPU周辺の電源回路向け部品にまで広がった。世界のサーバーCPUの出荷は来年40%超伸びる見通しである。ODMからの民生用MLCCの受注は第4四半期に前四半期比20～25%減少し、AIグレード品の契約価格は2027年第1四半期に上昇する見込みである。村田製作所は世界のMLCC市場で約40%のシェアを持つとしており、サムスン電機はAIサーバー向けMLCC市場で40%超のシェアを持つとしている。
 
-**Why it matters:** A component that costs cents now sets the delivery schedule for AI servers: a 40-week lead time sits directly against hyperscalers' 12-month data-centre delivery claims.
+**なぜ重要か：** 1個数セントの部品が、いまやAIサーバーの納入スケジュールを左右している。40週のリードタイムは、ハイパースケーラーが掲げる12カ月でのデータセンター引き渡しと真っ向からぶつかる。
 
-Source: TrendForce via MT · 2 Dec 2026 — [original article](https://www.mt.co.kr/en/industry/2026/12/02/2026120214001652082)
-
----
-
-**AI服务器MLCC交期已达约40周**
-
-据TrendForce数据，AI服务器用高容量MLCC的交期已达约40周，是通常12周的3倍以上，较一个月前又延长了约5周。短缺预计至少持续到2027年上半年，新增产能大多推迟到2028年或更晚。村田制作所称其占全球MLCC市场约40%，三星电机称其占AI服务器MLCC市场40%以上。
+出典：TrendForce（マネートゥデイ経由）、2026年12月2日 — [元記事](https://www.mt.co.kr/en/industry/2026/12/02/2026120214001652082)

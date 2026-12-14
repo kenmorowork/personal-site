@@ -1,20 +1,14 @@
 ---
-title: "China's official manufacturing PMI is forecast at 49.4 for November, a second month in contraction, against a RatingDog forecast of 51.5"
+title: "中国の11月の公式製造業PMI予想は49.4で2カ月連続の50割れ、RatingDogの予想は51.5"
 date: 2026-11-28
 sector: "Macro & Policy"
-summary: "China's official manufacturing PMI for November is expected at 49.4 in a Reuters poll of 13 economists, slightly above October's 49.3 and a second straight month below the 50 mark that separates expansion from contraction. The private RatingDog manufacturing PMI, compiled by S&P Global, is forecast to dip to 51.5 from 52.0 in October; the official data is released on Monday and the RatingDog survey on Tuesday."
+summary: "ロイターがエコノミスト13人を対象に実施した調査によると、中国の11月の公式製造業PMIは49.4と予想され、10月の49.3をわずかに上回るものの、拡大と縮小の分かれ目である50を2カ月連続で下回る見通しである。S&Pグローバルがまとめる民間のRatingDog製造業PMIは、10月の52.0から51.5に低下すると予想されている。公式統計は月曜日、RatingDogの調査は火曜日に発表される。"
 externalUrl: "https://wtbx.com/2026/11/27/chinas-factory-slump-likely-extends-to-november-despite-solid-exports/"
 lang: ja
 ---
 
-China's official manufacturing PMI for November is expected at 49.4 in a Reuters poll of 13 economists, slightly above October's 49.3 and a second straight month below the 50 mark that separates expansion from contraction. The private RatingDog manufacturing PMI, compiled by S&P Global, is forecast to dip to 51.5 from 52.0 in October; the official data is released on Monday and the RatingDog survey on Tuesday.
+ロイターがエコノミスト13人を対象に実施した調査によると、中国の11月の公式製造業PMIは49.4と予想され、10月の49.3をわずかに上回るものの、拡大と縮小の分かれ目である50を2カ月連続で下回る見通しである。S&Pグローバルがまとめる民間のRatingDog製造業PMIは、10月の52.0から51.5に低下すると予想されている。公式統計は月曜日、RatingDogの調査は火曜日に発表される。
 
-**Why it matters:** The same factory sector prints below 50 and above 51 in the same week, depending on which firms are surveyed — the level matters less than which sample a reader is holding.
+**なぜ重要か：** 同じ製造業部門が、どの企業を調査するかによって同じ週に50を下回る数字と51を上回る数字を出す。水準そのものより、読み手がどちらの標本を見ているかが重要である。
 
-Source: Reuters poll via WTBX · 27 Nov 2026 — [original article](https://wtbx.com/2026/11/27/chinas-factory-slump-likely-extends-to-november-despite-solid-exports/)
-
----
-
-**中国11月官方制造业PMI预计为49.4，连续第二个月收缩，RatingDog预计为51.5**
-
-路透对13位经济学家的调查显示，中国11月官方制造业PMI预计为49.4，略高于10月的49.3，连续第二个月低于50的荣枯线。由标普全球编制的民间RatingDog制造业PMI预计从10月的52.0降至51.5；官方数据将于周一公布，RatingDog调查将于周二公布。
+出典：ロイター調査（WTBX経由）・2026年11月27日 — [元記事](https://wtbx.com/2026/11/27/chinas-factory-slump-likely-extends-to-november-despite-solid-exports/)

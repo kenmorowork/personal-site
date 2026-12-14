@@ -1,7 +1,7 @@
 ---
 title: "NSK and NTN sign final agreement to merge under a joint holding company, targeting ¥50–60bn in operating-profit synergies"
 date: 2026-11-20
-sector: "Heavy Equipment"
+sector: "Machinery & Heavy Industry"
 summary: "Disclosed on TDnet at 16:30 JST on 20 Nov: a joint holding company will be established by share transfer on 1 October 2027 (NSK 1 share → 1 holding-company share; NTN 1 share → 0.353 shares), with both companies delisting on 29 September 2027."
 externalUrl: "https://www.nikkei.com/article/DGXZQOUF299XZ0Z21C26A0000000/"
 lang: en

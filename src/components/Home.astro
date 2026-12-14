@@ -27,13 +27,13 @@ const byDate = (a: { data: { date: Date } }, b: { data: { date: Date } }) =>
   b.data.date.valueOf() - a.data.date.valueOf();
 
 /* ---------- Market update: the newest news items ---------- */
-const news = (await getCollection('news', ({ data }) => data.lang === lang)).sort(byDate);
+const news = (await getCollection('news', ({ data }) => data.lang === lang && !data.duplicateOf)).sort(byDate);
 const lead = news[0];
 const grid = news.slice(1, 5);
 const heads = news.slice(5, 13);
 
 /* ---------- Analyst reports ---------- */
-const reports = (await getCollection('reports', ({ data }) => data.lang === lang))
+const reports = (await getCollection('reports', ({ data }) => data.lang === lang && !data.duplicateOf))
   .filter((e) => !e.id.includes('daifuku-initiation-59'))
   .sort(byDate);
 const latestWeekly = reports.find((r) => reportKind(r.data.company) === 'weekly');

@@ -1,20 +1,14 @@
 ---
-title: "BOJ Tankan: large manufacturers' sentiment hit +27, the highest since 1991"
+title: "日銀短観：大企業製造業の景況感はプラス27、1991年以来の高水準"
 date: 2026-12-14
-sector: "Economy"
-summary: "The Bank of Japan's December Tankan put large manufacturers' business conditions DI at plus 27, up 3 points from September, a seventh straight improvement and the highest since May 1991. Large non-manufacturers rose 1 point to plus 36, general-purpose machinery scored plus 56, and large firms plan an 11.4% capex increase for fiscal 2026."
+sector: "Macro & Policy"
+summary: "日本銀行の12月短観で、大企業製造業の業況判断DIはプラス27と9月から3ポイント改善した。改善は7期連続で、1991年5月以来の高水準である。大企業非製造業は1ポイント改善してプラス36、はん用機械はプラス56となり、大企業は2026年度に11.4%の設備投資増を計画している。"
 externalUrl: "https://www.boj.or.jp/statistics/tk/yoshi/tk2612.htm"
 lang: ja
 ---
 
-Large manufacturers revised fiscal 2026 recurring profit plans up to +22.0%, with sales planned at +10.0%, while the assumed dollar rate moved to 155.36 yen. Every size and sector expects conditions to ease by March, with manufacturers' outlook at plus 23 and non-manufacturers' at plus 31, and the employment DI stayed at minus 38. The survey covered 9,067 firms with a 99.4% response rate between 10 November and 11 December, ahead of the Bank of Japan's 17-18 December policy meeting.
+大企業製造業は2026年度の経常利益計画を前年度比22.0%増に上方修正し、売上高は10.0%増を計画している。想定為替レートは1ドル＝155.36円に変わった。すべての規模・業種で3月にかけて景況感が悪化すると見込んでおり、先行きは製造業がプラス23、非製造業がプラス31だった。雇用人員判断DIはマイナス38で横ばいだった。調査は11月10日から12月11日にかけて9067社を対象に行われ、回答率は99.4%だった。12月17〜18日の日銀金融政策決定会合を前に公表された。
 
-**Why it matters:** Sentiment is at a 35-year high while every outlook reading falls — firms report a peak present and a softer next quarter in the same survey.
+**なぜ重要か：** 景況感は35年ぶりの高水準にある一方、先行きの数値はすべて低下している。企業は同じ調査のなかで、足元はピーク、次の四半期は軟化と答えている。
 
-Source: Bank of Japan · 14 Dec 2026 — [original article](https://www.boj.or.jp/statistics/tk/yoshi/tk2612.htm)
-
----
-
-**日本央行短观：大型制造业景气判断指数升至+27，创1991年以来新高**
-
-日本央行12月短观显示，大型制造业景气判断指数为+27，较9月提高3点，连续第七个季度改善，创1991年5月以来新高。大型非制造业升至+36，通用机械为+56，大型企业计划在2026财年将资本支出提高11.4%。
+出典：日本銀行・2026年12月14日 — [元記事](https://www.boj.or.jp/statistics/tk/yoshi/tk2612.htm)

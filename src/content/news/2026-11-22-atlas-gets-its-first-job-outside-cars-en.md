@@ -1,7 +1,7 @@
 ---
 title: "Atlas gets its first job outside cars: GlobalFoundries to test Boston Dynamics' Atlas humanoids in chip factories from early 2027"
 date: 2026-11-22
-sector: "Heavy Equipment"
+sector: "Machinery & Heavy Industry"
 summary: "The Week 47 robotics roundup also notes Hyundai completed its purchase of the rest of Boston Dynamics the same week, XPENG's IRON faces a live audience on 25 November ahead of mass production due 1 January 2027, and UBTECH's U1 companion humanoid has over 13,000 orders (Elia Robotics, 16–22 Nov…"
 externalUrl: "https://eliarobotics.com/weekly/2026-w47/"
 lang: en

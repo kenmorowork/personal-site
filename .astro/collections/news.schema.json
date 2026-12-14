@@ -39,6 +39,9 @@
             "en"
           ]
         },
+        "duplicateOf": {
+          "type": "string"
+        },
         "$schema": {
           "type": "string"
         }

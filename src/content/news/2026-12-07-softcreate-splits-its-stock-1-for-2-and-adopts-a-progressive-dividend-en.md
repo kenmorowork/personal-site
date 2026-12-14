@@ -1,7 +1,7 @@
 ---
 title: "Softcreate splits its stock 1-for-2 and adopts a progressive dividend"
 date: 2026-12-07
-sector: "Services"
+sector: "Consumer & Services"
 summary: "Softcreate Holdings (3371) announced a 1-for-2 stock split on 7 December, adopted a progressive dividend policy, revised its dividend forecast upward in substance and expanded its shareholder benefits. The shares closed at ¥2,131 and traded at ¥2,298 in after-hours PTS trading."
 externalUrl: "https://minkabu.jp/stock/3371/news/4679775"
 lang: en

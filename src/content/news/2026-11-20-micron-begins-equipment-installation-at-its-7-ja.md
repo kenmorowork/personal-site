@@ -1,30 +1,14 @@
 ---
-title: "Micron begins equipment installation at its $7 billion Singapore HBM packaging plant"
+title: "マイクロン、70億ドルのシンガポールHBMパッケージング工場で装置搬入を開始"
 date: 2026-11-20
 sector: "Semiconductors"
-summary: "Micron has begun tool installation at its US$7 billion HBM advanced-packaging plant in Singapore, targeting production in early 2027 and about 1,400 semiconductor jobs, according to Semiconductor Projects' 20 Nov project news roundup."
+summary: "マイクロンは、シンガポールに建設する総額70億ドルのHBM先端パッケージング工場で装置の搬入を始めた。2027年初めの生産開始と約1,400人の半導体関連雇用を見込んでいる。Semiconductor Projectsの11月20日のプロジェクトニュースまとめが伝えた。"
 externalUrl: "https://semiconductor-projects.com/news"
 lang: ja
 ---
 
-Micron has begun tool installation at its US$7 billion HBM advanced-packaging plant in Singapore, targeting production in early 2027 and about 1,400 semiconductor jobs, according to Semiconductor Projects' 20 Nov project news roundup.
+マイクロンは、シンガポールに建設する総額70億ドルのHBM先端パッケージング工場で装置の搬入を始めた。2027年初めの生産開始と約1,400人の半導体関連雇用を見込んでいる。Semiconductor Projectsの11月20日のプロジェクトニュースまとめが伝えた。
 
-**Why it matters:** Tool installation is the milestone that moves the $7bn Singapore HBM packaging plant from construction toward its early-2027 production target — added advanced-packaging capacity for the memory layer of the AI stack.
+**なぜ重要か：** 装置搬入は、70億ドルのシンガポールHBMパッケージング工場を建設段階から2027年初めの生産目標へと進める節目である。AIスタックのメモリー層に先端パッケージングの能力が加わる。
 
-Source: Semiconductor Projects · 20 Nov 2026 — [original article](https://semiconductor-projects.com/news)
-
-
-
----
-
-
-
-**美光在新加坡70亿美元HBM封装厂开始设备安装**
-
-
-
-据Semiconductor Projects 11月20日报道，美光已在其新加坡70亿美元HBM先进封装厂开始设备安装，目标2027年初投产，创造约1,400个半导体岗位。
-
-
-
-设备安装是70亿美元新加坡HBM封装厂从建设走向2027年初投产目标的里程碑——为AI供应链的存储环节再添先进封装产能。
+出典：Semiconductor Projects・2026年11月20日 — [元記事](https://semiconductor-projects.com/news)

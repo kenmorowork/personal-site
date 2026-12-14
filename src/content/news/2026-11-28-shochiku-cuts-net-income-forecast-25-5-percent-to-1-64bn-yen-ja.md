@@ -1,20 +1,14 @@
 ---
-title: "Shochiku cuts net income forecast 25.5% to ¥1.64bn on a fixed-asset transfer revision, with sales and operating forecasts unchanged"
+title: "松竹、純利益予想を25.5%減の16億4000万円に下方修正　固定資産譲渡の見直しで、売上高・営業利益予想は据え置き"
 date: 2026-11-28
-sector: "Telecom & Media"
-summary: "Shochiku (9601) cut its consolidated net income forecast for the fiscal year ending February 2027 to ¥1.64bn from ¥2.20bn, a fall of 25.5%, and cut forecast earnings per share to ¥119.30 from ¥160.00. The sales forecast was left unchanged at ¥100.0bn, operating income at ¥3.70bn and ordinary income at ¥3.50bn; the revision followed a reassessment of gains and losses linked to a fixed-asset transfer."
+sector: "Consumer & Services"
+summary: "松竹（9601）は2027年2月期の連結純利益予想を22億円から16億4000万円へ25.5%引き下げ、1株当たり利益の予想も160.00円から119.30円に下方修正した。売上高予想は1000億円、営業利益は37億円、経常利益は35億円でそれぞれ据え置いた。今回の修正は、固定資産の譲渡に関連する損益を見直したことによる。"
 externalUrl: "https://www.ad-hoc-news.de/boerse/nebenwerte/shochiku-stock-net-income-forecast-cut-after-asset-revision/70560240"
 lang: ja
 ---
 
-Shochiku (9601) cut its consolidated net income forecast for the fiscal year ending February 2027 to ¥1.64bn from ¥2.20bn, a fall of 25.5%, and cut forecast earnings per share to ¥119.30 from ¥160.00. The sales forecast was left unchanged at ¥100.0bn, operating income at ¥3.70bn and ordinary income at ¥3.50bn; the revision followed a reassessment of gains and losses linked to a fixed-asset transfer.
+松竹（9601）は2027年2月期の連結純利益予想を22億円から16億4000万円へ25.5%引き下げ、1株当たり利益の予想も160.00円から119.30円に下方修正した。売上高予想は1000億円、営業利益は37億円、経常利益は35億円でそれぞれ据え置いた。今回の修正は、固定資産の譲渡に関連する損益を見直したことによる。
 
-**Why it matters:** The operating line did not move at all — a 25.5% net cut driven entirely below the operating line is an asset-transfer story, not a box-office story.
+**なぜ重要か：** 営業段階の数字は一切動いていない。純利益の25.5%減はすべて営業利益より下の項目によるもので、興行成績ではなく資産譲渡の話である。
 
-Source: Ad-hoc News / company disclosure · 26 Nov 2026 — [original article](https://www.ad-hoc-news.de/boerse/nebenwerte/shochiku-stock-net-income-forecast-cut-after-asset-revision/70560240)
-
----
-
-**松竹将净利润预期下调25.5%至16.4亿日元，源于固定资产转让的重新评估，销售额与营业利润预期不变**
-
-松竹（9601）将2027年2月期合并净利润预期从22亿日元下调25.5%至16.4亿日元，每股收益预期从160.00日元下调至119.30日元。销售额预期维持1000亿日元不变，营业利润维持37亿日元，经常利润维持35亿日元；此次修正源于对固定资产转让相关特别损益的重新评估。
+出典：Ad-hoc News／会社開示（2026年11月26日） — [元記事](https://www.ad-hoc-news.de/boerse/nebenwerte/shochiku-stock-net-income-forecast-cut-after-asset-revision/70560240)

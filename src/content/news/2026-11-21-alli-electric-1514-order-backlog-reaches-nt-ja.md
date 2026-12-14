@@ -1,30 +1,14 @@
 ---
-title: "Alli Electric (1514) order backlog reaches NT$13 billion on AI data centres and fab expansions"
+title: "Alli Electric（1514）、AIデータセンターと半導体工場の拡張で受注残が130億台湾ドルに"
 date: 2026-11-21
-sector: "Power & Optics"
-summary: "At its 20 Nov investor conference, Alli Electric said its order backlog has reached NT$13 billion, helped by AI data-centre builds, semiconductor fab expansions at home and overseas, and Taipower's grid-resilience programme; AI/IDC power-equipment orders of about NT$1.5 billion have been booked…"
+sector: "Power & Energy"
+summary: "Alli Electricは11月20日の投資家説明会で、受注残が130億台湾ドルに達したと述べた。AIデータセンターの建設、国内外の半導体工場の拡張、台湾電力の送電網強靭化計画が寄与した。AI／IDC向け電力設備の受注は今年約15億台湾ドルを計上し、前年の約5億～6億台湾ドルから増加した。第2変圧器工場により変圧器の生産能力は15億台湾ドルに高まる。"
 externalUrl: "https://money.udn.com/money/amp/story/5710/9892175"
 lang: ja
 ---
 
-At its 20 Nov investor conference, Alli Electric said its order backlog has reached NT$13 billion, helped by AI data-centre builds, semiconductor fab expansions at home and overseas, and Taipower's grid-resilience programme; AI/IDC power-equipment orders of about NT$1.5 billion have been booked this year versus roughly NT$0.5-0.6 billion a year previously, and its second transformer plant lifts transformer capacity to NT$1.5 billion.
+Alli Electricは11月20日の投資家説明会で、受注残が130億台湾ドルに達したと述べた。AIデータセンターの建設、国内外の半導体工場の拡張、台湾電力の送電網強靭化計画が寄与した。AI／IDC向け電力設備の受注は今年約15億台湾ドルを計上し、前年の約5億～6億台湾ドルから増加した。第2変圧器工場により変圧器の生産能力は15億台湾ドルに高まる。
 
-**Why it matters:** A NT$13bn backlog, with AI/IDC orders of about NT$1.5bn this year against NT$0.5–0.6bn a year previously, gives Alli multi-year visibility; the second transformer plant lifting capacity to NT$1.5bn is the supply side of the same story.
+**なぜ重要か：** 130億台湾ドルの受注残と、前年の5億～6億台湾ドルに対し今年約15億台湾ドルとなったAI／IDC向け受注により、Alli Electricは複数年の見通しを得ている。第2変圧器工場で生産能力が15億台湾ドルに高まることは、同じ構図の供給側である。
 
-Source: Economic Daily News (UDN) · 21 Nov 2026 — [original article](https://money.udn.com/money/amp/story/5710/9892175)
-
-
-
----
-
-
-
-**亚力（1514）在手订单达130亿新台币，受惠AI数据中心与半导体扩厂**
-
-
-
-亚力11月20日法说会表示，在手订单达130亿新台币，AI数据中心与半导体扩厂带动电力设备需求；今年AI及IDC订单约15亿新台币，远高于以往每年约5亿至6亿新台币。
-
-
-
-在手订单达130亿新台币、今年AI及IDC订单约15亿新台币（以往每年仅约5亿至6亿新台币），使亚力获得多年期的订单能见度；第二座变压器厂将产能提升至15亿新台币，是同一故事的供给侧。
+出典：経済日報（UDN）、2026年11月21日 — [元記事](https://money.udn.com/money/amp/story/5710/9892175)

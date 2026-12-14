@@ -1,7 +1,7 @@
 ---
 title: "Schaeffler opens a Taicang 'lighthouse' plant where humanoids build humanoid joint modules — humanoid orders reach about €400m"
 date: 2026-11-12
-sector: "Heavy Equipment"
+sector: "Machinery & Heavy Industry"
 summary: "Schaeffler has opened a lighthouse factory for humanoid robotics in Taicang, China, consolidating component production, robot training, data collection and digital-twin work on one site of about 7,500 square metres."
 externalUrl: "https://home.kingsoft.jp/news/pr/prwire/202611119908.html"
 lang: en

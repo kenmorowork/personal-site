@@ -1,20 +1,14 @@
 ---
-title: "TeraWulf looks to raise $5bn in bonds for Anthropic data centres"
+title: "テラウルフ、アンソロピック向けデータセンターのため50億ドルの社債発行を計画"
 date: 2026-12-04
-sector: "AIDC / Neocloud"
-summary: "TeraWulf plans a high-yield bond sale of about $5bn, alongside about $1bn of its own equity, to fund three data-centre buildings and power infrastructure on a 250-acre site in Hawesville, Kentucky. Anthropic holds a 20-year lease on the campus, agreed in July 2026."
+sector: "AI & Data Centres"
+summary: "テラウルフは、ケンタッキー州ホーズビルの250エーカーの敷地にデータセンター3棟と電力インフラを建設する資金として、約10億ドルの自己資本に加え、約50億ドルのハイイールド債の発行を計画している。アンソロピックは2026年7月に合意した20年間のリース契約をこのキャンパスで結んでいる。"
 externalUrl: "https://www.reuters.com/technology/ai-data-center-firm-terawulf-looks-raise-5-billion-bonds-ft-reports-2026-12-04/"
 lang: ja
 ---
 
-The debt is structured around expectations that Anthropic will secure an investment-grade credit rating in the near term. Reuters could not verify the Financial Times report, and TeraWulf did not immediately respond to a request for comment.
+この債務は、アンソロピックが近く投資適格の信用格付けを取得するとの見通しを前提に組成されている。ロイターはフィナンシャル・タイムズの報道を確認できておらず、テラウルフはコメントの要請にすぐには応じなかった。
 
-**Why it matters:** AI infrastructure financing is moving into high-yield credit priced on a single tenant's future rating: $5bn of debt against about $1bn of sponsor equity for one campus.
+**なぜ重要か：** AIインフラの資金調達は、単一テナントの将来の格付けを前提に価格が付くハイイールド市場に移りつつある。1つのキャンパスに対し、約10億ドルのスポンサー出資を上回る50億ドルの債務である。
 
-Source: Reuters, citing the Financial Times · 4 Dec 2026 — [original article](https://www.reuters.com/technology/ai-data-center-firm-terawulf-looks-raise-5-billion-bonds-ft-reports-2026-12-04/)
-
----
-
-****TeraWulf拟发债50亿美元为Anthropic建设数据中心****
-
-TeraWulf计划发行约50亿美元高收益债券，并配套约10亿美元自有资金，在肯塔基州Hawesville一处250英亩的用地上建设三栋数据中心及电力基础设施。Anthropic持有该园区20年租约，该租约于2026年7月达成。
+出典：ロイター（フィナンシャル・タイムズを引用）・2026年12月4日 — [元記事](https://www.reuters.com/technology/ai-data-center-firm-terawulf-looks-raise-5-billion-bonds-ft-reports-2026-12-04/)

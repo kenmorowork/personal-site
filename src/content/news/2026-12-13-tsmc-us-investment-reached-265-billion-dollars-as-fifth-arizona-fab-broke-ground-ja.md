@@ -1,20 +1,14 @@
 ---
-title: "TSMC's US investment reached USD 265 billion as its fifth Arizona fab broke ground"
+title: "TSMCの対米投資は2650億ドルに、アリゾナ第5工場が着工"
 date: 2026-12-13
 sector: "Semiconductors"
-summary: "TSMC's fifth Arizona fab broke ground on 4 December and its southern campus started at the same time. Total planned US investment has reached USD 265 billion, up from the USD 12 billion announced in 2020, covering N4 to A14 processes and advanced packaging."
+summary: "TSMCのアリゾナ第5工場が12月4日に着工し、南側キャンパスの建設も同時に始まった。米国での投資計画の総額は、2020年に発表した120億ドルから2650億ドルに膨らみ、N4からA14までのプロセスと先端パッケージングを対象とする。"
 externalUrl: "https://ec.ltn.com.tw/article/breakingnews/5671169"
 lang: ja
 ---
 
-Apple's chairman said TSMC Arizona will produce more than 100 million chips for Apple this year, and AMD's chief executive said she expects to use the A14 process and advanced packaging in the US. TSMC estimates more than 40,000 construction jobs during the build, and Texas is being evaluated as an additional site with no decision announced.
+アップルの会長は、TSMCアリゾナが今年アップル向けに1億個超のチップを生産すると述べ、AMDのCEOは米国でA14プロセスと先端パッケージングを利用する見込みだと述べた。TSMCは建設期間中に4万人超の建設雇用が生まれると見込んでいる。追加の候補地としてテキサス州を検討しているが、決定は発表されていない。
 
-**Why it matters:** At USD 265 billion, the US build-out is large enough to pull equipment, materials and packaging capacity with it.
+**なぜ重要か：** 2650億ドルという規模の米国での投資は、製造装置、材料、パッケージングの生産能力を一緒に引き寄せるのに十分な大きさである。
 
-Source: https://ec.ltn.com.tw/article/breakingnews/5671169
-
----
-
-**台积电美国投资达2650亿美元，亚利桑那第五座晶圆厂动土**
-
-台积电亚利桑那第五座晶圆厂于12月4日动土，南方扩建园区同步启动，美国总投资额已达2,650亿美元。园区将生产N4、N3、N2及A14制程并配套先进封装，苹果今年将在当地生产超过1亿颗芯片。
+出典：[元記事](https://ec.ltn.com.tw/article/breakingnews/5671169)

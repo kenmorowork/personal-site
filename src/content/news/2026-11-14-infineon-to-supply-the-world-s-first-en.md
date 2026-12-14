@@ -1,7 +1,7 @@
 ---
 title: "Infineon to supply the world's first 900V GaN bidirectional switches to Enphase for solid-state transformers in AI data centres"
 date: 2026-11-14
-sector: "Power & Optics"
+sector: "Power & Energy"
 summary: "Infineon Technologies will supply its 900V gallium nitride (GaN) monolithic bidirectional switches (BDS) to Enphase Energy for the power modules of Enphase's IQ Solid-State Transformer (SST), extending GaN's operating range to 900V while keeping high-frequency switching (Electronic Specifier, 14…"
 externalUrl: "https://www.electronicspecifier.com/industries/data-centres/900v-gan-bds-devices-for-solid-state-transformers-in-ai-data-centres/"
 lang: en

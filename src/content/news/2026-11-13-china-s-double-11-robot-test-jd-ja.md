@@ -1,30 +1,14 @@
 ---
-title: "China's Double 11 robot test: JD humanoid sales +700% y/y, dexterous-hand GMV up over 10x — embodied sorters hit 1,500 items an hour in live logistics"
+title: "中国「独身の日」のロボット実地試験　京東で人型ロボ販売700%増、物流現場の仕分けロボは毎時1500個"
 date: 2026-11-13
-sector: "China / Taiwan"
-summary: "JD's Double 11 data show smart humanoid robot sales up 700% y/y and GMV in trend categories such as robotic arms and dexterous hands up more than 10x, with Songyan Power taking first place in both JD humanoid sales and GMV over 9 Oct–11 Nov (科创板日报/CLS, 13 Nov)."
+sector: "China & Taiwan"
+summary: "京東（JD）の「独身の日（ダブル11）」データによると、スマート人型ロボットの販売は前年比700%増、ロボットアームや多指ハンドなどトレンドカテゴリーのGMVは10倍超に伸びた。10月9日〜11月11日の京東での人型ロボット販売数とGMVでは、いずれも松延動力が首位だった（科創板日報／財聯社、11月13日）。"
 externalUrl: "https://k.sina.com.cn/article_7857201856_1d45362c001908unr0.html"
 lang: ja
 ---
 
-JD's Double 11 data show smart humanoid robot sales up 700% y/y and GMV in trend categories such as robotic arms and dexterous hands up more than 10x, with Songyan Power taking first place in both JD humanoid sales and GMV over 9 Oct–11 Nov (科创板日报/CLS, 13 Nov). On the industry side, RobotEra's embodied sorting robots ran at more than a dozen China Post and SF Express logistics centres at a peak of 1,500 items per hour during the sale — the report's point is that delivery capacity and production lines, not demand, are now the real test.
+京東（JD）の「独身の日（ダブル11）」データによると、スマート人型ロボットの販売は前年比700%増、ロボットアームや多指ハンドなどトレンドカテゴリーのGMVは10倍超に伸びた。10月9日〜11月11日の京東での人型ロボット販売数とGMVでは、いずれも松延動力が首位だった（科創板日報／財聯社、11月13日）。産業面では、星動紀元（RobotEra）のエンボディド仕分けロボットがセール期間中、中国郵政と順豊（SFエクスプレス）の十数カ所の物流センターで稼働し、ピーク時に毎時1500個を処理した。記事の論点は、いま本当に試されているのは需要ではなく、供給能力と生産ラインだという点にある。
 
-**Why it matters:** China's humanoid demand signal is now measured in sell-through and live sorting throughput, giving a demand-side benchmark against the supply-side capacity stories from UBTech and Schaeffler earlier this week.
+**なぜ重要か：** 中国の人型ロボット需要のシグナルは、実売と物流現場の仕分け処理量で測られるようになった。今週前半のUBTECHやシェフラーの供給能力に関する話に対し、需要側のベンチマークとなる。
 
-Source: 科创板日报 (CLS) via Sina · 13 Nov 2026 — [original article](https://k.sina.com.cn/article_7857201856_1d45362c001908unr0.html)
-
-
-
----
-
-
-
-**中国双十一机器人大考：京东人形机器人销量同比+700%，灵巧手成交额增长超10倍——具身分拣机器人物流一线峰值达1500件/小时**
-
-
-
-京东双十一数据显示，智能人形机器人销量同比增长700%，机械臂、灵巧手等趋势品类成交额同比增长超10倍，松延动力在10月9日至11月11日期间拿下京东人形机器人品类销量与销售额双第一（科创板日报/财联社，11月13日）。产业端，星动纪元的具身分拣机器人在中国邮政、顺丰的十几个物流中心投入运行，峰值达1500件/小时——报道指出，真正的考题已不是需求，而是交付能力与产线。
-
-
-
-中国人形机器人的需求信号已可以用动销与真实分拣吞吐量来衡量，为本周UBTech、舍弗勒等供给侧产能故事提供了需求侧的对照基准。
+出典：科創板日報（財聯社）、新浪経由・2026年11月13日 — [元記事](https://k.sina.com.cn/article_7857201856_1d45362c001908unr0.html)

@@ -1,7 +1,7 @@
 ---
 title: "Honda promotes 49-year-old Shikama to president, its first change at the top in six years"
 date: 2026-12-05
-sector: "Technology"
+sector: "Machinery & Heavy Industry"
 summary: "Honda has finalised a plan to promote director Mahito Shikama, 49, to president effective 1 April 2027, its first change in top leadership in six years. Current president Toshihiro Mibe, in the role since April 2021, is expected to remain as chairman, and the appointment is expected to be formally approved at a board meeting as early as this month."
 externalUrl: "https://asia.nikkei.com/business/companies/honda-set-to-promote-49-year-old-ace-developer-to-president"
 lang: en

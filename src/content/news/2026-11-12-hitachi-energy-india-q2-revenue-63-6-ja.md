@@ -1,30 +1,14 @@
 ---
-title: "Hitachi Energy India Q2: revenue +63.6% to ₹2,996.5 crore, orders +85.9%, backlog a record ₹33,335.4 crore — data centres the No.2 order source"
+title: "日立エナジー・インディア7-9月期、売上高63.6%増の299億6500万ルピー、受注85.9%増、受注残は過去最高の3333億5400万ルピー　データセンターが受注2位"
 date: 2026-11-12
-sector: "Power & Optics"
-summary: "Hitachi Energy India Q2 FY27 (Jul-Sep 2026, reported 12 Nov): revenue from operations ₹2,996.5 crore, +63.6% y/y; profit after tax ₹319 crore, +20.5% y/y, as margins shrank."
+sector: "Power & Energy"
+summary: "日立エナジー・インディアの2027年3月期第2四半期（2026年7-9月、11月12日発表）は、営業収益が前年同期比63.6%増の299億6500万ルピー、税引後利益が20.5%増の31億9000万ルピーとなり、利益率は縮小した。"
 externalUrl: "https://www.cnbctv18.com/market/earnings/hitachi-energy-indias-q2-profit-rises-21pc-revenue-jumps-64pc-as-margins-shrink-20032645.htm"
 lang: ja
 ---
 
-Hitachi Energy India Q2 FY27 (Jul-Sep 2026, reported 12 Nov): revenue from operations ₹2,996.5 crore, +63.6% y/y; profit after tax ₹319 crore, +20.5% y/y, as margins shrank. Orders received were ₹4,120.8 crore, +85.9% y/y, led by utility transmission orders for power transformers, STATCOM, cooling systems, AIS and GIS — with data centres the second-largest contributor to the order breakup. Exports grew +41% y/y in the quarter and +184% in H1. The order backlog stood at a record ₹33,335.4 crore at end-Sep 2026. Source: Hitachi Energy India results via CNBC TV18, 12 Nov 2026.
+日立エナジー・インディアの2027年3月期第2四半期（2026年7-9月、11月12日発表）は、営業収益が前年同期比63.6%増の299億6500万ルピー、税引後利益が20.5%増の31億9000万ルピーとなり、利益率は縮小した。受注高は前年同期比85.9%増の412億800万ルピーで、電力変圧器、STATCOM、冷却システム、AIS、GISなど電力会社の送電向け受注がけん引し、受注内訳ではデータセンターが2番目に大きな寄与源となった。輸出は同四半期に前年同期比41%増、上期では184%増となった。受注残は2026年9月末時点で過去最高の3333億5400万ルピーに達した。出所：日立エナジー・インディアの決算（CNBC TV18経由）、2026年11月12日。
 
-**Why it matters:** Cross-check for the transformer thesis: orders +85.9% with data centres already No.2 — the same demand mix Ken tracks at Hitachi Energy globally, GE Vernova and Siemens Energy.
+**なぜ重要か：** 変圧器テーマの検証材料である。受注が85.9%増え、データセンターがすでに2位の受注源となっている。これは、J-Coreがグローバルの日立エナジー、GEベルノバ、シーメンス・エナジーで追っているのと同じ需要構成である。
 
-Source: CNBC TV18 · 12 Nov 2026 — [original article](https://www.cnbctv18.com/market/earnings/hitachi-energy-indias-q2-profit-rises-21pc-revenue-jumps-64pc-as-margins-shrink-20032645.htm)
-
-
-
----
-
-
-
-**日立能源印度二季度：营收同比+63.6%至299.65亿卢比，订单+85.9%，在手订单创纪录达3333.54亿卢比——数据中心为第二大订单来源**
-
-
-
-日立能源印度2027财年二季度（2026年7–9月，11月12日发布）：营业收入299.65亿卢比，同比+63.6%；税后利润31.9亿卢比，同比+20.5%，利润率有所收窄。订单412.08亿卢比，同比+85.9%，以公用事业输电订单为主，包括电力变压器、STATCOM、冷却系统、AIS与GIS，数据中心为订单构成的第二大来源。出口当季同比+41%、上半年同比+184%。截至2026年9月底，在手订单创纪录达3333.54亿卢比。来源：日立能源印度业绩（CNBC TV18），2026年11月12日。
-
-
-
-变压器逻辑的交叉验证：订单+85.9%且数据中心已居第二——与Ken在全球跟踪的日立能源、GE Vernova和西门子能源是同一需求结构。
+出典：CNBC TV18・2026年11月12日 — [元記事](https://www.cnbctv18.com/market/earnings/hitachi-energy-indias-q2-profit-rises-21pc-revenue-jumps-64pc-as-margins-shrink-20032645.htm)

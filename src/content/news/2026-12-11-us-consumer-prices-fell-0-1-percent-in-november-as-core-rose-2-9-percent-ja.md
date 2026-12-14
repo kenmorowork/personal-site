@@ -1,20 +1,14 @@
 ---
-title: "US consumer prices fell 0.1% in November as core rose 2.9%"
+title: "米11月の消費者物価は0.1%下落、コアは2.9%上昇"
 date: 2026-12-11
 sector: "Macro & Policy"
-summary: "US consumer prices fell 0.1% month on month in November and rose 3.7% year on year, both matching forecasts. Core inflation rose 0.2% on the month and 2.9% on the year, up from 2.6% in September and the highest since May, as gasoline fell 8.6% and food rose 0.5%."
+summary: "米国の11月の消費者物価は前月比0.1%下落し、前年比では3.7%上昇した。いずれも予想どおりだった。コア指数は前月比0.2%、前年比2.9%上昇し、9月の2.6%から加速して5月以来の高い伸びとなった。ガソリンは8.6%下落し、食品は0.5%上昇した。"
 externalUrl: "https://ratesquant.com/news/november-cpi-falls-0-1-percent-gasoline-core-0-2-percent-fed-january-hike-odds/"
 lang: ja
 ---
 
-Energy prices fell 4.6% on the month and shelter rose 0.4%, up 3.7% on the year. The Bureau of Labor Statistics published no October year-on-year rate because the 2025 government shutdown prevented data collection, and the December index is due on 13 January 2027.
+エネルギー価格は前月比4.6%下落し、住居費は前月比0.4%、前年比3.7%上昇した。米労働統計局（BLS）は、2025年の政府機関閉鎖でデータ収集ができなかったため10月の前年比の数値を公表しておらず、12月の指数は2027年1月13日に発表される予定である。
 
-**Why it matters:** The first inflation print after the Fed's hike to 4.00–4.25% shows the headline fall came from gasoline alone while core accelerated on the year.
+**なぜ重要か：** FRBが4.00～4.25%に利上げした後で初めてのインフレ指標は、総合指数の低下がガソリンだけによるもので、コアは前年比で加速したことを示している。
 
-Source: BLS CPI via RatesQuant · 10 Dec 2026 — [original article](https://ratesquant.com/news/november-cpi-falls-0-1-percent-gasoline-core-0-2-percent-fed-january-hike-odds/)
-
----
-
-**美国11月消费价格下降0.1%，核心通胀升至2.9%**
-
-美国11月消费价格环比下降0.1%，同比上涨3.7%，均符合预期。核心通胀环比上涨0.2%，同比上涨2.9%，高于9月的2.6%，为5月以来最高；汽油价格下跌8.6%，食品价格上涨0.5%。
+出典：米労働統計局（BLS）CPI（RatesQuant経由）2026年12月10日 — [元記事](https://ratesquant.com/news/november-cpi-falls-0-1-percent-gasoline-core-0-2-percent-fed-january-hike-odds/)

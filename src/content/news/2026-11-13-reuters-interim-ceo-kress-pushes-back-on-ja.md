@@ -1,30 +1,14 @@
 ---
-title: "Reuters: interim CEO Kress pushes back on Huang-era financing deals — proposed $250bn OpenAI Ohio support pared to $120bn"
+title: "ロイター：クレス暫定CEO、フアン時代の資金支援案件に異議　オープンAIのオハイオ向け支援案は2500億ドルから1200億ドルに縮小"
 date: 2026-11-13
 sector: "Semiconductors"
-summary: "Reuters reporting summarised in the 13 Nov compute brief says Kress challenged large financing commitments including investments in OpenAI and Lambda; Nvidia reports fiscal Q3 on 17 Nov, its first results under interim leadership."
+summary: "11月13日のcompute briefがまとめたロイターの報道によると、クレス氏はオープンAIやLambdaへの投資を含む大型の資金支援コミットメントに異議を唱えた。エヌビディアは11月17日に第3四半期決算を発表し、暫定経営陣のもとでの初の決算となる。"
 externalUrl: "https://compute.world/brief"
 lang: ja
 ---
 
-Reuters reporting summarised in the 13 Nov compute brief says Kress challenged large financing commitments including investments in OpenAI and Lambda; Nvidia reports fiscal Q3 on 17 Nov, its first results under interim leadership.
+11月13日のcompute briefがまとめたロイターの報道によると、クレス氏はオープンAIやLambdaへの投資を含む大型の資金支援コミットメントに異議を唱えた。エヌビディアは11月17日に第3四半期決算を発表し、暫定経営陣のもとでの初の決算となる。
 
-**Why it matters:** Financing commitments are now under review alongside succession — the 17 Nov report is the first chance to hear the interim leadership's own framing of these deals.
+**なぜ重要か：** 後継問題と並んで資金支援コミットメントも見直しの対象となった。11月17日の決算は、暫定経営陣がこれらの案件をどう位置づけるかを本人たちの言葉で聞く最初の機会である。
 
-Source: Reuters via compute.world brief · 13 Nov 2026 — [original article](https://compute.world/brief)
-
-
-
----
-
-
-
-**路透：临时CEO克雷斯对黄仁勋时代的融资交易踩刹车——拟议的2500亿美元OpenAI俄亥俄支持削减至1200亿美元**
-
-
-
-据11月13日compute简报汇总的路透报道，克雷斯对包括投资OpenAI与Lambda在内的大额融资承诺提出质疑；英伟达将于11月17日发布财季三季度业绩，为临时领导层下的首次财报。
-
-
-
-融资承诺正与继任问题一同被重新审视——11月17日财报是首次听取临时领导层如何阐述这些交易的机会。
+出典：ロイター（compute.world brief経由）・2026年11月13日 — [元記事](https://compute.world/brief)

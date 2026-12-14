@@ -1,7 +1,7 @@
 ---
 title: "Daido Steel started its aerospace alloy line under a JPY 36 billion project"
 date: 2026-12-13
-sector: "Steel"
+sector: "Materials & Chemicals"
 summary: "Daido Steel (5471) started a large-diameter machining and inspection line for aerospace forgings at Shibukawa under its JPY 36 billion High-Alloy Process Reform Project. The project targets about twice the production volume and more than JPY 5 billion of extra operating profit."
 externalUrl: "https://finance.biggo.com/news/96e0de71-aab9-4fae-9c77-1b5c7403e4a3"
 lang: en

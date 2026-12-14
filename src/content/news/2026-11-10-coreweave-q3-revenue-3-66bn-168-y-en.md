@@ -1,7 +1,7 @@
 ---
 title: "CoreWeave Q3: revenue $3.66bn, +168% y/y, beats consensus — backlog jumps to $132.5bn"
 date: 2026-11-10
-sector: "AIDC / Neocloud"
+sector: "AI & Data Centres"
 summary: "CoreWeave reported Q3 (Jul–Sep) after the US close on 10 Nov: revenue $3.661bn, +168% y/y, above the $3.54bn consensus; backlog ~$132.5bn, up from $104.2bn at end-Q2. GAAP net loss widened to $709m as interest expense hit $846m; adjusted EBITDA margin held at 62%."
 externalUrl: "http://business.theantlersamerican.com/theantlersamerican/article/bizwire-2026-11-10-coreweave-reports-strong-third-quarter-2026-results"
 lang: en

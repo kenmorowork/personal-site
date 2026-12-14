@@ -1,20 +1,14 @@
 ---
-title: "Ibiden (4062) approves ¥171.5bn for GPU substrates at Ono, with start-up from fiscal 2030"
+title: "イビデン（4062）、大野事業場でGPU向け基板に1715億円投資を決議　2030年度から稼働"
 date: 2026-12-01
 sector: "Semiconductors"
-summary: "Ibiden's board approved about ¥171.5bn (about $1.07bn) to expand GPU IC package-substrate capacity at its Ono plant in Gifu, with staged start-up from fiscal 2030. It follows a ¥151bn CPU-substrate plan in October and a basic agreement for about 16.5 hectares of new factory land."
+summary: "イビデンの取締役会は、岐阜県の大野事業場でGPU向けICパッケージ基板の生産能力を増強するため、約1715億円（約10億7000万ドル）の投資を承認した。2030年度から段階的に稼働する。10月に決めたCPU向け基板への1510億円の投資計画に続くもので、約16.5ヘクタールの新たな工場用地の取得についても基本合意した。"
 externalUrl: "https://www.morningstar.com/news/dow-jones/202611309500/ibiden-shares-jump-on-over-1-billion-chip-packaging-investment-plan"
 lang: ja
 ---
 
-Ibiden will invest about ¥171.5bn at the Cell8 building of its Ono plant in Gifu Prefecture to expand production of high-performance IC package substrates for GPUs, with operations starting in stages from fiscal 2030. The company also signed a basic agreement to acquire about 16.5 hectares of new factory land in Ono town for AI-focused substrates. In October it approved about ¥151bn for CPU substrates. Shares rose 5.5% on 1 December, the biggest gain on the Nikkei.
+イビデンは、岐阜県の大野事業場のCell8棟に約1715億円を投じ、GPU向けの高性能ICパッケージ基板の生産を拡大する。2030年度から段階的に稼働を始める。同社はAI向け基板のため、大野町で約16.5ヘクタールの新たな工場用地を取得する基本合意も結んだ。10月にはCPU向け基板に約1510億円を投じることを承認していた。株価は12月1日に5.5%上昇し、日経平均採用銘柄で最大の上昇となった。
 
-**Why it matters:** Substrate capacity for AI chips is now being committed for fiscal 2030, which shows how far ahead the AI supply chain is being built out.
+**なぜ重要か：** AI半導体向けの基板生産能力が、すでに2030年度の分まで確保されつつある。AIサプライチェーンの整備がどれほど先を見据えて進んでいるかを示している。
 
-Source: Ibiden disclosure via Dow Jones / Morningstar · 30 Nov 2026 — [original article](https://www.morningstar.com/news/dow-jones/202611309500/ibiden-shares-jump-on-over-1-billion-chip-packaging-investment-plan)
-
----
-
-**Ibiden（4062）批准1715亿日元投资GPU基板，2030财年起投产**
-
-Ibiden董事会批准约1715亿日元（约10.7亿美元）投资于岐阜县大野工厂，扩产用于GPU的高性能IC封装基板，计划自2030财年起分阶段投产。公司还就大野町约16.5公顷新工厂用地签署了基本协议。此前10月，公司已批准约1510亿日元的CPU基板投资。12月1日股价上涨5.5%，为日经平均指数涨幅最大。
+出典：イビデン開示（ダウ・ジョーンズ／モーニングスター経由）・2026年11月30日 — [元記事](https://www.morningstar.com/news/dow-jones/202611309500/ibiden-shares-jump-on-over-1-billion-chip-packaging-investment-plan)

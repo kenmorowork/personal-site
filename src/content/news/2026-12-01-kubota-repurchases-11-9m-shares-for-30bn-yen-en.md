@@ -1,7 +1,7 @@
 ---
 title: "Kubota (6326) repurchases 11,909,400 shares for ¥30.0bn in one day"
 date: 2026-12-01
-sector: "Heavy Equipment"
+sector: "Machinery & Heavy Industry"
 summary: "Kubota repurchased 11,909,400 of its own shares for ¥29,999,778,600 on 1 December through the ToSTNeT-3 off-auction system, under an August resolution allowing up to 18 million shares and ¥40bn through 18 December."
 externalUrl: "https://www.tipranks.com/news/company-announcements/kubota-repurchases-11909400-own-shares-through-tostnet-3"
 lang: en

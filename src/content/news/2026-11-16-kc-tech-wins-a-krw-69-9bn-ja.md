@@ -1,30 +1,14 @@
 ---
-title: "KC Tech wins a KRW 69.9bn semiconductor equipment contract from SK Hynix"
+title: "KCテック、SKハイニックスから699億ウォンの半導体装置契約を受注"
 date: 2026-11-16
 sector: "Semiconductors"
-summary: "KC Tech disclosed on 16 Nov a semiconductor manufacturing equipment supply contract with SK Hynix worth KRW 69.895bn, equal to 18.26% of its most recent annual revenue of KRW 382.9bn."
+summary: "KCテックは11月16日、SKハイニックスとの半導体製造装置の供給契約を開示した。契約額は698億9500万ウォンで、直近の年間売上高3829億ウォンの18.26%に相当する。"
 externalUrl: "https://www.ceoeconomy.com/news/articleView.html?idxno=23756"
 lang: ja
 ---
 
-KC Tech disclosed on 16 Nov a semiconductor manufacturing equipment supply contract with SK Hynix worth KRW 69.895bn, equal to 18.26% of its most recent annual revenue of KRW 382.9bn. The contract runs from 16 Nov 2026 to 25 Jun 2027 for delivery in South Korea; the company noted the amount and period may change. Source: KC Tech disclosure via CEO Economy (Korea), 16 Nov 2026.
+KCテックは11月16日、SKハイニックスとの半導体製造装置の供給契約を開示した。契約額は698億9500万ウォンで、直近の年間売上高3829億ウォンの18.26%に相当する。契約期間は2026年11月16日から2027年6月25日までで、納入先は韓国である。同社は金額と期間が変わる可能性があるとしている。出典：KCテックの開示（CEO Economy（韓国）経由）、2026年11月16日。
 
-**Why it matters:** At 18.26% of annual revenue, a single SK Hynix equipment order is material for KC Tech and a dated read on Hynix capex execution through June 2027.
+**なぜ重要か：** 年間売上高の18.26%にあたるSKハイニックスからの装置受注1件はKCテックにとって重要な規模であり、2027年6月までのハイニックスの設備投資執行を日付付きで読み取る材料となる。
 
-Source: CEO Economy (KC Tech disclosure) · 16 Nov 2026 — [original article](https://www.ceoeconomy.com/news/articleView.html?idxno=23756)
-
-
-
----
-
-
-
-**KC Tech赢得SK海力士699亿韩元半导体设备合同**
-
-
-
-KC Tech于11月16日披露，与SK海力士签订价值698.95亿韩元的半导体制造设备供应合同，相当于其最近年度营收3,829亿韩元的18.26%。合同期为2026年11月16日至2027年6月25日，在韩国交付；公司称金额与期限可能变更。来源：KC Tech公告（经韩国CEO Economy），2026年11月16日。
-
-
-
-单笔SK海力士设备订单相当于KC Tech年营收的18.26%，对公司具有重大意义，也是观察海力士资本开支执行至2027年6月的有日期线索。
+出典：CEO Economy（KCテックの開示）（2026年11月16日） — [元記事](https://www.ceoeconomy.com/news/articleView.html?idxno=23756)

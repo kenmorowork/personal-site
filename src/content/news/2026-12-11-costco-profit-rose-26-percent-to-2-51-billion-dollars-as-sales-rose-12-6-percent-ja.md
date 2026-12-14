@@ -1,20 +1,14 @@
 ---
-title: "Costco profit rose 26% to $2.51 billion as sales rose 12.6%"
+title: "コストコの純利益は26%増の25億1000万ドル、売上高は12.6%増"
 date: 2026-12-11
-sector: "Consumer & Retail"
-summary: "Costco's fiscal first-quarter revenue rose 12.6% year on year to $75.77 billion, above the $75.04 billion estimate, with net sales up 12.7% to $74.36 billion. Net income rose 26% to $2.51 billion and diluted earnings per share were $5.66 against a $4.95 estimate, while comparable sales rose 11.0% and membership fees reached $1.41 billion."
+sector: "Consumer & Services"
+summary: "コストコの第1四半期（会計年度）の売上高は前年比12.6%増の757億7000万ドルと予想の750億4000万ドルを上回り、純売上高は12.7%増の743億6000万ドルだった。純利益は26%増の25億1000万ドル、希薄化後1株当たり利益は予想の4.95ドルに対して5.66ドルで、既存店売上高は11.0%増、会費収入は14億1000万ドルに達した。"
 externalUrl: "https://www.morningstar.com/news/dow-jones/202612109827/costco-higher-1q-profit-driven-by-us-sales-growth"
 lang: ja
 ---
 
-Digital-enabled sales grew 19.6%, and the earnings per share figure included a 26-cent benefit from tariff refunds. The quarter ended on 22 November 2026, just ahead of the holiday season.
+デジタル経由の売上高は19.6%伸び、1株当たり利益には関税還付による26セントの押し上げが含まれる。四半期はホリデーシーズン直前の2026年11月22日に終了した。
 
-**Why it matters:** An 11.0% comparable-sales rise shows US spending concentrating in value formats even as headline inflation stays high.
+**なぜ重要か：** 既存店売上高が11.0%増えたことは、総合インフレ率が高止まりするなかでも、米国の消費が割安な業態に集中していることを示す。
 
-Source: Costco Q1 FY2027 via Morningstar / Reuters · 10 Dec 2026 — [original article](https://www.morningstar.com/news/dow-jones/202612109827/costco-higher-1q-profit-driven-by-us-sales-growth)
-
----
-
-**Costco利润增长26%至25.1亿美元，销售额增长12.6%**
-
-Costco第一财季营收同比增长12.6%，至757.7亿美元，高于750.4亿美元的预期；净销售额增长12.7%，至743.6亿美元。净利润增长26%，至25.1亿美元，摊薄每股收益5.66美元，高于4.95美元的预期；同店销售额增长11.0%，会员费收入达14.1亿美元。
+出典：コストコ2027年度第1四半期（モーニングスター／ロイター経由）2026年12月10日 — [元記事](https://www.morningstar.com/news/dow-jones/202612109827/costco-higher-1q-profit-driven-by-us-sales-growth)

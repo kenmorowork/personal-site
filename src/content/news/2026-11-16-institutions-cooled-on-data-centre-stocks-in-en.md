@@ -1,7 +1,7 @@
 ---
 title: "Institutions cooled on data-centre stocks in Q3: 138 funds exited vs 119 entering, 13F filings show"
 date: 2026-11-16
-sector: "AIDC / Neocloud"
+sector: "AI & Data Centres"
 summary: "Institutional enthusiasm for data-centre stocks waned in Q3 2026 (quarter ended 30 Sep): at least 138 funds completely sold their data-centre positions versus 119 that initiated new ones, and holders of eight large data-centre stocks fell to 3,392 from 3,411, according to a Reuters analysis of…"
 externalUrl: "https://www.reuters.com/legal/transactional/investors-cooled-data-center-stocks-third-quarter-filings-show-2026-11-16/"
 lang: en

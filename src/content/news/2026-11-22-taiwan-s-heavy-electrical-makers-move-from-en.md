@@ -1,7 +1,7 @@
 ---
 title: "Taiwan's heavy-electrical makers move from transformers toward microgrid integration as US power demand climbs"
 date: 2026-11-22
-sector: "Power & Optics"
+sector: "Power & Energy"
 summary: "The US EIA forecasts US electricity sales of 4.135 trillion kWh in 2026 and 4.211 trillion kWh in 2027, with the commercial sector taking 63% of the increase; large AIDC transformers now run at 150–200MVA and above with lead times of two to three years."
 externalUrl: "https://cachenews.tw/a/2026-09-13/ai-data-center-grid"
 lang: en

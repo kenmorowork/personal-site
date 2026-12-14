@@ -1,20 +1,14 @@
 ---
-title: "GMO Internet Group guides business profit up 9% to ¥67bn, disclosing a forecast for the first time in nine years"
+title: "GMOインターネットグループ、事業利益は9%増の670億円を見込む――9年ぶりに業績予想を開示"
 date: 2026-11-28
-sector: "Internet"
-summary: "GMO Internet Group forecast business profit up 9% to ¥67bn and revenue up 12% to ¥320bn for the year to December 2026, including about ¥3bn of hacking-related costs. For December 2027 it guided revenue of ¥330bn or more, business profit of ¥74bn or more and a dividend of ¥73 or more per share."
+sector: "Consumer & Services"
+summary: "GMOインターネットグループは2026年12月期について、事業利益が9%増の670億円、売上高が12%増の3200億円になるとの予想を示した。ハッキング関連費用約30億円を織り込んでいる。2027年12月期は売上高3300億円以上、事業利益740億円以上、1株当たり配当73円以上を見込む。"
 externalUrl: "https://www.nikkei.com/article/DGXZQOUC270FL0X21C26A1000000/"
 lang: ja
 ---
 
-GMO Internet Group forecast business profit up 9% to ¥67bn and revenue up 12% to ¥320bn for the year to December 2026, including about ¥3bn of hacking-related costs. For December 2027 it guided revenue of ¥330bn or more, business profit of ¥74bn or more and a dividend of ¥73 or more per share.
+GMOインターネットグループは2026年12月期について、事業利益が9%増の670億円、売上高が12%増の3200億円になるとの予想を示した。ハッキング関連費用約30億円を織り込んでいる。2027年12月期は売上高3300億円以上、事業利益740億円以上、1株当たり配当73円以上を見込む。
 
-**Why it matters:** A nine-year silence on guidance ended because of a security incident, so the disclosure itself is the governance signal.
+**なぜ重要か：** 9年間続いた業績予想の非開示はセキュリティー事故をきっかけに終わったのであり、開示したこと自体がガバナンス上のシグナルである。
 
-Source: Nikkei · 27 Nov 2026 — [original article](https://www.nikkei.com/article/DGXZQOUC270FL0X21C26A1000000/)
-
----
-
-**GMO互联网集团预计营业利润增长9%至670亿日元，九年来首次公布业绩预期**
-
-GMO互联网集团预计2026年12月期营业利润增长9%至670亿日元，销售额增长12%至3200亿日元，其中已计入约30亿日元与黑客入侵相关的费用。2027年12月期指引为销售额3300亿日元以上、营业利润740亿日元以上、每股股息73日元以上。
+出典：日本経済新聞・2026年11月27日 — [元記事](https://www.nikkei.com/article/DGXZQOUC270FL0X21C26A1000000/)

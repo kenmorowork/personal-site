@@ -1,20 +1,14 @@
 ---
-title: "JINS same-store sales rose 4.6% in November, a third straight gain"
+title: "ジンズ、11月の既存店売上高は4.6%増　3カ月連続のプラス"
 date: 2026-12-07
-sector: "Consumer & Retail"
-summary: "JINS Holdings (3046) reported November same-store sales up 4.6% year on year, a third consecutive monthly increase despite one fewer holiday than a year earlier, Fisco reported on 7 December. September–November same-store sales rose 5.2% year on year, after the previous quarter's first decline in 14 quarters."
+sector: "Consumer & Services"
+summary: "フィスコが12月7日に報じたところによると、ジンズホールディングス（3046）の11月の既存店売上高は前年同月比4.6%増となり、前年より休日が1日少なかったにもかかわらず3カ月連続で増加した。9〜11月の既存店売上高は前年同期比5.2%増で、前四半期には14四半期ぶりの減少となっていた。"
 externalUrl: "https://diamond.jp/zai/articles/-/1076557"
 lang: ja
 ---
 
-JINS Holdings (3046) grew November same-store sales by 4.6% year on year, the third straight monthly increase, even though the month had one fewer holiday than a year earlier. Both spending per customer and units sold increased, helped by promotions and stronger in-store service. Same-store sales for September–November rose 5.2% year on year. The previous quarter had been the chain's first negative quarter in 14 quarters, so the November release was read as confirmation of a sales recovery; the shares rose ¥540 to ¥6,960 on the morning of 7 December.
+ジンズホールディングス（3046）の11月の既存店売上高は前年同月比4.6%増と、3カ月連続で増加した。前年より休日が1日少なかったにもかかわらずの増加である。販促策と店頭サービスの強化が奏功し、客単価と販売数量がともに伸びた。9〜11月の既存店売上高は前年同期比5.2%増だった。前四半期は14四半期ぶりのマイナスとなっていたため、11月の発表は売上回復を確認するものと受け止められ、株価は12月7日午前に540円高の6960円となった。
 
-**Why it matters:** A domestic-demand name is growing again after its first quarterly decline in 14 quarters, against the weak private consumption in the latest GDP print.
+**なぜ重要か：** 直近のGDPで個人消費が弱かったなか、内需銘柄が14四半期ぶりの四半期減収の後に再び成長している。
 
-Source: Fisco via Zai Online · 7 Dec 2026 — [original article](https://diamond.jp/zai/articles/-/1076557)
-
----
-
-**JINS 11月同店销售额增长4.6%，连续第三个月增长**
-
-JINS控股（3046）11月同店销售额同比增长4.6%，连续第三个月增长，尽管假期比去年少一天。每位顾客的消费额和销售数量均有所增加。9月至11月同店销售额同比增长5.2%，而上一季度曾出现14个季度以来的首次下降。
+出典：フィスコ（ダイヤモンド・ザイ・オンライン経由）・2026年12月7日 — [元記事](https://diamond.jp/zai/articles/-/1076557)

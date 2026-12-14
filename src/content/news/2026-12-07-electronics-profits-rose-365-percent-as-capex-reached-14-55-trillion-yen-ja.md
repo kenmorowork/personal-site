@@ -1,20 +1,14 @@
 ---
-title: "Electronics profits rose 365.8% as capex reached ¥14.55 trillion"
+title: "情報通信機械の経常利益が365.8%増、設備投資は14兆5500億円に"
 date: 2026-12-07
 sector: "Macro & Policy"
-summary: "The Ministry of Finance's July–September 2026 corporate statistics show capital spending up 5.4% year on year to ¥14.5482 trillion and recurring profits up 12.0% to ¥30.8362 trillion. Recurring profits at information and communication electronics makers rose 365.8%, about 4.7 times a year earlier, while manufacturing profits rose 46.1% and non-manufacturing profits fell 7.5%."
+summary: "財務省の2026年7〜9月期法人企業統計によると、設備投資は前年同期比5.4%増の14兆5482億円、経常利益は12.0%増の30兆8362億円だった。情報通信機械の経常利益は365.8%増と前年の約4.7倍となり、製造業は46.1%増、非製造業は7.5%減だった。"
 externalUrl: "https://www.sphericalinsights.com/news/japan-electronics-profits-surge-nearly-fivefold-as-corporate-capital-spending-reaches-14-55-trillion-91-06-billion"
 lang: ja
 ---
 
-Japan's corporate sector split along AI lines in the July–September quarter. Capital spending including software rose 5.4% year on year to ¥14.5482 trillion, the seventh straight year-on-year increase and above the 4.2% consensus, while recurring profits rose 12.0% to ¥30.8362 trillion on sales up 5.9%. Within that total, information and communication electronics makers posted recurring profit growth of 365.8%, sales growth of 31.6% and capital spending growth of 30.3%, driven by semiconductor production capacity. Manufacturing profits rose 46.1%, while non-manufacturing profits fell 7.5%, their first decline since late 2020, as personnel costs rose.
+7〜9月期の日本の企業部門は、AIを境に明暗が分かれた。ソフトウエアを含む設備投資は前年同期比5.4%増の14兆5482億円と7期連続の前年比増加となり、市場予想の4.2%増を上回った。経常利益は売上高の5.9%増を背景に12.0%増の30兆8362億円となった。このうち情報通信機械は、半導体の生産能力増強を背景に経常利益が365.8%増、売上高が31.6%増、設備投資が30.3%増となった。製造業の経常利益は46.1%増だった一方、非製造業は人件費の上昇で7.5%減となり、2020年後半以来初めて減少した。
 
-**Why it matters:** The headline profit growth is one sector wide: electronics carried the quarter while non-manufacturing went backwards, which is the breadth question for the next release.
+**なぜ重要か：** 見出しの利益の伸びは1業種に偏っている。電子機器が四半期を支える一方で非製造業は後退しており、次回の発表では裾野の広がりが問われる。
 
-Source: Ministry of Finance via Spherical Insights · 1 Dec 2026 — [original article](https://www.sphericalinsights.com/news/japan-electronics-profits-surge-nearly-fivefold-as-corporate-capital-spending-reaches-14-55-trillion-91-06-billion)
-
----
-
-**电子利润增长365.8%，资本支出达到14.55万亿日元**
-
-财务省7—9月法人企业统计显示，设备投资同比增长5.4%至14.5482万亿日元，经常利润增长12.0%至30.8362万亿日元。信息通信机械的经常利润增长365.8%，约为上年同期的4.7倍，销售额增长31.6%，设备投资增长30.3%。制造业利润增长46.1%，而非制造业利润下降7.5%，为2020年底以来首次下降。
+出典：財務省（Spherical Insights経由、2026年12月1日） — [元記事](https://www.sphericalinsights.com/news/japan-electronics-profits-surge-nearly-fivefold-as-corporate-capital-spending-reaches-14-55-trillion-91-06-billion)

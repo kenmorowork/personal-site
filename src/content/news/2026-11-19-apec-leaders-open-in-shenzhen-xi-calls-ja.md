@@ -1,30 +1,14 @@
 ---
-title: "APEC leaders open in Shenzhen: Xi calls for cooperation on AI and supply chains as Trump opposes robust AI regulation ahead of their bilateral and a trilateral with Putin"
+title: "APEC首脳会議が深圳で開幕　習主席はAIと供給網で協力呼びかけ、トランプ氏はAIの強い規制に反対"
 date: 2026-11-19
 sector: "Macro & Policy"
-summary: "The APEC Economic Leaders' Meeting opened in Shenzhen on 19 Nov; in his opening address Xi Jinping called for cooperation on AI and supply chains and said China will provide $20 million to support cooperation in areas such as digital technology and clean energy, while President Trump said the US…"
+summary: "APEC首脳会議が11月19日に深圳で開幕した。習近平国家主席は開幕演説でAIとサプライチェーンでの協力を呼びかけ、デジタル技術やクリーンエネルギーなどの分野での協力を支援するため中国が2000万ドルを拠出すると述べた。一方、トランプ大統領は、米国はいかなる形のAIの強い規制にも反対すると述べた。"
 externalUrl: "https://asia.nikkei.com/politics/international-relations/apec/apec-live-xi-calls-for-cooperation-on-ai-supply-chains"
 lang: ja
 ---
 
-The APEC Economic Leaders' Meeting opened in Shenzhen on 19 Nov; in his opening address Xi Jinping called for cooperation on AI and supply chains and said China will provide $20 million to support cooperation in areas such as digital technology and clean energy, while President Trump said the US opposes any form of robust regulation of AI; a Xi-Trump bilateral and a Xi-Trump-Putin trilateral are scheduled later today, with advanced-chip export controls expected on the agenda.
+APEC首脳会議が11月19日に深圳で開幕した。習近平国家主席は開幕演説でAIとサプライチェーンでの協力を呼びかけ、デジタル技術やクリーンエネルギーなどの分野での協力を支援するため中国が2000万ドルを拠出すると述べた。一方、トランプ大統領は、米国はいかなる形のAIの強い規制にも反対すると述べた。同日中には習氏とトランプ氏の2国間会談と、プーチン大統領を加えた3者会談が予定されており、先端半導体の輸出規制が議題になる見通しである。
 
-**Why it matters:** With advanced-chip export controls expected on the agenda of both the bilateral and the trilateral later today, the Shenzhen meetings are a direct policy checkpoint for the chip and AIDC coverage.
+**なぜ重要か：** 同日中に予定される2国間会談と3者会談の双方で先端半導体の輸出規制が議題になる見通しで、深圳での会談は半導体とAIデータセンターのカバレッジにとって直接的な政策上の確認ポイントとなる。
 
-Source: Nikkei Asia live · updated 19 Nov 2026, 11:32 JST — [original article](https://asia.nikkei.com/politics/international-relations/apec/apec-live-xi-calls-for-cooperation-on-ai-supply-chains)
-
-
-
----
-
-
-
-**APEC峰会在深圳开幕：习近平呼吁AI与供应链合作，特朗普反对强力AI监管，中美及中美俄会谈在即**
-
-
-
-APEC经济领导人会议11月19日在深圳开幕，习近平在开幕讲话中呼吁加强AI与供应链合作，并表示中国将提供2,000万美元支持数字技术与清洁能源等领域合作；特朗普表示美国反对任何形式的强力AI监管；习近平与特朗普的双边会谈及中美俄三边会谈定于今日晚些时候举行，先进芯片出口管制预计在议程之中。
-
-
-
-先进芯片出口管制预计将进入今日晚些时候双边与三边会谈的议程，深圳会谈是芯片与AIDC覆盖的直接政策检验点。
+出典：Nikkei Asia（ライブ）・2026年11月19日 11:32（日本時間）更新 — [元記事](https://asia.nikkei.com/politics/international-relations/apec/apec-live-xi-calls-for-cooperation-on-ai-supply-chains)

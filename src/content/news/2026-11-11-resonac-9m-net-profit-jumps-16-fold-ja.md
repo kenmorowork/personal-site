@@ -1,30 +1,14 @@
 ---
-title: "Resonac 9M net profit jumps 16-fold to ¥94.6bn on AI materials — core guide raised, net guide cut on a graphite loss"
+title: "レゾナック1～9月期純利益は16倍の946億円　AI材料でコア営業益予想を上方修正、黒鉛損失で純利益予想は下方修正"
 date: 2026-11-11
 sector: "Semiconductors"
-summary: "Resonac (4004) reported Jan–Sep (IFRS) after the Tokyo close on 11 Nov: net profit ¥94.6bn, about 16 times a year earlier, and core operating profit ¥164.1bn, 2.36 times higher, as AI demand lifted semiconductor and electronic materials including copper-clad laminates."
+summary: "レゾナック・ホールディングス（4004）は11月11日の東京市場引け後に1～9月期（IFRS）決算を発表した。純利益は946億円と前年同期の約16倍、コア営業利益は1641億円と2.36倍になった。AI需要が銅張積層板を含む半導体・電子材料を押し上げた。"
 externalUrl: "https://www.reuters.com/jp/economy/KXQRV7UR5NML7FBPEXBWF444NY-2026-11-11/"
 lang: ja
 ---
 
-Resonac (4004) reported Jan–Sep (IFRS) after the Tokyo close on 11 Nov: net profit ¥94.6bn, about 16 times a year earlier, and core operating profit ¥164.1bn, 2.36 times higher, as AI demand lifted semiconductor and electronic materials including copper-clad laminates. For the full year it raised core operating profit guidance from ¥196.0bn to ¥250.0bn (2.39 times the prior year) but cut net profit guidance from ¥112.5bn to ¥75.0bn after booking a ¥99.0bn graphite-electrode-related loss; the revised net figure sits below the ¥109.3bn IBES consensus (14 analysts). Figures: Resonac Q3 results via Reuters, 11 Nov 2026.
+レゾナック・ホールディングス（4004）は11月11日の東京市場引け後に1～9月期（IFRS）決算を発表した。純利益は946億円と前年同期の約16倍、コア営業利益は1641億円と2.36倍になった。AI需要が銅張積層板を含む半導体・電子材料を押し上げた。通期のコア営業利益予想は1960億円から2500億円（前期の2.39倍）に引き上げた一方、黒鉛電極関連の損失990億円を計上したことで純利益予想は1125億円から750億円に引き下げた。修正後の純利益予想はIBESのコンセンサス1093億円（アナリスト14人）を下回る。数値はロイター経由のレゾナック第3四半期決算（2026年11月11日）による。
 
-**Why it matters:** A clean split print: the AI materials engine is strong enough to lift the core guide by ¥54bn, while a legacy graphite charge takes the headline the other way.
+**なぜ重要か：** 明暗がはっきり分かれた決算である。AI材料の稼ぐ力はコア営業利益予想を540億円押し上げるほど強い一方、旧来の黒鉛事業の損失が最終損益を逆方向に動かした。
 
-Source: Resonac Q3 via Reuters · 11 Nov (after Tokyo close) — [original article](https://www.reuters.com/jp/economy/KXQRV7UR5NML7FBPEXBWF444NY-2026-11-11/)
-
-
-
----
-
-
-
-**Resonac前三季度净利润增至16倍、达946亿日元——AI材料强劲，核心利润指引上调，净利润因石墨损失下调**
-
-
-
-Resonac（4004）于11月11日东京收盘后公布1–9月业绩（IFRS）：净利润946亿日元，约为上年同期的16倍；核心营业利润1641亿日元，为上年同期的2.36倍，AI需求带动覆铜板等半导体与电子材料增长。公司将全年核心营业利润指引从1960亿日元上调至2500亿日元（为上年的2.39倍），但因计入石墨电极相关损失990亿日元，将净利润指引从1125亿日元下调至750亿日元；下调后的数字低于IBES汇总的1093亿日元市场预期（14位分析师）。数据来源：Resonac三季度业绩（路透），2026年11月11日。
-
-
-
-一份分化鲜明的财报：AI材料引擎强劲到足以把核心指引上调540亿日元，而传统石墨业务的一次性损失把净利润 headline 拉向相反方向。
+出典：レゾナック第3四半期決算（ロイター経由）2026年11月11日（東京市場引け後） — [元記事](https://www.reuters.com/jp/economy/KXQRV7UR5NML7FBPEXBWF444NY-2026-11-11/)

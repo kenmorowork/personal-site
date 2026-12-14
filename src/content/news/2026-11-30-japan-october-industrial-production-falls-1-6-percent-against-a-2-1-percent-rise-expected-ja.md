@@ -1,20 +1,14 @@
 ---
-title: "Japan October industrial production falls 1.6% m/m, against a 2.1% rise expected; retail sales rise 3.6% y/y"
+title: "10月の鉱工業生産は前月比1.6%低下、市場予想の2.1%上昇に反し — 小売販売額は前年比3.6%増"
 date: 2026-11-30
 sector: "Macro & Policy"
-summary: "Japan's industrial production fell 1.6% month on month in October, against a consensus rise of 2.1%, and fell 1.1% year on year, as production machinery and aircraft parts declined. Retail sales rose 3.6% year on year and 1.8% month on month, an eighth straight annual gain. Manufacturers forecast output up 3.9% in November and down 1.1% in December."
+summary: "10月の鉱工業生産指数は前月比1.6%低下し、2.1%上昇の市場予想に反した。前年同月比では1.1%低下し、生産用機械と航空機部品が減少した。小売業販売額は前年同月比3.6%増、前月比1.8%増で、前年比の増加は8カ月連続となった。製造工業生産予測では11月が3.9%上昇、12月が1.1%低下の見込みである。"
 externalUrl: "https://www.meti.go.jp/english/statistics/tyo/iip/index.html"
 lang: ja
 ---
 
-Japan's industrial production fell 1.6% month on month in October, against a consensus rise of 2.1%, and fell 1.1% year on year, as production machinery and aircraft parts declined. Retail sales rose 3.6% year on year and 1.8% month on month, an eighth straight annual gain. Manufacturers forecast output up 3.9% in November and down 1.1% in December.
+10月の鉱工業生産指数は前月比1.6%低下し、2.1%上昇の市場予想に反した。前年同月比では1.1%低下し、生産用機械と航空機部品が減少した。小売業販売額は前年同月比3.6%増、前月比1.8%増で、前年比の増加は8カ月連続となった。製造工業生産予測では11月が3.9%上昇、12月が1.1%低下の見込みである。
 
-**Why it matters:** The miss was concentrated in production machinery, including chip-making equipment, after recent gains, while chips and circuit boards still rose.
+**なぜ重要か：** 予想との差は、最近伸びていた半導体製造装置を含む生産用機械に集中しており、半導体と回路基板は引き続き増加した。
 
-Source: METI · 30 Nov 2026 — [original article](https://www.meti.go.jp/english/statistics/tyo/iip/index.html)
-
----
-
-**日本10月工业生产环比下降1.6%，与预期的增长2.1%相反；零售销售同比增长3.6%**
-
-日本10月工业生产环比下降1.6%，市场预期为增长2.1%，同比下降1.1%，生产机械和飞机零部件是主要拖累。零售销售同比增长3.6%、环比增长1.8%，连续第八个月同比增长。制造商预计11月生产增长3.9%，12月下降1.1%。
+出典：経済産業省・2026年11月30日 — [元記事](https://www.meti.go.jp/english/statistics/tyo/iip/index.html)

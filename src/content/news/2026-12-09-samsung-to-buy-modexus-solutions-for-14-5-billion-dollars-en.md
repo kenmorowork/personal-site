@@ -1,7 +1,7 @@
 ---
 title: "Samsung to buy Modexus Solutions for $14.5 billion in AI data centre push"
 date: 2026-12-09
-sector: "AI data centres"
+sector: "AI & Data Centres"
 summary: "Samsung Electronics agreed on 9 December to buy 100% of US data-centre cooling maker Modexus Solutions for about $14.5 billion in cash at $267.35 per share, its largest-ever acquisition, above the $8 billion Harman deal in 2017. Completion is aimed for mid-2027."
 externalUrl: "https://asia.nikkei.com/business/business-deals/samsung-makes-its-biggest-ai-bet-with-data-center-cooling-deal"
 lang: en

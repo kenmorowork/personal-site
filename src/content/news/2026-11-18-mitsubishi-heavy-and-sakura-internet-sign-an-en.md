@@ -1,7 +1,7 @@
 ---
 title: "Mitsubishi Heavy and Sakura Internet sign an MOU to study a sovereign AI alliance, including modular AI data centres"
 date: 2026-11-18
-sector: "AIDC / Neocloud"
+sector: "AI & Data Centres"
 summary: "Mitsubishi Heavy Industries and Sakura Internet announced on 18 Nov an MOU to study a strategic alliance for domestic digital infrastructure in the sovereign AI and sovereign cloud era."
 externalUrl: "https://www.sakura.ad.jp/corporate/information/newsreleases/2026/11/18/1968226310/"
 lang: en

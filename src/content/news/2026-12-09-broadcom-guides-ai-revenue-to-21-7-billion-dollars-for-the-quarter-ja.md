@@ -1,20 +1,14 @@
 ---
-title: "Broadcom guides AI revenue to $21.7 billion for the quarter"
+title: "ブロードコム、当四半期のAI売上高見通しは217億ドル"
 date: 2026-12-09
 sector: "Semiconductors"
-summary: "Broadcom reports fourth-quarter results on 9 December, guiding total revenue to about $34.8 billion, up 93% year on year, and AI semiconductor revenue to $21.7 billion, up 236%. Consensus is revenue of $34.9 billion and earnings per share of $3.83."
+summary: "ブロードコムは12月9日に第4四半期決算を発表する。会社見通しは総売上高が前年同期比93%増の約348億ドル、AI半導体売上高が236%増の217億ドルである。コンセンサスは売上高349億ドル、1株利益3.83ドルである。"
 externalUrl: "https://www.xtb.com/int/market-analysis/news-and-research/will-broadcom-earnings-report-help-nasdaq-to-rebound-ai-sector-in-focus"
 lang: ja
 ---
 
-Broadcom reports fiscal fourth-quarter results on 9 December after the close. Guidance is total revenue of about $34.8 billion, up 93% year on year, including AI semiconductor revenue of $21.7 billion, up 236%, or about 62% of sales, semiconductor revenue of about $26.1 billion and infrastructure software of about $8.7 billion. Third-quarter AI revenue was $16.7 billion, up 221%. Management targets AI revenue of about $58 billion in fiscal 2026, $115 billion in fiscal 2027 and $230 billion in fiscal 2028.
+ブロードコムは12月9日の取引終了後に第4四半期決算を発表する。会社見通しは総売上高が前年同期比93%増の約348億ドルで、うちAI半導体売上高が236%増の217億ドル（売上高の約62%）、半導体売上高が約261億ドル、インフラソフトウエアが約87億ドルである。第3四半期のAI売上高は221%増の167億ドルだった。経営陣はAI売上高を2026年度に約580億ドル、2027年度に1150億ドル、2028年度に2300億ドルとする目標を掲げている。
 
-**Why it matters:** AI accounts for almost all of the expected sequential revenue increase, so the quarter tests a single growth engine that now sets the pace for the wider AI supply chain.
+**なぜ重要か：** 前四半期比で見込まれる増収のほぼすべてをAIが占めるため、今回の決算は、いまやAIサプライチェーン全体のペースを決める単一の成長エンジンを試すものとなる。
 
-Source: XTB / Zacks · 8 Dec 2026 — [original article](https://www.xtb.com/int/market-analysis/news-and-research/will-broadcom-earnings-report-help-nasdaq-to-rebound-ai-sector-in-focus)
-
----
-
-**博通预计本季度AI收入达217亿美元**
-
-博通将于12月9日收盘后公布第四季度业绩，预计总收入约348亿美元，同比增长93%，AI半导体收入为217亿美元，同比增长236%。
+出典：XTB／Zacks、2026年12月8日 — [元記事](https://www.xtb.com/int/market-analysis/news-and-research/will-broadcom-earnings-report-help-nasdaq-to-rebound-ai-sector-in-focus)

@@ -1,20 +1,14 @@
 ---
-title: "Toll Brothers' profit fell 14.6% as rates slowed demand"
+title: "トール・ブラザーズ、金利が需要を鈍らせ純利益が14.6%減少"
 date: 2026-12-08
-sector: "Consumer & Retail"
-summary: "Toll Brothers' fourth-quarter net income was $381.4 million, or $4.11 a share, against $446.7 million a year earlier and a $4.86 consensus, while revenue rose 6% to $3.63 billion. Its backlog fell to $4.81 billion from $5.49 billion."
+sector: "Consumer & Services"
+summary: "トール・ブラザーズの第4四半期の純利益は3億8140万ドル（1株当たり4.11ドル）で、前年同期の4億4670万ドルと市場予想の4.86ドルを下回った。売上高は6%増の36億3000万ドルだった。受注残は54億9000万ドルから48億1000万ドルに減少した。"
 externalUrl: "https://www.manilatimes.net/2026/12/08/tmt-newswire/globenewswire/toll-brothers-reports-fy-2026-fourth-quarter-results/2485353"
 lang: ja
 ---
 
-Toll Brothers reported fourth-quarter FY2026 net income of $381.4 million and diluted EPS of $4.11, against $446.7 million and $4.58 a year earlier and a FactSet consensus of $4.86. Revenue rose 6% to $3.63 billion against a $3.51 billion consensus, home sales rose 4% to $3.55 billion on 3,432 deliveries, and the adjusted gross margin fell to 25.3% from 27.1%. The backlog was $4.81 billion, down from $5.49 billion. Full-year guidance for FY2027 is 8,500 to 9,500 deliveries and revenue of $8.5 billion to $9.6 billion.
+トール・ブラザーズの2026年度第4四半期の純利益は3億8140万ドル、希薄化後1株利益は4.11ドルで、前年同期の4億4670万ドル、4.58ドル、およびFactSetの市場予想4.86ドルを下回った。売上高は6%増の36億3000万ドルで市場予想の35億1000万ドルを上回り、住宅販売額は4%増の35億5000万ドル、引き渡しは3432戸だった。調整後の売上総利益率は27.1%から25.3%に低下した。受注残は54億9000万ドルから48億1000万ドルに減少した。2027年度通期の見通しは、引き渡し8500～9500戸、売上高85億～96億ドルである。
 
-**Why it matters:** A revenue beat with an earnings miss and a shrinking backlog makes this a margin and demand story, with a read-across to Japanese builders with US housing exposure.
+**なぜ重要か：** 増収で予想を上回った一方、利益は予想に届かず受注残も縮小しており、利益率と需要の問題である。米国住宅事業を持つ日本の住宅メーカーへの示唆となる。
 
-Source: Toll Brothers via GlobeNewswire · 7 Dec 2026 — [original article](https://www.manilatimes.net/2026/12/08/tmt-newswire/globenewswire/toll-brothers-reports-fy-2026-fourth-quarter-results/2485353)
-
----
-
-**Toll Brothers利润下降14.6%，利率拖慢需求**
-
-Toll Brothers第四季度净利润为3.814亿美元，每股收益4.11美元，去年同期为4.467亿美元，市场预期为4.86美元；收入增长6%至36.3亿美元。订单积压从54.9亿美元降至48.1亿美元。
+出典：トール・ブラザーズ（GlobeNewswire経由）、2026年12月7日 — [元記事](https://www.manilatimes.net/2026/12/08/tmt-newswire/globenewswire/toll-brothers-reports-fy-2026-fourth-quarter-results/2485353)

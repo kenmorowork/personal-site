@@ -1,30 +1,14 @@
 ---
-title: "Anthropic's Q3 compute bill hit $9.9bn — 58% of revenue — as short-term capacity costs surge"
+title: "アンソロピック、7〜9月期の計算資源費用が99億ドル　売上高の58%に、短期調達コストが急増"
 date: 2026-11-10
-sector: "AIDC / Neocloud"
-summary: "Anthropic's amended S-1 (carried by CLS on 10 Nov) shows Q3 revenue of $16.96bn and compute/infrastructure expense of $9.9bn, 58% of revenue vs 48% in Q2, including $5.0bn bought on short-term commitments priced well above multi-year deals."
+sector: "AI & Data Centres"
+summary: "アンソロピックの修正S-1（11月10日に財聯社が報道）によると、7〜9月期の売上高は169億6000万ドル、計算資源・インフラ費用は99億ドルで売上高の58%を占め、4〜6月期の48%から上昇した。このうち50億ドルは、複数年契約を大きく上回る価格の短期コミットメントで調達した。"
 externalUrl: "https://www.cls.cn/subject/9086"
 lang: ja
 ---
 
-Anthropic's amended S-1 (carried by CLS on 10 Nov) shows Q3 revenue of $16.96bn and compute/infrastructure expense of $9.9bn, 58% of revenue vs 48% in Q2, including $5.0bn bought on short-term commitments priced well above multi-year deals. Total purchase and lease commitments reached ~$895.4bn, substantially all compute-related. Figures: Anthropic S-1/A via CLS, 10 Nov 2026.
+アンソロピックの修正S-1（11月10日に財聯社が報道）によると、7〜9月期の売上高は169億6000万ドル、計算資源・インフラ費用は99億ドルで売上高の58%を占め、4〜6月期の48%から上昇した。このうち50億ドルは、複数年契約を大きく上回る価格の短期コミットメントで調達した。購入・リース契約の総額は約8954億ドルに達し、そのほぼすべてが計算資源関連である。数値：アンソロピックのS-1/A（財聯社経由）、2026年11月10日。
 
-**Why it matters:** Compute at 58% of revenue, with $5.0bn bought short-term at premium prices — scarcity pricing flows to whoever owns capacity.
+**なぜ重要か：** 計算資源費用が売上高の58%に達し、50億ドル分を割高な短期契約で調達している。需給逼迫による価格上昇の恩恵は、計算能力を保有する側に流れる。
 
-Source: CLS · 财联社 / Anthropic S-1/A · 10 Nov — [original article](https://www.cls.cn/subject/9086)
-
-
-
----
-
-
-
-**Anthropic三季度算力支出达99亿美元，占收入58%——短期算力采购成本高企**
-
-
-
-Anthropic修订版S-1（财联社11月10日报道）显示：三季度收入169.6亿美元，计算与基础设施支出99亿美元，占收入58%（二季度为48%），其中50亿美元为短期采购，价格显著高于多年期合约。采购与租赁承诺总额约8954亿美元，绝大部分与算力相关。数据来源：Anthropic S-1/A（财联社），2026年11月10日。
-
-
-
-算力占收入58%，其中50亿美元以高价短期采购——稀缺定价正流向拥有产能的一方。
+出典：財聯社（CLS）／アンソロピック S-1/A・2026年11月10日 — [元記事](https://www.cls.cn/subject/9086)

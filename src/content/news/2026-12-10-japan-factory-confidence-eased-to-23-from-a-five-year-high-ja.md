@@ -1,20 +1,15 @@
 ---
-title: "Japan factory confidence eased to +23 from a five-year high"
+title: "日本の製造業の景況感、5年ぶり高水準から+23に低下"
 date: 2026-12-10
 sector: "Macro & Policy"
-summary: "The Reuters Tankan manufacturers' index fell to +23 in December from +27 in November, the first fall in five months, as rising input costs weighed on profits. Non-manufacturers held at +35, the highest since June 2018, and the poll covered 217 of 507 companies from 25 November to 4 December."
+summary: "ロイター短観の製造業DIは、投入コストの上昇が利益を圧迫し、12月に+23と11月の+27から低下した。低下は5カ月ぶりである。非製造業は2018年6月以来の高水準となる+35で横ばいだった。調査は11月25日〜12月4日に507社を対象に行われ、217社が回答した。"
 externalUrl: "https://www.channelnewsasia.com/business/japan-manufacturers-confidence-eases-five-year-high-in-december-reuters-poll-6642121"
 lang: ja
+duplicateOf: 2026-12-09-japan-manufacturers-confidence-eased-to-plus-23-in-december-from-a-five-year-high
 ---
 
-November's +27 was the highest reading since August 2021, and December's level stayed elevated on resilient semiconductor-related demand. The survey is a leading indicator of the Bank of Japan's quarterly Tankan due on 14 December, in which large manufacturers had forecast +21 for December back in September.
+11月の+27は2021年8月以来の高水準で、12月の水準も半導体関連需要の底堅さに支えられて高いままだった。この調査は、12月14日に発表される日銀短観の先行指標である。日銀短観では、大企業製造業が9月の時点で12月の予測を+21としていた。
 
-**Why it matters:** Sentiment cooled from a five-year high in the same week producer prices printed 7.7% — confidence and costs are moving in opposite directions into the BoJ meeting.
+**なぜ重要か：** 景況感は、生産者物価が7.7%を記録したのと同じ週に5年ぶりの高水準から冷え込んだ。日銀会合に向けて、景況感とコストは逆方向に動いている。
 
-Source: Reuters Tankan via Channel NewsAsia · Dec 2026 — [original article](https://www.channelnewsasia.com/business/japan-manufacturers-confidence-eases-five-year-high-in-december-reuters-poll-6642121)
-
----
-
-**日本制造业信心从五年高位回落至+23**
-
-路透短观12月制造业景气指数从11月的+27降至+23，为五个月来首次下降，11月的+27是五年来的最高水平。非制造业指数维持在+35，为2018年6月以来最高。本次调查于11月25日至12月4日进行，507家企业中有217家回复。
+出典：ロイター短観（チャンネル・ニュースアジア経由）・2026年12月 — [元記事](https://www.channelnewsasia.com/business/japan-manufacturers-confidence-eases-five-year-high-in-december-reuters-poll-6642121)

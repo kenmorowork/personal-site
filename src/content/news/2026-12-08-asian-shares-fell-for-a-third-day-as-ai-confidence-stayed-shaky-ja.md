@@ -1,20 +1,14 @@
 ---
-title: "Asian shares fell for a third day as AI confidence stayed shaky"
+title: "アジア株は3日続落、AIへの信頼は揺らいだまま"
 date: 2026-12-08
 sector: "Markets"
-summary: "MSCI's Asia-Pacific index outside Japan lost 0.5% on 8 December and the Nikkei sank 1.37% in early trading. Brent crude fell 0.76% to $89.21 a barrel, and Reuters reported the Bank of Japan is poised to raise rates at its 17-18 December meeting."
+summary: "MSCIの日本を除くアジア太平洋株指数は12月8日に0.5%下落し、日経平均株価は取引開始直後に1.37%下落した。北海ブレント原油は0.76%安の1バレル89.21ドルとなり、ロイターは日銀が12月17〜18日の会合で利上げに踏み切る構えだと報じた。"
 externalUrl: "https://www.channelnewsasia.com/business/asian-shares-extend-slump-ai-jitters-weigh-oil-aussie-dollar-fall-6618991"
 lang: ja
 ---
 
-Asian shares continued a global slump on Tuesday as confidence in the AI sector stayed shaky. MSCI's broadest index of Asia-Pacific shares outside Japan lost 0.5%, the yen traded at 160.34 per dollar, and the Australian dollar weakened 0.27% to $0.6562 ahead of an expected Reserve Bank of Australia hold at 4.85%. Brent fell to $89.21 a barrel and US crude to $80.94 after the IEA forecast a return to surplus this quarter. The Fed is widely expected to raise rates by 25 basis points on 9 December.
+AIセクターへの信頼が揺らいだままで、アジア株は火曜も世界的な下落の流れが続いた。MSCIの日本を除くアジア太平洋株の最も広範な指数は0.5%下落し、円は1ドル＝160.34円で推移した。豪ドルは、豪準備銀行が政策金利を4.85%に据え置くとの予想を前に0.27%安の0.6562ドルとなった。国際エネルギー機関（IEA）が今四半期に供給過剰に戻ると予測したことを受け、北海ブレント原油は1バレル89.21ドル、米原油は80.94ドルに下落した。米連邦準備制度理事会（FRB）は12月9日に25ベーシスポイントの利上げを行うとの見方が大勢である。
 
-**Why it matters:** Three central banks are expected to raise rates in the same week that the AI trade is being repriced, which sets the risk backdrop for Tokyo into the Bank of Japan meeting on 17-18 December.
+**なぜ重要か：** AI関連銘柄の評価が見直されているのと同じ週に、3つの中央銀行が利上げに動くと予想されており、12月17〜18日の日銀会合に向けた東京市場のリスク環境を左右する。
 
-Source: Reuters via CNA · 8 Dec 2026 — [original article](https://www.channelnewsasia.com/business/asian-shares-extend-slump-ai-jitters-weigh-oil-aussie-dollar-fall-6618991)
-
----
-
-**亚洲股市连续第三天下跌，AI信心依然脆弱**
-
-12月8日，MSCI亚太指数（日本除外）下跌0.5%，日经指数早盘下跌1.37%。布伦特原油下跌0.76%至每桶89.21美元，路透社报道称日本央行有望在12月17至18日的会议上加息。
+出典：ロイター（CNA経由）・2026年12月8日 — [元記事](https://www.channelnewsasia.com/business/asian-shares-extend-slump-ai-jitters-weigh-oil-aussie-dollar-fall-6618991)

@@ -1,7 +1,7 @@
 ---
 title: "GameStop fell 15% to $21.39 on a plan to sell up to 600 million shares"
 date: 2026-12-12
-sector: "Consumer & Retail"
+sector: "Consumer & Services"
 summary: "GameStop shares fell 15% to $21.39 on 11 December 2026 after a filing set out an at-the-market offering of up to 600 million shares, against 504.9 million shares outstanding on 3 December. The filing names general corporate purposes, including a proposed eBay acquisition, among the uses of the proceeds, and eBay rose 3.1% to $104.54."
 externalUrl: "https://www.barrons.com/articles/gamestop-stock-share-offering-09d8736f"
 lang: en

@@ -1,7 +1,7 @@
 ---
 title: "Hyundai completes 100% buyout of Boston Dynamics; GlobalFoundries becomes the first chipmaker to field-test Atlas"
 date: 2026-11-18
-sector: "Heavy Equipment"
+sector: "Machinery & Heavy Industry"
 summary: "Hyundai Motor Group affiliates and Chairman Chung Euisun now hold 100% of Boston Dynamics after SoftBank exercised its put on its remaining 9.65% stake, disclosed in Hyundai Glovis's Q3 filing on 16 Nov (Edaily, 18 Nov)."
 externalUrl: "https://en.edaily.co.kr/news/eda202611185502/"
 lang: en

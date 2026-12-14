@@ -1,7 +1,7 @@
 ---
 title: "A Texas AI campus signed a $1.053 billion lease for 52.8 MW"
 date: 2026-12-12
-sector: "AI data centres"
+sector: "AI & Data Centres"
 summary: "Soluna Holdings and Applied Digital closed their Project Dorothy 3 joint venture near Silverton, Texas, on 11 December 2026, with Applied holding 51% and Soluna 49%. A venture subsidiary signed a 10-year triple-net lease with a ChronoScale Holdings subsidiary for 52.8 MW of critical IT capacity, worth about $1.053 billion in base rent over the initial term."
 externalUrl: "https://www.prnewswire.com/news-releases/soluna-and-applied-digital-close-dorothy-3-joint-venture-chronoscale-signs-1-billion-lease-for-52-mw-ai-data-center-302964303.html"
 lang: en

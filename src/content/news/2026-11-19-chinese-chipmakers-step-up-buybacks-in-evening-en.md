@@ -1,7 +1,7 @@
 ---
 title: "Chinese chipmakers step up buybacks in evening filings: Changxin raises its plan to ¥2.5–5.0bn, Hygon spends ¥235m on its first repurchase"
 date: 2026-11-19
-sector: "China / Taiwan"
+sector: "China & Taiwan"
 summary: "In evening announcements on 19 Nov, Changxin Technology (688825.SH, CXMT affiliate) raised its buyback plan to ¥2.5–5.0bn with a cap of ¥63.78/share; Hygon (688041.SH) made its first buyback, 1.3768m shares for ¥235m at ¥162.69–174.99; and Enflame (688801.SH) said orders in hand are ample and it is…"
 externalUrl: "https://stock.jrj.com.cn/2026/11/19201659209792.shtml"
 lang: en

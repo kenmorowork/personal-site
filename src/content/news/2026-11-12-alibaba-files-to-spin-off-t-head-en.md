@@ -1,7 +1,7 @@
 ---
 title: "Alibaba files to spin off T-Head in Hong Kong — 560,000 AI chips shipped — as China's equipment names rally"
 date: 2026-11-12
-sector: "China / Taiwan"
+sector: "China & Taiwan"
 summary: "Alibaba announced on the evening of 10 Nov that it has filed to spin off its T-Head chip unit in a separate Hong Kong listing; T-Head's Zhenwu-series AI chips had shipped 560,000 units cumulatively as of April 2026, serving 650-plus enterprise customers across 20-plus industries."
 externalUrl: "https://finance.sina.com.cn/jjxw/2026-11-12/doc-iniymwrk8555695.shtml"
 lang: en

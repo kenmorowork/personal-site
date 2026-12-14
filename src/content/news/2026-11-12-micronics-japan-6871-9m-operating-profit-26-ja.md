@@ -1,30 +1,14 @@
 ---
-title: "Micronics Japan (6871) 9M operating profit ¥26.99bn, +138.9% y/y — full-year guide raised, dividend +¥30"
+title: "日本マイクロニクス（6871）、1〜9月期営業益269億9000万円で138.9%増　通期予想を上方修正、30円増配"
 date: 2026-11-12
 sector: "Semiconductors"
-summary: "Micronics Japan, a probe-card maker, Jan-Sep 2026: sales ¥81.96bn (+62.6% y/y), operating profit ¥26.99bn (+138.9%), net profit ¥19.51bn (+175.3%). FY12/2026 guidance raised: sales to ¥110.0bn, operating profit to ¥36.1bn (+15.0% vs prior guide); year-end dividend raised ¥30 to ¥208."
+summary: "プローブカードメーカーの日本マイクロニクスの2026年1〜9月期は、売上高819億6000万円（前年同期比62.6%増）、営業利益269億9000万円（138.9%増）、純利益195億1000万円（175.3%増）だった。2026年12月期の予想を引き上げ、売上高を1100億円、営業利益を361億円（従来予想比15.0%増）とした。期末配当は30円増の208円に引き上げた。"
 externalUrl: "https://s.kabutan.jp/news/k202611120256/"
 lang: ja
 ---
 
-Micronics Japan, a probe-card maker, Jan-Sep 2026: sales ¥81.96bn (+62.6% y/y), operating profit ¥26.99bn (+138.9%), net profit ¥19.51bn (+175.3%). FY12/2026 guidance raised: sales to ¥110.0bn, operating profit to ¥36.1bn (+15.0% vs prior guide); year-end dividend raised ¥30 to ¥208. Figures: Kabutan (TDnet disclosure), 12 Nov 2026.
+プローブカードメーカーの日本マイクロニクスの2026年1〜9月期は、売上高819億6000万円（前年同期比62.6%増）、営業利益269億9000万円（138.9%増）、純利益195億1000万円（175.3%増）だった。2026年12月期の予想を引き上げ、売上高を1100億円、営業利益を361億円（従来予想比15.0%増）とした。期末配当は30円増の208円に引き上げた。数値：株探（TDnet開示）、2026年11月12日。
 
-**Why it matters:** Probe cards are a direct derivative of wafer-test volume — operating profit up 138.9% with a raised guide confirms test demand is running with the wafer starts TSMC reported this week.
+**なぜ重要か：** プローブカードの需要はウエハーテストの数量に直接連動する。営業利益が138.9%増え、予想も引き上げられたことは、今週TSMCが示したウエハー投入の伸びにテスト需要も歩調を合わせていることを裏付ける。
 
-Source: Kabutan (TDnet disclosure) · 12 Nov 2026 15:30 JST — [original article](https://s.kabutan.jp/news/k202611120256/)
-
-
-
----
-
-
-
-**日本麦克罗尼克斯（6871）前三季度营业利润269.9亿日元，同比+138.9%，上调全年指引并增派股息30日元**
-
-
-
-探针卡厂商日本麦克罗尼克斯2026年1–9月：销售额819.6亿日元（同比+62.6%），营业利润269.9亿日元（+138.9%），净利润195.1亿日元（+175.3%）。上调2026年12月期指引：销售额至1100亿日元、营业利润至361亿日元（较原指引+15.0%）；期末股息增30日元至208日元。数据来源：Kabutan（TDnet披露），2026年11月12日。
-
-
-
-探针卡是晶圆测试量的直接衍生品——营业利润增长138.9%并上调指引，确认测试需求正与台积电本周公布的晶圆开工量同步走强。
+出典：株探（TDnet開示）・2026年11月12日 15:30（日本時間） — [元記事](https://s.kabutan.jp/news/k202611120256/)

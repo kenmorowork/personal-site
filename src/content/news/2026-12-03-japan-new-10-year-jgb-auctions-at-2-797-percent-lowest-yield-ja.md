@@ -1,20 +1,14 @@
 ---
-title: "Japan's new 10-year JGB (No. 385) auctions at a 2.797% lowest yield"
+title: "新発10年国債（第385回）入札、最低落札価格での利回りは2.797%"
 date: 2026-12-03
 sector: "Macro & Policy"
-summary: "The Ministry of Finance auctioned ¥1,999.8bn of the new 10-year JGB No. 385 on 3 December, with a 2.8% coupon. Competitive bids totalled ¥6,606.0bn, about 3.3 times the amount accepted; the lowest accepted price was 100.02, a yield of 2.797%, and the average price was 100.16, a yield of 2.779%."
+summary: "財務省は12月3日、表面利率2.8%の新発10年国債（第385回）1兆9998億円の入札を実施した。競争入札の応募額は6兆6060億円と落札額の約3.3倍だった。最低落札価格は100円02銭（利回り2.797%）、平均落札価格は100円16銭（利回り2.779%）だった。"
 externalUrl: "https://www.mof.go.jp/english/policy/jgbs/auction/calendar/eresul/eresul20261203.htm"
 lang: ja
 ---
 
-The issue is dated 4 December 2026 and matures on 20 September 2036. Ahead of the result the benchmark 10-year yield rose 1.5 basis points to 2.735%, the 20-year rose 4 basis points to 3.680% and the 30-year rose 4 basis points to 3.990%. The MOF introduced the new No. 385 series instead of reopening an existing issue; the previous No. 384 carried a 3.1% coupon.
+発行日は2026年12月4日、償還日は2036年9月20日である。入札結果の発表前に、指標となる10年債利回りは1.5ベーシスポイント（bp）上昇して2.735%、20年債は4bp上昇して3.680%、30年債は4bp上昇して3.990%となった。財務省は既発債のリオープンではなく新たな第385回債を発行した。前回の第384回債の表面利率は3.1%だった。
 
-**Why it matters:** The auction prices the funding backdrop for the Bank of Japan's 17–18 December meeting: demand covered the sale about 3.3 times, at a lowest yield 6 basis points above the pre-auction secondary level.
+**なぜ重要か：** この入札は、12月17〜18日の日銀会合に向けた資金調達環境を映している。応札倍率は約3.3倍で、最低落札価格での利回りは入札前の流通市場の水準を6bp上回った。
 
-Source: Ministry of Finance, Japan · 3 Dec 2026 — [original article](https://www.mof.go.jp/english/policy/jgbs/auction/calendar/eresul/eresul20261203.htm)
-
----
-
-**日本新发10年期国债（第385回）拍卖最低收益率2.797%**
-
-日本财务省12月3日拍卖了19,998亿日元新发10年期国债（第385回），票面利率2.8%。竞争性投标总额为66,060亿日元，约为中标额的3.3倍。最低中标价格为100.02日元，收益率2.797%，平均中标价格为100.16日元，收益率2.779%。该期国债发行日为2026年12月4日，到期日为2036年9月20日。拍卖前基准10年期收益率上升1.5个基点至2.735%。
+出典：財務省・2026年12月3日 — [元記事](https://www.mof.go.jp/english/policy/jgbs/auction/calendar/eresul/eresul20261203.htm)

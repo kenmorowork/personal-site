@@ -1,7 +1,7 @@
 ---
 title: "Nomura says semiconductors were oversold: hyperscaler AI capex of $850bn in 2026 squeezes free cash flow, but cloud revenue grew over 39% with operating margins above 36%"
 date: 2026-11-22
-sector: "AIDC / Neocloud"
+sector: "AI & Data Centres"
 summary: "Taiwan's Liberty Times (22 Nov) reports Nomura Securities arguing the selloff confused cash flow with profitability: Amazon, Meta, Microsoft and Alphabet's data-centre capex creates a J-curve, while AWS, Google Cloud and Azure each grew revenue more than 39% year on year in Q3 with operating…"
 externalUrl: "https://ec.ltn.com.tw/article/breakingnews/5649142"
 lang: en

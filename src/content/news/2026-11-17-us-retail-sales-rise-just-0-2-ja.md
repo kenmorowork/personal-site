@@ -1,30 +1,14 @@
 ---
-title: "US retail sales rise just 0.2% in October to $748.2bn; sales excluding autos up 0.6%"
+title: "米10月小売売上高は0.2%増の7482億ドルにとどまる――自動車を除くと0.6%増"
 date: 2026-11-17
 sector: "Macro & Policy"
-summary: "US retail and food services sales were $748.2bn in October 2026, up 0.2% from September (±0.4pp, so the 90% confidence interval includes zero) and up 6.8% year on year, the Census Bureau's advance estimate on 17 Nov showed; September's +0.8% was unrevised."
+summary: "米国勢調査局が11月17日に発表した速報値によると、2026年10月の小売・飲食サービス売上高は7482億ドルで、9月比0.2%増（誤差は±0.4ポイントで、90%信頼区間はゼロを含む）、前年同月比6.8%増だった。9月の0.8%増は改定されなかった。"
 externalUrl: "https://www.census.gov/retail/marts/www/marts_current.pdf?os"
 lang: ja
 ---
 
-US retail and food services sales were $748.2bn in October 2026, up 0.2% from September (±0.4pp, so the 90% confidence interval includes zero) and up 6.8% year on year, the Census Bureau's advance estimate on 17 Nov showed; September's +0.8% was unrevised. Motor vehicle and parts dealers fell 1.6%, so sales excluding autos rose 0.6%, and core sales excluding autos, gasoline, building materials and food services also rose 0.6%; furniture fell 2.3% and clothing 0.7%. The November advance estimate is due 16 Dec. Source: US Census Bureau, Advance Monthly Retail Trade Survey, 17 Nov 2026.
+米国勢調査局が11月17日に発表した速報値によると、2026年10月の小売・飲食サービス売上高は7482億ドルで、9月比0.2%増（誤差は±0.4ポイントで、90%信頼区間はゼロを含む）、前年同月比6.8%増だった。9月の0.8%増は改定されなかった。自動車・同部品販売が1.6%減少したため、自動車を除く売上高は0.6%増となり、自動車、ガソリン、建材、飲食サービスを除くコア売上高も0.6%増だった。家具は2.3%減、衣料品は0.7%減だった。11月の速報値は12月16日に公表される。出典は米国勢調査局「Advance Monthly Retail Trade Survey」（2026年11月17日）である。
 
-**Why it matters:** The headline +0.2% is statistically indistinguishable from zero, but ex-autos and core sales both rose 0.6% — the US consumer slowed in October without stalling, with autos doing most of the drag.
+**なぜ重要か：** 全体の0.2%増は統計的にゼロと区別できないが、自動車除きとコア売上高はいずれも0.6%増だった。10月の米国消費は失速せずに減速したにとどまり、押し下げの大半は自動車によるものである。
 
-Source: US Census Bureau · 17 Nov 2026, 08:30 ET — [original article](https://www.census.gov/retail/marts/www/marts_current.pdf?os)
-
-
-
----
-
-
-
-**美国10月零售销售仅增0.2%至7,482亿美元；剔除汽车后增0.6%**
-
-
-
-美国人口普查局11月17日公布的预估显示，2026年10月零售与餐饮销售为7,482亿美元，环比增0.2%（误差±0.4个百分点，90%置信区间包含零），同比增6.8%；9月的+0.8%未作修正。汽车及零部件经销商下降1.6%，剔除汽车后销售增0.6%，剔除汽车、汽油、建材与餐饮的核心销售同样增0.6%；家具降2.3%，服装降0.7%。11月预估将于12月16日公布。来源：美国人口普查局，2026年11月17日。
-
-
-
-标题增幅+0.2%在统计上与零无异，但剔除汽车与核心销售均增0.6%——美国消费者10月放缓但未停滞，拖累主要来自汽车。
+出典：米国勢調査局・2026年11月17日 8:30（米東部時間） — [元記事](https://www.census.gov/retail/marts/www/marts_current.pdf?os)

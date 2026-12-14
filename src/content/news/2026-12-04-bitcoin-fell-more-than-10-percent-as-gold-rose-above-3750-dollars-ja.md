@@ -1,20 +1,14 @@
 ---
-title: "Bitcoin fell more than 10% as gold rose above $3,750"
+title: "ビットコインが10%超下落、金は3750ドル台に上昇"
 date: 2026-12-04
 sector: "Markets"
-summary: "Bitcoin fell more than 10% on 3 December, hitting an intraday low of $50,862, its lowest in more than two years, after the NSA urged a faster move to post-quantum cryptography; more than $1bn in bullish bets was wiped out in four hours. Spot gold rose 2.5% to $3,755.70 an ounce, a two-week high, and silver rose 4.3% to $46.45."
+summary: "米国家安全保障局（NSA）が耐量子暗号への移行を急ぐよう促したことを受け、ビットコインは12月3日に10%超下落し、取引時間中に2年超ぶりの安値となる5万862ドルをつけた。4時間で10億ドル超の強気ポジションが一掃された。金スポット価格は2.5%上昇して1オンス3755.70ドルと2週間ぶりの高値をつけ、銀は4.3%上昇して46.45ドルとなった。"
 externalUrl: "https://www.kitco.com/news/article/2026-12-03/gold-pushes-above-3750-bitcoin-drops-11-cybersecurity-threats"
 lang: ja
 ---
 
-Bitcoin dropped more than 13% intraday to $50,862 on 3 December after the US National Security Agency urged operators of national security systems to immediately accelerate their transition to post-quantum cryptography, warning that adversaries are already collecting encrypted data to decrypt later. Kitco last quoted Bitcoin at $53,469, down more than 10% on the day, while spot gold traded at $3,755.70 an ounce, up 2.5% to a two-week high, and silver rose 4.3% to $46.45 an ounce. Cybersecurity shares rose 6.7% to 8.2%, while Coinbase fell 10% and Strategy fell 14%.
+米国家安全保障局（NSA）が国家安全保障システムの運用者に対し、耐量子暗号への移行を直ちに加速するよう促し、敵対勢力が後で解読するためにすでに暗号化データを収集していると警告したことを受け、ビットコインは12月3日、取引時間中に13%超下落して5万862ドルをつけた。Kitcoの直近の気配値は5万3469ドルで、前日比10%超の下落だった。金スポット価格は2.5%上昇して1オンス3755.70ドルと2週間ぶりの高値をつけ、銀は4.3%上昇して1オンス46.45ドルとなった。サイバーセキュリティ株は6.7%〜8.2%上昇した一方、コインベースは10%、ストラテジーは14%下落した。
 
-**Why it matters:** The agencies' own joint statement said AI advances do not pose an immediate, widespread threat to existing cryptography, yet more than $1bn of bullish crypto positioning was cleared in four hours — the liquidation, not the cryptography, was the measurable event.
+**なぜ重要か：** 当局自身の共同声明は、AIの進歩が既存の暗号にとって差し迫った広範な脅威にはならないとしていた。それでも暗号資産の強気ポジション10億ドル超が4時間で清算された。計測可能な出来事は暗号技術ではなく、この清算だった。
 
-Source: Kitco News · 3 Dec 2026 — [original article](https://www.kitco.com/news/article/2026-12-03/gold-pushes-above-3750-bitcoin-drops-11-cybersecurity-threats)
-
----
-
-**比特币单日跌逾10%，黄金升破3,750美元**
-
-12月3日，比特币一度跌至50,862美元，创两年多新低，跌幅超过13%；美国国家安全局敦促加快向后量子密码迁移，4小时内超过10亿美元的多头仓位被平仓。现货黄金上涨2.5%至每盎司3,755.70美元，创两周新高，白银上涨4.3%至46.45美元。
+出典：Kitco News・2026年12月3日 — [元記事](https://www.kitco.com/news/article/2026-12-03/gold-pushes-above-3750-bitcoin-drops-11-cybersecurity-threats)

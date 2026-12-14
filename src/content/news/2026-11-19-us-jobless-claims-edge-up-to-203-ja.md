@@ -1,30 +1,14 @@
 ---
-title: "US jobless claims edge up to 203,000 in the week ended 14 Nov, above consensus"
+title: "米新規失業保険申請件数、11月14日終了週は20万3000件に小幅増加し予想を上回る"
 date: 2026-11-19
 sector: "Macro & Policy"
-summary: "Seasonally adjusted initial claims rose 1,000 to 203,000 in the week ended 14 Nov 2026, above the Reuters-polled consensus of 197,000; the prior week was revised up to 202,000, the four-week average rose to 197,750, and continuing claims rose 70,000 to 1.763m in the week ended 7 Nov (US Department…"
+summary: "季節調整済みの新規失業保険申請件数は2026年11月14日終了週に1000件増えて20万3000件となり、ロイター調査の予想19万7000件を上回った。前週分は20万2000件に上方修正され、4週移動平均は19万7750件に上昇した。継続受給者数は11月7日終了週に7万件増えて176万3000件となった（米労働省、11月19日 東部時間8時30分発表）。"
 externalUrl: "https://www.pymnts.com/economy/2026/jobless-claims-inch-up-1000-while-labor-market-remains-stable/"
 lang: ja
 ---
 
-Seasonally adjusted initial claims rose 1,000 to 203,000 in the week ended 14 Nov 2026, above the Reuters-polled consensus of 197,000; the prior week was revised up to 202,000, the four-week average rose to 197,750, and continuing claims rose 70,000 to 1.763m in the week ended 7 Nov (US Department of Labor, released 19 Nov 08:30 ET).
+季節調整済みの新規失業保険申請件数は2026年11月14日終了週に1000件増えて20万3000件となり、ロイター調査の予想19万7000件を上回った。前週分は20万2000件に上方修正され、4週移動平均は19万7750件に上昇した。継続受給者数は11月7日終了週に7万件増えて176万3000件となった（米労働省、11月19日 東部時間8時30分発表）。
 
-**Why it matters:** Claims remain low in absolute terms but printed above consensus with continuing claims up 70,000 — a softening edge to the labour data rather than a break, and one more input for the December Fed and BOJ reads.
+**なぜ重要か：** 申請件数の水準自体は依然低いが、予想を上回り、継続受給者数も7万件増えた。雇用データの崩れではなく軟化の兆しであり、12月のFRBと日銀の判断材料がまた一つ加わった。
 
-Source: PYMNTS · 19 Nov 2026, 18:30 UTC — [original article](https://www.pymnts.com/economy/2026/jobless-claims-inch-up-1000-while-labor-market-remains-stable/)
-
-
-
----
-
-
-
-**美国上周初请失业金人数升至20.3万，高于市场预期**
-
-
-
-经季节性调整的初请失业金人数在截至2026年11月14日的一周增加1,000人至203,000人，高于路透调查一致预期的197,000人；前一周数据上修至202,000人，四周均值升至197,750人，截至11月7日一周的续请人数增加70,000人至176.3万人（美国劳工部，11月19日08:30 ET发布）。
-
-
-
-初请人数绝对水平仍低，但高于预期且续请人数增加7万人——这是劳动力数据的边际走软而非转折，也是美联储12月会议与日银判断的又一输入。
+出典：PYMNTS・2026年11月19日 18:30 UTC — [元記事](https://www.pymnts.com/economy/2026/jobless-claims-inch-up-1000-while-labor-market-remains-stable/)

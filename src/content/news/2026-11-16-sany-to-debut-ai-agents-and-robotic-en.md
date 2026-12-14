@@ -1,7 +1,7 @@
 ---
 title: "SANY to debut AI agents and robotic machinery at its largest-ever bauma CHINA showcase"
 date: 2026-11-16
-sector: "Heavy Equipment"
+sector: "Machinery & Heavy Industry"
 summary: "SANY Group announced on 16 Nov it will mark its 40th anniversary with its largest-ever exhibition at bauma CHINA 2026 (23–27 Nov, Shanghai, two venues), presenting more than 40 machines — predominantly electrified, including multiple new launches — across 9,797 sq m, configured as five integrated…"
 externalUrl: "https://english.kyodonews.net/articles/-/91632"
 lang: en

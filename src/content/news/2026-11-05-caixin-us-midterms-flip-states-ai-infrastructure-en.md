@@ -1,7 +1,7 @@
 ---
 title: "Caixin: US midterms flip states — AI infrastructure stocks fall across the board"
 date: 2026-11-05
-sector: "China / Taiwan"
+sector: "China & Taiwan"
 summary: "Democrats retook both chambers and most governorships. On 4 Nov the Dow rose 3.03% and Nasdaq 1.44%, yet data-center, semiconductor, memory and optical names fell. Nvidia −3.17%; several winners had campaigned on pausing or halting data-center builds — a pledge stage, not enacted law."
 externalUrl: "https://companies.caixin.com/2026-11-05/102501154.html"
 lang: en

@@ -1,7 +1,7 @@
 ---
 title: "Sekisui House operating profit rose 19.0% to JPY 251.0 billion"
 date: 2026-12-11
-sector: "Construction"
+sector: "Machinery & Heavy Industry"
 summary: "Sekisui House's nine-month operating profit rose 19.0% to JPY 251.0 billion on sales up 1.8% to JPY 2.99 trillion, lifting its operating margin to 8.4% from 7.2%. Urban redevelopment profit rose to JPY 28.3 billion from JPY 6.7 billion, and full-year guidance was left unchanged at JPY 350 billion of operating profit."
 externalUrl: "https://tokyobrief.com/articles/sekisui-house-nine-month-profit-redevelopment-us-homebuilding"
 lang: en

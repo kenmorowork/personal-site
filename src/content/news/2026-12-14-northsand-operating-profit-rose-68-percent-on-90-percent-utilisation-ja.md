@@ -1,20 +1,14 @@
 ---
-title: "Northsand's operating profit rose 68.0% on 90%-plus consultant utilisation"
+title: "ノースサンド、コンサルタント稼働率90%超で営業利益68.0%増"
 date: 2026-12-14
-sector: "Services"
-summary: "Northsand (446A) reported nine months to October 2026 revenue of JPY 29,291 million, up 59.5%, operating profit of JPY 6,241 million, up 68.0%, and net profit of JPY 4,626 million, up 79.1%, as consultant headcount grew and utilisation stayed above 90%."
+sector: "Consumer & Services"
+summary: "ノースサンド（446A）の2026年10月までの9カ月間は、売上高が59.5%増の292億9100万円、営業利益が68.0%増の62億4100万円、純利益が79.1%増の46億2600万円だった。コンサルタントの人数が増え、稼働率は90%超を維持した。"
 externalUrl: "https://minkabu.jp/news/4683941"
 lang: ja
 ---
 
-The full-year forecast for the year to January 2027 was left unchanged at revenue of JPY 40,560 million, up 54.9%, operating profit of JPY 9,207 million, up 66.0%, and net profit of JPY 6,823 million, up 68.6%. The shares hit a year-to-date high on 14 December after the results, which were released after the close on 11 December.
+2027年1月期の通期予想は据え置き、売上高は54.9%増の405億6000万円、営業利益は66.0%増の92億700万円、純利益は68.6%増の68億2300万円とした。決算は12月11日の取引終了後に発表され、株価は12月14日に年初来高値を付けた。
 
-**Why it matters:** Growth here is headcount times utilisation, and both are already near their practical ceiling at the same time.
+**なぜ重要か：** ここでの成長は人数と稼働率の掛け算であり、その両方が同時に実質的な上限近くに達している。
 
-Source: Minkabu / Fisco · 14 Dec 2026 — [original article](https://minkabu.jp/news/4683941)
-
----
-
-**Northsand营业利润增长68.0%，顾问利用率保持在90%以上**
-
-Northsand（446A）截至10月的九个月销售额为292.91亿日元，同比增长59.5%；营业利润为62.41亿日元，增长68.0%；净利润为46.26亿日元，增长79.1%。顾问人数增加，利用率保持在90%以上。
+出典：みんかぶ／フィスコ・2026年12月14日 — [元記事](https://minkabu.jp/news/4683941)

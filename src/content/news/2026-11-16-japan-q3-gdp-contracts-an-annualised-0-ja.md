@@ -1,30 +1,14 @@
 ---
-title: "Japan Q3 GDP contracts an annualised 0.1% against a +0.3% forecast — capex rises 1.6% on AI and labour-saving investment"
+title: "日本の7〜9月期GDPは年率0.1%減、予想の0.3%増を下回る――設備投資はAI・省力化投資で1.6%増"
 date: 2026-11-16
 sector: "Macro & Policy"
-summary: "Preliminary real GDP for July–September was flat quarter on quarter (−0.02%) and −0.1% annualised, below the QUICK median forecast of +0.2% annualised and the first contraction in four quarters (Q2 revised up to +1.7% annualised)."
+summary: "7〜9月期の実質GDP速報値は前期比横ばい（−0.02%）、年率換算で0.1%減となり、QUICKの市場予想中央値（年率0.2%増）を下回って4四半期ぶりのマイナス成長となった（4〜6月期は年率1.7%増に上方修正）。"
 externalUrl: "https://asia.nikkei.com/economy/japan-s-q3-gdp-drops-an-annualized-0.1-below-market-expectations"
 lang: ja
 ---
 
-Preliminary real GDP for July–September was flat quarter on quarter (−0.02%) and −0.1% annualised, below the QUICK median forecast of +0.2% annualised and the first contraction in four quarters (Q2 revised up to +1.7% annualised). Private consumption fell 0.3% q/q and net exports subtracted 0.6 point, but capital expenditure rose 1.6% q/q, ahead of the +1.5% forecast; the GDP deflator rose 2.4% y/y. The second preliminary estimate is due 8 December.
+7〜9月期の実質GDP速報値は前期比横ばい（−0.02%）、年率換算で0.1%減となり、QUICKの市場予想中央値（年率0.2%増）を下回って4四半期ぶりのマイナス成長となった（4〜6月期は年率1.7%増に上方修正）。個人消費は前期比0.3%減、純輸出は0.6ポイントの押し下げ要因となったが、設備投資は前期比1.6%増と予想の1.5%増を上回った。GDPデフレーターは前年比2.4%上昇した。2次速報は12月8日に公表される。
 
-**Why it matters:** The miss was consumption and trade, not capex: AI and labour-saving investment holding up keeps the domestic equipment read-through intact into the 8 Dec revision.
+**なぜ重要か：** 下振れの要因は消費と貿易であり、設備投資ではない。AI投資と省力化投資が底堅いことで、12月8日の改定値に向けて国内装置関連への波及という見方は崩れていない。
 
-Source: Nikkei Asia / Cabinet Office · 16 Nov 2026, 08:50 JST — [original article](https://asia.nikkei.com/economy/japan-s-q3-gdp-drops-an-annualized-0.1-below-market-expectations)
-
-
-
----
-
-
-
-**日本三季度GDP年化下降0.1%，低于预期的增长0.3%；设备投资增长1.6%**
-
-
-
-日本内阁府公布的7–9月实际GDP初值环比基本持平（−0.02%），年化为−0.1%，低于QUICK调查中值预期的年化+0.2%，为四个季度以来首次收缩（二季度上修为年化+1.7%）。个人消费环比下降0.3%，外需拖累0.6个百分点；但设备投资环比增长1.6%，高于预期的+1.5%，AI与省力化投资形成支撑。第二次初值将于12月8日公布。
-
-
-
-不及预期来自消费与外需而非设备投资：AI与省力化投资的韧性使国内设备链逻辑在12月8日二值公布前依然成立。
+出典：Nikkei Asia／内閣府・2026年11月16日 8:50（日本時間） — [元記事](https://asia.nikkei.com/economy/japan-s-q3-gdp-drops-an-annualized-0.1-below-market-expectations)

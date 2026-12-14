@@ -1,20 +1,14 @@
 ---
-title: "The Fed is expected to raise rates to 4.00–4.25% on 9 December"
+title: "FRB、12月9日に政策金利を4.00〜4.25%へ引き上げる見通し"
 date: 2026-12-09
 sector: "Macro & Policy"
-summary: "The Federal Reserve is widely expected to raise its target range by 25 basis points to 4.00–4.25% on 9 December, with futures putting the move at 94.9%. The PCE price index rose 3.8% year on year in October and core PCE rose 3.3%."
+summary: "FRBは12月9日に誘導目標レンジを25ベーシスポイント引き上げて4.00〜4.25%とすることが広く予想されており、先物市場が織り込む確率は94.9%である。10月のPCE価格指数は前年同月比3.8%上昇し、コアPCEは3.3%上昇した。"
 externalUrl: "https://www.fxstreet.com/analysis/fed-preview-three-things-to-watch-beyond-the-rate-decision-202612080536"
 lang: ja
 ---
 
-The FOMC meets on 8–9 December and is expected to lift the federal funds target range from 3.75–4.00% to 4.00–4.25%, its second increase since September. Futures pricing put a quarter-point hike at 94.9% and a half-point at 5.1%. The PCE price index rose 3.8% year on year in October, core PCE rose 3.3%, November payrolls fell by 6,000 and unemployment was 4.0%. A new dot plot and Chair Kevin Warsh's press conference follow the decision, and futures assign about 67% to another quarter-point hike in January.
+FOMCは12月8〜9日に開かれ、フェデラルファンド金利の誘導目標レンジを3.75〜4.00%から4.00〜4.25%へ引き上げる見通しである。9月以来2回目の利上げとなる。先物市場の織り込みは、0.25%の利上げが94.9%、0.5%の利上げが5.1%である。10月のPCE価格指数は前年同月比3.8%上昇し、コアPCEは3.3%上昇した。11月の非農業部門雇用者数は6000人減少し、失業率は4.0%だった。決定の後には新たなドットチャートとケビン・ウォーシュ議長の記者会見が控えており、先物市場は1月の追加0.25%利上げに約67%の確率を織り込んでいる。
 
-**Why it matters:** The decision itself is priced in, so the January signal, the dissents and the new dot plot carry the information for markets, including the yen and the Bank of Japan meeting on 17–18 December.
+**なぜ重要か：** 決定そのものは織り込み済みであり、市場にとって情報となるのは1月に向けたシグナル、反対票、新たなドットチャートである。円や12月17〜18日の日銀金融政策決定会合も、それに左右される。
 
-Source: FXStreet / ETF.net · 8 Dec 2026 — [original article](https://www.fxstreet.com/analysis/fed-preview-three-things-to-watch-beyond-the-rate-decision-202612080536)
-
----
-
-**美联储预计12月9日加息至4.00–4.25%**
-
-市场普遍预计美联储将在12月9日将目标利率区间上调25个基点至4.00–4.25%，期货市场给出的概率为94.9%。10月PCE物价同比上涨3.8%，核心PCE上涨3.3%。
+出典：FXStreet／ETF.net・2026年12月8日 — [元記事](https://www.fxstreet.com/analysis/fed-preview-three-things-to-watch-beyond-the-rate-decision-202612080536)

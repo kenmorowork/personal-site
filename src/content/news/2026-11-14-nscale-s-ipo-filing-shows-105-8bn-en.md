@@ -1,7 +1,7 @@
 ---
 title: "Nscale's IPO filing shows $105.8bn of take-or-pay contracts — against only about 50,000 GPUs actually operating"
 date: 2026-11-14
-sector: "AIDC / Neocloud"
+sector: "AI & Data Centres"
 summary: "UK AI cloud builder Nscale's IPO filing, summarised in Sina Finance's WhiteLine Daily (14 Nov 2026), shows about 50,000 GPUs operating — double the roughly 25,000 at end-August — against operating-plus-contracted capacity of about 461,000 GPUs (about 1.37GW), with take-or-pay contracts totalling…"
 externalUrl: "https://www.sohu.com/a/1101609232_122014422"
 lang: en

@@ -1,7 +1,7 @@
 ---
 title: "ANYCOLOR raised its operating profit forecast to JPY 23 billion"
 date: 2026-12-10
-sector: "Services"
+sector: "Consumer & Services"
 summary: "ANYCOLOR (5032) reported half-year sales of JPY 32,676 million, up 24.1% year on year, and operating profit of JPY 12,689 million, up 14.6%. It raised its full-year operating profit forecast to JPY 23,000 million from a JPY 18,000-20,000 million range and lifted the dividend forecast to JPY 80 from JPY 62."
 externalUrl: "https://japandisclosurewatch.substack.com/p/three-japanese-stocks-to-watch-a-522"
 lang: en

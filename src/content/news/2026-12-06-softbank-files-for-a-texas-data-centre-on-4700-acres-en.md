@@ -1,7 +1,7 @@
 ---
 title: "SoftBank files for a Texas data centre on 4,700 acres"
 date: 2026-12-06
-sector: "AI data centres"
+sector: "AI & Data Centres"
 summary: "SoftBank has filed a Texas air permit for the Southridge Data Center on about 4,700 acres it acquired in June at a former Alcoa smelter site near Rockdale. The land appears to include a planned 1.2 GW natural gas plant that could start in 2028, and no formal announcement has been made."
 externalUrl: "https://www.datacenterdynamics.com/en/news/softbank-looks-to-develop-data-center-campus-outside-rockdale-texas/"
 lang: en

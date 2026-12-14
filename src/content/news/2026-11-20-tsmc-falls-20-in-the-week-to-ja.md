@@ -1,30 +1,14 @@
 ---
-title: "TSMC falls 20% in the week to 20 Nov as Nvidia jitters and new US China chip curbs hit; China was 5% of Q3 revenue, October revenue a record NT$586.89bn, up 59.7%"
+title: "TSMC株、エヌビディア不安と米国の新たな対中半導体規制で11月20日までの週に20%下落　中国は第3四半期売上高の5%、10月売上高は過去最高の5868億9000万台湾ドル（59.7%増）"
 date: 2026-11-20
 sector: "Semiconductors"
-summary: "TIKR notes TSMC reportedly paused some China shipments on 19 November while applying for US licences. Nvidia was reportedly 19% of TSMC's 2025 revenue, and TSMC already assumes no China data-centre compute revenue in its Q4 guidance (TIKR, week ended 20 Nov 2026)."
+summary: "TIKRによると、TSMCは米国の許可を申請する間、11月19日に中国向けの一部出荷を停止したと報じられている。エヌビディアはTSMCの2025年売上高の19%を占めたとされ、TSMCは第4四半期のガイダンスで中国データセンター向け演算の売上をすでに見込んでいない（TIKR、2026年11月20日終了週）。"
 externalUrl: "https://www.tikr.com/blog/tsmc-sinks-20-in-a-week-on-nvidia-jitters-and-new-us-chip-curbs-on-china-time-to-buy"
 lang: ja
 ---
 
-TIKR notes TSMC reportedly paused some China shipments on 19 November while applying for US licences. Nvidia was reportedly 19% of TSMC's 2025 revenue, and TSMC already assumes no China data-centre compute revenue in its Q4 guidance (TIKR, week ended 20 Nov 2026).
+TIKRによると、TSMCは米国の許可を申請する間、11月19日に中国向けの一部出荷を停止したと報じられている。エヌビディアはTSMCの2025年売上高の19%を占めたとされ、TSMCは第4四半期のガイダンスで中国データセンター向け演算の売上をすでに見込んでいない（TIKR、2026年11月20日終了週）。
 
-**Why it matters:** China at only 5% of Q3 revenue limits the direct hit from the new curbs, but with Nvidia at a reported 19% of 2025 revenue the share price is trading on the bellwether's volatility; October's record NT$586.89bn revenue, up 59.7%, is the counterweight.
+**なぜ重要か：** 第3四半期の売上高に占める中国の比率がわずか5%のため、新規制による直接の打撃は限られる。だが、2025年売上高の19%を占めたとされるエヌビディアの値動きに株価が左右されている。10月の過去最高売上高5868億9000万台湾ドル（59.7%増）が下支え材料である。
 
-Source: TIKR · week ended 20 Nov 2026 — [original article](https://www.tikr.com/blog/tsmc-sinks-20-in-a-week-on-nvidia-jitters-and-new-us-chip-curbs-on-china-time-to-buy)
-
-
-
----
-
-
-
-**台积电截至11月20日当周下跌20%，受英伟达波动与美国对华新芯片限制影响；中国占三季度营收5%，10月营收创纪录达5,868.9亿新台币、同比增长59.7%**
-
-
-
-TIKR指出，台积电据报于11月19日暂停了部分对华出货，同时申请美国出口许可。英伟达据报占台积电2025年营收的19%，且台积电在第四季度指引中已假设中国数据中心计算收入为零（TIKR，截至2026年11月20日当周）。
-
-
-
-中国仅占三季度营收5%，新限制的直接冲击有限；但英伟达据报占2025年营收19%，股价正随龙头波动交易。10月营收创纪录的5,868.9亿新台币、同比增长59.7%，是另一侧的砝码。
+出典：TIKR（2026年11月20日終了週） — [元記事](https://www.tikr.com/blog/tsmc-sinks-20-in-a-week-on-nvidia-jitters-and-new-us-chip-curbs-on-china-time-to-buy)

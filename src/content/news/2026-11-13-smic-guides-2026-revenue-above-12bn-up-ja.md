@@ -1,30 +1,14 @@
 ---
-title: "SMIC guides 2026 revenue above $12bn, up nearly 30% y/y — and warns global equipment delivery lead times are stretching"
+title: "SMIC、2026年売上高は120億ドル超と前年比30%近い増収を予想　世界的な装置納期の長期化に警鐘"
 date: 2026-11-13
-sector: "China / Taiwan"
-summary: "Co-CEO Zhao Haijun said on 13 Nov that this year's expansion plan is unaffected, but uncertain delivery timing on some equipment could disturb full-year 2027 capex execution (CLS, 13 Nov 2026)."
+sector: "China & Taiwan"
+summary: "趙海軍共同CEOは11月13日、今年の拡張計画に影響はないが、一部の装置の納入時期が不透明なため、2027年通年の設備投資の執行が乱れる可能性があると述べた（財聯社、2026年11月13日）。"
 externalUrl: "http://finance.sina.com.cn/stock/t/2026-11-13/doc-iniypzqm3696980.shtml"
 lang: ja
 ---
 
-Co-CEO Zhao Haijun said on 13 Nov that this year's expansion plan is unaffected, but uncertain delivery timing on some equipment could disturb full-year 2027 capex execution (CLS, 13 Nov 2026).
+趙海軍共同CEOは11月13日、今年の拡張計画に影響はないが、一部の装置の納入時期が不透明なため、2027年通年の設備投資の執行が乱れる可能性があると述べた（財聯社、2026年11月13日）。
 
-**Why it matters:** The revenue guide confirms the China-foundry demand leg, while the lead-time warning is a direct read-across to equipment makers' 2027 delivery schedules.
+**なぜ重要か：** 売上高見通しは中国ファウンドリー需要の柱を裏付け、納期への警告は装置メーカーの2027年の納入スケジュールに直接波及する。
 
-Source: CLS (财联社) via Sina Finance · 13 Nov 2026 — [original article](http://finance.sina.com.cn/stock/t/2026-11-13/doc-iniypzqm3696980.shtml)
-
-
-
----
-
-
-
-**中芯国际预计2026年收入超过120亿美元、同比增长近三成——同时警告全球设备交付周期拉长**
-
-
-
-联合CEO赵海军11月13日表示，今年扩产规划落地不受影响，但部分设备交付时间仍存不确定性，可能对明年全年资本开支执行带来扰动（财联社，2026年11月13日）。
-
-
-
-收入指引确认了中国代工的需求一侧，而交付周期拉长的警告则直接映射到设备厂商2027年的交付排期。
+出典：財聯社（新浪財経経由）（2026年11月13日） — [元記事](http://finance.sina.com.cn/stock/t/2026-11-13/doc-iniypzqm3696980.shtml)

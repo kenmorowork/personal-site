@@ -1,20 +1,14 @@
 ---
-title: "Nasdaq-100 futures rise 2.38% into the Black Friday half session as US markets close early at 1 p.m. ET"
+title: "ナスダック100先物、ブラックフライデーの短縮取引を前に2.38%高――米株式市場は東部時間午後1時に早仕舞い"
 date: 2026-11-27
 sector: "Markets"
-summary: "US stock futures rose ahead of a shortened Black Friday session, with Nasdaq-100 futures up 2.38%, S&P 500 futures up 1.74% and Dow futures up 1.30% at 05:41 ET. Stocks close at 1 p.m. ET and bonds at 2 p.m. ET, while Brent crude rose 0.72% to $97.27 a barrel and WTI rose 2.60% to $85.80."
+summary: "短縮取引となるブラックフライデーを前に米株価指数先物は上昇し、東部時間5:41時点でナスダック100先物は2.38%高、S&P500先物は1.74%高、ダウ先物は1.30%高だった。株式市場は東部時間午後1時、債券市場は午後2時に取引を終える。北海ブレント原油は0.72%高の1バレル97.27ドル、WTIは2.60%高の85.80ドルだった。"
 externalUrl: "https://www.tipranks.com/news/stock-market-today-nov-27-markets-reopen-for-shortened-black-friday-trading"
 lang: ja
 ---
 
-US stock futures rose ahead of a shortened Black Friday session, with Nasdaq-100 futures up 2.38%, S&P 500 futures up 1.74% and Dow futures up 1.30% at 05:41 ET. Stocks close at 1 p.m. ET and bonds at 2 p.m. ET, while Brent crude rose 0.72% to $97.27 a barrel and WTI rose 2.60% to $85.80.
+短縮取引となるブラックフライデーを前に米株価指数先物は上昇し、東部時間5:41時点でナスダック100先物は2.38%高、S&P500先物は1.74%高、ダウ先物は1.30%高だった。株式市場は東部時間午後1時、債券市場は午後2時に取引を終える。北海ブレント原油は0.72%高の1バレル97.27ドル、WTIは2.60%高の85.80ドルだった。
 
-**Why it matters:** The futures gains were printed in holiday-thin trade, in a session lasting three and a half hours against a normal six and a half.
+**なぜ重要か：** 先物の上昇は、通常の6時間半に対して3時間半しかない取引時間の、休日で薄商いの中で付いたものである。
 
-Source: TipRanks · 27 Nov 2026 — [original article](https://www.tipranks.com/news/stock-market-today-nov-27-markets-reopen-for-shortened-black-friday-trading)
-
----
-
-**纳斯达克100期货在黑色星期五半日交易前上涨2.38%，美股将于下午1点提前收盘**
-
-美国股指期货在黑色星期五短缩交易时段前上涨，截至东部时间05:41，纳斯达克100期货上涨2.38%，标普500期货上涨1.74%，道指期货上涨1.30%。股票市场将于下午1点收盘，债券市场于下午2点收盘，布伦特原油上涨0.72%至每桶97.27美元，WTI原油上涨2.60%至85.80美元。
+出典：TipRanks・2026年11月27日 — [元記事](https://www.tipranks.com/news/stock-market-today-nov-27-markets-reopen-for-shortened-black-friday-trading)

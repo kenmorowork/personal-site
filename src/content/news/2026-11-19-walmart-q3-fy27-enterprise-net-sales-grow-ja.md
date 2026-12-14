@@ -1,30 +1,14 @@
 ---
-title: "Walmart Q3 FY27: enterprise net sales grow 4.4% in constant currency, above the 3.0-3.75% guide, as US eCommerce rises 23%"
+title: "ウォルマート第3四半期（27年1月期）、全社純売上高は為替一定ベースで4.4%増と会社予想3.0〜3.75%を上回る　米国ECは23%増"
 date: 2026-11-19
 sector: "Macro & Policy"
-summary: "Walmart US comparable sales rose 2.9% excluding fuel, US eCommerce grew 23% with marketplace sales up nearly 50%, and Walmart Connect advertising grew 36% excluding VIZIO and Vibe (Walmart release, 19 Nov)."
+summary: "ウォルマートUSの既存店売上高は燃料を除き2.9%増、米国のEC売上高は23%増で、マーケットプレイス売上は50%近く伸びた。広告事業のウォルマート・コネクトはVIZIOとVibeを除いて36%増だった（ウォルマート発表、11月19日）。"
 externalUrl: "https://corporate.walmart.com/news/2026/11/walmart-releases-q3-fy27-earnings"
 lang: ja
 ---
 
-Walmart US comparable sales rose 2.9% excluding fuel, US eCommerce grew 23% with marketplace sales up nearly 50%, and Walmart Connect advertising grew 36% excluding VIZIO and Vibe (Walmart release, 19 Nov). Operating cash flow was $29.4bn and free cash flow $6.8bn; the shares were up 0.90% premarket at $128.50 (Finnhub, 07:08 ET).
+ウォルマートUSの既存店売上高は燃料を除き2.9%増、米国のEC売上高は23%増で、マーケットプレイス売上は50%近く伸びた。広告事業のウォルマート・コネクトはVIZIOとVibeを除いて36%増だった（ウォルマート発表、11月19日）。営業キャッシュフローは294億ドル、フリーキャッシュフローは68億ドルだった。株価はプレマーケットで0.90%高の128.50ドルだった（Finnhub、米東部時間7時08分）。
 
-**Why it matters:** A constant-currency sales beat against the guide, with eCommerce up 23% and advertising compounding, is a clean read on the US consumer heading into the holiday quarter.
+**なぜ重要か：** 為替一定ベースで会社予想を上回る売上高に加え、ECが23%伸び、広告も複利的に拡大している。年末商戦の四半期を前に、米国消費者の動向を明快に示す内容である。
 
-Source: Walmart · 19 Nov 2026 — [original article](https://corporate.walmart.com/news/2026/11/walmart-releases-q3-fy27-earnings)
-
-
-
----
-
-
-
-**沃尔玛FY27第三季度：企业净销售额按固定汇率增长4.4%，高于3.0-3.75%的指引，美国电商增长23%**
-
-
-
-沃尔玛美国同店销售额（不含燃油）增长2.9%，美国电商增长23%、市场平台销售增长近50%，Walmart Connect广告（不含VIZIO与Vibe）增长36%（沃尔玛公告，11月19日）。经营现金流为294亿美元、自由现金流68亿美元；股价盘前上涨0.90%至128.50美元（Finnhub，07:08 ET）。
-
-
-
-固定汇率销售额高于指引、电商增长23%、广告业务持续累积，为假日季度前的美国消费提供了一个清晰的观察样本。
+出典：ウォルマート（2026年11月19日） — [元記事](https://corporate.walmart.com/news/2026/11/walmart-releases-q3-fy27-earnings)

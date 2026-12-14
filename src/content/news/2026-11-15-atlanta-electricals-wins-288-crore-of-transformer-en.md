@@ -1,7 +1,7 @@
 ---
 title: "Atlanta Electricals wins ₹288 crore of transformer orders — order book climbs to a record ₹2,787 crore"
 date: 2026-11-15
-sector: "Power & Optics"
+sector: "Power & Energy"
 summary: "Atlanta Electricals has secured five new power-transformer orders worth ₹288 crore from Karnataka Power Transmission Corporation (KPTCL) and an independent power producer executing NTPC-linked projects, all for delivery within 12 months (India Renewable Energy News, 15 Nov 2026)."
 externalUrl: "https://indiarenews.in/blog/read/atlanta-electricals-bags-rs-288-crore-in-transformer-orders-from-kptcl-and-ntpc-associated-project"
 lang: en

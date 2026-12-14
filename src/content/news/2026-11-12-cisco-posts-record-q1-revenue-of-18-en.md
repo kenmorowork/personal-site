@@ -1,7 +1,7 @@
 ---
 title: "Cisco posts record Q1 revenue of $18.5bn, +24% y/y — FY27 guide raised to $74.8–75.8bn and hyperscaler AI revenue seen at about $9bn"
 date: 2026-11-12
-sector: "AIDC / Neocloud"
+sector: "AI & Data Centres"
 summary: "Cisco's Q1 FY27 (quarter ended 24 Oct 2026, reported 12 Nov) revenue was a record $18.5bn, +24% y/y — its strongest growth in over 15 years — with GAAP EPS of $1.14 (+58%) and non-GAAP EPS of $1.40 (+40%) (Cisco Newsroom, 12 Nov)."
 externalUrl: "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m11/cisco-reports-first-quarter-earnings.html"
 lang: en

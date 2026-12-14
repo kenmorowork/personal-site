@@ -1,20 +1,14 @@
 ---
-title: "China's RatingDog manufacturing PMI eases to 51.6 in November, above the official 49.4"
+title: "中国のRatingDog製造業PMI、11月は51.6に低下　公式統計の49.4は上回る"
 date: 2026-12-01
-sector: "China / Taiwan"
-summary: "The RatingDog China General Manufacturing PMI fell to 51.6 in November from 52.0 in October, its slowest expansion in three months but above the 51.5 Reuters poll forecast. Employment fell for the first time since May, while the official NBS survey stayed in contraction at 49.4."
+sector: "China & Taiwan"
+summary: "RatingDog中国製造業PMIは11月に51.6となり、10月の52.0から低下した。拡大ペースは3カ月ぶりの低さだが、ロイター調査の予想51.5は上回った。雇用は5月以来初めて減少し、国家統計局（NBS）の公式統計は49.4と縮小圏にとどまった。"
 externalUrl: "https://www.reuters.com/world/china/china-factory-activity-expands-slowest-pace-3-months-private-pmi-shows-2026-12-01/"
 lang: ja
 ---
 
-The RatingDog China General Manufacturing PMI fell to 51.6 in November from 52.0 in October, its slowest expansion in three months but above the 51.5 Reuters poll forecast. New orders grew at the weakest pace in three months, export orders at the slowest in four months, and manufacturers cut selling prices at the sharpest rate since July 2025.
+RatingDog中国製造業PMIは11月に51.6となり、10月の52.0から低下した。拡大ペースは3カ月ぶりの低さだが、ロイター調査の予想51.5は上回った。新規受注の伸びは3カ月で最も弱く、輸出受注は4カ月で最も鈍く、製造業者は2025年7月以来最も大幅に販売価格を引き下げた。
 
-**Why it matters:** The private survey completes November's split picture for China — expansion in the private gauge against contraction at 49.4 in the official survey released a day earlier.
+**なぜ重要か：** この民間調査で、11月の中国の景況感が割れていることがはっきりした。民間指標は拡大を示す一方、前日に発表された公式統計は49.4と縮小を示している。
 
-Source: S&P Global / RatingDog via Reuters · 1 Dec 2026 — [original article](https://www.reuters.com/world/china/china-factory-activity-expands-slowest-pace-3-months-private-pmi-shows-2026-12-01/)
-
----
-
-**中国11月RatingDog制造业PMI降至51.6，高于官方的49.4**
-
-中国RatingDog制造业PMI在11月降至51.6，低于10月的52.0，为三个月来最慢的扩张速度，但高于路透调查预期的51.5。新订单增速为三个月来最弱，就业人数自5月以来首次下降。与前一天公布的官方PMI 49.4形成对比，民间调查显示制造业仍在扩张。
+出典：S&Pグローバル／RatingDog（ロイター経由）、2026年12月1日 — [元記事](https://www.reuters.com/world/china/china-factory-activity-expands-slowest-pace-3-months-private-pmi-shows-2026-12-01/)

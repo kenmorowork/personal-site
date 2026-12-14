@@ -1,20 +1,14 @@
 ---
-title: "Makino doubles large five-axis machine output at a ¥21 billion plant"
+title: "牧野フライス製作所、210億円の新拠点で大型5軸加工機の生産を倍増"
 date: 2026-12-07
-sector: "Machinery"
-summary: "Makino Milling Machine (6135) has deployed a ¥21 billion ($138 million) assembly site in Fujiyoshida, Yamanashi Prefecture, doubling monthly production of large multi-axis milling machines. The facility halved assembly lead times, against an order backlog of ¥142 billion from semiconductor tooling and aerospace demand."
+sector: "Machinery & Heavy Industry"
+summary: "牧野フライス製作所（6135）は、山梨県富士吉田市に210億円（1億3800万ドル）の組立拠点を立ち上げ、大型多軸フライス盤の月産台数を倍増させた。同施設により組立リードタイムは半減した。受注残は、半導体製造用の金型・治工具と航空宇宙向けの需要を背景に1420億円にのぼる。"
 externalUrl: "https://eastasiabrief.com/analysis/makino-doubles-large-five-axis-machine-output-21-billion-2085"
 lang: ja
 ---
 
-Makino Milling Machine concluded its private technology review on 4 December 2026, aligning five-axis machine tool production with tightening delivery schedules for semiconductor tooling and aerospace components. The Tokyo-based builder deployed a ¥21 billion ($138 million) assembly site in Fujiyoshida, Yamanashi Prefecture, to double monthly production of large multi-axis milling machines. The facility halved assembly lead times, speeding deliveries against an order backlog of ¥142 billion.
+牧野フライス製作所は2026年12月4日に非公開の技術レビューを終え、半導体製造用の金型・治工具と航空宇宙部品の納期がひっ迫するなか、5軸工作機械の生産体制をそれに合わせた。東京に本社を置く同社は、山梨県富士吉田市に210億円（1億3800万ドル）の組立拠点を立ち上げ、大型多軸フライス盤の月産台数を倍増させる。同施設により組立リードタイムは半減し、1420億円の受注残に対する納入が早まった。
 
-**Why it matters:** With orders already at record levels, output and lead times — not demand — are Makino's constraint, and the Fujiyoshida site is aimed directly at that constraint.
+**なぜ重要か：** 受注はすでに過去最高水準にあり、牧野フライス製作所の制約は需要ではなく生産量とリードタイムである。富士吉田の拠点はまさにその制約を狙ったものだ。
 
-Source: East Asia Brief · 6 Dec 2026 — [original article](https://eastasiabrief.com/analysis/makino-doubles-large-five-axis-machine-output-21-billion-2085)
-
----
-
-**牧野フライス在210亿日元工厂将大型五轴机床产量翻倍**
-
-牧野フライス製作所于12月4日结束内部技术评审，围绕半导体工装和航空航天零部件收紧的交期调整五轴机床生产。公司在山梨县富士吉田市投入210亿日元（约1.38亿美元）的组装基地，将大型多轴铣床的月产量提高一倍，组装周期缩短一半，其背景是1420亿日元的在手订单。
+出典：East Asia Brief・2026年12月6日 — [元記事](https://eastasiabrief.com/analysis/makino-doubles-large-five-axis-machine-output-21-billion-2085)

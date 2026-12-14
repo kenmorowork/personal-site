@@ -1,20 +1,14 @@
 ---
-title: "Euro area inflation eases to 3.7% in November as core falls to 2.4%"
+title: "ユーロ圏の11月インフレ率は3.7%に鈍化、コアは2.4%に低下"
 date: 2026-12-01
 sector: "Macro & Policy"
-summary: "Eurostat's flash estimate put euro area inflation at 3.7% year on year in November, below the 3.9% consensus and October's 4.0%. Core inflation eased to 2.4%, energy inflation slowed to 18.1%, and Italy stayed highest among large economies at 5.6%."
+summary: "ユーロスタットの速報値によると、11月のユーロ圏インフレ率は前年比3.7%で、市場予想の3.9%と10月の4.0%を下回った。コアインフレ率は2.4%に鈍化し、エネルギーのインフレ率は18.1%に減速し、主要国ではイタリアが5.6%で引き続き最も高かった。"
 externalUrl: "https://investinglive.com/news/eurozone-november-preliminary-cpi-3-7-vs-3-9-y-y-expected/"
 lang: ja
 ---
 
-Euro area annual inflation is expected to be 3.7% in November, down from 4.0% in October, according to Eurostat's flash estimate, below the 3.9% consensus. Prices fell 0.6% on the month. Core inflation eased to 2.4% from 2.6%, energy inflation slowed to 18.1% from 21.0%, and services inflation eased to 3.1% from 3.3%. Germany printed 2.7%, France 3.2%, Spain 4.1% and Italy 5.6%. The full release is due on 17 December.
+ユーロスタットの速報値によると、11月のユーロ圏の前年比インフレ率は3.7%となる見込みで、10月の4.0%から低下し、市場予想の3.9%を下回った。物価は前月比で0.6%下落した。コアインフレ率は2.6%から2.4%に、エネルギーのインフレ率は21.0%から18.1%に、サービスのインフレ率は3.3%から3.1%にそれぞれ鈍化した。国別ではドイツが2.7%、フランスが3.2%、スペインが4.1%、イタリアが5.6%だった。確報は12月17日に発表される。
 
-**Why it matters:** A downside surprise in both headline and core inflation changes the starting point for the ECB's December meeting, even with energy inflation still at 18.1%.
+**なぜ重要か：** 総合とコアの両方が予想を下回ったことで、エネルギーのインフレ率がなお18.1%にあるとはいえ、欧州中央銀行（ECB）の12月会合の出発点が変わる。
 
-Source: Eurostat flash estimate via InvestingLive · 1 Dec 2026 — [original article](https://investinglive.com/news/eurozone-november-preliminary-cpi-3-7-vs-3-9-y-y-expected/)
-
----
-
-**欧元区11月通胀降至3.7%，核心通胀降至2.4%**
-
-欧盟统计局的初步估计显示，欧元区11月通胀同比为3.7%，低于市场预期的3.9%和10月的4.0%，环比下降0.6%。核心通胀从2.6%降至2.4%，能源通胀从21.0%降至18.1%，服务通胀降至3.1%。德国为2.7%，法国为3.2%，西班牙为4.1%，意大利为5.6%。完整数据将于12月17日公布。
+出典：ユーロスタット速報値（InvestingLive経由）・2026年12月1日 — [元記事](https://investinglive.com/news/eurozone-november-preliminary-cpi-3-7-vs-3-9-y-y-expected/)

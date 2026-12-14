@@ -1,20 +1,14 @@
 ---
-title: "Oil tumbled to a four-month low on Iran de-escalation hopes"
+title: "原油、イラン情勢の緊張緩和期待で4カ月ぶり安値に急落"
 date: 2026-12-12
-sector: "Energy"
-summary: "WTI crude fell 5.9% to $77.05 a barrel on 11 December 2026, after touching $75.68, its weakest level since 6 August, and Brent fell 5.0% to $85.27. The House approved a resolution by 213 to 208 seeking to halt US military operations against Iran without congressional authorisation, while the IEA cut its 2027 global oil supply outlook by 1.3 million barrels a day to 106.9 million barrels a day."
+sector: "Power & Energy"
+summary: "WTI原油は2026年12月11日、5.9%安の1バレル77.05ドルとなった。一時は8月6日以来の安値となる75.68ドルをつけた。ブレントは5.0%安の85.27ドルだった。米下院は、議会の承認がないイランへの米軍事作戦の停止を求める決議を213対208で可決し、IEAは2027年の世界の石油供給見通しを日量130万バレル下方修正して日量1億690万バレルとした。"
 externalUrl: "https://www.tradingview.com/news/seekingalpha:553e87557094b:0-oil-tumbles-to-a-four-month-low-on-iran-de-escalation-hopes/"
 lang: ja
 ---
 
-WTI touched $75.68 and Brent touched $84.08 during the session, and both benchmarks were on course for their weakest weekly performance in months. The IEA cited security risks and the absence of new OPEC+ production targets for the supply cut, and described demand growth as subdued.
+WTIは取引時間中に75.68ドル、ブレントは84.08ドルをつけ、両指標とも週間で数カ月ぶりの弱いパフォーマンスとなる見通しだった。IEAは供給見通しを引き下げた理由として、安全保障上のリスクとOPECプラスの新たな生産目標がないことを挙げ、需要の伸びは鈍いとした。
 
-**Why it matters:** The price fell on a smaller war premium even as the supply outlook was cut — the market moved on politics, not on physical barrels.
+**なぜ重要か：** 供給見通しが引き下げられたにもかかわらず、戦争リスクのプレミアムが縮小して価格が下落した。市場を動かしたのは現物の需給ではなく政治である。
 
-Source: Reuters via TradingView · 11 Dec 2026 — [original article](https://www.tradingview.com/news/seekingalpha:553e87557094b:0-oil-tumbles-to-a-four-month-low-on-iran-de-escalation-hopes/)
-
----
-
-**油价跌至四个月低点，市场押注伊朗局势降温**
-
-2026年12月11日，WTI原油下跌5.9%，至每桶77.05美元，盘中触及75.68美元，为8月6日以来最低；布伦特原油下跌5.0%，至85.27美元。美国众议院以213票对208票通过决议，要求在未经国会授权的情况下停止对伊朗的军事行动；国际能源署将2027年全球石油供应展望下调130万桶/日，至1.069亿桶/日。
+出典：ロイター（TradingView経由）（2026年12月11日） — [元記事](https://www.tradingview.com/news/seekingalpha:553e87557094b:0-oil-tumbles-to-a-four-month-low-on-iran-de-escalation-hopes/)

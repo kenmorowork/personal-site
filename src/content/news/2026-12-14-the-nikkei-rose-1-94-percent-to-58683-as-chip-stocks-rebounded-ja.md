@@ -1,20 +1,14 @@
 ---
-title: "The Nikkei rose 1.94% to 58,683 as chip stocks rebounded"
+title: "日経平均が1.94%高の5万8683円、半導体株が反発"
 date: 2026-12-14
 sector: "Markets"
-summary: "The Nikkei 225 closed up 1.94% at 58,683 on 14 December, with TOPIX up 0.96% to 3,815 and 181 of 225 stocks rising. Lasertec gained 6.49%, Renesas 5.53% and Advantest 4.25%, after the US semiconductor index rose 4.24% on Friday."
+summary: "12月14日の日経平均株価は1.94%高の5万8683円で取引を終えた。TOPIXは0.96%高の3815で、日経平均の構成225銘柄のうち181銘柄が上昇した。前週末金曜日に米国の半導体株指数が4.24%上昇したことを受け、レーザーテックが6.49%、ルネサスエレクトロニクスが5.53%、アドバンテストが4.25%上昇した。"
 externalUrl: "https://kabutowire.com/en/news/tokyo-market-2026-12-14"
 lang: ja
 ---
 
-SCREEN gained 3.22%, Disco 2.49%, Kokusai Electric 2.20% and Tokyo Electron 1.68%, while SoftBank Group rose 5.85%. The rebound regained about half of Friday's 2,249-point loss in Tokyo.
+SCREENホールディングスは3.22%、ディスコは2.49%、KOKUSAI ELECTRICは2.20%、東京エレクトロンは1.68%上昇し、ソフトバンクグループは5.85%上昇した。この反発で、金曜日の東京市場での2249円の下落の約半分を取り戻した。
 
-**Why it matters:** Monday priced Friday's US session, not a new domestic fact — the names that fell hardest on Friday bounced hardest today.
+**なぜ重要か：** 月曜日の相場は、新たな国内材料ではなく金曜日の米国市場を織り込んだものだった。金曜日に最も大きく下げた銘柄が、この日は最も大きく反発した。
 
-Source: KabutoWire · 14 Dec 2026 — [original article](https://kabutowire.com/en/news/tokyo-market-2026-12-14)
-
----
-
-**日经指数上涨1.94%至58,683点，芯片股反弹**
-
-日经225指数12月14日收盘上涨1.94%至58,683点，TOPIX上涨0.96%至3,815点，225只成分股中有181只上涨。Lasertec上涨6.49%，瑞萨上涨5.53%，爱德万测试上涨4.25%，此前美国半导体指数周五上涨4.24%。
+出典：KabutoWire・2026年12月14日 — [元記事](https://kabutowire.com/en/news/tokyo-market-2026-12-14)

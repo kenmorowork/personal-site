@@ -10,7 +10,7 @@ const { lang } = Astro.props;
 const isJa = lang === 'ja';
 const base = isJa ? '/ja' : '/en';
 
-const items = (await getCollection('news', ({ data }) => data.lang === lang)).sort(
+const items = (await getCollection('news', ({ data }) => data.lang === lang && !data.duplicateOf)).sort(
   (a, b) => b.data.date.valueOf() - a.data.date.valueOf(),
 );
 

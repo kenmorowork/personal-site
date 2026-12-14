@@ -1,20 +1,14 @@
 ---
-title: "Analog Devices posts record Q4 revenue of $4.37bn, up 42% year on year, led by data centre and industrial demand"
+title: "アナログ・デバイセズ、第4四半期売上高は42%増の43億7000万ドルで過去最高　データセンターと産業向けがけん引"
 date: 2026-11-24
 sector: "Semiconductors"
-summary: "Analog Devices reported fiscal Q4 2026 (ended 31 Oct 2026) revenue of $4.37 billion, up 42% year on year, and fiscal 2026 revenue of $15.2 billion, up 38%, a record. For Q1 fiscal 2027 it guided revenue of $4.4 billion, plus or minus $150 million. (PR Newswire, 24 Nov 2026)"
+summary: "アナログ・デバイセズの2026年度第4四半期（2026年10月31日終了）の売上高は前年同期比42%増の43億7000万ドル、2026年度の売上高は38%増の152億ドルで過去最高だった。2027年度第1四半期の売上高見通しは44億ドル±1億5000万ドルである（PR Newswire、2026年11月24日）。"
 externalUrl: "https://www.prnewswire.com/news-releases/analog-devices-reports-record-fourth-quarter-and-fiscal-2026-financial-results-302948778.html"
 lang: ja
 ---
 
-Analog Devices reported fiscal Q4 2026 (ended 31 Oct 2026) revenue of $4.37 billion, up 42% year on year, and fiscal 2026 revenue of $15.2 billion, up 38%, a record. For Q1 fiscal 2027 it guided revenue of $4.4 billion, plus or minus $150 million. (PR Newswire, 24 Nov 2026)
+アナログ・デバイセズの2026年度第4四半期（2026年10月31日終了）の売上高は前年同期比42%増の43億7000万ドル、2026年度の売上高は38%増の152億ドルで過去最高だった。2027年度第1四半期の売上高見通しは44億ドル±1億5000万ドルである（PR Newswire、2026年11月24日）。
 
-**Why it matters:** A 42% jump led by data centre demand is a direct read-across for power-management and analogue exposure to AI infrastructure spending.
+**なぜ重要か：** データセンター需要がけん引した42%の増収は、AIインフラ投資に対する電源管理・アナログ分野のエクスポージャーへの直接的な示唆である。
 
-Source: PR Newswire · 24 Nov 2026 — [original article](https://www.prnewswire.com/news-releases/analog-devices-reports-record-fourth-quarter-and-fiscal-2026-financial-results-302948778.html)
-
----
-
-**模拟器件公司第四季度营收创纪录达43.7亿美元，同比增长42%，由数据中心和工业需求带动**
-
-模拟器件公司公布2026财年第四季度（截至2026年10月31日）营收43.7亿美元，同比增长42%；2026财年营收152亿美元，同比增长38%，创历史新高。公司预计2027财年第一季度营收44亿美元，上下浮动1.5亿美元。
+出典：PR Newswire、2026年11月24日 — [元記事](https://www.prnewswire.com/news-releases/analog-devices-reports-record-fourth-quarter-and-fiscal-2026-financial-results-302948778.html)

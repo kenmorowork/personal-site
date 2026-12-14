@@ -1,30 +1,14 @@
 ---
-title: "TSMC board approves up to $500m each for Anthropic and OpenAI stakes — plus $40.93bn in capital appropriations"
+title: "TSMC取締役会、アンソロピックとOpenAIへの出資を各最大5億ドルで承認 409億3000万ドルの資本予算も"
 date: 2026-11-10
 sector: "Semiconductors"
-summary: "TSMC's board on 10 Nov approved buying up to US$500m of Anthropic common shares at its IPO price and up to US$500m of OpenAI Group PBC preferred stock — ceilings, not completed purchases, with no share count or timetable disclosed."
+summary: "TSMCの取締役会は11月10日、アンソロピックの普通株をIPO価格で最大5億米ドル、OpenAI Group PBCの優先株を最大5億米ドル取得することを承認した。いずれも上限額であって取得の完了ではなく、株数や時期は開示されていない。"
 externalUrl: "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=d0f298e8-d7f4-4ccd-92e8-72d934ea2b16"
 lang: ja
 ---
 
-TSMC's board on 10 Nov approved buying up to US$500m of Anthropic common shares at its IPO price and up to US$500m of OpenAI Group PBC preferred stock — ceilings, not completed purchases, with no share count or timetable disclosed. The same meeting approved about US$40.93bn of capital appropriations for advanced-process and advanced-packaging capacity, fab construction and 2027 R&amp;D, up to US$500m to set up a strategic investment company, and a Q3 cash dividend of NT$9.0 per share, up from NT$7.0. Figures: TSMC board resolutions, 10 Nov 2026.
+TSMCの取締役会は11月10日、アンソロピックの普通株をIPO価格で最大5億米ドル、OpenAI Group PBCの優先株を最大5億米ドル取得することを承認した。いずれも上限額であって取得の完了ではなく、株数や時期は開示されていない。同じ会合では、先端プロセスと先端パッケージングの生産能力、工場建設、2027年の研究開発に充てる約409億3000万米ドルの資本予算、戦略投資会社の設立に充てる最大5億米ドル、そして第3四半期の現金配当を1株当たり9.0台湾ドル（従来は7.0台湾ドル）とすることも承認した。数値はTSMCの取締役会決議（2026年11月10日）による。
 
-**Why it matters:** The foundry that makes most AI accelerators is becoming a shareholder in its two largest model customers — and the $40.9bn appropriation sets the 2027 wafer and packaging supply pace.
+**なぜ重要か：** AIアクセラレーターの大半を製造するファウンドリーが、最大のモデル顧客2社の株主になろうとしている。また409億ドルの資本予算は、2027年のウエハーとパッケージングの供給ペースを決めるものである。
 
-Source: TSMC board resolutions · 10 Nov 2026, via Nikkei Asia / MoneyDJ · 11 Nov 08:18 JST — [original article](https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=d0f298e8-d7f4-4ccd-92e8-72d934ea2b16)
-
-
-
----
-
-
-
-**台积电董事会批准对Anthropic与OpenAI各投资至多5亿美元——另核准409.3亿美元资本预算**
-
-
-
-台积电董事会于11月10日批准以IPO价格认购Anthropic普通股至多5亿美元、认购OpenAI Group PBC优先股至多5亿美元——均为上限而非已完成交易，未披露股数与时间表。同次会议核准约409.3亿美元资本预算，用于先进制程与先进封装产能、建厂及2027年研发；另批准至多5亿美元设立战略投资公司，第三季现金股利升至每股9.0新台币（此前7.0新台币）。数据来源：台积电董事会决议，2026年11月10日。
-
-
-
-为多数AI加速器代工的台积电正成为两大模型客户的股东——409亿美元预算决定2027年晶圆与封装供给节奏。
+出典：TSMC取締役会決議・2026年11月10日、日経アジア／MoneyDJ経由・2026年11月11日 8時18分（日本時間） — [元記事](https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=d0f298e8-d7f4-4ccd-92e8-72d934ea2b16)

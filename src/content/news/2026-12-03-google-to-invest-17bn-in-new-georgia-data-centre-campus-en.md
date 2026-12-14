@@ -1,7 +1,7 @@
 ---
 title: "Google to invest $17bn in a new data centre campus in Georgia"
 date: 2026-12-03
-sector: "AI data centres"
+sector: "AI & Data Centres"
 summary: "Alphabet's Google said on 2 December it will invest $17bn to develop a new data centre campus in Columbia County, Georgia. The project is expected to create thousands of construction jobs and 450 long-term operational positions."
 externalUrl: "https://www.reuters.com/technology/google-invest-17-billion-new-data-center-campus-georgia-2026-12-02/"
 lang: en

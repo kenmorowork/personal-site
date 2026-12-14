@@ -1,20 +1,14 @@
 ---
-title: "Adobe set a fiscal 2027 revenue target of $27.90-28.10 billion"
+title: "アドビ、2027年度の売上高目標を279億〜281億ドルに設定"
 date: 2026-12-10
 sector: "Technology"
-summary: "Adobe reported fiscal 2026 revenue of $26.64 billion, up 12% year on year, and set a fiscal 2027 revenue target of $27.90-28.10 billion. Ending ARR growth is expected at about 3%, down from 9.5% in fiscal 2026."
+summary: "アドビの2026年度の売上高は前年度比12%増の266億4000万ドルで、2027年度の売上高目標は279億〜281億ドルとした。期末ARRの伸びは、2026年度の9.5%から約3%に鈍化する見通しである。"
 externalUrl: "https://www.tradingview.com/news/tradingview:990ab9b8dc9ad:0-adobe-adbe-sets-fy2027-revenue-target-of-27-90b-28-10b/"
 lang: ja
 ---
 
-Fiscal 2026 diluted EPS was $18.27 on a GAAP basis and $24.52 non-GAAP. Fiscal 2027 Creativity subscription revenue is expected to be flat, and the target includes a 53rd week adding about $520 million. It was the first full-year outlook under CEO Anil Chakravarthy, who took over on 1 December.
+2026年度の希薄化後1株利益は、GAAPベースで18.27ドル、非GAAPベースで24.52ドルだった。2027年度のCreativityのサブスクリプション売上高は横ばいを見込み、目標には約5億2000万ドルを上乗せする53週目が含まれる。12月1日に就任したAnil Chakravarthy CEOのもとで初めての通期見通しである。
 
-**Why it matters:** Revenue still grows, but the ARR engine slows from 9.5% to about 3% — the growth mix, not the headline, is the story.
+**なぜ重要か：** 売上高は引き続き伸びるが、ARRの伸びは9.5%から約3%に鈍化する。注目すべきは見出しの数字ではなく、成長の中身である。
 
-Source: Adobe via BusinessWire · 9 Dec 2026 — [original article](https://www.tradingview.com/news/tradingview:990ab9b8dc9ad:0-adobe-adbe-sets-fy2027-revenue-target-of-27-90b-28-10b/)
-
----
-
-**Adobe将2027财年营收目标定为279亿至281亿美元**
-
-Adobe公布2026财年营收为266.4亿美元，同比增长12%，并将2027财年营收目标定为279亿至281亿美元。期末ARR增速预计约为3%，低于2026财年的9.5%。2027财年创意订阅收入预计持平，目标中包含第53周带来的约5.2亿美元。
+出典：アドビ（BusinessWire経由）・2026年12月9日 — [元記事](https://www.tradingview.com/news/tradingview:990ab9b8dc9ad:0-adobe-adbe-sets-fy2027-revenue-target-of-27-90b-28-10b/)

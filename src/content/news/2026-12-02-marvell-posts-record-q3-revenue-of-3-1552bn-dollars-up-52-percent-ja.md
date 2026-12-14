@@ -1,20 +1,14 @@
 ---
-title: "Marvell posts record Q3 revenue of $3.1552bn, up 52%, with data centres at 84% of sales"
+title: "マーベル、第3四半期売上高は52%増の過去最高31億5520万ドル　データセンターが売上の84%"
 date: 2026-12-02
 sector: "Semiconductors"
-summary: "Marvell's Q3 FY2027 revenue rose 52% year on year to a record $3.1552bn, with data-centre revenue up 75% to $2.6504bn, or 84% of sales. The company guided Q4 revenue to $3.900bn, plus or minus 5%, and raised its fiscal 2028 revenue outlook to more than $22bn."
+summary: "マーベルの2027年度第3四半期の売上高は前年比52%増の31億5520万ドルと過去最高を更新し、データセンター売上高は75%増の26億5040万ドルで売上の84%を占めた。同社は第4四半期の売上高を39億ドル±5%と見込み、2028年度の売上高見通しを220億ドル超に引き上げた。"
 externalUrl: "https://www.neoteo.com/en/marvell-reported-record-fiscal-q3-2027-revenue-up-52"
 lang: ja
 ---
 
-Marvell's Q3 FY2027 revenue rose 52% year on year to a record $3.1552bn, with data-centre revenue up 75% to $2.6504bn, or 84% of sales. Non-GAAP EPS was $1.11. For Q4 the company guided revenue to $3.900bn, plus or minus 5%, with non-GAAP EPS of $1.47, plus or minus $0.09.
+マーベルの2027年度第3四半期の売上高は前年比52%増の31億5520万ドルと過去最高を更新し、データセンター売上高は75%増の26億5040万ドルで売上の84%を占めた。非GAAPベースのEPSは1.11ドルだった。第4四半期については、売上高を39億ドル±5%、非GAAPベースのEPSを1.47ドル±0.09ドルと見込む。
 
-**Why it matters:** More than four-fifths of Marvell's sales now come from data centres, making its results a direct gauge of AI infrastructure spending.
+**なぜ重要か：** マーベルの売上高の5分の4超がデータセンター向けとなり、同社の決算はAIインフラ投資を直接測る指標となっている。
 
-Source: Marvell results via NeoTeo · 1 Dec 2026 — [original article](https://www.neoteo.com/en/marvell-reported-record-fiscal-q3-2027-revenue-up-52)
-
----
-
-**Marvell第三季度营收创纪录，数据中心占销售额的84%**
-
-Marvell公布的2027财年第三季度营收同比增长52%，达到创纪录的31.552亿美元，其中数据中心营收增长75%至26.504亿美元，占总销售额的84%。公司预计第四季度营收为39亿美元，上下浮动5%，并将2028财年营收预期上调至220亿美元以上。
+出典：マーベル決算（NeoTeo経由）・2026年12月1日 — [元記事](https://www.neoteo.com/en/marvell-reported-record-fiscal-q3-2027-revenue-up-52)

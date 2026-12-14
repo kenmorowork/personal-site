@@ -1,30 +1,14 @@
 ---
-title: "Jereh launches PowerVEGA solid-state transformer for AI data centres: 3 MW, 800V DC output, 98.5% peak efficiency"
+title: "Jereh、AIデータセンター向け固体変圧器PowerVEGAを発表　3MW・800V DC出力・ピーク効率98.5%"
 date: 2026-11-20
-sector: "Power & Optics"
-summary: "Jereh Group, via GenSystems Power Solutions, unveiled the PowerVEGA SST at RE+ 2026 in Las Vegas on 20 Nov (PR Newswire, 22:44 JST): 3 MW rated, 13.8 kV AC input and 800V DC output, 98.5% peak efficiency, power density of 434 kW/m² (claimed 36% above mainstream competitors), 2300V SiC devices…"
+sector: "Power & Energy"
+summary: "Jereh Group（杰瑞集団）は傘下のGenSystems Power Solutionsを通じ、11月20日にラスベガスのRE+ 2026で固体変圧器PowerVEGAを発表した（PRニュースワイヤー、日本時間22:44）。定格3MW、13.8kV交流入力・800V直流出力、ピーク効率98.5%、電力密度434kW/m²（主流の競合品より36%高いとしている）で、2300VのSiCデバイスにより部品点数を51%削減した。"
 externalUrl: "https://www.prnewswire.com/news-releases/jereh-launches-powervega-sst-for-ai-data-centers-at-re-2026-302947016.html"
 lang: ja
 ---
 
-Jereh Group, via GenSystems Power Solutions, unveiled the PowerVEGA SST at RE+ 2026 in Las Vegas on 20 Nov (PR Newswire, 22:44 JST): 3 MW rated, 13.8 kV AC input and 800V DC output, 98.5% peak efficiency, power density of 434 kW/m² (claimed 36% above mainstream competitors), 2300V SiC devices cutting component count by 51%, direct gas-turbine-to-SST coupling, on-site commissioning within 8 hours and 300-second hot-swap. It integrates transformer, distribution, UPS and power-quality functions.
+Jereh Group（杰瑞集団）は傘下のGenSystems Power Solutionsを通じ、11月20日にラスベガスのRE+ 2026で固体変圧器PowerVEGAを発表した（PRニュースワイヤー、日本時間22:44）。定格3MW、13.8kV交流入力・800V直流出力、ピーク効率98.5%、電力密度434kW/m²（主流の競合品より36%高いとしている）で、2300VのSiCデバイスにより部品点数を51%削減した。ガスタービンとSSTの直接接続、8時間以内の現地立ち上げ、300秒のホットスワップにも対応する。変圧器、配電、UPS、電力品質の機能を一体化している。
 
-**Why it matters:** Another named entrant in solid-state transformers for AI data centres, with 800V DC output and 98.5% peak efficiency, extends the SST field beyond the established names — direct gas-turbine coupling targets the grid-connection bottleneck.
+**なぜ重要か：** 800V DC出力とピーク効率98.5%を掲げる、AIデータセンター向け固体変圧器の新たな参入者であり、SSTの競争は既存の有力企業の外へ広がっている。ガスタービンとの直接接続は、送電網への接続というボトルネックを狙ったものである。
 
-Source: PR Newswire · Fri 20 Nov 2026, 22:44 JST — [original article](https://www.prnewswire.com/news-releases/jereh-launches-powervega-sst-for-ai-data-centers-at-re-2026-302947016.html)
-
-
-
----
-
-
-
-**杰瑞股份发布AI数据中心固态变压器PowerVEGA：3兆瓦、800伏直流输出、峰值效率98.5%**
-
-
-
-杰瑞股份通过GenSystems Power Solutions于11月20日在拉斯维加斯RE+ 2026发布PowerVEGA固态变压器（PR Newswire，日本时间22:44）：额定3兆瓦，13.8千伏交流输入、800伏直流输出，峰值效率98.5%，功率密度434千瓦/平方米（称较主流竞品高36%），采用2300伏碳化硅器件、元器件数量减少51%，支持燃气轮机直连、现场8小时内调试与300秒热插拔，集成变压器、配电、UPS与电能质量功能。
-
-
-
-AI数据中心固态变压器领域再添具名厂商——800伏直流输出、峰值效率98.5%——使SST竞争格局超出既有厂商；燃气轮机直连瞄准的是并网瓶颈。
+出典：PRニュースワイヤー 2026年11月20日（金）22:44（日本時間） — [元記事](https://www.prnewswire.com/news-releases/jereh-launches-powervega-sst-for-ai-data-centers-at-re-2026-302947016.html)

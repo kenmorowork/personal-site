@@ -1,7 +1,7 @@
 ---
 title: "Mitsubishi Electric demos humanoid CNC machine tending at JIMTOF 2026, pairing a Galaxea Dynamics robot with an AI machining task planner"
 date: 2026-11-20
-sector: "Heavy Equipment"
+sector: "Machinery & Heavy Industry"
 summary: "The planner interprets spoken instructions, generates machining tasks and coordinates both systems — talking to the CNC via the Model Context Protocol (MCP) and to the robot via ROS — using Mitsubishi Electric's Maisart AI."
 externalUrl: "https://www.engineering.com/mitsubishi-electric-cnc-work-cell-uses-ai-and-humanoid-robots/"
 lang: en

@@ -1,20 +1,14 @@
 ---
-title: "Tomoe Engineering beat consensus as recurring profit rose 13.1%"
+title: "巴工業、経常利益13.1%増でコンセンサスを上回る"
 date: 2026-12-14
-sector: "Machinery"
-summary: "Tomoe Engineering (6309) posted full-year revenue of JPY 62,618 million and recurring profit of JPY 6,111 million, up 13.1%, for the year to October 2026, beating the IFIS consensus of JPY 5,900 million by 3.6%."
+sector: "Machinery & Heavy Industry"
+summary: "巴工業（6309）の2026年10月期の売上高は626億1800万円、経常利益は13.1%増の61億1100万円となり、IFISコンセンサスの59億円を3.6%上回った。"
 externalUrl: "https://finance.yahoo.co.jp/news/detail/938fcc10aeb056229d44d4cac07d47eda575c9f0"
 lang: ja
 ---
 
-The company forecasts recurring profit of JPY 6,550 million next year, up 7.2% and also above consensus, which would be a seventh straight record. Its mid-term plan targets fiscal 2028 sales of JPY 70 billion and recurring profit of JPY 7 billion. Tomoe is debt-free with an equity ratio in the 76% range, makes Japan's leading decanter centrifuges, and trades more than 40,000 chemical items including next-generation semiconductor materials.
+同社は来期の経常利益を7.2%増の65億5000万円と予想しており、これもコンセンサスを上回る。実現すれば7期連続の過去最高益となる。中期経営計画は2028年度に売上高700億円、経常利益70億円を目標としている。巴工業は無借金で自己資本比率は76%台であり、国内有数のデカンタ型遠心分離機を製造するほか、次世代半導体材料を含む4万点超の化学品を取り扱っている。
 
-**Why it matters:** A debt-free machinery maker compounding records at +13% carries its valuation gap in the balance sheet's cash, not in its operations.
+**なぜ重要か：** 13%の増益で過去最高を積み上げる無借金の機械メーカーは、評価の乖離を事業ではなく貸借対照表上の現金に抱えている。
 
-Source: Yahoo Finance Japan / IFIS · 11 Dec 2026 — [original article](https://finance.yahoo.co.jp/news/detail/938fcc10aeb056229d44d4cac07d47eda575c9f0)
-
----
-
-**巴工业经常利润增长13.1%，超出市场预期**
-
-巴工业（6309）截至2026年10月财年销售额为626.18亿日元，经常利润为61.11亿日元，同比增长13.1%，高于市场预期的59亿日元3.6%。公司预计下财年经常利润为65.5亿日元，将连续第七年创纪录。
+出典：Yahoo!ファイナンス／IFIS、2026年12月11日 — [元記事](https://finance.yahoo.co.jp/news/detail/938fcc10aeb056229d44d4cac07d47eda575c9f0)

@@ -1,30 +1,14 @@
 ---
-title: "Blackwell fingerprints found in six Chinese open-weight models — export-control evidence, not yet proof of smuggling"
+title: "中国のオープンウェイト6モデルにBlackwellの痕跡　輸出規制の証拠だが密輸の証明ではない"
 date: 2026-11-12
-sector: "China / Taiwan"
-summary: "A checkpoint-forensics report by Unemployment Labs (released 12 Nov, validated across the industry 13–14 Nov; summarised in Kimkj's 15 Nov briefing) identifies weight-initialisation fingerprints of export-controlled Nvidia Blackwell GPUs in six open-weight models from four Chinese labs released…"
+sector: "China & Taiwan"
+summary: "Unemployment Labsによるチェックポイント・フォレンジック報告（11月12日公表、11月13〜14日に業界全体で検証、Kimkjの11月15日付ブリーフィングで要約）は、中国の4つの研究機関が公開した6つのオープンウェイトモデルに、輸出規制対象のエヌビディアBlackwell GPUに由来する重み初期化の痕跡を特定した。"
 externalUrl: "https://kimkj.com/en/daily-briefing-en/?mod=document&uid=21717"
 lang: ja
 ---
 
-A checkpoint-forensics report by Unemployment Labs (released 12 Nov, validated across the industry 13–14 Nov; summarised in Kimkj's 15 Nov briefing) identifies weight-initialisation fingerprints of export-controlled Nvidia Blackwell GPUs in six open-weight models from four Chinese labs released since April 2026: DeepSeek's V4-Flash and MiniMax's M3 match a 148-core B200/B300 configuration, while DeepSeek V4-Pro, Moonshot's Kimi K3/K3.1-Pro and Ant Group's Ling-3.1-flash match a 152-core GB200/GB300 configuration. The researchers note the method cannot distinguish chips physically in China from capacity rented in overseas cloud data centres.
+Unemployment Labsによるチェックポイント・フォレンジック報告（11月12日公表、11月13〜14日に業界全体で検証、Kimkjの11月15日付ブリーフィングで要約）は、2026年4月以降に中国の4つの研究機関が公開した6つのオープンウェイトモデルに、輸出規制対象のエヌビディアBlackwell GPUに由来する重み初期化の痕跡を特定した。DeepSeekのV4-FlashとMiniMaxのM3は148コアのB200/B300構成と一致し、DeepSeek V4-Pro、MoonshotのKimi K3/K3.1-Pro、アント・グループのLing-3.1-flashは152コアのGB200/GB300構成と一致した。研究者らは、この手法では中国国内に物理的に存在するチップと、海外のクラウドデータセンターで賃借した計算能力とを区別できないとしている。
 
-**Why it matters:** If enforcement agencies adopt forensic evidence of this kind, the Megaspeed and entity-list fight tracked on this board gains a technical evidence channel — directly relevant to Nvidia's China exposure into its 17 Nov print.
+**なぜ重要か：** 執行機関がこの種のフォレンジック証拠を採用すれば、このボードで追っているMegaspeedとエンティティリストをめぐる攻防に技術的な証拠経路が加わる。11月17日の決算発表を控えたエヌビディアの中国エクスポージャーに直結する。
 
-Source: Kimkj Daily Briefing (Unemployment Labs checkpoint-forensics report, 12 Nov) · 15 Nov 2026 — [original article](https://kimkj.com/en/daily-briefing-en/?mod=document&uid=21717)
-
-
-
----
-
-
-
-**六个中国开源权重模型被检出Blackwell指纹——是出口管制证据，尚非走私实锤**
-
-
-
-Unemployment Labs的检查点取证报告（11月12日发布，13–14日获业界验证；Kimkj 11月15日简报汇总）在四家中国实验室2026年4月以来发布的六个开源权重模型中，检出了受出口管制的英伟达Blackwell GPU的权重初始化指纹：DeepSeek V4-Flash与MiniMax M3匹配148核B200/B300配置，DeepSeek V4-Pro、月之暗面Kimi K3/K3.1-Pro与蚂蚁集团Ling-3.1-flash匹配152核GB200/GB300配置。研究者指出，该方法无法区分芯片实体位于中国境内、还是通过海外云数据中心租用。
-
-
-
-若执法机构采纳此类取证证据，本页持续跟踪的Megaspeed/实体清单之争将多一条技术证据通道——与英伟达11月17日财报前的对华敞口直接相关。
+出典：Kimkj Daily Briefing（Unemployment Labsのチェックポイント・フォレンジック報告、11月12日）、2026年11月15日 — [元記事](https://kimkj.com/en/daily-briefing-en/?mod=document&uid=21717)

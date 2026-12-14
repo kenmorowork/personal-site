@@ -1,30 +1,14 @@
 ---
-title: "Alibaba is training its next Qwen model on its own T-Head chips, CEO Wu says; next-generation Zhenwu V900 due in mass production in Q1 2027"
+title: "アリババ、次期Qwenモデルを自社T-Head製チップで訓練と呉CEO　次世代「真武V900」は2027年第1四半期に量産へ"
 date: 2026-11-21
 sector: "Semiconductors"
-summary: "CEO Eddie Wu said on the 19 November earnings call that the Zhenwu M890 (144 GB memory, 800 GB/s interconnect) is in large-scale sales and that most new AI chip supply after 2027 is expected to come from T-Head, with other Chinese chips used mainly for inference."
+summary: "呉泳銘（エディ・ウー）CEOは11月19日の決算説明会で、「真武M890」（メモリー144GB、インターコネクト800GB/s）が大規模に販売されていると述べた。2027年以降の新たなAIチップ供給の大半はT-Head（平頭哥）からとなり、その他の中国製チップは主に推論に使う見通しだという。"
 externalUrl: "https://asiadaily.org/news/19257/"
 lang: ja
 ---
 
-CEO Eddie Wu said on the 19 November earnings call that the Zhenwu M890 (144 GB memory, 800 GB/s interconnect) is in large-scale sales and that most new AI chip supply after 2027 is expected to come from T-Head, with other Chinese chips used mainly for inference. Alibaba's July–September revenue was 271.5 billion yuan, up 10% year on year, with AI cloud revenue of about 61 billion yuan, up 53% (Asia Daily, 2026-11-21).
+呉泳銘（エディ・ウー）CEOは11月19日の決算説明会で、「真武M890」（メモリー144GB、インターコネクト800GB/s）が大規模に販売されていると述べた。2027年以降の新たなAIチップ供給の大半はT-Head（平頭哥）からとなり、その他の中国製チップは主に推論に使う見通しだという。アリババの7〜9月期売上高は前年同期比10%増の2715億元で、AIクラウドの売上高は53%増の約610億元だった（Asia Daily、2026年11月21日）。
 
-**Why it matters:** Training the next Qwen model on T-Head chips, with most new AI chip supply after 2027 expected to come from T-Head, is the clearest statement yet that a top Chinese cloud provider is building its roadmap around domestic silicon.
+**なぜ重要か：** 次期Qwenモデルの訓練にT-Head製チップを使い、2027年以降の新規AIチップ供給の大半をT-Headに頼る見通しを示したことは、中国の大手クラウド事業者が国産シリコンを軸にロードマップを組み立てているという、これまでで最も明確な表明である。
 
-Source: Asia Daily · 21 Nov 2026 (remarks 19 Nov) — [original article](https://asiadaily.org/news/19257/)
-
-
-
----
-
-
-
-**阿里巴巴CEO吴泳铭：下一代通义千问模型正使用自研平头哥芯片训练；下一代真武V900将于2027年第一季度量产**
-
-
-
-吴泳铭在11月19日业绩会上表示，真武M890（144GB内存、800GB/s互连）已进入大规模销售，2027年后新增AI芯片供应预计主要来自平头哥，其他国产芯片主要用于推理。阿里巴巴7至9月收入为2,715亿元人民币，同比增长10%，AI云收入约610亿元，同比增长53%（Asia Daily，2026-11-21）。
-
-
-
-下一代通义千问使用平头哥芯片训练、2027年后新增AI芯片供应预计主要来自平头哥，是迄今最明确的表态：中国头部云厂商正围绕国产芯片规划其技术路线图。
+出典：Asia Daily（2026年11月21日、発言は11月19日） — [元記事](https://asiadaily.org/news/19257/)

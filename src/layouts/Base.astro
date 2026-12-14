@@ -12,9 +12,15 @@ interface Props {
   wide?: boolean;
   /** Full-bleed page: the page draws its own sections and containers. */
   bleed?: boolean;
+  /** Picture for link cards on X, Threads and the like (path from the site root). */
+  ogImage?: string;
+  /** og:type; pages default to "website". */
+  ogType?: 'website' | 'article';
 }
 
-const { lang, title, description, altHref, bleed = false } = Astro.props;
+const { lang, title, description, altHref, bleed = false, ogImage, ogType = 'website' } = Astro.props;
+const pageUrl = new URL(Astro.url.pathname, Astro.site ?? 'https://jcoreresearch.com').href;
+const ogImageUrl = ogImage ? new URL(ogImage, Astro.site ?? 'https://jcoreresearch.com').href : undefined;
 const isJa = lang === 'ja';
 const base = isJa ? '/ja' : '/en';
 const path = Astro.url.pathname;
@@ -57,6 +63,19 @@ const year = new Date().getFullYear();
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
     <meta name="description" content={description} />
+    <meta property="og:site_name" content="J-Core Fundamental Research" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content={ogType} />
+    <meta property="og:url" content={pageUrl} />
+    <meta property="og:locale" content={isJa ? 'ja_JP' : 'en_GB'} />
+    {ogImageUrl && <meta property="og:image" content={ogImageUrl} />}
+    {ogImageUrl && <meta property="og:image:width" content="1200" />}
+    {ogImageUrl && <meta property="og:image:height" content="630" />}
+    <meta name="twitter:card" content={ogImageUrl ? 'summary_large_image' : 'summary'} />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    {ogImageUrl && <meta name="twitter:image" content={ogImageUrl} />}
     <link rel="icon" type="image/svg+xml" href="/icon.svg" />
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
     <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png" />

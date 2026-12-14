@@ -1,20 +1,14 @@
 ---
-title: "ValueAct Capital discloses a 6.33% holding in MARUWA (5344); shares rise 14.23%"
+title: "バリューアクト・キャピタル、MARUWA（5344）株6.33%の保有を開示　株価は14.23%高"
 date: 2026-11-30
 sector: "Semiconductors"
-summary: "ValueAct Capital and related funds disclosed a 6.33% holding in MARUWA (5344) in a large-shareholding report filed on 30 November, with the obligation date on 24 November. MARUWA shares rose 14.23% to ¥47,350. ValueAct said the company can expand shareholder returns substantially while continuing growth investment."
+summary: "バリューアクト・キャピタルと関連ファンドは11月30日に提出した大量保有報告書で、MARUWA（5344）株を6.33%保有していることを開示した。報告義務発生日は11月24日である。MARUWAの株価は14.23%高の4万7350円となった。バリューアクトは、同社は成長投資を続けながら株主還元を大幅に拡充できるとしている。"
 externalUrl: "https://www.reuters.com/jp/markets/japan/VNJOHTWGOVPLBCMNIFHEJ4KXUQ-2026-11-30/"
 lang: ja
 ---
 
-ValueAct Capital and related funds disclosed a 6.33% holding in MARUWA (5344) in a large-shareholding report filed on 30 November, with the obligation date on 24 November. MARUWA shares rose 14.23% to ¥47,350. ValueAct said the company can expand shareholder returns substantially while continuing growth investment.
+バリューアクト・キャピタルと関連ファンドは11月30日に提出した大量保有報告書で、MARUWA（5344）株を6.33%保有していることを開示した。報告義務発生日は11月24日である。MARUWAの株価は14.23%高の4万7350円となった。バリューアクトは、同社は成長投資を続けながら株主還元を大幅に拡充できるとしている。
 
-**Why it matters:** The filing pairs an investment purpose with the possibility of important proposals, and the filer's statement names shareholder returns explicitly.
+**なぜ重要か：** 同報告書は保有目的として投資を挙げるとともに重要提案行為等を行う可能性も記載しており、提出者の声明は株主還元に明示的に言及している。
 
-Source: Reuters Japan · 30 Nov 2026 — [original article](https://www.reuters.com/jp/markets/japan/VNJOHTWGOVPLBCMNIFHEJ4KXUQ-2026-11-30/)
-
----
-
-**ValueAct Capital披露持有MARUWA（5344）6.33%的股份，股价上涨14.23%**
-
-ValueAct Capital及关联基金于11月30日提交的大量持股报告中披露持有MARUWA（5344）6.33%的股份，义务发生日为11月24日。MARUWA股价上涨14.23%，报47,350日元。ValueAct表示，公司在继续增长投资的同时，可以大幅扩大股东回报。
+出典：ロイター日本語版（2026年11月30日） — [元記事](https://www.reuters.com/jp/markets/japan/VNJOHTWGOVPLBCMNIFHEJ4KXUQ-2026-11-30/)

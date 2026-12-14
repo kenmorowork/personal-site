@@ -1,7 +1,7 @@
 ---
 title: "Isle's first-quarter profit reached 58.9% of its half-year plan"
 date: 2026-12-07
-sector: "Services"
+sector: "Consumer & Services"
 summary: "Isle (3854) reported first-quarter ordinary profit of ¥1,428 million, up 6.9% year on year, reaching 58.9% of its half-year plan of ¥2,425 million against a five-year average progress rate of 45.9%. Sales rose 9.1% to ¥5,527 million and net profit rose 11.3% to ¥1,017 million."
 externalUrl: "https://s.kabutan.jp/stocks/3854/news/k202612070005/"
 lang: en

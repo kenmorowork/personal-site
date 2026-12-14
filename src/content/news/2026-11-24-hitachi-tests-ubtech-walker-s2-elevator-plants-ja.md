@@ -1,20 +1,14 @@
 ---
-title: "Hitachi tests UBTECH Walker S2 humanoid robots for material handling in its elevator plants"
+title: "日立製作所、昇降機工場でUBTECHの人型ロボットWalker S2による搬送を試験"
 date: 2026-11-24
-sector: "Robotics"
-summary: "Hitachi is in on-site testing of UBTECH's Walker S2 industrial humanoid for material-handling tasks in elevator manufacturing workshops, under a strategic partnership announced on 11 May 2026. The two sides say the work could extend beyond elevators to healthcare, industrial equipment and semiconductor manufacturing equipment. (AI123 News Hub, updated 24 Nov 2026)"
+sector: "Machinery & Heavy Industry"
+summary: "日立製作所は、2026年5月11日に発表した戦略的提携に基づき、UBTECHの産業用人型ロボットWalker S2を昇降機の製造現場での搬送作業に用いる現地試験を進めている。両社は、取り組みが昇降機にとどまらず、ヘルスケア、産業機器、半導体製造装置にも広がる可能性があるとしている（AI123 News Hub、2026年11月24日更新）。"
 externalUrl: "https://ai123.com/newshub/17689"
 lang: ja
 ---
 
-Hitachi is in on-site testing of UBTECH's Walker S2 industrial humanoid for material-handling tasks in elevator manufacturing workshops, under a strategic partnership announced on 11 May 2026. The two sides say the work could extend beyond elevators to healthcare, industrial equipment and semiconductor manufacturing equipment. (AI123 News Hub, updated 24 Nov 2026)
+日立製作所は、2026年5月11日に発表した戦略的提携に基づき、UBTECHの産業用人型ロボットWalker S2を昇降機の製造現場での搬送作業に用いる現地試験を進めている。両社は、取り組みが昇降機にとどまらず、ヘルスケア、産業機器、半導体製造装置にも広がる可能性があるとしている（AI123 News Hub、2026年11月24日更新）。
 
-**Why it matters:** Humanoid deployment is moving through factory validation first — Hitachi is using its own plants as the test bed before any wider rollout.
+**なぜ重要か：** 人型ロボットの導入は、まず工場での検証を経て進んでいる。日立製作所は、より広い展開に先立って自社工場を試験の場としている。
 
-Source: AI123 News Hub · updated 24 Nov 2026 — [original article](https://ai123.com/newshub/17689)
-
----
-
-**日立在电梯工厂测试优必选Walker S2人形机器人搬运作业**
-
-日立正在其电梯制造车间现场测试优必选的Walker S2工业人形机器人，用于物料搬运。该合作于2026年5月11日宣布，双方表示未来可能扩展到医疗、工业设备和半导体制造设备领域。
+出典：AI123 News Hub・2026年11月24日更新 — [元記事](https://ai123.com/newshub/17689)

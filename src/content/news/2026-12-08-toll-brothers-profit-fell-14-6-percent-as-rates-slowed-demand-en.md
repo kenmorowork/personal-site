@@ -1,7 +1,7 @@
 ---
 title: "Toll Brothers' profit fell 14.6% as rates slowed demand"
 date: 2026-12-08
-sector: "Consumer & Retail"
+sector: "Consumer & Services"
 summary: "Toll Brothers' fourth-quarter net income was $381.4 million, or $4.11 a share, against $446.7 million a year earlier and a $4.86 consensus, while revenue rose 6% to $3.63 billion. Its backlog fell to $4.81 billion from $5.49 billion."
 externalUrl: "https://www.manilatimes.net/2026/12/08/tmt-newswire/globenewswire/toll-brothers-reports-fy-2026-fourth-quarter-results/2485353"
 lang: en

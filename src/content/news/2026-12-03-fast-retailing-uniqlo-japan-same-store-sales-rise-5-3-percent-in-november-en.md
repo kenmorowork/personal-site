@@ -1,7 +1,7 @@
 ---
 title: "Fast Retailing (9983): Uniqlo Japan same-store sales rise 5.3% in November"
 date: 2026-12-03
-sector: "Consumer & Retail"
+sector: "Consumer & Services"
 summary: "Domestic Uniqlo same-store sales rose 5.3% year on year in November, reversing October's 5.5% fall, as colder weather and the 20–26 November Kanshasai promotion lifted winter clothing. Customer numbers rose 2.3% and spending per customer rose 2.9%. The shares closed at ¥85,500 on 2 December, up 1.02%."
 externalUrl: "https://japandisclosurewatch.substack.com/p/three-japanese-stocks-to-watch-a-538"
 lang: en

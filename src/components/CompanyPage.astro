@@ -153,7 +153,7 @@ const points: { lead: string; text: string }[] = pointsSource
   : [];
 const pxMap = ((allPrices as { prices?: Record<string, { price: number; currency: string }> }).prices ?? {});
 const peers = COMPANIES.filter((c) => c.sector === company.sector && c.slug !== company.slug).slice(0, 6);
-const coNews = (await getCollection('news', ({ data }) => data.lang === p.lang))
+const coNews = (await getCollection('news', ({ data }) => data.lang === p.lang && !data.duplicateOf))
   .filter((n) => companiesIn(`${n.data.title} ${n.data.summary}`).some((c) => c.slug === company.slug))
   .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf())
   .slice(0, 6);

@@ -1,20 +1,14 @@
 ---
-title: "Japan's manufacturing PMI rises to 53.6 in November on surging export orders"
+title: "11月の日本の製造業PMIは53.6に上昇　輸出受注が急増"
 date: 2026-12-01
 sector: "Macro & Policy"
-summary: "The S&P Global Japan Manufacturing PMI rose to 53.6 in November from 53.3 in October, with output and new business growing for an 11th straight month. New export orders rose at their third-sharpest rate since January 2018, and backlogs rose at the second-quickest pace in over 12 years."
+summary: "S&Pグローバルの日本製造業PMIは11月に53.6と、10月の53.3から上昇し、生産と新規受注は11カ月連続で増加した。新規輸出受注は2018年1月以降で3番目に速いペースで伸び、受注残は12年あまりで2番目に速いペースで増えた。"
 externalUrl: "https://www.channelnewsasia.com/business/japan-manufacturing-growth-picks-up-in-november-pmi-shows-6594421"
 lang: ja
 ---
 
-The S&P Global Japan Manufacturing PMI rose to 53.6 in November from 53.3 in October, with output and new business growing for an 11th straight month. New export orders rose at their third-sharpest rate since January 2018, helped by demand from North America and Asia, and employment has now risen for exactly two years.
+S&Pグローバルの日本製造業PMIは11月に53.6と、10月の53.3から上昇し、生産と新規受注は11カ月連続で増加した。新規輸出受注は北米とアジアからの需要に支えられ、2018年1月以降で3番目に速いペースで伸びた。雇用はちょうど2年間増え続けている。
 
-**Why it matters:** S&P Global links the demand to the global build-out of AI infrastructure, including data centres and semiconductors, tying the survey directly to Japan's chip and equipment supply chain.
+**なぜ重要か：** S&Pグローバルは、需要をデータセンターや半導体を含むAIインフラの世界的な構築と結びつけている。この調査は日本の半導体・装置のサプライチェーンに直接つながる。
 
-Source: S&P Global via Reuters / CNA · 1 Dec 2026 — [original article](https://www.channelnewsasia.com/business/japan-manufacturing-growth-picks-up-in-november-pmi-shows-6594421)
-
----
-
-**日本11月制造业PMI升至53.6，出口订单大增**
-
-标普全球日本制造业PMI在11月升至53.6，高于10月的53.3。生产和新订单连续第11个月增长。新出口订单的增幅为2018年1月以来第三大，未完成订单的增幅为12年半以来第二大。标普全球表示，需求主要来自全球AI基础设施建设，包括数据中心和半导体。
+出典：S&Pグローバル（ロイター／CNA経由）、2026年12月1日 — [元記事](https://www.channelnewsasia.com/business/japan-manufacturing-growth-picks-up-in-november-pmi-shows-6594421)

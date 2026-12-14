@@ -1,20 +1,14 @@
 ---
-title: "Kyowa Kogyosho's half-year profit beat its own forecast by 49.8%"
+title: "協和工業所、上期経常利益が会社予想を49.8%上回る"
 date: 2026-12-07
-sector: "Machinery"
-summary: "Kyowa Kogyosho (5971) reported first-half ordinary profit of ¥629 million, 49.8% above its own forecast of ¥420 million, turning a planned 31.6% decline into a 2.4% increase. Sales rose 11.4% to ¥5,983 million, and progress against the unchanged full-year plan of ¥890 million reached 70.7%."
+sector: "Machinery & Heavy Industry"
+summary: "協和工業所（5971）の上期経常利益は6億2900万円となり、会社予想の4億2000万円を49.8%上回った。31.6%の減益計画が2.4%の増益に転じた。売上高は11.4%増の59億8300万円で、据え置いた通期計画8億9000万円に対する進捗率は70.7%に達した。"
 externalUrl: "https://s.kabutan.jp/stocks/5971/news/k202612070004/"
 lang: ja
 ---
 
-Kyowa Kogyosho (5971) reported first-half results for the year to April 2027 after the close on 7 December. Sales for May–October were ¥5,983 million, up 11.4% year on year, operating profit was ¥519 million, down 2.1%, ordinary profit was ¥629 million, up 2.4%, and net profit was ¥431 million, up 0.7%. Against the company's own first-half forecast, sales beat by 12.0%, operating profit by 57.3% and ordinary profit by 49.8%; the forecast had assumed a 31.6% year-on-year fall in ordinary profit. Progress against the full-year ordinary profit plan of ¥890 million, which was left unchanged, reached 70.7%, against a five-year average of 49.2%. On the unchanged plan, second-half ordinary profit is implied at ¥261 million, down 59.3% year on year. In the second quarter alone, sales rose 19.0% to ¥2,999 million and ordinary profit rose 37.4% to ¥272 million.
+協和工業所（5971）は12月7日の取引終了後、2027年4月期の上期決算を発表した。5〜10月期の売上高は前年同期比11.4%増の59億8300万円、営業利益は2.1%減の5億1900万円、経常利益は2.4%増の6億2900万円、純利益は0.7%増の4億3100万円だった。会社の上期予想に対し、売上高は12.0%、営業利益は57.3%、経常利益は49.8%上回った。予想は経常利益の前年同期比31.6%減を前提としていた。据え置いた通期の経常利益計画8億9000万円に対する進捗率は70.7%で、過去5年平均の49.2%を上回った。据え置いた計画に基づくと、下期の経常利益は前年同期比59.3%減の2億6100万円となる計算である。第2四半期単独では、売上高が19.0%増の29億9900万円、経常利益が37.4%増の2億7200万円だった。
 
-**Why it matters:** With 70.7% of an unchanged full-year plan booked in the first half, the implied 59.3% second-half fall is the figure the next release will be judged against.
+**なぜ重要か：** 据え置いた通期計画の70.7%を上期で計上しており、計画が示唆する下期の59.3%減益が、次回の発表を評価する基準になる。
 
-Source: Kabutan News · 7 Dec 2026 — [original article](https://s.kabutan.jp/stocks/5971/news/k202612070004/)
-
----
-
-**共和工业所上半年利润比公司自身预期高49.8%**
-
-共和工业所（5971）上半年（5月至10月）销售额为59.83亿日元，同比增长11.4%，经常利润为6.29亿日元，同比增长2.4%，比公司自身4.20亿日元的预期高出49.8%，将原计划的下降31.6%转为增长。对未上调的全年计划8.90亿日元的进度达到70.7%，而五年平均为49.2%。第二季度单季经常利润同比增长37.4%至2.72亿日元。
+出典：株探ニュース・2026年12月7日 — [元記事](https://s.kabutan.jp/stocks/5971/news/k202612070004/)

@@ -1,30 +1,14 @@
 ---
-title: "Baidu World 2026: Kunlun M300 flagship chip and 1,024-card Tianchi supernode due in 2027"
+title: "百度ワールド2026：旗艦チップ「崑崙M300」と1024カード構成の「天池」スーパーノードを2027年に投入"
 date: 2026-11-12
-sector: "China / Taiwan"
-summary: "At Baidu World on 12 Nov, Baidu said the inference-focused Kunlun M100 has launched as scheduled and the next training/inference flagship M300 is planned for 2027."
+sector: "China & Taiwan"
+summary: "百度は11月12日の「Baidu World」で、推論向けの崑崙M100が予定どおり発売されたと述べ、次の学習・推論向け旗艦チップM300を2027年に投入する計画を示した。"
 externalUrl: "https://technews.tw/2026/11/12/baidus-kunlunxin-m300-set-to-launch-next-year/"
 lang: ja
 ---
 
-At Baidu World on 12 Nov, Baidu said the inference-focused Kunlun M100 has launched as scheduled and the next training/inference flagship M300 is planned for 2027. The new Tianchi supernode links 1,024 AI cards with all-optical interconnect, claiming 2.5x training and 3x inference performance vs the prior generation, scalable to 10,000-card clusters. Baidu has cumulatively sold 30+ Kunlun-chip clusters. Figures: TechNews Taiwan, 12 Nov 2026; performance figures are Baidu claims.
+百度は11月12日の「Baidu World」で、推論向けの崑崙M100が予定どおり発売されたと述べ、次の学習・推論向け旗艦チップM300を2027年に投入する計画を示した。新しい天池スーパーノードは全光インターコネクトで1024枚のAIカードを接続し、前世代比で学習性能2.5倍、推論性能3倍をうたうほか、1万枚規模のクラスターまで拡張できるという。百度はこれまでに崑崙チップのクラスターを累計30以上販売している。数値はTechNews（台湾、2026年11月12日）による。性能値は百度の主張である。
 
-**Why it matters:** A 1,024-card all-optical supernode and a 2027 flagship chip are Baidu's bid to keep China's domestic AI stack credible under export controls — the scale figures are company claims, not independent benchmarks.
+**なぜ重要か：** 1024枚構成の全光スーパーノードと2027年の旗艦チップは、輸出規制の下で中国国産AIスタックの信頼性を保とうとする百度の一手である。規模に関する数値は会社側の主張であり、独立したベンチマークではない。
 
-Source: TechNews Taiwan · 12 Nov 2026 — [original article](https://technews.tw/2026/11/12/baidus-kunlunxin-m300-set-to-launch-next-year/)
-
-
-
----
-
-
-
-**百度世界大会2026：昆仑芯M300旗舰芯片与1024卡天池超节点将于2027年推出**
-
-
-
-百度在11月12日的世界大会上表示，推理芯片昆仑芯M100已如期上市，下一代训练/推理旗舰M300计划2027年推出。新型天池超节点以全光互联连接1024张AI卡，号称训练性能为上代2.5倍、推理3倍，可扩展至万卡集群。百度已累计对外销售30多个昆仑芯集群。数据来源：TechNews台湾，2026年11月12日；性能数字为百度宣称。
-
-
-
-1024卡全光互联超节点与2027年的旗舰芯片，是百度在出口管制下维持中国国产AI技术栈可信度的尝试——规模数字为公司宣称，非第三方基准。
+出典：TechNews（台湾）・2026年11月12日 — [元記事](https://technews.tw/2026/11/12/baidus-kunlunxin-m300-set-to-launch-next-year/)

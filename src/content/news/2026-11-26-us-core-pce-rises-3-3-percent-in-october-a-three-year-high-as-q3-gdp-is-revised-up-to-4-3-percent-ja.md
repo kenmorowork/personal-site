@@ -1,20 +1,14 @@
 ---
-title: "US core PCE rises 3.3% in October, a three-year high, as Q3 GDP is revised up to 4.3%"
+title: "米10月のコアPCEは3.3%上昇と3年ぶり高水準、7～9月期GDPは4.3%に上方修正"
 date: 2026-11-26
 sector: "Macro & Policy"
-summary: "The US core PCE price index rose 3.3% year on year in October, up from 3.1% in September and above the 3.2% forecast, the largest advance since November 2023. Headline PCE rose 3.8% year on year. The second estimate of third-quarter GDP was revised up to 4.3% annualised from the 3.4% first estimate."
+summary: "米国の10月のコアPCE物価指数は前年比3.3%上昇した。9月の3.1%から加速し、予想の3.2%を上回り、2023年11月以来の大きな伸びとなった。総合PCEは前年比3.8%上昇した。7～9月期GDPの改定値は、速報値の3.4%から年率4.3%に上方修正された。"
 externalUrl: "https://www.fxstreet.com/news/gold-sinks-despite-falling-us-yields-as-core-pce-hits-33-202611251933"
 lang: ja
 ---
 
-The US core PCE price index rose 0.3% month on month in October and 3.3% year on year, up from 3.1% in September and above the 3.2% forecast, the largest year-on-year advance since November 2023. Headline PCE rose 3.8% year on year. The Bureau of Economic Analysis also revised third-quarter GDP growth up to 4.3% annualised from the 3.4% first estimate. Personal income rose 0.7% in October and personal spending rose 0.3%.
+米国の10月のコアPCE物価指数は前月比0.3%、前年比3.3%上昇した。前年比の伸びは9月の3.1%から加速し、予想の3.2%を上回り、2023年11月以来の大きさとなった。総合PCEは前年比3.8%上昇した。米商務省経済分析局（BEA）は7～9月期のGDP成長率も速報値の3.4%から年率4.3%に上方修正した。10月の個人所得は0.7%増、個人消費支出は0.3%増だった。
 
-**Why it matters:** Growth at 4.3% with core inflation at a three-year high is the combination the Federal Reserve's December meeting now prices against.
+**なぜ重要か：** 4.3%の成長と3年ぶり高水準のコアインフレという組み合わせを前提に、市場は連邦準備制度理事会（FRB）の12月会合を織り込んでいる。
 
-Source: FXStreet / BEA · 25 Nov 2026 — [original article](https://www.fxstreet.com/news/gold-sinks-despite-falling-us-yields-as-core-pce-hits-33-202611251933)
-
----
-
-**美国10月核心PCE同比上涨3.3%创三年新高，三季度GDP上修至4.3%**
-
-美国10月核心PCE价格指数环比上涨0.3%，同比上涨3.3%，高于9月的3.1%和市场预期的3.2%，为2023年11月以来最大同比涨幅。整体PCE同比上涨3.8%。美国经济分析局还将第三季度GDP增速第二次估值从初值的3.4%上修至4.3%。10月个人收入增长0.7%，个人支出增长0.3%。
+出典：FXStreet／米商務省経済分析局（BEA）2026年11月25日 — [元記事](https://www.fxstreet.com/news/gold-sinks-despite-falling-us-yields-as-core-pce-hits-33-202611251933)

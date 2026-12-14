@@ -1,7 +1,7 @@
 ---
 title: "Jereh launches PowerVEGA solid-state transformer for AI data centres: 3 MW, 800V DC output, 98.5% peak efficiency"
 date: 2026-11-20
-sector: "Power & Optics"
+sector: "Power & Energy"
 summary: "Jereh Group, via GenSystems Power Solutions, unveiled the PowerVEGA SST at RE+ 2026 in Las Vegas on 20 Nov (PR Newswire, 22:44 JST): 3 MW rated, 13.8 kV AC input and 800V DC output, 98.5% peak efficiency, power density of 434 kW/m² (claimed 36% above mainstream competitors), 2300V SiC devices…"
 externalUrl: "https://www.prnewswire.com/news-releases/jereh-launches-powervega-sst-for-ai-data-centers-at-re-2026-302947016.html"
 lang: en

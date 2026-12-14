@@ -1,30 +1,14 @@
 ---
-title: "Tomorrow, 12 Nov: Nebius before the open, Cisco and Applied Materials after the close — the consensus numbers"
+title: "あす11月12日：寄り前にネビウス、引け後にシスコとアプライド・マテリアルズが決算発表　市場予想の数字"
 date: 2026-11-13
-sector: "AIDC / Neocloud"
-summary: "Nebius reports Q3 before the US open on 12 Nov: consensus revenue $907.2m, EPS −$0.61, against its reaffirmed 2026 revenue guide of $3.0–$3.4bn. Cisco reports fiscal Q1 after the close: consensus EPS $1.33 on $18.11bn revenue, inside its $18.0–$18.2bn guide."
+sector: "AI & Data Centres"
+summary: "ネビウスは11月12日の米国市場の取引開始前に第3四半期決算を発表する。市場予想は売上高9億720万ドル、EPSはマイナス0.61ドルで、同社が据え置いた2026年の売上高見通しは30億～34億ドルである。シスコシステムズは取引終了後に第1四半期決算を発表し、市場予想はEPS1.33ドル、売上高181億1000万ドルで、会社見通しの180億～182億ドルの範囲内にある。"
 externalUrl: "https://tickeron.com/trading-investing-101/q3-2026-earnings-preview-november-913-2026--csco-amat-ttwo-crwv-kkr-ceg-nu-oxy/"
 lang: ja
 ---
 
-Nebius reports Q3 before the US open on 12 Nov: consensus revenue $907.2m, EPS −$0.61, against its reaffirmed 2026 revenue guide of $3.0–$3.4bn. Cisco reports fiscal Q1 after the close: consensus EPS $1.33 on $18.11bn revenue, inside its $18.0–$18.2bn guide. Applied Materials reports fiscal Q4 after the close: consensus EPS $4.06 on $10.30bn, against its guide of about $10.25bn ±$0.5bn. All figures are consensus expectations or company guidance, not results. Source: Tickeron earnings preview, Nov 2026.
+ネビウスは11月12日の米国市場の取引開始前に第3四半期決算を発表する。市場予想は売上高9億720万ドル、EPSはマイナス0.61ドルで、同社が据え置いた2026年の売上高見通しは30億～34億ドルである。シスコシステムズは取引終了後に第1四半期決算を発表し、市場予想はEPS1.33ドル、売上高181億1000万ドルで、会社見通しの180億～182億ドルの範囲内にある。アプライド・マテリアルズも取引終了後に第4四半期決算を発表し、市場予想はEPS4.06ドル、売上高103億ドルで、会社見通しは約102億5000万ドル±5億ドルである。数値はすべて市場予想または会社見通しであり、実績ではない。出所：Tickeronの決算プレビュー（2026年11月）。
 
-**Why it matters:** After CoreWeave's beat, Nebius is the second neocloud check in 48 hours, and AMAT's guide is the cleanest read on wafer-fab equipment demand into 2027.
+**なぜ重要か：** コアウィーブの好決算に続き、ネビウスは48時間以内で2社目のネオクラウドの試金石となる。アプライド・マテリアルズの見通しは、2027年に向けたウエハー製造装置需要を最も明確に読み取れる材料である。
 
-Source: Earnings consensus roundup · Tickeron · week of 9–13 Nov 2026 — [original article](https://tickeron.com/trading-investing-101/q3-2026-earnings-preview-november-913-2026--csco-amat-ttwo-crwv-kkr-ceg-nu-oxy/)
-
-
-
----
-
-
-
-**明日11月12日：Nebius盘前、Cisco与应用材料盘后公布业绩——市场预期数字**
-
-
-
-Nebius将于11月12日美股盘前公布三季度业绩：市场预期收入9.072亿美元、每股亏损0.61美元，公司重申2026年收入指引30–34亿美元。Cisco盘后公布财年一季度：预期每股收益1.33美元、收入181.1亿美元，位于其180–182亿美元指引区间内。应用材料盘后公布财年四季度：预期每股收益4.06美元、收入103.0亿美元，公司指引约102.5亿美元±5亿美元。以上均为市场预期或公司指引，非实际结果。来源：Tickeron业绩预览，2026年11月。
-
-
-
-CoreWeave超预期后，Nebius是48小时内第二家新云厂商考验；应用材料的指引是判断2027年晶圆设备需求最干净的读数。
+出典：決算コンセンサスまとめ、Tickeron、2026年11月9～13日の週 — [元記事](https://tickeron.com/trading-investing-101/q3-2026-earnings-preview-november-913-2026--csco-amat-ttwo-crwv-kkr-ceg-nu-oxy/)

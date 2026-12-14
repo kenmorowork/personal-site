@@ -1,7 +1,7 @@
 ---
 title: "China's trade surplus reached $1.16 trillion in 11 months"
 date: 2026-12-08
-sector: "China / Taiwan"
+sector: "China & Taiwan"
 summary: "China's exports rose 30.2% year on year in November to $429.7 billion and imports rose 41.8% to $312.2 billion, leaving a monthly surplus of $117.54 billion. The January-November surplus reached $1.16 trillion, close to last year's full-year record of about $1.2 trillion."
 externalUrl: "https://www.straitstimes.com/business/chinas-trade-surplus-hits-record-us1-16-trillion-as-exports-stay-strong"
 lang: en

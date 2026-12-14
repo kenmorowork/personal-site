@@ -1,20 +1,14 @@
 ---
-title: "TSMC's November revenue rose 63.5% to NT$561.91 billion"
+title: "TSMCの11月売上高は63.5%増の5619億1000万台湾ドル"
 date: 2026-12-10
 sector: "Semiconductors"
-summary: "TSMC's November consolidated revenue was NT$561.91 billion, up 63.5% year on year and the highest November on record, down 4.3% from October's all-time record of NT$586.89 billion. January to November revenue reached NT$5,047.52 billion, up 45.3%, against fourth-quarter guidance of US$52.3-54.3 billion."
+summary: "TSMCの11月の連結売上高は5619億1000万台湾ドルで、前年同月比63.5%増と11月として過去最高だったが、過去最高だった10月の5868億9000万台湾ドルからは4.3%減少した。1〜11月の売上高は45.3%増の5兆475億2000万台湾ドルに達した。10〜12月期の業績見通しは523億〜543億ドルである。"
 externalUrl: "https://pr.tsmc.com/english/news/3361"
 lang: ja
 ---
 
-October and November together delivered NT$1,148.80 billion, so December needs NT$514.34-577.94 billion to reach the guidance range at the NT$31.8 per dollar rate used in the guide. The company kept its full-year 2026 US dollar revenue growth forecast at about 44%, and the monthly release carried no segment breakdown.
+10月と11月の合計は1兆1488億台湾ドルとなり、見通しで前提とする1ドル＝31.8台湾ドルの為替レートで見通しの範囲に届くには、12月に5143億4000万〜5779億4000万台湾ドルが必要になる。同社は2026年通期の米ドル建て売上高の伸び率見通しを約44%で据え置いた。月次の発表にはセグメント別の内訳は含まれていない。
 
-**Why it matters:** The foundry's monthly print is the clearest single gauge of AI chip demand, and it is compounding at over 60% year on year into the December quarter.
+**なぜ重要か：** このファウンドリーの月次売上高はAI半導体需要を測る最も明確な単一の指標であり、10〜12月期に向けて前年比60%を超える伸びが続いている。
 
-Source: TSMC November 2026 Revenue Report · 10 Dec 2026 — [original article](https://pr.tsmc.com/english/news/3361)
-
----
-
-**台积电11月营收增长63.5%，至新台币5,619.1亿元**
-
-台积电11月合并营收为新台币5,619.1亿元，同比增长63.5%，创历年同期新高，较10月创纪录的5,868.9亿元下降4.3%。1至11月累计营收达新台币50,475.2亿元，同比增长45.3%，第四季度营收指引为523亿至543亿美元。
+出典：TSMC 2026年11月売上高報告・2026年12月10日 — [元記事](https://pr.tsmc.com/english/news/3361)

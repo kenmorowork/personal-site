@@ -1,7 +1,7 @@
 ---
 title: "XPENG Q3 revenue hits a record RMB24.28bn; IRON humanoids enter stores in Q1 2027"
 date: 2026-11-16
-sector: "Heavy Equipment"
+sector: "Machinery & Heavy Industry"
 summary: "XPENG reported third-quarter revenue of RMB24.28bn, a record high, up 23.0% quarter on quarter, with record deliveries of 118,390 vehicles (up 15% quarter on quarter) and a cash position of RMB45.41bn. Overseas sales reached 13,000 units in October, with Q4 targeted above 40,000."
 externalUrl: "https://www.globenewswire.com/news-release/2026/11/16/3404225/0/en/xpeng-reports-q3-2026-results-both-deliveries-and-revenue-reach-record-highs-overseas-market-2026-full-year-sales-target-exceeds-100-000-units.html"
 lang: en

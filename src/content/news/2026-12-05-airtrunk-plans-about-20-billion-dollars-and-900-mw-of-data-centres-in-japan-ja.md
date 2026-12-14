@@ -1,20 +1,14 @@
 ---
-title: "AirTrunk plans about $20 billion and 900 MW of data centres in Japan"
+title: "エアトランク、日本で約200億ドル・900MWのデータセンターを計画"
 date: 2026-12-05
-sector: "AI data centres"
-summary: "AirTrunk plans about $20 billion for around 900 MW of data centres in Japan: more than 130 MW in Osaka, more than 360 MW in Greater Tokyo, and a 400 MW first phase in a GX regional cluster, with first capacity from 2029."
+sector: "AI & Data Centres"
+summary: "エアトランクは日本で約200億ドルを投じ、約900MWのデータセンターを整備する計画である。内訳は大阪で130MW超、首都圏で360MW超、GX地域クラスターでの第1期400MWで、最初の容量は2029年から稼働する。"
 externalUrl: "https://compute.world/brief"
 lang: ja
 ---
 
-AirTrunk plans about $20 billion of investment for around 900 MW of data centre capacity in Japan. The programme covers more than 130 MW in Osaka, more than 360 MW in Greater Tokyo, and a 400 MW first phase in a GX regional cluster, with first capacity scheduled from 2029. The same brief reported that Sweden's grid operator has paused new connection decisions for loads of 50 MW or more until 30 June 2027, with exceptions for users bringing matching generation.
+エアトランクは日本で約200億ドルを投じ、約900MWのデータセンター容量を整備する計画である。計画は大阪で130MW超、首都圏で360MW超、GX地域クラスターでの第1期400MWからなり、最初の容量は2029年から稼働する予定である。同じ記事は、スウェーデンの送電系統運用者が、50MW以上の負荷に関する新規接続の判断を2027年6月30日まで停止したと伝えている。見合う発電設備を持ち込む利用者は例外とされる。
 
-**Why it matters:** Japan is receiving a 900 MW commitment at the same time as a European grid operator pauses large new connections — site selection is being decided by grid access as much as by demand.
+**なぜ重要か：** 欧州の送電系統運用者が大型の新規接続を停止したのと同じ時期に、日本は900MWのコミットメントを受けている。立地は需要だけでなく、送電網への接続によっても決まりつつある。
 
-Source: AirTrunk via compute.world · 4 Dec 2026 — [original article](https://compute.world/brief)
-
----
-
-**AirTrunk计划在日本投资约200亿美元建设900兆瓦数据中心**
-
-AirTrunk计划在日本投资约200亿美元，建设约900兆瓦数据中心：大阪超过130兆瓦，大东京地区超过360兆瓦，GX区域集群一期为400兆瓦，首批容量计划于2029年起投入使用。
+出典：エアトランク（compute.world経由）・2026年12月4日 — [元記事](https://compute.world/brief)

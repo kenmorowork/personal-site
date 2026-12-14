@@ -1,21 +1,14 @@
 ---
-title: "CASBOT maker Zhongke Huiling raises a several-hundred-million-yuan A++ round as shoe-factory robot orders pass RMB 400m"
+title: "CASBOTの中科慧霊、A++ラウンドで数億元を調達　製靴工場向けロボットの受注は4億元超"
 date: 2026-11-24
-sector: "Robotics"
-summary: "Beijing humanoid maker Zhongke Huiling (CASBOT) has closed an A++ round of several hundred million yuan to fund mass production and delivery. Its embodied shoe-making robots entered a leading footwear maker's Putian plant in August 2025, and its 2026 order book for the line exceeds RMB 400m with production planned in the thousands of units; it is also testing robots in underground mining with Shandong partners. (Robot Belt, 24 Nov 2026)"
+sector: "Machinery & Heavy Industry"
+summary: "北京の人型ロボットメーカー、中科慧霊（CASBOT）は、量産と納入の資金としてA++ラウンドで数億元を調達した。同社のエンボディド製靴ロボットは2025年8月に大手靴メーカーの莆田工場に導入され、同ラインの2026年の受注残は4億元を超え、数千台規模の生産を計画している。山東省のパートナーとは地下鉱山でのロボットの試験も進めている（Robot Belt、2026年11月24日）。"
 externalUrl: "https://robotbelt.com/casbot-maker-huiling-raises-a-round-as-shoe-factory-orders-t-2/"
 lang: ja
 ---
 
-Beijing humanoid maker Zhongke Huiling (CASBOT) has closed an A++ round of several hundred million yuan to fund mass production and delivery. Its embodied shoe-making robots entered a leading footwear maker's Putian plant in August 2025, and its 2026 order book for the line exceeds RMB 400m with production planned in the thousands of units; it is also testing robots in underground mining with Shandong partners. (Robot Belt, 24 Nov 2026)
+北京の人型ロボットメーカー、中科慧霊（CASBOT）は、量産と納入の資金としてA++ラウンドで数億元を調達した。同社のエンボディド製靴ロボットは2025年8月に大手靴メーカーの莆田工場に導入され、同ラインの2026年の受注残は4億元を超え、数千台規模の生産を計画している。山東省のパートナーとは地下鉱山でのロボットの試験も進めている（Robot Belt、2026年11月24日）。
 
-**Why it matters:** Humanoid commercialisation is arriving through unglamorous factory tasks first — shoe-making orders give the sector a rare hard order number.
+**なぜ重要か：** 人型ロボットの商用化は、まず地味な工場作業から進んでいる。製靴向けの受注は、この分野では珍しい確かな受注額を示している。
 
-Source: Robot Belt · 24 Nov 2026 — [original article](https://robotbelt.com/casbot-maker-huiling-raises-a-round-as-shoe-factory-orders-t-2/)
-
-
----
-
-**CASBOT开发商中科慧灵完成数亿元A++轮融资，制鞋机器人订单超4亿元**
-
-北京人形机器人企业中科慧灵（CASBOT）完成数亿元A++轮融资，资金将用于量产交付。其制鞋机器人2025年8月已进入头部鞋厂莆田工厂验证，2026年该类订单已超4亿元，计划产量达数千台；公司还在与山东伙伴推进矿山场景测试。（Robot Belt，2026年11月24日）
+出典：Robot Belt・2026年11月24日 — [元記事](https://robotbelt.com/casbot-maker-huiling-raises-a-round-as-shoe-factory-orders-t-2/)

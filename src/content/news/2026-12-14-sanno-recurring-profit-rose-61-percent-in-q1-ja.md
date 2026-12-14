@@ -1,20 +1,14 @@
 ---
-title: "Sanno's recurring profit rose 61.5% in Q1, reaching 93.7% of its full-year plan"
+title: "山王の第1四半期経常利益は61.5%増、通期計画の93.7%に到達"
 date: 2026-12-14
 sector: "Semiconductors"
-summary: "Sanno (3441) posted first-quarter recurring profit of JPY 760 million, up 61.5% year on year, on sales up 42.0% to JPY 4,648 million, already 93.7% of its full-year plan of JPY 810 million. The sales operating margin rose to 16.6% from 14.6%."
+summary: "山王（3441）の第1四半期の経常利益は前年同期比61.5%増の7億6000万円、売上高は42.0%増の46億4800万円で、通期計画8億1000万円の93.7%にすでに達した。売上高営業利益率は14.6%から16.6%に上昇した。"
 externalUrl: "https://finance.yahoo.co.jp/news/detail/6f1e0013bc8aefd864b3a75408e71ae3f541535e"
 lang: ja
 ---
 
-ADAS, AI data-centre semiconductor equipment and smartphone orders expanded in Japan and the Philippines, with price pass-through and integrated orders lifting profit. Prior full-year sales were JPY 15,531 million, up 43.4%, with recurring profit of JPY 1,319 million, up 63.6%.
+国内とフィリピンで、ADAS、AIデータセンター向け半導体製造装置、スマートフォン向けの受注が拡大し、価格転嫁と一貫受注が利益を押し上げた。前期の通期売上高は43.4%増の155億3100万円、経常利益は63.6%増の13億1900万円だった。
 
-**Why it matters:** One quarter has nearly consumed a full-year plan set below the prior year.
+**なぜ重要か：** 前期実績を下回る水準に設定された通期計画を、1四半期でほぼ使い切った。
 
-Source: Yahoo Finance Japan / Kabutan · 14 Dec 2026 — [original article](https://finance.yahoo.co.jp/news/detail/6f1e0013bc8aefd864b3a75408e71ae3f541535e)
-
----
-
-**山王第一季度经常利润增长61.5%，已达全年计划的93.7%**
-
-山王（3441）第一季度经常利润为7.6亿日元，同比增长61.5%，销售额增长42.0%至46.48亿日元，已达到全年8.1亿日元计划的93.7%。销售营业利润率从14.6%升至16.6%。
+出典：Yahoo!ファイナンス／株探、2026年12月14日 — [元記事](https://finance.yahoo.co.jp/news/detail/6f1e0013bc8aefd864b3a75408e71ae3f541535e)

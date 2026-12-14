@@ -1,7 +1,7 @@
 ---
 title: "HPE unveils AI expansion, led by a $1.2 billion Vultr order"
 date: 2026-12-09
-sector: "AI data centres"
+sector: "AI & Data Centres"
 summary: "Hewlett Packard Enterprise announced a $1.2 billion order from cloud provider Vultr for AMD Helios systems at HPE Discover in Barcelona on 9 December. Each Helios rack combines 72 AMD Instinct GPUs and six HPE Juniper networking switches."
 externalUrl: "https://www.defenseworld.net/2026/12/09/hewlett-packard-enterprise-unveils-ai-expansion-led-by-1-2-billion-vultr-order.html"
 lang: en

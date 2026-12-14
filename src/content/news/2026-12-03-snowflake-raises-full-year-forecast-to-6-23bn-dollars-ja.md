@@ -1,20 +1,14 @@
 ---
-title: "Snowflake raises its full-year product revenue forecast to $6.23bn as Q3 revenue jumps 43%"
+title: "スノーフレイク、通期の製品売上高予想を62億3000万ドルに引き上げ　第3四半期売上高は43%増"
 date: 2026-12-03
 sector: "Technology"
-summary: "Snowflake's fiscal third-quarter revenue rose 43% year on year to $1.74bn, beating the $1.65bn average estimate, with product revenue up 45% to $1.68bn. The company raised its full-year product revenue forecast to $6.23bn from $6.07bn and its adjusted operating margin target to 15% from 14.5%, and the shares rose 8% in extended trading."
+summary: "スノーフレイクの第3四半期売上高は前年同期比43%増の17億4000万ドルとなり、市場予想平均の16億5000万ドルを上回った。製品売上高は45%増の16億8000万ドルだった。同社は通期の製品売上高予想を60億7000万ドルから62億3000万ドルに、調整後営業利益率の目標を14.5%から15%に引き上げ、株価は時間外取引で8%上昇した。"
 externalUrl: "https://www.channelnewsasia.com/business/snowflake-lifts-annual-product-revenue-forecast-deepens-microsoft-partnership-6600356"
 lang: ja
 ---
 
-Adjusted EPS was $0.57 against a $0.60 estimate, the net loss narrowed to $228.8m, and remaining performance obligations were $9.57bn. Fourth-quarter product revenue is guided at $1.719–1.724bn. Snowflake also made a multi-billion-dollar, roughly five-year infrastructure commitment to Microsoft Azure, up from a previous $1bn commitment.
+調整後1株利益は0.57ドルと予想の0.60ドルを下回り、純損失は2億2880万ドルに縮小し、残存履行義務は95億7000万ドルだった。第4四半期の製品売上高のガイダンスは17億1900万～17億2400万ドルである。スノーフレイクはまた、マイクロソフトのAzureに対し、数十億ドル規模・期間約5年のインフラ利用契約を結んだ。従来の契約額は10億ドルだった。
 
-**Why it matters:** Product revenue growth re-accelerated to 45%, and the full-year guide rose by $160m in one step — the opposite after-hours reaction to Salesforce's guide miss in the same window.
+**なぜ重要か：** 製品売上高の伸びは45%に再加速し、通期ガイダンスは一度に1億6000万ドル引き上げられた。同じ時間帯にガイダンスが予想に届かなかったセールスフォースとは、時間外の反応が正反対になった。
 
-Source: Reuters via Channel NewsAsia · 2 Dec 2026 — [original article](https://www.channelnewsasia.com/business/snowflake-lifts-annual-product-revenue-forecast-deepens-microsoft-partnership-6600356)
-
----
-
-**Snowflake上调全年产品收入预期至62.3亿美元，第三季度收入增长43%**
-
-Snowflake 2027财年第三季度收入同比增长43%至17.4亿美元，高于市场平均预期的16.5亿美元，产品收入增长45%至16.8亿美元。公司将全年产品收入预期从60.7亿美元上调至62.3亿美元，调整后营业利润率目标从14.5%上调至15%，股价盘后上涨8%。调整后每股收益为0.57美元，低于预期的0.60美元，净亏损收窄至2.288亿美元，剩余履约义务为95.7亿美元。
+出典：ロイター（チャンネル・ニュースアジア経由）・2026年12月2日 — [元記事](https://www.channelnewsasia.com/business/snowflake-lifts-annual-product-revenue-forecast-deepens-microsoft-partnership-6600356)

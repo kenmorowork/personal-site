@@ -1,20 +1,14 @@
 ---
-title: "Japan consumer confidence falls to 34.5 in November, a five-month low"
+title: "11月の消費者態度指数は34.5に低下、5カ月ぶりの低水準"
 date: 2026-12-02
-sector: "Economy"
-summary: "Japan's consumer confidence index fell to 34.5 in November 2026 from 35.0 in October, below the 34.7 consensus cited in the report and a five-month low. All four components declined: overall livelihood to 32.8, income growth to 39.7, employment to 38.9 and willingness to buy durables to 26.7."
+sector: "Macro & Policy"
+summary: "2026年11月の消費者態度指数は34.5と10月の35.0から低下し、記事が引用する市場予想の34.7を下回って5カ月ぶりの低水準となった。4つの構成項目はすべて低下し、暮らし向きは32.8、収入の増え方は39.7、雇用環境は38.9、耐久消費財の買い時判断は26.7だった。"
 externalUrl: "https://www.FX.co/en/amp/forex-news/2778755"
 lang: ja
 ---
 
-Japan's consumer confidence index fell to 34.5 in November from 35.0 in October. Households marked down every component: overall livelihood 32.8, income growth 39.7, employment 38.9 and willingness to buy durable goods 26.7.
+11月の消費者態度指数は34.5と、10月の35.0から低下した。家計はすべての構成項目を引き下げ、暮らし向きは32.8、収入の増え方は39.7、雇用環境は38.9、耐久消費財の買い時判断は26.7だった。
 
-**Why it matters:** The decline was broad across all four components, extending the cautious household backdrop behind the government's November spending downgrade.
+**なぜ重要か：** 低下は4項目すべてに及んでおり、政府が11月に消費の判断を引き下げた背景にある家計の慎重姿勢が続いている。
 
-Source: Cabinet Office via FX.co · 2 Dec 2026 — [original article](https://www.FX.co/en/amp/forex-news/2778755)
-
----
-
-**日本11月消费者信心指数降至34.5，为五个月低点**
-
-日本11月消费者信心指数从10月的35.0降至34.5，低于报告所引预期的34.7，为五个月低点。四个分项全部下降：生活状况32.8、收入增长39.7、就业38.9、耐用品购买意愿26.7。
+出典：内閣府（FX.co経由）・2026年12月2日 — [元記事](https://www.FX.co/en/amp/forex-news/2778755)

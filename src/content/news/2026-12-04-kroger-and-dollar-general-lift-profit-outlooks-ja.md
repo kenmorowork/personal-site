@@ -1,20 +1,14 @@
 ---
-title: "Kroger and Dollar General both lifted their profit outlooks"
+title: "クローガーとダラー・ゼネラル、そろって利益見通しを引き上げ"
 date: 2026-12-04
-sector: "Consumer & Retail"
-summary: "Dollar General's quarterly EPS rose 16.4% to $1.49 as net sales grew 4.5% to $11.1bn and same-store sales rose 3.1%, and it narrowed its full-year EPS guide to $7.90–8.00. Kroger's adjusted EPS rose to $1.23 on sales of $34.9bn, and it raised its full-year adjusted EPS guide to $5.20–5.35."
+sector: "Consumer & Services"
+summary: "ダラー・ゼネラルの四半期EPSは16.4%増の1.49ドルとなり、純売上高は4.5%増の111億ドル、既存店売上高は3.1%増だった。同社は通期EPS見通しを7.90〜8.00ドルに狭めた。クローガーの調整後EPSは1.23ドルに増え、売上高は349億ドルだった。同社は通期の調整後EPS見通しを5.20〜5.35ドルに引き上げた。"
 externalUrl: "https://stockvolt.com/stories/kroger-and-dollar-general-lift-profit-outlooks-but-sales-figures-draw-scrutiny-7897e9"
 lang: ja
 ---
 
-Dollar General reported third-quarter net sales up 4.5% to $11.1bn, with same-store sales up 3.1% on a 1.4% rise in customer traffic and a 1.6% rise in the average transaction; operating profit grew 11.9% to $476.5m and diluted EPS rose 16.4% to $1.49, above the $1.41 consensus, as gross margin widened to 30.6% from 29.9%. The chain narrowed its full-year EPS guidance to $7.90–8.00 from $7.80–8.00. Kroger reported total sales of $34.9bn, up from $33.9bn a year earlier, GAAP EPS of $1.11 against a $2.02 loss, and adjusted EPS of $1.23 against $1.05; it raised its full-year adjusted EPS guidance to $5.20–5.35 from $5.10–5.30, while identical sales without fuel rose only 0.1%.
+ダラー・ゼネラルの第3四半期の純売上高は4.5%増の111億ドルだった。既存店売上高は客数の1.4%増と客単価の1.6%増により3.1%増加した。売上総利益率が29.9%から30.6%に上昇し、営業利益は11.9%増の4億7650万ドル、希薄化後EPSは16.4%増の1.49ドルとコンセンサスの1.41ドルを上回った。同社は通期EPS見通しを7.80〜8.00ドルから7.90〜8.00ドルに狭めた。クローガーの総売上高は前年同期の339億ドルから349億ドルに増え、GAAPベースのEPSは前年同期の2.02ドルの赤字に対して1.11ドル、調整後EPSは1.05ドルに対して1.23ドルだった。同社は通期の調整後EPS見通しを5.10〜5.30ドルから5.20〜5.35ドルに引き上げたが、燃料を除く既存店売上高は0.1%増にとどまった。
 
-**Why it matters:** Both chains raised profit guidance on a day when sales merely met expectations: at Kroger, adjusted EPS growth of about 17% against identical sales of +0.1% shows the profit is being made below the sales line, through margin, LIFO charges and a smaller share count.
+**なぜ重要か：** 両社とも、売上高が予想並みにとどまった日に利益見通しを引き上げた。クローガーでは、既存店売上高が0.1%増なのに調整後EPSが約17%伸びており、利益が売上高より下の段階、つまり利益率、LIFO費用、株式数の減少によって生み出されていることを示している。
 
-Source: Company releases via StockVolt · 3 Dec 2026 — [original article](https://stockvolt.com/stories/kroger-and-dollar-general-lift-profit-outlooks-but-sales-figures-draw-scrutiny-7897e9)
-
----
-
-**克罗格与达乐公司双双上调利润预期**
-
-达乐公司季度每股收益同比增长16.4%至1.49美元，净销售额增长4.5%至111亿美元，同店销售额增长3.1%，并将全年每股收益指引收窄至7.90–8.00美元。克罗格调整后每股收益升至1.23美元，销售额为349亿美元，并将全年调整后每股收益指引上调至5.20–5.35美元。
+出典：各社発表（StockVolt経由）・2026年12月3日 — [元記事](https://stockvolt.com/stories/kroger-and-dollar-general-lift-profit-outlooks-but-sales-figures-draw-scrutiny-7897e9)

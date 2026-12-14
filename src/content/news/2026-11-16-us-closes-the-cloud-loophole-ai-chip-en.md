@@ -1,7 +1,7 @@
 ---
 title: "US closes the cloud loophole: AI chip shipments to five countries now need a licence"
 date: 2026-11-16
-sector: "AIDC / Neocloud"
+sector: "AI & Data Centres"
 summary: "The US Commerce Department's Bureau of Industry and Security issued an interim final rule on Monday 16 Nov requiring licences for exports of advanced AI chips to Indonesia, Malaysia, Singapore, Thailand and Brazil, and requiring data centres to obtain a licence before giving companies headquartered…"
 externalUrl: "https://www.nextgov.com/artificial-intelligence/2026/11/commerce-department-moves-close-ai-chip-loophole/417255/"
 lang: en

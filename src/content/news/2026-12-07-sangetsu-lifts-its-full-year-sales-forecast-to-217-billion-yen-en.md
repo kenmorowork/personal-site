@@ -1,7 +1,7 @@
 ---
 title: "Sangetsu lifts its full-year sales forecast to ¥217 billion"
 date: 2026-12-07
-sector: "Consumer & Retail"
+sector: "Consumer & Services"
 summary: "Sangetsu (8130) raised its full-year forecast for the year to March 2027 to sales of ¥217.0 billion, operating profit of ¥21.5 billion and net profit of ¥16.0 billion, after first-half sales and profits reached record highs. The domestic interiors forecast was raised, domestic exteriors held and the overseas segment lowered."
 externalUrl: "https://finance.logmi.jp/articles/386036"
 lang: en

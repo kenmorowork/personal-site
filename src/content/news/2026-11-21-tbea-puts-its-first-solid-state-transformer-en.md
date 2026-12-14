@@ -1,7 +1,7 @@
 ---
 title: "TBEA puts its first solid-state transformer into mass production in Tianjin"
 date: 2026-11-21
-sector: "Power & Optics"
+sector: "Power & Energy"
 summary: "At a new power systems conference in Tianjin on 21 Nov, TBEA unveiled its Ruiyu-series solid-state transformer and said it has entered mass production at its Tianjin base with annual capacity of 200 units, targeting AI computing centres, heavy-truck supercharging and new-energy sites; 29 TBEA…"
 externalUrl: "https://cxuossbid.zuripalpitehouse.com/a/20261121/9256346.html"
 lang: en

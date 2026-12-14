@@ -1,20 +1,14 @@
 ---
-title: "Foreign investors net sold ¥571.6bn of Japanese stocks in the week to 21 November, the largest outflow in nine weeks"
+title: "海外投資家、11月21日までの週に日本株を5716億円売り越し　9週ぶりの大きさ"
 date: 2026-11-28
 sector: "Markets"
-summary: "Foreign investors withdrew a net ¥571.6 billion ($3.59bn) from Japanese stocks in the week to 21 November, the largest weekly net sale since the week ended 19 September and more than double the prior week's ¥238.0 billion, according to Ministry of Finance data. Japanese investors also turned net sellers of overseas equities, offloading ¥350.8 billion and reversing nearly all of the previous week's ¥363.1 billion of net purchases."
+summary: "財務省のデータによると、海外投資家は11月21日までの週に日本株を差し引き5716億円（35億9000万ドル）売り越した。9月19日までの週以来の大きさで、前週の2380億円の2倍を超える。国内投資家も海外株を3508億円売り越しに転じ、前週の3631億円の買い越しをほぼ打ち消した。"
 externalUrl: "https://www.thehindubusinessline.com/markets/japan-sees-biggest-foreign-investor-exodus-in-nine-weeks-as-ai-worries-deepen/article71749428.ece"
 lang: ja
 ---
 
-Foreign investors withdrew a net ¥571.6 billion ($3.59bn) from Japanese stocks in the week to 21 November, the largest weekly net sale since the week ended 19 September and more than double the prior week's ¥238.0 billion, according to Ministry of Finance data. Japanese investors also turned net sellers of overseas equities, offloading ¥350.8 billion and reversing nearly all of the previous week's ¥363.1 billion of net purchases.
+財務省のデータによると、海外投資家は11月21日までの週に日本株を差し引き5716億円（35億9000万ドル）売り越した。9月19日までの週以来の大きさで、前週の2380億円の2倍を超える。国内投資家も海外株を3508億円売り越しに転じ、前週の3631億円の買い越しをほぼ打ち消した。
 
-**Why it matters:** Both sides of the border sold at once — foreigners cut Japan by ¥571.6bn while Japanese investors cut overseas equities by ¥350.8bn; this was de-risking, not rotation.
+**なぜ重要か：** 国境の両側で同時に売りが出た。海外投資家は日本株を5716億円減らし、国内投資家は海外株を3508億円減らした。これは資金の入れ替えではなく、リスクの削減である。
 
-Source: Reuters / Ministry of Finance via The Hindu BusinessLine · 27 Nov 2026 — [original article](https://www.thehindubusinessline.com/markets/japan-sees-biggest-foreign-investor-exodus-in-nine-weeks-as-ai-worries-deepen/article71749428.ece)
-
----
-
-**外国投资者在截至11月21日的一周净卖出5716亿日元日本股票，为九周以来最大流出**
-
-据日本财务省数据，外国投资者在截至11月21日的一周净卖出5716亿日元（35.9亿美元）日本股票，为截至9月19日当周以来最大单周净卖出，也是前一周2380亿日元净卖出的两倍多。日本投资者也转为净卖出海外股票，卖出3508亿日元，几乎完全逆转了前一周3631亿日元的净买入。
+出典：ロイター／財務省（The Hindu BusinessLine経由）、2026年11月27日 — [元記事](https://www.thehindubusinessline.com/markets/japan-sees-biggest-foreign-investor-exodus-in-nine-weeks-as-ai-worries-deepen/article71749428.ece)

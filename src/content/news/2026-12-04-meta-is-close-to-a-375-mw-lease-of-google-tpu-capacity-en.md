@@ -1,7 +1,7 @@
 ---
 title: "Meta is close to a 375 MW lease of Google TPU capacity"
 date: 2026-12-04
-sector: "AI data centres"
+sector: "AI & Data Centres"
 summary: "Meta is close to a five-year lease of about 375 MW of Google TPU capacity from Crux AI, a Blackstone-backed neocloud run by former Google engineers, with a similar-sized Google Cloud deal also in the works. Both are put at tens of billions of dollars and are unsigned. Crux plans 500 MW in 2027 and has asked banks to lift its loan from $22bn to $29bn."
 externalUrl: "https://compute.world/brief"
 lang: en

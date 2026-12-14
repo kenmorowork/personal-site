@@ -1,7 +1,7 @@
 ---
 title: "Applied Digital seeks billions in tenant guarantees for grid power — credit ratings now decide who gets data-centre space"
 date: 2026-11-15
-sector: "AIDC / Neocloud"
+sector: "AI & Data Centres"
 summary: "Data-centre developer Applied Digital has asked tenants including Oracle and Meta for billions of dollars in guarantees securing grid-connection power before signing leases, Bloomberg reported on 15 November, and is seeking case-by-case guarantees from Nvidia and AMD."
 externalUrl: "https://pivotnews.ai/five/applied-digital-wants-billions-in-tenant-guarantees-for"
 lang: en

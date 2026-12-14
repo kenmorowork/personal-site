@@ -1,30 +1,14 @@
 ---
-title: "Modine starts chiller production in Texas for AI data centres — 682,000 sq ft plant, 2MW and 3MW units"
+title: "Modine、テキサスでAIデータセンター向けチラーの生産開始　68万2000平方フィートの工場で2MW・3MW機"
 date: 2026-11-11
-sector: "AIDC / Neocloud"
-summary: "Modine announced on 11 Nov the start of commercial production at a new 682,000-square-foot Airedale chiller factory in Grand Prairie, Texas, dedicated to 2MW and 3MW chillers with free cooling for hyperscale and high-density AI computing."
+sector: "AI & Data Centres"
+summary: "Modineは11月11日、テキサス州グランドプレーリーに新設した延床68万2000平方フィートのAiredaleチラー工場で商業生産を開始したと発表した。同工場はハイパースケールおよび高密度AIコンピューティング向けのフリークーリング付き2MW・3MWチラーに特化する。"
 externalUrl: "https://www.unite.ai/modine-starts-chiller-production-in-texas-for-ai-data-centers/"
 lang: ja
 ---
 
-Modine announced on 11 Nov the start of commercial production at a new 682,000-square-foot Airedale chiller factory in Grand Prairie, Texas, dedicated to 2MW and 3MW chillers with free cooling for hyperscale and high-density AI computing. The first production line is operating, with a target of four lines by the end of the current fiscal year and a scale-up from one shift to three. The plant follows a $100m investment announced in July 2025; management targets total data-centre revenue approaching $2bn in fiscal 2028. Figures: Modine via Unite.AI, 11 Nov 2026.
+Modineは11月11日、テキサス州グランドプレーリーに新設した延床68万2000平方フィートのAiredaleチラー工場で商業生産を開始したと発表した。同工場はハイパースケールおよび高密度AIコンピューティング向けのフリークーリング付き2MW・3MWチラーに特化する。第1生産ラインが稼働しており、今期末までに4ラインとし、1交代制から3交代制へ拡大する目標である。同工場は2025年7月に発表された1億ドルの投資に続くもので、経営陣は2028年度にデータセンター関連の売上高合計を20億ドル近くまで伸ばすことを目指している。数字：Modine（Unite.AI経由、2026年11月11日）。
 
-**Why it matters:** Cooling is the other half of the AI power story — a new US chiller plant turning into operating capacity is a supply-side data point to set against the transformer and power bottlenecks elsewhere on this page.
+**なぜ重要か：** 冷却はAI電力の話のもう半分である。米国の新しいチラー工場が稼働能力に転じたことは供給側のデータであり、このページの他の箇所にある変圧器や電力のボトルネックと並べて見るべきものである。
 
-Source: Unite.AI / Modine · 11 Nov 2026 — [original article](https://www.unite.ai/modine-starts-chiller-production-in-texas-for-ai-data-centers/)
-
-
-
----
-
-
-
-**Modine得州AI数据中心冷水机工厂投产——68.2万平方英尺，生产2MW与3MW机组**
-
-
-
-Modine 11月11日宣布，得州大草原城新建的68.2万平方英尺Airedale冷水机工厂开始商业化生产，专注于为超大规模与高密度AI计算生产带免费制冷功能的2MW与3MW冷水机。首条生产线已投产，目标是在本财年末前达到四条生产线，并从一班制扩大至三班制。该工厂源于2025年7月宣布的1亿美元投资；管理层目标是2028财年数据中心总收入接近20亿美元。数据来源：Modine，经Unite.AI，2026年11月11日。
-
-
-
-制冷是AI电力故事的另一半——一家美国冷水机新厂转为运营产能，是可与本页变压器与电力瓶颈对照的供给侧数据点。
+出典：Unite.AI／Modine（2026年11月11日） — [元記事](https://www.unite.ai/modine-starts-chiller-production-in-texas-for-ai-data-centers/)

@@ -1,7 +1,7 @@
 ---
 title: "Tomoe Engineering beat consensus as recurring profit rose 13.1%"
 date: 2026-12-14
-sector: "Machinery"
+sector: "Machinery & Heavy Industry"
 summary: "Tomoe Engineering (6309) posted full-year revenue of JPY 62,618 million and recurring profit of JPY 6,111 million, up 13.1%, for the year to October 2026, beating the IFIS consensus of JPY 5,900 million by 3.6%."
 externalUrl: "https://finance.yahoo.co.jp/news/detail/938fcc10aeb056229d44d4cac07d47eda575c9f0"
 lang: en

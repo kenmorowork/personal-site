@@ -1,7 +1,7 @@
 ---
 title: "ASUS unveils Gallop, its first humanoid — already packing motherboard parts in a group factory; customer pilots in 2027, market launch targeted for 2H 2028"
 date: 2026-11-13
-sector: "Heavy Equipment"
+sector: "Machinery & Heavy Industry"
 summary: "ASUS introduced Gallop, the first humanoid from its Physical AI Solutions group, on 13 Nov: it is learning a real workstation at a group EMS plant, packing motherboard accessories (15 small parts, many in soft bags), mostly by watching skilled workers, and runs on a single NVIDIA Jetson AGX Thor…"
 externalUrl: "https://press.asus.com/blog/factory-proven-physical-ai-asus-gallop-humanoid-robot/"
 lang: en

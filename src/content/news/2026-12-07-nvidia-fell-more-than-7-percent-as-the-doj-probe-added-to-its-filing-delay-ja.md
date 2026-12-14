@@ -1,20 +1,14 @@
 ---
-title: "Nvidia fell more than 7% as the DOJ probe added to its filing delay"
+title: "エヌビディア株が7%超下落、司法省の捜査が四半期報告書の提出遅延に追い打ち"
 date: 2026-12-07
 sector: "Semiconductors"
-summary: "Nvidia fell more than 7% on Monday 7 December, leading Dow losers, after CBS reported a DOJ investigation into a former Megaspeed executive. The Attorney General said there was no evidence Nvidia or its chief executive had committed a crime, and the delayed 10-Q is due on 9 December."
+summary: "エヌビディア株は12月7日（月）に7%超下落し、ダウ平均構成銘柄の下落率首位となった。CBSが、Megaspeedの元幹部に対する司法省の捜査を報じたためである。司法長官は、エヌビディアや同社の最高経営責任者が犯罪を犯した証拠はないと述べた。提出が遅れている四半期報告書（10-Q）の期限は12月9日である。"
 externalUrl: "https://www.barchart.com/story/news/9170517/stocks-pressured-as-nvidia-woes-weigh-on-tech-stocks"
 lang: ja
 ---
 
-Nvidia fell more than 7% on Monday 7 December, leading losers in the Dow, and traded at $130.15, down 6.24%, at 10:16 a.m. ET, against a 3.99% fall in the SMH semiconductor ETF. That followed Friday's close at $138.81, down 7.81%. CBS reported that the Department of Justice is investigating a former Megaspeed International executive, Alice Huang, over possible foreign-agent offences; Attorney General Todd Blanche said prosecutors had no evidence that Nvidia or chief executive Jensen Huang had committed a crime. Nvidia disclosed material weaknesses in its internal controls in its 4 December late-filing notice and intends to file its quarterly report for the period ended 25 October by Wednesday 9 December, within the five-day extension. Quarterly revenue already reported for that period was $115.8 billion, up 103% year on year.
+エヌビディア株は12月7日（月）に7%超下落してダウ平均構成銘柄の下落率首位となり、米東部時間午前10時16分には6.24%安の130.15ドルで取引された。半導体ETFのSMHは3.99%下落した。前営業日の金曜日は7.81%安の138.81ドルで引けていた。CBSは、司法省がMegaspeed Internationalの元幹部アリス・ファン氏を外国代理人に関する違反の疑いで捜査していると報じた。トッド・ブランシュ司法長官は、エヌビディアやジェンスン・ファンCEOが犯罪を犯した証拠を検察は持っていないと述べた。エヌビディアは12月4日の提出遅延通知で内部統制の重要な不備を開示しており、10月25日終了四半期の四半期報告書を、5日間の延長期間内となる12月9日（水）までに提出する予定である。同四半期の売上高はすでに1158億ドル（前年同期比103%増）と発表されている。
 
-**Why it matters:** The pressure on Nvidia is now a governance and filing timeline, with the 9 December report as the first document that can settle whether the Taiwan shipment review has accounting consequences.
+**なぜ重要か：** エヌビディアへの圧力は今や企業統治と提出期限の問題であり、12月9日の報告書が、台湾向け出荷の調査に会計上の影響があるかどうかを判断できる最初の文書となる。
 
-Source: Barchart · 7 Dec 2026 — [original article](https://www.barchart.com/story/news/9170517/stocks-pressured-as-nvidia-woes-weigh-on-tech-stocks)
-
----
-
-**Nvidia下跌超过7%，司法部调查加剧了其申报延迟的影响**
-
-Nvidia在12月7日下跌超过7%，领跌道琼斯指数。此前CBS报道称司法部正在调查一名前Megaspeed高管。司法部长表示，没有证据表明Nvidia或其首席执行官犯有罪行，而延迟提交的10-Q报告将于12月9日到期。
+出典：Barchart（2026年12月7日） — [元記事](https://www.barchart.com/story/news/9170517/stocks-pressured-as-nvidia-woes-weigh-on-tech-stocks)

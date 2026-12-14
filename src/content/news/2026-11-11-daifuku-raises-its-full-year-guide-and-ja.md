@@ -1,30 +1,14 @@
 ---
-title: "Daifuku raises its full-year guide and adds a ¥40bn buyback — 9M sales ¥553.8bn, +13.9%"
+title: "ダイフク、通期予想を上方修正し400億円の自社株買い　1～9月期売上高は13.9%増の5538億円"
 date: 2026-11-11
-sector: "AIDC / Neocloud"
-summary: "Daifuku (6383) reported the nine months to September on 11 Nov: sales ¥553.78bn, +13.9% y/y; operating profit ¥83.49bn, +11.0%; net profit ¥63.28bn, +8.2%."
+sector: "AI & Data Centres"
+summary: "ダイフク（6383）は11月11日に1～9月期決算を発表した。売上高は前年同期比13.9%増の5537億8000万円、営業利益は11.0%増の834億9000万円、純利益は8.2%増の632億8000万円だった。"
 externalUrl: "https://www.daifuku.com/ir/policy/message/"
 lang: ja
 ---
 
-Daifuku (6383) reported the nine months to September on 11 Nov: sales ¥553.78bn, +13.9% y/y; operating profit ¥83.49bn, +11.0%; net profit ¥63.28bn, +8.2%. It raised full-year guidance (Japan GAAP) — sales from ¥735.0bn to ¥770.0bn, operating profit from ¥113.0bn to ¥119.0bn, and the orders range from ¥860–900bn to ¥970bn–¥1,000bn — citing a favourable order environment and cleanroom systems revenue recognised earlier than expected; the IFRS reference operating profit is ¥117.0bn. The board also resolved on 11 Nov to repurchase up to ¥40.0bn (6.6m shares); the annual dividend is ¥90 (¥40 interim + ¥50 year-end). Figures: Daifuku Q3 materials, 11 Nov 2026.
+ダイフク（6383）は11月11日に1～9月期決算を発表した。売上高は前年同期比13.9%増の5537億8000万円、営業利益は11.0%増の834億9000万円、純利益は8.2%増の632億8000万円だった。良好な受注環境と、クリーンルームシステムの売上計上が想定より早まったことを理由に、通期予想（日本基準）を引き上げた。売上高は7350億円から7700億円へ、営業利益は1130億円から1190億円へ、受注高のレンジは8600億～9000億円から9700億～1兆円へ修正した。IFRSベースの参考営業利益は1170億円である。取締役会は11月11日、上限400億円（660万株）の自社株買いも決議した。年間配当は90円（中間40円、期末50円）である。数値：ダイフク第3四半期決算資料、2026年11月11日。
 
-**Why it matters:** Cleanroom systems are the semiconductor-fab end of material handling — the orders range approaching ¥1tn is a fab-capex read-across, not just logistics.
+**なぜ重要か：** クリーンルームシステムはマテリアルハンドリングのうち半導体工場向けの領域である。1兆円に迫る受注高レンジは、物流にとどまらず半導体工場の設備投資を映す指標である。
 
-Source: Daifuku Q3 materials · 11 Nov — [original article](https://www.daifuku.com/ir/policy/message/)
-
-
-
----
-
-
-
-**大福上调全年指引并推出400亿日元回购——前三季度销售额5538亿日元，同比+13.9%**
-
-
-
-大福（6383）11月11日公布截至9月的九个月业绩：销售额5537.8亿日元，同比+13.9%；营业利润834.9亿日元，同比+11.0%；净利润632.8亿日元，同比+8.2%。公司上调全年指引（日本准则）：销售额从7350亿日元上调至7700亿日元，营业利润从1130亿日元上调至1190亿日元，订单区间从8600–9000亿日元上调至9700亿–1万亿日元，理由是订单环境良好且无尘室系统收入确认早于预期；IFRS参考营业利润为1170亿日元。董事会于11月11日决议回购至多400亿日元（660万股）；全年股息90日元（中期40日元+期末50日元）。数据来源：大福三季度资料，2026年11月11日。
-
-
-
-无尘室系统是物料搬运中面向半导体工厂的一端——订单区间逼近1万亿日元，是晶圆厂资本开支的映射，而不只是物流景气。
+出典：ダイフク第3四半期決算資料、2026年11月11日 — [元記事](https://www.daifuku.com/ir/policy/message/)

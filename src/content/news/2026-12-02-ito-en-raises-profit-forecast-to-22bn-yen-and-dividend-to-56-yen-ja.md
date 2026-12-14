@@ -1,20 +1,14 @@
 ---
-title: "Ito En (2593) raises its profit forecast to ¥22bn and its dividend to ¥56"
+title: "伊藤園（2593）、利益予想を220億円、配当を56円に引き上げ"
 date: 2026-12-02
-sector: "Consumer & Retail"
-summary: "Ito En reported interim operating profit of ¥17,002m, up 22.0% year on year on sales of ¥262,299m, down 0.1%, and raised its full-year operating profit forecast from ¥20bn to ¥22bn. The annual dividend forecast rises from ¥52 to ¥56 per share, and interim operating profit already covers 77.3% of the revised full-year forecast."
+sector: "Consumer & Services"
+summary: "伊藤園の中間期の営業利益は前年同期比22.0%増の170億200万円、売上高は0.1%減の2622億9900万円だった。通期営業利益予想を200億円から220億円に引き上げた。年間配当予想は1株52円から56円に増やし、中間期の営業利益は修正後の通期予想の77.3%に達している。"
 externalUrl: "https://japandisclosurewatch.substack.com/p/three-japanese-stocks-to-watch-record-0f4"
 lang: ja
 ---
 
-The upgrade was earned by controlling costs — restraining rebates and advertising spend — while raw-material and packaging costs stayed high. Ito En also abolished its shareholder benefit in September and is shifting that value into the dividend.
+上方修正は、原材料費と包装資材費が高止まりするなかで、リベートと広告宣伝費を抑えるコスト管理によって実現した。伊藤園は9月に株主優待も廃止し、その分の価値を配当に振り向けている。
 
-**Why it matters:** On flat sales, the profit growth came from cost control rather than volume, the opposite pattern to the manufacturing profit surge in the latest corporate statistics.
+**なぜ重要か：** 売上高が横ばいのなか、増益は数量ではなくコスト管理によるもので、最新の法人企業統計に表れた製造業の大幅増益とは逆のパターンである。
 
-Source: Japan Disclosure Watch · 1 Dec 2026 — [original article](https://japandisclosurewatch.substack.com/p/three-japanese-stocks-to-watch-record-0f4)
-
----
-
-**伊藤园将利润预期上调至220亿日元，股息上调至56日元**
-
-伊藤园上半年营业利润为170亿日元，同比增长22.0%，销售额为2623亿日元，同比下降0.1%；公司将全年营业利润预期从200亿日元上调至220亿日元。全年股息预期从每股52日元上调至56日元，上半年营业利润已达到上调后全年预期的77.3%。
+出典：Japan Disclosure Watch・2026年12月1日 — [元記事](https://japandisclosurewatch.substack.com/p/three-japanese-stocks-to-watch-record-0f4)

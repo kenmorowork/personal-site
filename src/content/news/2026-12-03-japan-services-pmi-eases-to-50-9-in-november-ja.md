@@ -1,20 +1,14 @@
 ---
-title: "Japan's services expansion slows to a six-month low in November, PMI at 50.9"
+title: "日本のサービス業、11月は拡大ペースが6カ月ぶりの低さに PMIは50.9"
 date: 2026-12-03
 sector: "Macro & Policy"
-summary: "The S&P Global final Japan Services PMI eased to 50.9 in November from 51.7 in October, a six-month low, while staying above the 50.0 expansion line. The composite output index fell to 51.7 from 52.1, and business confidence dropped to its lowest since August 2020."
+summary: "S&Pグローバルが発表した11月の日本のサービス業PMI確報値は50.9と、10月の51.7から低下して6カ月ぶりの低水準となったが、拡大と縮小の分かれ目である50.0は上回った。総合産出指数は52.1から51.7に低下し、景況感は2020年8月以来の低さとなった。"
 externalUrl: "https://www.channelnewsasia.com/business/japans-services-expansion-slows-six-month-low-in-november-pmi-shows-6600746"
 lang: ja
 ---
 
-New business growth slipped to its weakest in four months, but new orders have increased every month since July 2024, and employment rose for a 15th straight month. Input cost inflation eased to a nine-month low but remained elevated, driven by food, fuel, raw materials and the weak yen, while selling prices rose at the slowest pace so far this year.
+新規事業の伸びは4カ月ぶりの弱さとなったが、新規受注は2024年7月以降毎月増加しており、雇用は15カ月連続で増加した。投入コストのインフレ率は9カ月ぶりの低さに鈍化したものの、食品、燃料、原材料、円安を背景に高い水準にとどまった。一方、販売価格の上昇ペースは今年に入って最も緩やかだった。
 
-**Why it matters:** Services are cooling while manufacturing accelerates (final manufacturing PMI 53.6), and S&P Global notes the price indices still point to inflation above the Bank of Japan's 2% target ahead of its December meeting.
+**なぜ重要か：** 製造業が加速する（製造業PMI確報値は53.6）一方でサービス業は減速している。S&Pグローバルは、12月の日銀会合を前に、価格指数は依然として日銀の2%目標を上回るインフレを示していると指摘している。
 
-Source: S&P Global via Reuters / CNA · 3 Dec 2026 — [original article](https://www.channelnewsasia.com/business/japans-services-expansion-slows-six-month-low-in-november-pmi-shows-6600746)
-
----
-
-**日本服务业扩张放缓至六个月低点，11月PMI为50.9**
-
-标普全球日本服务业PMI终值11月降至50.9，低于10月的51.7，为六个月低点，但仍高于50.0的荣枯线。综合产出指数从52.1降至51.7，企业信心降至2020年8月以来最低。就业连续第15个月增长。
+出典：S&Pグローバル（ロイター／CNA経由）・2026年12月3日 — [元記事](https://www.channelnewsasia.com/business/japans-services-expansion-slows-six-month-low-in-november-pmi-shows-6600746)

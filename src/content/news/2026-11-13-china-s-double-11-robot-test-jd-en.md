@@ -1,7 +1,7 @@
 ---
 title: "China's Double 11 robot test: JD humanoid sales +700% y/y, dexterous-hand GMV up over 10x — embodied sorters hit 1,500 items an hour in live logistics"
 date: 2026-11-13
-sector: "China / Taiwan"
+sector: "China & Taiwan"
 summary: "JD's Double 11 data show smart humanoid robot sales up 700% y/y and GMV in trend categories such as robotic arms and dexterous hands up more than 10x, with Songyan Power taking first place in both JD humanoid sales and GMV over 9 Oct–11 Nov (科创板日报/CLS, 13 Nov)."
 externalUrl: "https://k.sina.com.cn/article_7857201856_1d45362c001908unr0.html"
 lang: en

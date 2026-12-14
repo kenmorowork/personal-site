@@ -1,30 +1,14 @@
 ---
-title: "Etron plans a strategic stake in Powerchip Innovation Investment — Q3 revenue NT$6.79bn, up 535% y/y on the memory upcycle"
+title: "Etron、Powerchip Innovation Investmentへの戦略出資を計画 — 第3四半期売上高は67億9000万台湾ドル、メモリー上昇局面で前年比535%増"
 date: 2026-11-14
 sector: "Semiconductors"
-summary: "Etron Technology plans a strategic stake in Powerchip Innovation Investment, Digitimes reported (14 Nov 2026). The Taiwan memory-IC designer's Q3 2026 revenue was NT$6.792bn (about $206.6m), up 38.6% q/q and up 535% y/y — the extreme operating leverage of a niche DRAM/NOR designer into the memory…"
+summary: "Etron TechnologyがPowerchip Innovation Investmentへの戦略出資を計画していると、Digitimesが報じた（2026年11月14日）。台湾のメモリーIC設計会社である同社の2026年第3四半期売上高は67億9200万台湾ドル（約2億660万ドル）で、前四半期比38.6%増、前年同期比535%増となった。今四半期に台湾の半導体チェーンを貫いたメモリー価格の急騰に対し、ニッチなDRAM／NOR設計会社が示す極端な営業レバレッジである。"
 externalUrl: "https://www.digitimes.com/news/a20261112PD224/etron-ic-2026-revenue-demand.html"
 lang: ja
 ---
 
-Etron Technology plans a strategic stake in Powerchip Innovation Investment, Digitimes reported (14 Nov 2026). The Taiwan memory-IC designer's Q3 2026 revenue was NT$6.792bn (about $206.6m), up 38.6% q/q and up 535% y/y — the extreme operating leverage of a niche DRAM/NOR designer into the memory price spike that has run through Taiwan's chip chain this quarter. (Digitimes preview; full text paywalled.)
+Etron TechnologyがPowerchip Innovation Investmentへの戦略出資を計画していると、Digitimesが報じた（2026年11月14日）。台湾のメモリーIC設計会社である同社の2026年第3四半期売上高は67億9200万台湾ドル（約2億660万ドル）で、前四半期比38.6%増、前年同期比535%増となった。今四半期に台湾の半導体チェーンを貫いたメモリー価格の急騰に対し、ニッチなDRAM／NOR設計会社が示す極端な営業レバレッジである（Digitimesのプレビューによる。全文は有料）。
 
-**Why it matters:** A second-order memory-tightness gauge: when a small niche-memory designer prints +535% y/y, the pricing power sits with memory supply — consistent with the SMIC and TSIA warnings already on this board.
+**なぜ重要か：** メモリー需給逼迫の二次的な指標である。小規模なニッチメモリー設計会社が前年比535%増を記録するとき、価格決定力はメモリーの供給側にある。本ボードで既に取り上げたSMICとTSIAの警告とも整合する。
 
-Source: Digitimes · 14 Nov 2026 — [original article](https://www.digitimes.com/news/a20261112PD224/etron-ic-2026-revenue-demand.html)
-
-
-
----
-
-
-
-**钰创计划战略入股力积电创新投资——三季度营收67.92亿新台币，同比大增535%，受惠存储上行周期**
-
-
-
-据Digitimes报道（2026年11月14日），钰创科技计划战略入股力积电创新投资。这家台湾存储IC设计公司2026年第三季度营收为67.92亿新台币（约2.066亿美元），环比增长38.6%、同比大增535%——这是利基型DRAM/NOR设计商在本季度席卷台湾芯片链的存储涨价中的极端经营杠杆。（Digitimes预览，全文付费。）
-
-
-
-这是存储紧张的二阶指标：当一家小型利基存储设计商录得同比+535%时，定价权在存储供给一侧——与本看板已有的中芯国际和TSIA警告一致。
+出典：Digitimes・2026年11月14日 — [元記事](https://www.digitimes.com/news/a20261112PD224/etron-ic-2026-revenue-demand.html)

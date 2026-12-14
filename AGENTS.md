@@ -18,7 +18,7 @@ item seems to require a code change, stop — you are doing it wrong.
 
 ```
 src/
-  content.config.ts        Collection schemas (news / reports / portfolio)
+  content.config.ts        Collection schemas (news / digest / reports / portfolio)
   content/
     news/                  One .md file per news item
     reports/               One .md file per research report
@@ -50,12 +50,41 @@ fix the frontmatter, rebuild.
 ---
 title: "Headline, conclusion first"
 date: 2026-11-23
-sector: "AI data centres"        # short label, consistent wording
+sector: "AI & Data Centres"      # one of the fixed list below — nothing else
 summary: "Two or three sentences with the key numbers and units."
-externalUrl: "https://www.threads.com/@moro.ken.jp"   # where the full text lives
+externalUrl: "https://example.com/the-original-article"   # the item's own source, never a profile page
 lang: ja                         # or en
+# duplicateOf: 2026-11-14-some-earlier-item   # only when this repeats an earlier item
 ---
 ```
+
+News rules (checked by `npm run check:news`; the build rejects an unknown
+sector):
+
+- **Category** — exactly one of: `Semiconductors`, `AI & Data Centres`,
+  `Power & Energy`, `Machinery & Heavy Industry`, `Materials & Chemicals`,
+  `Macro & Policy`, `Markets`, `China & Taiwan`, `Consumer & Services`,
+  `Technology`. The list and its Japanese labels live in
+  `src/data/news-sectors.ts`; a new category is a change to that file, not
+  a new spelling in a news file.
+- **The -ja file is written in Japanese** — title, summary and body. Body
+  ends with `**なぜ重要か：** …` and `出典：… — [元記事](url)`. Do not put an
+  English or Chinese text into the ja file.
+- **Japanese companies** are written as 社名（コード）, e.g. 巴工業（6309）.
+- **No duplicates** — before adding an item, search the last few days for
+  the same story. If one slipped through, keep the file and add
+  `duplicateOf: <slug of the earlier item>` to both language files: the
+  page then redirects to the original and drops out of lists.
+- `externalUrl` is the article the item is based on, not a Threads/X profile.
+
+### digest — `src/content/digest/YYYY-MM-DD-{am,pm}-<lang>.md`
+
+Morning (about 07:30 JST) and evening (about 18:30 JST) editions of 5-6
+picked news items, each with one line on why it matters. Made by
+`python3 scripts/digest/make_digest.py --date YYYY-MM-DD --slot am|pm`,
+which also draws the link-card picture in `public/og/digest/`. See
+`docs/NEWS-DIGEST.md` for the selection rule. Edit the written file by hand
+if a pick or a line needs changing.
 
 ### reports — `src/content/reports/YYYY-MM-DD-<slug>-<lang>.md`
 

@@ -1,20 +1,14 @@
 ---
-title: "US machine tool orders passed $1 billion in a single month, and Japan's October orders were ¥204.3 billion"
+title: "米工作機械受注が単月で10億ドル超え　日本の10月受注は2043億円"
 date: 2026-12-07
-sector: "Machinery"
-summary: "US metalworking machinery orders exceeded $1 billion in September 2026, a record for one month, up 101.7% year on year, the AMT reported. Japan's preliminary machine tool orders for October were ¥204.3 billion, up 42.5% year on year and the second-highest on record, with foreign orders of ¥152.0 billion rising for a 25th straight month."
+sector: "Machinery & Heavy Industry"
+summary: "米製造技術協会（AMT）によると、2026年9月の米国の金属加工機械受注は10億ドルを超えて単月の過去最高となり、前年同月比101.7%増だった。日本の10月の工作機械受注（速報）は2043億円で前年同月比42.5%増と過去2番目の高水準となり、外需は1520億円で25カ月連続で増加した。"
 externalUrl: "https://mechanicaltimes.com/news/us-japan-machine-tool-orders-record-september-october-2026"
 lang: ja
 ---
 
-The Association for Manufacturing Technology (AMT) reported that US manufacturers booked more than $1 billion of new metalworking machinery orders in September 2026, a record for one month. The total was up 38% on August and 101.7% above September 2025, and orders for the first nine months of 2026 reached $5.76 billion, 45% higher than the same period of 2025. September was the seventh month in a row above half a billion dollars, the longest such run in the report's history, helped by orders placed around the IMTS show in Chicago. In Japan, the Japan Machine Tool Builders' Association reported preliminary orders of ¥204.3 billion for October 2026, down 8.4% on September but up 42.5% on October 2025 and the second-highest monthly total on record. Foreign orders came to ¥152.0 billion and have now risen year on year for 25 months in a row.
+米製造技術協会（AMT）によると、米国の製造業者による2026年9月の金属加工機械の新規受注は10億ドルを超え、単月の過去最高となった。8月比38%増、2025年9月比101.7%増で、2026年1〜9月の受注は57億6000万ドルと前年同期比45%増えた。9月で7カ月連続の5億ドル超えとなり、統計開始以来最長の記録となった。シカゴの見本市IMTSの前後に発注が集中したことも寄与した。日本では日本工作機械工業会が、2026年10月の受注額（速報）を2043億円と発表した。9月比8.4%減だったが、2025年10月比では42.5%増で、単月として過去2番目の高水準である。外需は1520億円で、25カ月連続の前年同月比増加となった。
 
-**Why it matters:** Order strength is running on both sides of the Pacific at the same time, which is why builders such as Makino are adding assembly capacity rather than chasing demand.
+**なぜ重要か：** 受注の強さは太平洋の両岸で同時に続いている。牧野フライス製作所などのメーカーが需要を追いかけるのではなく組立能力を増強しているのはこのためである。
 
-Source: Mechanical Times, reporting AMT and JMTBA · Dec 2026 — [original article](https://mechanicaltimes.com/news/us-japan-machine-tool-orders-record-september-october-2026)
-
----
-
-**美国机床订单单月首超10亿美元，日本10月订单达2043亿日元**
-
-美国制造技术协会（AMT）数据显示，2026年9月美国金属加工机械订单超过10亿美元，创单月纪录，环比增长38%，同比增长101.7%；1至9月累计57.6亿美元，同比增长45%。日本机床工业会公布的10月初步订单为2043亿日元，同比增长42.5%，为历史第二高，其中外需1520亿日元，已连续25个月同比增长。
+出典：Mechanical Times（AMTと日本工作機械工業会の発表を報道）・2026年12月 — [元記事](https://mechanicaltimes.com/news/us-japan-machine-tool-orders-record-september-october-2026)

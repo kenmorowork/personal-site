@@ -1,20 +1,14 @@
 ---
-title: "Corporate Japan logs record first-half net profit of ¥35.75tn, up 26%, as AI demand lifts manufacturing profit 73%"
+title: "日本企業の上期純利益は26%増の35兆7500億円で過去最高――AI需要で製造業の利益は73%増"
 date: 2026-11-25
 sector: "Macro & Policy"
-summary: "A Nikkei analysis of 1,028 Prime-listed companies put combined April-September net profit at ¥35.75tn ($225bn), up 26% year on year and a record for a sixth straight interim half. Manufacturing profit rose 73%, electrical equipment profit rose 96% with a ¥3.28tn increase, Kioxia posted ¥2.19tn (37 times the year-earlier figure) and Fujikura nearly tripled to ¥180bn."
+summary: "日本経済新聞がプライム上場1028社を分析したところ、4〜9月期の純利益合計は35兆7500億円（2250億ドル）と前年同期比26%増え、中間期として6期連続で過去最高となった。製造業の利益は73%増え、電機は3兆2800億円増の96%増益だった。キオクシアホールディングスは2兆1900億円（前年同期の37倍）を計上し、フジクラはほぼ3倍の1800億円となった。"
 externalUrl: "https://asia.nikkei.com/business/companies/corporate-japan-logs-record-first-half-profit-on-ai-demand-soft-yen"
 lang: ja
 ---
 
-A Nikkei analysis of 1,028 Prime-listed companies put combined April-September net profit at ¥35.75tn ($225bn), up 26% year on year and a record for a sixth straight interim half. Manufacturing profit rose 73%, electrical equipment profit rose 96% with a ¥3.28tn increase, Kioxia posted ¥2.19tn (37 times the year-earlier figure) and Fujikura nearly tripled to ¥180bn.
+日本経済新聞がプライム上場1028社を分析したところ、4〜9月期の純利益合計は35兆7500億円（2250億ドル）と前年同期比26%増え、中間期として6期連続で過去最高となった。製造業の利益は73%増え、電機は3兆2800億円増の96%増益だった。キオクシアホールディングスは2兆1900億円（前年同期の37倍）を計上し、フジクラはほぼ3倍の1800億円となった。
 
-**Why it matters:** AI-linked demand and the soft yen lifted the whole manufacturing complex in the first half, even as the July-September quarter alone fell 3%.
+**なぜ重要か：** 上期はAI関連需要と円安が製造業全体の利益を押し上げた。ただし7〜9月期単独では3%減となっている。
 
-Source: Nikkei Asia · 25 Nov 2026 — [original article](https://asia.nikkei.com/business/companies/corporate-japan-logs-record-first-half-profit-on-ai-demand-soft-yen)
-
----
-
-**日本上市公司上半年净利润创纪录达35.75万亿日元，同比增长26%，AI需求推动制造业利润增长73%**
-
-日经对1,028家东证Prime上市公司的分析显示，4月至9月合计净利润为35.75万亿日元（2,250亿美元），同比增长26%，连续第六个上半年创纪录。制造业利润增长73%，电气设备利润增长96%，增加额达3.28万亿日元；铠侠净利润为2.19万亿日元，为上年同期的37倍，藤仓增长近两倍至1,800亿日元。
+出典：Nikkei Asia・2026年11月25日 — [元記事](https://asia.nikkei.com/business/companies/corporate-japan-logs-record-first-half-profit-on-ai-demand-soft-yen)

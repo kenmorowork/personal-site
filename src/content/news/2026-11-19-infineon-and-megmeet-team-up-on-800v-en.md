@@ -1,7 +1,7 @@
 ---
 title: "Infineon and Megmeet team up on 800V DC AI data-centre power, covering PSUs, intermediate bus converters and solid-state transformers"
 date: 2026-11-19
-sector: "Power & Optics"
+sector: "Power & Energy"
 summary: "Announced 19 November in Munich: Megmeet's three-phase AI power platform will use Infineon's CoolSiC MOSFET G2 devices; the scope extends from server PSUs and intermediate bus converters to solid-state transformers for next-generation AI data centres (China AET / Infineon release, 19 Nov 2026)."
 externalUrl: "https://www.chinaaet.com/article/3000182019"
 lang: en

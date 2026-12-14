@@ -1,0 +1,32 @@
+---
+import Base from '../../../../layouts/Base.astro';
+import DigestEdition from '../../../../components/DigestEdition.astro';
+import { digestEditions, digestOgImage, digestSlug, slotLabel } from '../../../../components/digest';
+import { getCollection } from 'astro:content';
+import { existsSync } from 'node:fs';
+
+export async function getStaticPaths() {
+  const all = await digestEditions('en');
+  const other = new Set((await getCollection('digest', ({ data }) => data.lang === 'ja')).map((e) => digestSlug(e.id)));
+  return all.map((edition, i) => ({
+    params: { slug: digestSlug(edition.id) },
+    props: { edition, newer: all[i - 1] ?? null, older: all[i + 1] ?? null, hasOther: other.has(digestSlug(edition.id)) },
+  }));
+}
+const { edition, newer, older, hasOther } = Astro.props;
+const slug = digestSlug(edition.id);
+// Use the edition's own link-card picture when the generator made one.
+const own = digestOgImage(edition.id);
+const ogImage = existsSync(`public${own}`) ? own : '/og/digest-' + edition.data.slot + '-en.png';
+---
+
+<Base
+  lang="en"
+  title={`${edition.data.title} | J-Core Fundamental Research`}
+  description={edition.data.lead.slice(0, 160)}
+  altHref={hasOther ? `/ja/news/digest/${slug}/` : '/ja/news/digest/'}
+  ogImage={ogImage}
+  ogType="article"
+>
+  <DigestEdition lang="en" edition={edition} newer={newer} older={older} />
+</Base>

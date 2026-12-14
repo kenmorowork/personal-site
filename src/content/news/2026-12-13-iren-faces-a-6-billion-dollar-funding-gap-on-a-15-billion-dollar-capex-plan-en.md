@@ -1,7 +1,7 @@
 ---
 title: "IREN faces a USD 6 billion funding gap on a USD 15 billion capex plan"
 date: 2026-12-13
-sector: "AI data centres"
+sector: "AI & Data Centres"
 summary: "IREN closed at USD 12.67 on 11 December, about 82% below its 52-week high of USD 70.71. Of its USD 15 billion fiscal 2027 capex plan, USD 9 billion is covered by cash, GPU financing and prepayments, leaving a USD 6 billion gap dependent on unsecured financing."
 externalUrl: "https://wsnext.com/iren-shares-tumble-82-amid-ai-infrastructure-funding-crunch/"
 lang: en

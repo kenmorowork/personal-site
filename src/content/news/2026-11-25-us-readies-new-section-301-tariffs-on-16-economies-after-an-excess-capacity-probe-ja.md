@@ -1,20 +1,14 @@
 ---
-title: "US readies new Section 301 tariffs on 16 economies after an excess-capacity probe, with Japan's agreed cap at 15%"
+title: "米国、過剰生産能力の調査を受け16の国・地域に通商法301条の新関税を準備 日本は合意済みの上限15%"
 date: 2026-11-25
 sector: "Macro & Policy"
-summary: "The Trump administration is poised to release the findings of a Section 301 probe into excess industrial capacity in 16 economies, with new duties expected to stack on top of existing tariffs. Agreed caps are expected to be honoured at 15% for the EU, Japan and South Korea and 20% for China, while proposed rates of 15-25% have been cited for economies deemed to have excess capacity; no proclamation had been published at the time of reporting."
+summary: "トランプ政権は、16の国・地域の産業における過剰生産能力をめぐる通商法301条調査の結果を公表する構えで、新たな関税は既存の関税に上乗せされる見通しである。合意済みの上限はEU、日本、韓国が15%、中国が20%で維持される見込みだが、過剰生産能力があると判断された国・地域には15〜25%の税率案が取り沙汰されている。報道時点で布告は公表されていなかった。"
 externalUrl: "https://wtbx.com/2026/11/24/trump-administration-set-to-unveil-new-tariffs-after-probe-on-excess-factory-capacity-sources-say/"
 lang: ja
 ---
 
-The Trump administration is poised to release the findings of a Section 301 probe into excess industrial capacity in 16 economies, with new duties expected to stack on top of existing tariffs. Agreed caps are expected to be honoured at 15% for the EU, Japan and South Korea and 20% for China, while proposed rates of 15-25% have been cited for economies deemed to have excess capacity; no proclamation had been published at the time of reporting.
+トランプ政権は、16の国・地域の産業における過剰生産能力をめぐる通商法301条調査の結果を公表する構えで、新たな関税は既存の関税に上乗せされる見通しである。合意済みの上限はEU、日本、韓国が15%、中国が20%で維持される見込みだが、過剰生産能力があると判断された国・地域には15〜25%の税率案が取り沙汰されている。報道時点で布告は公表されていなかった。
 
-**Why it matters:** For Japan the 15% cap is already agreed, so the market-relevant questions are whether the new duties stack on existing tariffs and which products they cover.
+**なぜ重要か：** 日本については15%の上限がすでに合意されているため、市場にとっての論点は、新関税が既存の関税に上乗せされるかどうかと、どの品目が対象になるかである。
 
-Source: Reuters · 24 Nov 2026 — [original article](https://wtbx.com/2026/11/24/trump-administration-set-to-unveil-new-tariffs-after-probe-on-excess-factory-capacity-sources-say/)
-
----
-
-**美国拟对16个经济体加征301关税，日本适用15%的既定上限**
-
-特朗普政府即将公布针对16个经济体过剩工业产能的301条调查结果，预计新关税将在现有税率基础上叠加。欧盟、日本和韩国预计将遵守15%的既定上限，中国为20%。有报道称，被认定存在过剩产能的经济体可能面临15%至25%的税率。截至报道时，尚未发布正式公告。
+出典：ロイター・2026年11月24日 — [元記事](https://wtbx.com/2026/11/24/trump-administration-set-to-unveil-new-tariffs-after-probe-on-excess-factory-capacity-sources-say/)

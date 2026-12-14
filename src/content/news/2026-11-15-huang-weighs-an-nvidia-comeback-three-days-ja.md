@@ -1,30 +1,14 @@
 ---
-title: "Huang weighs an Nvidia comeback three days after resigning — allies build a 'war room' as Bessent demands an outside CEO"
+title: "フアン氏、辞任3日後にエヌビディア復帰を検討　支持者は「作戦司令室」を設置、ベッセント氏は外部CEOを要求"
 date: 2026-11-15
 sector: "Semiconductors"
-summary: "Jensen Huang has discussed returning as Nvidia chief executive with confidants, the Financial Times reported on Sunday 15 Nov (via Reuters), three days after his 12 Nov resignation."
+summary: "ジェンスン・フアン氏が親しい関係者とエヌビディアCEOへの復帰について話し合ったと、英フィナンシャル・タイムズが11月15日（日）に報じた（ロイター経由）。11月12日の辞任から3日後のことである。"
 externalUrl: "https://wncy.com/2026/11/15/jensen-huang-discusses-comeback-as-nvidia-ceo-with-allies-ft-reports/"
 lang: ja
 ---
 
-Jensen Huang has discussed returning as Nvidia chief executive with confidants, the Financial Times reported on Sunday 15 Nov (via Reuters), three days after his 12 Nov resignation. One ally is assembling a 'war room' of Silicon Valley executives to lobby the board and seek White House support, and an open letter backing reinstatement passed 152,000 signatures by Sunday. The board says it is choosing a search firm and has not formally engaged candidates, though the FT reported it approached Arm CEO Rene Haas; Treasury Secretary Scott Bessent said on Sunday that Nvidia needs a 'dramatic shake-up' and an outside CEO. Nvidia reports Q3 on Tuesday 17 Nov under interim CEO Colette Kress.
+ジェンスン・フアン氏が親しい関係者とエヌビディアCEOへの復帰について話し合ったと、英フィナンシャル・タイムズ（FT）が11月15日（日）に報じた（ロイター経由）。11月12日の辞任から3日後のことである。支持者の1人はシリコンバレーの経営者を集めた「作戦司令室」を組織し、取締役会への働きかけとホワイトハウスの支持取り付けを図っており、復帰を支持する公開書簡の署名は日曜までに15万2000人を超えた。取締役会はサーチ会社を選定中で、正式に候補者と接触してはいないとしているが、FTはアームのレネ・ハースCEOに打診したと報じた。スコット・ベッセント財務長官は日曜、エヌビディアには「劇的な刷新」と外部からのCEOが必要だと述べた。エヌビディアは17日（火）、コレット・クレス暫定CEOのもとで第3四半期決算を発表する。
 
-**Why it matters:** The succession fight, not the quarter, is now the priced variable into Tuesday's print: a comeback bid, a board search and a Treasury demand for an outsider cannot all win.
+**なぜ重要か：** 火曜の決算を前に、株価が織り込む変数はいまや四半期業績ではなく後継争いである。復帰の動き、取締役会による後任探し、財務長官による外部人材の要求が、すべて通ることはあり得ない。
 
-Source: Reuters (Financial Times report) · 15 Nov 2026, 19:26 UTC — [original article](https://wncy.com/2026/11/15/jensen-huang-discusses-comeback-as-nvidia-ceo-with-allies-ft-reports/)
-
-
-
----
-
-
-
-**黄仁勋辞职三天后考虑重返英伟达——盟友组建“作战室”，贝森特要求外聘CEO**
-
-
-
-据英国《金融时报》11月15日（周日）经路透社报道，黄仁勋在11月12日辞职仅三天后，已与亲信讨论重返英伟达CEO一事。一名盟友正组建由硅谷高管组成的“作战室”，游说董事会并寻求白宫支持；支持其复职的公开信到周日已获逾15.2万个签名。董事会称正在遴选猎头公司、尚未正式接触候选人，但《金融时报》称其已接触Arm首席执行官Rene Haas；财长贝森特周日表示英伟达需要“大刀阔斧的改革”并应外聘CEO。英伟达将于11月17日（周二）在临时CEO Colette Kress任内发布三季度业绩。
-
-
-
-进入周二业绩发布的定价变量已是接班之争而非季度本身：复职游说、董事会遴选与财长要求外聘，三者不可能同时获胜。
+出典：ロイター（フィナンシャル・タイムズ報道）、2026年11月15日 19時26分（UTC） — [元記事](https://wncy.com/2026/11/15/jensen-huang-discusses-comeback-as-nvidia-ceo-with-allies-ft-reports/)

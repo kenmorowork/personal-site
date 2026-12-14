@@ -1,20 +1,14 @@
 ---
-title: "China's fixed asset investment fell 8.1%, while equipment purchases rose 8.9%"
+title: "中国の固定資産投資は8.1%減、設備購入は8.9%増"
 date: 2026-12-05
-sector: "China / Taiwan"
-summary: "China's fixed asset investment fell 8.1% year on year in January–October 2026, with property development investment down 21.6%. Equipment and tool purchases rose 8.9%, intellectual property products investment rose 9.2%, and high-tech industry investment rose 4.0%."
+sector: "China & Taiwan"
+summary: "中国の2026年1〜10月の固定資産投資は前年同期比8.1%減少し、不動産開発投資は21.6%減だった。設備・工具購入は8.9%増、知的財産製品への投資は9.2%増、ハイテク産業への投資は4.0%増となった。"
 externalUrl: "https://news.china.com/socialgd/10000169/20261205/50005735.html"
 lang: ja
 ---
 
-China's fixed asset investment, excluding rural households, fell 8.1% year on year in January–October 2026, the decline widening by 0.9 points from January–September; excluding property development, it fell 5.1%. Property development investment fell 21.6%. Within the total, equipment and tool purchases rose 8.9%, contributing 1.5 points to overall growth, intellectual property products investment rose 9.2% and lifted its share of total investment by 2.5 points, and high-tech industry investment rose 4.0%. Investment in computer, communications and other electronic equipment manufacturing rose 9.9%, and in rail, ship, aerospace and other transport equipment manufacturing 14.1%.
+中国の固定資産投資（農家を除く）は2026年1〜10月に前年同期比8.1%減少し、1〜9月から減少幅が0.9ポイント拡大した。不動産開発を除くと5.1%減だった。不動産開発投資は21.6%減少した。内訳では、設備・工具購入が8.9%増えて全体の伸びに1.5ポイント寄与し、知的財産製品への投資は9.2%増えて総投資に占める比率を2.5ポイント高めた。ハイテク産業への投資は4.0%増だった。コンピューター・通信・その他電子機器製造業への投資は9.9%増、鉄道・船舶・航空宇宙・その他輸送機器製造業への投資は14.1%増だった。
 
-**Why it matters:** The headline fall is a property story: investment is rotating from buildings towards equipment, software and intellectual property.
+**なぜ重要か：** 全体の減少は不動産の問題であり、投資は建物から設備、ソフトウエア、知的財産へと移っている。
 
-Source: National Bureau of Statistics via China Daily · 5 Dec 2026 — [original article](https://news.china.com/socialgd/10000169/20261205/50005735.html)
-
----
-
-**中国固定资产投资下降8.1%，设备购置增长8.9%**
-
-中国1至10月固定资产投资同比下降8.1%，房地产开发投资下降21.6%。但设备工器具购置投资增长8.9%，知识产权产品投资增长9.2%，高技术产业投资增长4.0%。
+出典：国家統計局（チャイナ・デイリー経由）（2026年12月5日） — [元記事](https://news.china.com/socialgd/10000169/20261205/50005735.html)

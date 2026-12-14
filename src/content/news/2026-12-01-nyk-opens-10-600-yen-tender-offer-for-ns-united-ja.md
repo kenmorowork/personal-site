@@ -1,20 +1,14 @@
 ---
-title: "NYK opens its ¥10,600 tender offer for NS United as Nippon Steel sells into a ¥7,676 buyback"
+title: "日本郵船、NSユナイテッド海運へのTOBを1万600円で開始　日本製鉄は7676円の自己株買いに応募"
 date: 2026-12-01
-sector: "Services"
-summary: "NYK's tender offer for NS United opened on 1 December at ¥10,600 a share, running to 4 January 2027 with no upper limit, aiming to take the company private. Nippon Steel will sell 20.03% into a separate buyback at ¥7,676 and keep 13.33%."
+sector: "Consumer & Services"
+summary: "日本郵船によるNSユナイテッド海運株の公開買い付けが12月1日に1株1万600円で始まった。期間は2027年1月4日まで、買い付け上限はなく、非公開化を目指す。日本製鉄は別途実施される自己株買いに7676円で20.03%を売却し、13.33%を保有し続ける。"
 externalUrl: "https://tokyobrief.com/articles/nyk-ns-united-tender-offer-nippon-steel-buyback"
 lang: ja
 ---
 
-NYK's offer price of ¥10,600 is 0.47% above NS United's 27 November close of ¥10,550. Nippon Steel owns 7,861,280 shares (33.36%); it has agreed to tender 4,720,438 shares (20.03%) into NS United's own buyback at a planned ¥7,676 a share and to hold the remaining 13.33%. The ¥2,924 gap reflects the deemed-dividend tax exclusion, set so Nippon Steel's after-tax proceeds match tendering at ¥10,600. The buyback is capped at 5,898,713 shares (25.03%, about ¥45.28bn). A squeeze-out at ¥10,600 is planned for spring 2027.
+日本郵船の買い付け価格1万600円は、NSユナイテッド海運の11月27日終値1万550円を0.47%上回る水準だ。日本製鉄は786万1280株（33.36%）を保有しており、このうち472万438株（20.03%）をNSユナイテッド海運自身の自己株買いに1株7676円の予定価格で応募し、残る13.33%を保有し続けることに合意した。2924円の価格差はみなし配当の益金不算入を反映したもので、日本製鉄の税引き後手取りが1万600円で応募した場合と等しくなるよう設定されている。自己株買いの上限は589万8713株（25.03%、約452億8000万円）である。1万600円でのスクイーズアウトを2027年春に予定している。
 
-**Why it matters:** The two-price structure is a clean example of tax design shaping a take-private: the same exit, priced differently for different holders.
+**なぜ重要か：** 2つの価格を使う仕組みは、税務設計が非公開化の形を決める分かりやすい例である。同じ退出でも、株主によって価格が異なる。
 
-Source: NYK / NS United notices via Tokyo Brief · 1 Dec 2026 — [original article](https://tokyobrief.com/articles/nyk-ns-united-tender-offer-nippon-steel-buyback)
-
----
-
-**日本邮船以每股10,600日元对NS联合海运发起要约收购，日本制铁以7,676日元参与回购**
-
-日本邮船对NS联合海运的要约收购于12月1日开始，价格为每股10,600日元，期限至2027年1月4日，无数量上限，目标为私有化。该价格较11月27日收盘价10,550日元高0.47%。日本制铁持有33.36%，将把20.03%的股份以每股7,676日元参与公司回购，并保留13.33%。价差源于视同股息的税收处理设计，使其税后所得与按10,600日元出售相当。回购上限为5,898,713股，约452.8亿日元。
+出典：日本郵船／NSユナイテッド海運の開示（Tokyo Brief経由）2026年12月1日 — [元記事](https://tokyobrief.com/articles/nyk-ns-united-tender-offer-nippon-steel-buyback)

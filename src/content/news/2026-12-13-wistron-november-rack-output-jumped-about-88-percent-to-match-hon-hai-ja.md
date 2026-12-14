@@ -1,20 +1,14 @@
 ---
-title: "Wistron's November rack output jumped about 88% to match Hon Hai"
+title: "緯創資通の11月ラック生産は約88%増の約3,000ラック、鴻海に並ぶ"
 date: 2026-12-13
-sector: "AI data centres"
-summary: "Morgan Stanley estimates November NVL72-equivalent rack output at 8,800 racks, up 21% month on month. Wistron produced about 3,000 racks, up about 88%, matching Hon Hai, while Quanta produced about 1,900."
+sector: "AI & Data Centres"
+summary: "モルガン・スタンレーは、11月のNVL72換算のラック生産台数を前月比21%増の8,800ラックと推計している。緯創資通（ウィストロン）は約88%増の約3,000ラックで鴻海精密工業に並び、広達電脳（クアンタ）は約1,900ラックだった。"
 externalUrl: "https://wantrich.chinatimes.com/news/20261213900005-420101"
 lang: ja
 ---
 
-Wistron's November revenue was NT$560.9 billion, up 99.86% year on year, a record, on GB200 and GB300 compute-tray shipments. Morgan Stanley moved about 400 of Wistron's racks from 2027 into 2026, lifting its 2026 estimate to 19,100 racks, and puts industry output at about 82,000 racks in 2026, up 208%, and 90,900 in 2027, up 11%.
+緯創資通の11月の売上高は前年同月比99.86%増の5609億台湾ドルと過去最高を記録した。GB200とGB300のコンピュートトレイの出荷が寄与した。モルガン・スタンレーは緯創資通の約400ラックを2027年から2026年に前倒しし、同社の2026年の予想を1万9100ラックに引き上げた。業界全体の生産は2026年に前年比208%増の約8万2000ラック、2027年に11%増の9万900ラックと見込んでいる。
 
-**Why it matters:** Rack output is the physical check on the AI capex cycle: production accelerated in November even as data-centre financing was being questioned.
+**なぜ重要か：** ラック生産はAI設備投資サイクルを物理的に確かめる指標である。データセンターの資金調達が疑問視されるなかでも、11月の生産は加速した。
 
-Source: https://wantrich.chinatimes.com/news/20261213900005-420101
-
----
-
-**纬创11月机柜产出激增约88%，追平鸿海**
-
-摩根士丹利估计，11月NVL72等效机柜产量为8,800柜，环比增长21%。纬创约3,000柜，环比增长约88%，与鸿海并列，广达约1,900柜。纬创11月营收为新台币5,608.67亿元，同比增长99.86%，创单月新高。
+出典：[元記事](https://wantrich.chinatimes.com/news/20261213900005-420101)

@@ -1,7 +1,7 @@
 ---
 title: "Shihlin Electric (1503 TW): backlog tops NT$60bn as 9M EPS of NT$6.74 already beats last year's full year"
 date: 2026-11-13
-sector: "Power & Optics"
+sector: "Power & Energy"
 summary: "Taiwan heavy-electrical maker Shihlin Electric reported Q3 2026 net income of NT$888m with EPS of NT$1.70, a record for the period, and first-three-quarter EPS of NT$6.74 versus NT$5.46 a year earlier — already above the NT$6.27 earned in all of last year (results released 12 Nov, via BigGo, 13…"
 externalUrl: "https://finance.biggo.com/news/542ea201-b618-4f89-bff5-945a9f51bab9"
 lang: en

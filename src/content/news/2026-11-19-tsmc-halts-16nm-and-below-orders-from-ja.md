@@ -1,30 +1,14 @@
 ---
-title: "TSMC halts 16nm-and-below orders from Chinese designers without a US licence as new rules close the manufacturing loophole"
+title: "TSMC、米国の許可がない中国設計企業からの16nm以下の受注を停止　新規則で製造の抜け穴を封鎖"
 date: 2026-11-19
 sector: "Semiconductors"
-summary: "TSMC has told affected Chinese designers that orders at 16nm and below are halted unless they obtain a US export licence, after new US Commerce rules took effect Thu 19 Nov; affected customers are generally limited to 28nm/40nm, with no HBM or advanced packaging (Reuters, citing TSMC guidance)."
+summary: "TSMCは、11月19日（木）に米商務省の新規則が発効したことを受け、対象となる中国の設計企業に対し、米国の輸出許可を取得しない限り16nm以下の受注を停止すると伝えた。対象顧客は概ね28nm/40nmに限られ、HBMや先端パッケージングも利用できない（ロイター、TSMCの指針を引用）。"
 externalUrl: "https://www.reuters.com/world/china/tsmc-tightens-china-ai-chip-curbs-new-us-rules-close-manufacturing-loophole-2026-11-19/"
 lang: ja
 ---
 
-TSMC has told affected Chinese designers that orders at 16nm and below are halted unless they obtain a US export licence, after new US Commerce rules took effect Thu 19 Nov; affected customers are generally limited to 28nm/40nm, with no HBM or advanced packaging (Reuters, citing TSMC guidance). The FT reported TSMC and Samsung Electronics suspended some shipments to Chinese customers; the US approved-designer list includes Nvidia, AMD, Apple, MediaTek and Realtek, and no mainland Chinese firms.
+TSMCは、11月19日（木）に米商務省の新規則が発効したことを受け、対象となる中国の設計企業に対し、米国の輸出許可を取得しない限り16nm以下の受注を停止すると伝えた。対象顧客は概ね28nm/40nmに限られ、HBMや先端パッケージングも利用できない（ロイター、TSMCの指針を引用）。フィナンシャル・タイムズ（FT）は、TSMCとサムスン電子が中国顧客向けの一部出荷を停止したと報じた。米国の承認済み設計企業リストにはエヌビディア、AMD、アップル、メディアテック、リアルテックが含まれ、中国本土の企業は含まれていない。
 
-**Why it matters:** The manufacturing loophole is now closed at the foundry gate: Chinese designers' US licence applications are the next checkpoint, and 28nm/40nm is the ceiling until they clear.
+**なぜ重要か：** 製造の抜け穴はファウンドリーの入り口で塞がれた。中国の設計企業による米国の許可申請が次のチェックポイントであり、許可が下りるまでは28nm/40nmが上限となる。
 
-Source: Reuters · 19 Nov 2026 — [original article](https://www.reuters.com/world/china/tsmc-tightens-china-ai-chip-curbs-new-us-rules-close-manufacturing-loophole-2026-11-19/)
-
-
-
----
-
-
-
-**台积电收紧对华AI芯片代工：16纳米及以下无美国许可停单，新规堵住制造环节漏洞**
-
-
-
-在美国商务部新规于11月19日（周四）生效后，台积电已告知受影响的中国设计公司，16纳米及以下订单除非取得美国出口许可否则暂停；受影响客户一般被限制在28纳米/40纳米，且不涉及HBM或先进封装（路透，引台积电指引）。英国《金融时报》报道台积电与三星电子已暂停向部分中国客户出货；美国批准的设计公司名单包括英伟达、AMD、苹果、联发科和瑞昱，不含中国大陆企业。
-
-
-
-制造环节的漏洞如今已在代工厂门口堵住：中国设计公司的美国许可申请是下一个检验点，在获批之前28纳米/40纳米就是上限。
+出典：ロイター（2026年11月19日） — [元記事](https://www.reuters.com/world/china/tsmc-tightens-china-ai-chip-curbs-new-us-rules-close-manufacturing-loophole-2026-11-19/)

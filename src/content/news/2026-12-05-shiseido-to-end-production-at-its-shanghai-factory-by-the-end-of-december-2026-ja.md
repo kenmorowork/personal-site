@@ -1,20 +1,14 @@
 ---
-title: "Shiseido to end production at its Shanghai factory by the end of December 2026 at a ¥3 billion one-off cost"
+title: "資生堂、上海工場の生産を2026年12月末までに終了　一時費用は30億円"
 date: 2026-12-05
-sector: "Consumer & Retail"
-summary: "Shiseido (4911) will end production at its Shanghai factory around the end of December 2026 and transfer production of skincare, make-up and promotional items for the China market to its group factories worldwide, with some products outsourced to local OEMs. The move carries a one-off cost of about ¥3 billion, already included in the November forecast revision, and its Shanghai research functions move to a new facility opening in the second half of 2027."
+sector: "Consumer & Services"
+summary: "資生堂（4911）は2026年12月末ごろに上海工場での生産を終え、中国市場向けのスキンケア、メーキャップ、販促品の生産を世界のグループ工場に移し、一部は現地OEMに委託する。約30億円の一時費用が発生するが、11月の業績予想修正にすでに織り込んでいる。上海の研究機能は2027年下期に開設する新施設に移る。"
 externalUrl: "https://cosmeticsbusiness.com/shiseido-end-production-shanghai-china-factory"
 lang: ja
 ---
 
-Shiseido (4911) is set to end production at its factory in Shanghai, China, by the end of December 2026, as part of optimising its production and logistics structure. Production of skincare, make-up and promotional items for the Chinese market that currently takes place at the site will transfer mainly to the group's own factories worldwide, and certain products will also be outsourced to OEMs locally. The move will result in a one-off cost of about ¥3 billion in restructuring and impairment charges, to be booked in the fourth quarter of the year ending December 2026 and already included in the full-year forecast revision published in November. The research and development functions currently located at the factory will move to a new facility in Shanghai due to open in the second half of 2027. The step is part of Shiseido's 2030 medium-term strategy to enhance profitability, and the company states that its China and travel retail business remains strategically important. It follows the November decision to sell the Aupres manufacturing subsidiary to an IDG Capital-led consortium.
+資生堂（4911）は、生産・物流体制の最適化の一環として、中国・上海の工場での生産を2026年12月末までに終える。同工場で現在行っている中国市場向けのスキンケア、メーキャップ、販促品の生産は主に世界のグループ自社工場に移し、一部の製品は現地のOEMにも委託する。これにより構造改革費用と減損損失で約30億円の一時費用が発生し、2026年12月期の第4四半期に計上する。この費用は11月に公表した通期業績予想の修正にすでに含まれている。工場内にある研究開発機能は、2027年下期に開設予定の上海の新施設に移る。今回の措置は収益性を高めるための資生堂の2030年中期戦略の一部であり、同社は中国事業とトラベルリテール事業が引き続き戦略的に重要だとしている。11月には、AUPRESの製造子会社をIDGキャピタル主導のコンソーシアムに売却することを決めていた。
 
-**Why it matters:** Production leaves Shanghai while research stays and moves to a new site — the China footprint is being split by function under the 2030 profitability strategy, not withdrawn.
+**なぜ重要か：** 生産は上海を離れるが、研究は残って新拠点に移る。2030年の収益性戦略のもとで中国での拠点は機能ごとに切り分けられているのであって、撤退しているのではない。
 
-Source: Cosmetics Business · 5 Dec 2026 — [original article](https://cosmeticsbusiness.com/shiseido-end-production-shanghai-china-factory)
-
----
-
-**资生堂将于2026年12月底前结束上海工厂生产，一次性费用约30亿日元**
-
-资生堂（4911）将于2026年12月底前后结束其上海工厂的生产，中国市场向け护肤、彩妆及促销产品的生产将转移至集团全球其他工厂，部分产品将外包给中国本地OEM。此举将产生约30亿日元的一次性费用，研发职能则将迁往计划于2027年下半年启用的上海新设施。
+出典：Cosmetics Business、2026年12月5日 — [元記事](https://cosmeticsbusiness.com/shiseido-end-production-shanghai-china-factory)

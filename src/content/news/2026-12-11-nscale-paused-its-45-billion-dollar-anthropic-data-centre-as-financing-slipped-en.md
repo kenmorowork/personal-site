@@ -1,7 +1,7 @@
 ---
 title: "Nscale paused its $45 billion Anthropic data centre as financing slipped"
 date: 2026-12-11
-sector: "AIDC / Neocloud"
+sector: "AI & Data Centres"
 summary: "Nscale began a managed ramp-down at the Monarch Compute Campus in West Virginia on 9 December, with project financing now expected to close in the first quarter of 2027. Anthropic has committed $45 billion over six years and can exit if power is late, while finishing the campus needs at least $30 billion, and Nscale also pushed its IPO to 2027 and called off its $1.65 billion Anyscale acquisition."
 externalUrl: "https://stockanalysis.com/news/nscale-pauses-anthropic-data-center-west-virginia/"
 lang: en

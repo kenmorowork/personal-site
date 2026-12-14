@@ -1,20 +1,14 @@
 ---
-title: "ECB minutes may confirm a December hike as eurozone inflation hits 4.0%, double the target, with markets pricing a 91% chance"
+title: "ECB議事要旨、12月利上げを裏付けか — ユーロ圏インフレ率は目標の2倍の4.0%、市場は91%の確率を織り込む"
 date: 2026-11-26
-sector: "Macro"
-summary: "The ECB published the account of its October meeting on November 26, with the deposit rate at 2.50% and eurozone inflation at 4.0% in October, double the 2% target, leaving a real deposit rate of −1.50%. Money markets priced a 91% probability of a 25bp hike in December, and the next decision is on December 17."
+sector: "Macro & Policy"
+summary: "ECBは11月26日に10月会合の議事要旨を公表した。預金金利は2.50%、10月のユーロ圏インフレ率は4.0%と目標の2%の2倍で、実質預金金利はマイナス1.50%となっている。短期金融市場は12月の25bp利上げを91%の確率で織り込んでおり、次回の政策決定は12月17日である。"
 externalUrl: "https://www.tradingview.com/news/DJN_DN20261126000638:0-ecb-minutes-may-confirm-december-s-rate-hike-market-talk/"
 lang: ja
 ---
 
-The ECB left rates unchanged in October after last raising the deposit rate by 25bp with effect from September 16. The euro short-term rate was 2.444% on November 25, and the euro edged up 0.04% to $1.0980 in thin Thanksgiving trading. Bundesbank President Joachim Nagel was reported as saying a December hike is very likely needed.
+ECBは10月に金利を据え置いた。直近の利上げは9月16日付の預金金利25bpの引き上げだった。ユーロ短期金利は11月25日に2.444%となり、ユーロは感謝祭で薄商いのなか0.04%高の1.0980ドルとなった。ドイツ連邦銀行のヨアヒム・ナーゲル総裁は、12月の利上げが必要となる可能性が非常に高いと述べたと報じられた。
 
-**Why it matters:** With inflation at 4.0% and the deposit rate at 2.50%, the ECB's real rate is −1.50% — the December question is the pace of hikes, priced at 91% for 25bp.
+**なぜ重要か：** インフレ率4.0%、預金金利2.50%で、ECBの実質金利はマイナス1.50%である。12月の論点は利上げのペースであり、25bpの利上げが91%の確率で織り込まれている。
 
-Source: Dow Jones via TradingView · 26 Nov 2026 — [original article](https://www.tradingview.com/news/DJN_DN20261126000638:0-ecb-minutes-may-confirm-december-s-rate-hike-market-talk/)
-
----
-
-**欧洲央行会议纪要或确认12月加息，欧元区通胀达4.0%为目标两倍，市场定价概率为91%**
-
-欧洲央行11月26日公布10月会议纪要，存款利率为2.50%，欧元区10月通胀达4.0%，为2%目标的两倍，实际存款利率为负1.50%。市场对12月加息25个基点的定价概率为91%，下一次利率决定在12月17日。
+出典：ダウ・ジョーンズ（TradingView経由）・2026年11月26日 — [元記事](https://www.tradingview.com/news/DJN_DN20261126000638:0-ecb-minutes-may-confirm-december-s-rate-hike-market-talk/)

@@ -1,7 +1,7 @@
 ---
 title: "Alli Electric (1514) order backlog reaches NT$13 billion on AI data centres and fab expansions"
 date: 2026-11-21
-sector: "Power & Optics"
+sector: "Power & Energy"
 summary: "At its 20 Nov investor conference, Alli Electric said its order backlog has reached NT$13 billion, helped by AI data-centre builds, semiconductor fab expansions at home and overseas, and Taipower's grid-resilience programme; AI/IDC power-equipment orders of about NT$1.5 billion have been booked…"
 externalUrl: "https://money.udn.com/money/amp/story/5710/9892175"
 lang: en

@@ -1,7 +1,7 @@
 ---
 title: "Fujitsu says Monaka demand exceeds expectations, with ¥35bn of sales expected next year and a ¥500bn annual target by 2035"
 date: 2026-11-27
-sector: "Technology"
+sector: "Semiconductors"
 summary: "Fujitsu says initial demand for its Monaka 2-nanometre server CPUs exceeds expectations and that most of the 45 companies that took samples in August are likely to order. The company expects ¥35bn ($220m) of Monaka sales next fiscal year and targets ¥500bn a year by 2035, against a plan of about 500,000 units over two years."
 externalUrl: "https://www.japantimes.co.jp/business/2026/11/24/companies/fujitsu-chips/"
 lang: en

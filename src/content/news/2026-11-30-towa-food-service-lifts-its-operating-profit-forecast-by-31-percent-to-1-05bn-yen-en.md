@@ -1,7 +1,7 @@
 ---
 title: "Towa Food Service (3329) lifts its operating profit forecast by 31.3% to ¥1.05bn"
 date: 2026-11-30
-sector: "Consumer & Retail"
+sector: "Consumer & Services"
 summary: "Towa Food Service (3329) raised its full-year operating profit forecast from ¥0.80bn to ¥1.05bn, a rise of 31.3%. First-half sales rose 4.3% to ¥6.81bn and operating profit rose 22.3% to ¥468m. The interim and year-end dividends both rise from ¥10 to ¥12."
 externalUrl: "https://jp.tradingview.com/news/dzh_financial:e35d413a08457:0/"
 lang: en

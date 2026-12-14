@@ -1,20 +1,14 @@
 ---
-title: "Kanamoto posts record sales and profit for the year to October 2026 and raises its mid-term target"
+title: "カナモト、26年10月期は売上高・利益とも過去最高　中期の営業利益目標を265億円に引き上げ"
 date: 2026-12-05
-sector: "Heavy Equipment"
-summary: "Kanamoto (9678) reported full-year results for the year ended October 2026 with sales of ¥219.5 billion, up 3% year on year, operating profit of ¥21.8 billion, up 26%, and net profit of ¥14.1 billion, up 29% — all record highs, with operating and net profit above the company's own forecasts. The annual dividend rises to ¥120 per share, and the mid-term operating profit target for the year ending October 2029 was raised from ¥21.0 billion to ¥26.5 billion."
+sector: "Machinery & Heavy Industry"
+summary: "カナモト（9678）の2026年10月期通期決算は、売上高が前期比3%増の2195億円、営業利益が26%増の218億円、純利益が29%増の141億円といずれも過去最高となり、営業利益と純利益は会社予想を上回った。年間配当は1株120円に増配し、2029年10月期の中期営業利益目標を210億円から265億円に引き上げた。"
 externalUrl: "https://japandisclosurewatch.substack.com/p/three-japanese-stocks-to-watch-a-591"
 lang: ja
 ---
 
-Kanamoto (9678) announced full-year results for the year ended October 2026 after the close on 4 December. Sales were ¥219.5 billion, up 3% year on year, operating profit was ¥21.8 billion, up 26%, and net profit was ¥14.1 billion, up 29%, with all three at record highs. Operating profit and net profit both beat the company's own forecasts of ¥20.4 billion and ¥12.9 billion, while sales came in just below the ¥221.0 billion forecast. Construction machinery rental was strong for semiconductor-related facilities and Hokkaido Shinkansen extension works, and the company pushed through rental price increases. The annual dividend will be ¥120 per share, up ¥25 from the previous year and ¥10 above the previous forecast. On the same day, Kanamoto raised the operating profit target in its mid-term plan for the year ending October 2029 from ¥21.0 billion to ¥26.5 billion, having reached the old target a year early. The shares closed at ¥5,520, unchanged on the day, up about 41% this year and near their 52-week high of ¥5,900 set on 16 November.
+カナモト（9678）は12月4日の取引終了後、2026年10月期の通期決算を発表した。売上高は前期比3%増の2195億円、営業利益は26%増の218億円、純利益は29%増の141億円で、3項目とも過去最高となった。営業利益と純利益はいずれも会社予想の204億円と129億円を上回った一方、売上高は予想の2210億円をわずかに下回った。建設機械のレンタルは半導体関連施設と北海道新幹線の延伸工事向けが好調で、レンタル料金の値上げも進めた。年間配当は1株120円と、前期から25円、従来予想から10円の増配となる。同日、カナモトは2029年10月期を最終年度とする中期経営計画の営業利益目標を210億円から265億円に引き上げた。旧目標は1年前倒しで達成していた。株価は前日比変わらずの5,520円で引け、年初来で約41%上昇しており、11月16日につけた52週高値の5,900円に近い水準にある。
 
-**Why it matters:** A record profit, a dividend increase and a raised mid-term target were announced together after the close — and the demand behind them is semiconductor plant construction, the same capex chain that runs through Japan's chip supply names.
+**なぜ重要か：** 過去最高益、増配、中期目標の引き上げが取引終了後にそろって発表された。その背景にある需要は半導体工場の建設であり、日本の半導体サプライチェーン銘柄を貫くのと同じ設備投資の連鎖である。
 
-Source: TDnet via Japan Disclosure Watch · 4 Dec 2026 — [original article](https://japandisclosurewatch.substack.com/p/three-japanese-stocks-to-watch-a-591)
-
----
-
-**金本公司截至2026年10月的财年销售额与利润均创历史新高，并上调中期目标**
-
-金本公司（9678）公布截至2026年10月的财年业绩：销售额2,195亿日元，同比增长3%；营业利润218亿日元，同比增长26%；净利润141亿日元，同比增长29%，三项均创历史新高。年度股息提高至每股120日元，中期经营计划中2029年10月财年的营业利润目标由210亿日元上调至265亿日元。
+出典：TDnet（Japan Disclosure Watch経由、2026年12月4日） — [元記事](https://japandisclosurewatch.substack.com/p/three-japanese-stocks-to-watch-a-591)

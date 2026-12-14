@@ -1,20 +1,14 @@
 ---
-title: "Japan machine tool orders hit JPY 2.07 trillion in January-November, a month ahead of the full-year target"
+title: "工作機械受注、1〜11月で2兆700億円に　通年目標を1カ月前倒しで達成"
 date: 2026-12-14
-sector: "Machinery"
-summary: "January-November orders reached JPY 2,073.990 billion, up 43.5% year on year, hitting the raised full-year forecast of JPY 2 trillion one month early. November orders were JPY 200.309 billion, up 46.2% year on year."
+sector: "Machinery & Heavy Industry"
+summary: "1〜11月の受注額は前年同期比43.5%増の2兆739億9000万円となり、上方修正した通年予想の2兆円に1カ月早く到達した。11月の受注額は前年同月比46.2%増の2003億900万円だった。"
 externalUrl: "https://www.nikkan.co.jp/articles/view/799387"
 lang: ja
 ---
 
-Foreign demand in November was JPY 145.172 billion, up 38.2% year on year, and domestic demand was JPY 55.137 billion, up 72.4%. The prior annual record was JPY 1,815.8 billion in 2018.
+11月の外需は前年同月比38.2%増の1451億7200万円、内需は72.4%増の551億3700万円だった。これまでの年間最高は2018年の1兆8158億円である。
 
-**Why it matters:** The JPY 2 trillion mark was a raised forecast in June and was still beaten a month early — demand is running ahead of the industry's own upgraded plan.
+**なぜ重要か：** 2兆円は6月に上方修正された予想だったが、それすら1カ月早く上回った。需要は業界自身が引き上げた計画を上回るペースで推移している。
 
-Source: https://www.nikkan.co.jp/articles/view/799387
-
----
-
-**日本机床订单1至11月达2.07万亿日元，提前一个月完成全年目标**
-
-日本机床订单1至11月累计达到20739.9亿日元，同比增长43.5%，提前一个月完成上调后的2万亿日元全年目标。11月单月订单为2003.09亿日元，同比增长46.2%，其中国内需求增长72.4%。
+出典：[元記事](https://www.nikkan.co.jp/articles/view/799387)

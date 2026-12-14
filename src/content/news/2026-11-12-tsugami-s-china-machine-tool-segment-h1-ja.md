@@ -1,30 +1,14 @@
 ---
-title: "Tsugami's China machine-tool segment: H1 revenue ¥71.57bn, +40.2% y/y; segment profit +55.1% to ¥21.48bn"
+title: "ツガミの中国工作機械事業、上期売上高715億7000万円で前年比40.2%増 セグメント利益は55.1%増の214億8000万円"
 date: 2026-11-12
-sector: "Heavy Equipment"
-summary: "Tsugami Japan's interim results (12 Nov) show its China segment — Precision Tsugami (China) and subsidiaries — with revenue of ¥71,572m for the six months to 30 Sep 2026, +40.2% y/y, and segment profit of ¥21,477m, +55.1% y/y."
+sector: "Machinery & Heavy Industry"
+summary: "ツガミの中間決算（11月12日）によると、中国セグメント（Precision Tsugami (China)とその子会社）の2026年9月30日までの6カ月間の売上高は715億7200万円で前年同期比40.2%増、セグメント利益は214億7700万円で同55.1%増となった。"
 externalUrl: "https://www.minichart.com.sg/2026/11/12/tsugami-china-segment-profit-jumps-55-1-to-%c2%a521-48bn-in-h1-fy2026-27/"
 lang: ja
 ---
 
-Tsugami Japan's interim results (12 Nov) show its China segment — Precision Tsugami (China) and subsidiaries — with revenue of ¥71,572m for the six months to 30 Sep 2026, +40.2% y/y, and segment profit of ¥21,477m, +55.1% y/y. External revenue was ¥66,027m, led by automatic lathes at ¥56,315m (vs ¥40,086m a year earlier); grinding machines contributed ¥2,685m and machining centres, rolling and specialised machines ¥5,268m. Source: Tsugami Japan interim results via Precision Tsugami (China) announcement, Minichart, 12 Nov 2026.
+ツガミの中間決算（11月12日）によると、中国セグメント（Precision Tsugami (China)とその子会社）の2026年9月30日までの6カ月間の売上高は715億7200万円で前年同期比40.2%増、セグメント利益は214億7700万円で同55.1%増となった。外部顧客への売上高は660億2700万円で、自動旋盤が563億1500万円（前年同期は400億8600万円）とけん引した。研削盤は26億8500万円、マシニングセンタ・転造盤・専用機は52億6800万円を占めた。出典はツガミの中間決算（Precision Tsugami (China)の発表、Minichart経由、2026年11月12日）である。
 
-**Why it matters:** China demand inside a Japanese machine-tool maker, growing 40% with profit growing faster — a useful counterweight to the US/Japan order narrative in Ken's machine-tool coverage.
+**なぜ重要か：** 日本の工作機械メーカーの内部にある中国需要が40%伸び、利益はそれを上回るペースで伸びている。J-Coreの工作機械カバレッジにおいて、米国・日本の受注を軸とした見方に対する有用な対抗軸となる。
 
-Source: Precision Tsugami (China) announcement via Minichart · 12 Nov 2026 — [original article](https://www.minichart.com.sg/2026/11/12/tsugami-china-segment-profit-jumps-55-1-to-%c2%a521-48bn-in-h1-fy2026-27/)
-
-
-
----
-
-
-
-**津上中国工作机械分部：上半年营收715.7亿日元，同比+40.2%；分部利润+55.1%至214.8亿日元**
-
-
-
-日本津上中期业绩（11月12日）显示，其中国分部——津上精密机床（中国）及子公司——截至2026年9月30日止六个月营收715.72亿日元，同比+40.2%，分部利润214.77亿日元，同比+55.1%。对外营收660.27亿日元，以自动车床为主力，达563.15亿日元（去年同期400.86亿日元）；磨床贡献26.85亿日元，加工中心、滚齿机及专用机合计52.68亿日元。来源：日本津上中期业绩（津上精密机床（中国）公告，Minichart转引），2026年11月12日。
-
-
-
-日本工作机械厂商内部的中国需求增长40%、利润增速更快——这是Ken工作机械覆盖中美日订单叙事的有用对照。
+出典：Precision Tsugami (China)の発表（Minichart経由）・2026年11月12日 — [元記事](https://www.minichart.com.sg/2026/11/12/tsugami-china-segment-profit-jumps-55-1-to-%c2%a521-48bn-in-h1-fy2026-27/)

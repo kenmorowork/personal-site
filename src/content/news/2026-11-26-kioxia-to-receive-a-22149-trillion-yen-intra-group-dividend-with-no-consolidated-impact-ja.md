@@ -1,20 +1,14 @@
 ---
-title: "Kioxia to receive a ¥2.2149 trillion intra-group dividend with no consolidated impact, and its shares hit limit-up"
+title: "キオクシア、連結業績に影響しない2兆2149億円のグループ内配当を受領へ　株価はストップ高"
 date: 2026-11-26
 sector: "Semiconductors"
-summary: "Kioxia Holdings (285A) will receive a ¥2.2149 trillion dividend from its consolidated subsidiary Kioxia Corporation, with receipt scheduled for November 27. The dividend is an internal transfer, will be recorded as operating revenue in the parent's standalone results for the year to March 2027, and has no impact on consolidated earnings. Its shares hit the daily limit-up price of ¥7,895 on November 26."
+summary: "キオクシアホールディングス（285A）は、連結子会社のキオクシアから2兆2149億円の配当を受け取る。受領は11月27日の予定である。配当はグループ内の資金移動であり、親会社の2027年3月期の単体業績で営業収益として計上されるが、連結業績への影響はない。株価は11月26日に制限値幅上限の7,895円のストップ高をつけた。"
 externalUrl: "https://japan.co.jp/e/japan-market-desk/"
 lang: ja
 ---
 
-The stock ended the morning of November 26 at ¥7,732, up 12.14%, on volume of more than 73.45 million shares, after falling 14.2% the previous day. No shareholder-return plan funded by the dividend has been officially announced. In the April-September half, Kioxia's consolidated net profit was ¥2,197.8bn, and a Nikkei ranking put its half-year profit improvement first at about ¥2.1 trillion.
+株価は前日に14.2%下落した後、11月26日の前場を12.14%高の7,732円で終え、出来高は7345万株を超えた。この配当を原資とする株主還元策は正式には発表されていない。4〜9月の上半期におけるキオクシアの連結純利益は2兆1978億円で、日本経済新聞のランキングでは上半期の利益改善額が約2.1兆円で首位となった。
 
-**Why it matters:** A ¥2.2149 trillion internal dividend moves no consolidated profit, but it changes the parent's standalone capacity to return cash.
+**なぜ重要か：** 2兆2149億円のグループ内配当は連結利益を一切動かさないが、親会社単体の株主還元余力を変える。
 
-Source: Kioxia disclosure via Japan Market Desk · 25-26 Nov 2026 — [original article](https://japan.co.jp/e/japan-market-desk/)
-
----
-
-**铠侠将收到2.2149万亿日元集团内分红，对合并业绩无影响，股价触及涨停**
-
-铠侠控股（285A）将从其合并子公司铠侠株式会社收到2.2149万亿日元分红，定于11月27日收取。该分红属于集团内部转移，将计入母公司截至2027年3月财年单体业绩的营业收入，对合并业绩没有影响。其股价在11月26日触及7,895日元的涨停价。
+出典：キオクシア開示資料（Japan Market Desk経由）・2026年11月25〜26日 — [元記事](https://japan.co.jp/e/japan-market-desk/)

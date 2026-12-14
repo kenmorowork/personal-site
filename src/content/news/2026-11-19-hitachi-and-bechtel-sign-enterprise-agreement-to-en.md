@@ -1,7 +1,7 @@
 ---
 title: "Hitachi and Bechtel sign enterprise agreement to speed delivery of US power infrastructure"
 date: 2026-11-19
-sector: "Power & Optics"
+sector: "Power & Energy"
 summary: "Hitachi, Ltd. (6501) and Bechtel announced an enterprise agreement for earlier joint planning, engineering and procurement of distribution and power equipment for Bechtel's US projects, aimed at long lead times for power equipment; no order value was disclosed (Bechtel, 19 Nov 2026)."
 externalUrl: "https://www.bechtel.com/press-releases/hitachi-and-bechtel-sign-agreement-to-strengthen-delivery-of-u-s-power-infrastructure/"
 lang: en

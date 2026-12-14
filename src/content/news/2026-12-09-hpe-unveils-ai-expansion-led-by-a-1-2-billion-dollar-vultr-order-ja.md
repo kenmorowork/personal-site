@@ -1,20 +1,14 @@
 ---
-title: "HPE unveils AI expansion, led by a $1.2 billion Vultr order"
+title: "HPE、Vultrからの12億ドルの受注を軸にAI事業の拡大を発表"
 date: 2026-12-09
-sector: "AI data centres"
-summary: "Hewlett Packard Enterprise announced a $1.2 billion order from cloud provider Vultr for AMD Helios systems at HPE Discover in Barcelona on 9 December. Each Helios rack combines 72 AMD Instinct GPUs and six HPE Juniper networking switches."
+sector: "AI & Data Centres"
+summary: "ヒューレット・パッカード・エンタープライズ（HPE）は12月9日、バルセロナで開いたHPE Discoverで、クラウド事業者のVultrからAMDのHeliosシステムを12億ドルで受注したと発表した。Heliosの各ラックは、AMD Instinct GPU 72基とHPE Juniperのネットワークスイッチ6台を組み合わせている。"
 externalUrl: "https://www.defenseworld.net/2026/12/09/hewlett-packard-enterprise-unveils-ai-expansion-led-by-1-2-billion-vultr-order.html"
 lang: ja
 ---
 
-Vultr is the first major customer for the Helios platform and plans to deploy the systems across its cloud and data-centre locations, including in Europe. HPE is AMD's first original equipment manufacturer partner shipping Helios AI racks, and it also doubled its ProLiant Gen13 server portfolio.
+VultrはHeliosプラットフォームの最初の大口顧客であり、欧州を含む自社のクラウド・データセンター拠点にシステムを展開する計画である。HPEはHelios AIラックを出荷するAMD初のOEMパートナーで、ProLiant Gen13サーバーのラインアップも倍増させた。
 
-**Why it matters:** A named $1.2 billion order gives the AMD rack-scale route its first scale proof point against NVIDIA-based systems.
+**なぜ重要か：** 顧客名が明らかな12億ドルの受注は、エヌビディアのシステムに対抗するAMDのラックスケール路線にとって、初めての規模面での実証となる。
 
-Source: Defense World / HPE · 9 Dec 2026 — [original article](https://www.defenseworld.net/2026/12/09/hewlett-packard-enterprise-unveils-ai-expansion-led-by-1-2-billion-vultr-order.html)
-
----
-
-**HPE公布AI业务扩展，Vultr的12亿美元Helios订单领衔**
-
-HPE在巴塞罗那的HPE Discover活动上宣布，云服务商Vultr订购了价值12亿美元的AMD Helios系统。每个Helios机架包含72块AMD Instinct GPU和6台HPE Juniper网络交换机。Vultr是Helios平台的首个主要客户。
+出典：Defense World／HPE（2026年12月9日） — [元記事](https://www.defenseworld.net/2026/12/09/hewlett-packard-enterprise-unveils-ai-expansion-led-by-1-2-billion-vultr-order.html)

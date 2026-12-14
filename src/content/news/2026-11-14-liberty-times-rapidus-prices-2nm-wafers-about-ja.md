@@ -1,30 +1,14 @@
 ---
-title: "Liberty Times: Rapidus prices 2nm wafers about 30% below TSMC — and still cannot shake a ~73% foundry share"
+title: "自由時報：ラピダスの2nmウエハー価格はTSMCより約30%安　それでもTSMCのシェア約73%は崩せず"
 date: 2026-11-14
 sector: "Semiconductors"
-summary: "Taiwan's Liberty Times (14 Nov 2026, citing Bloomberg / The Motley Fool) puts Rapidus's 2nm wafer price at about $21,000 against TSMC's about $30,000 — a discount of roughly 30% — while TSMC holds about 73% of the global third-party foundry market."
+summary: "台湾の自由時報（2026年11月14日、ブルームバーグとモトリーフールを引用）は、ラピダスの2nmウエハー価格を約2万1000ドルとし、TSMCの約3万ドルに対して約30%安いと報じた。一方、TSMCは世界の受託製造（ファウンドリー）市場で約73%のシェアを握っている。"
 externalUrl: "https://ec.ltn.com.tw/article/breakingnews/5641043"
 lang: ja
 ---
 
-Taiwan's Liberty Times (14 Nov 2026, citing Bloomberg / The Motley Fool) puts Rapidus's 2nm wafer price at about $21,000 against TSMC's about $30,000 — a discount of roughly 30% — while TSMC holds about 73% of the global third-party foundry market. TSMC's Q3 revenue was $46.7bn, up 41.2% y/y, at a 66.4% gross margin, with 2nm already 8% of wafer revenue, up from 3% in Q2; Rapidus is in talks with more than 60 potential customers but has yet to report a fully functional SRAM cell or commercial 2nm production.
+台湾の自由時報（2026年11月14日、ブルームバーグとモトリーフールを引用）は、ラピダスの2nmウエハー価格を約2万1000ドルとし、TSMCの約3万ドルに対して約30%安いと報じた。一方、TSMCは世界の受託製造（ファウンドリー）市場で約73%のシェアを握っている。TSMCの7〜9月期の売上高は467億ドルで前年同期比41.2%増、売上総利益率は66.4%だった。2nmはすでにウエハー売上高の8%を占め、4〜6月期の3%から上昇した。ラピダスは60社超の潜在顧客と協議しているが、完全に機能するSRAMセルや2nmの商業生産はまだ報告していない。
 
-**Why it matters:** A clean check on the Japan-foundry challenge thesis: at 2nm the contest is yield, SRAM functionality and ecosystem, not headline wafer price — a 30% discount has so far bought talks, not share.
+**なぜ重要か：** 日本のファウンドリーが挑むという見立てを確かめる明快な材料である。2nmでの勝負を決めるのはウエハーの表示価格ではなく、歩留まり、SRAMの機能、エコシステムだ。30%の値引きでこれまでに得られたのは協議であって、シェアではない。
 
-Source: Liberty Times · 14 Nov 2026 — [original article](https://ec.ltn.com.tw/article/breakingnews/5641043)
-
-
-
----
-
-
-
-**自由时报：Rapidus的2纳米晶圆报价比台积电低约三成——仍撼动不了约73%的代工市占率**
-
-
-
-台湾《自由时报》（2026年11月14日，引Bloomberg / The Motley Fool）称，Rapidus的2纳米晶圆报价约为21,000美元，而台积电约为30,000美元，折价约三成；与此同时台积电在全球第三方代工市场的份额约为73%。台积电第三季度营收467亿美元、同比增长41.2%，毛利率66.4%，2纳米已占晶圆营收的8%（第二季度为3%）；Rapidus正与60多家潜在客户洽谈，但尚未报告可完全工作的SRAM单元，也没有商业化2纳米量产。
-
-
-
-这是对日本代工挑战论的一次干净检验：在2纳米节点，竞争的是良率、SRAM功能和生态，而不是晶圆标价——三成折价至今换来的只是洽谈，不是份额。
+出典：自由時報・2026年11月14日 — [元記事](https://ec.ltn.com.tw/article/breakingnews/5641043)

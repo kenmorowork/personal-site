@@ -1,20 +1,14 @@
 ---
-title: "Oracle's default insurance hit a record 384.87 basis points"
+title: "オラクルのCDSスプレッドが過去最高の384.87ベーシスポイントに"
 date: 2026-12-05
-sector: "AIDC / Neocloud"
-summary: "Oracle's five-year credit default swap widened by 21.27 basis points to a record 384.87 basis points on Friday, and yields on its 2031, 2036 and 2050 bonds hit records of 8.47%, 8.91% and 8.729%. Oracle shares dropped 7.8% to their lowest in more than three years after the WSJ reported OpenAI missed an internal revenue target by nearly 20%."
+sector: "AI & Data Centres"
+summary: "オラクルの5年物クレジット・デフォルト・スワップ（CDS）は金曜日に21.27ベーシスポイント拡大し、過去最高の384.87ベーシスポイントとなった。2031年債、2036年債、2050年債の利回りはそれぞれ8.47%、8.91%、8.729%と過去最高を記録した。ウォール・ストリート・ジャーナルがOpenAIは社内の売上高目標を20%近く下回ったと報じたことを受け、オラクル株は7.8%下落し、3年超ぶりの安値となった。"
 externalUrl: "https://www.reuters.com/business/oracles-five-year-cds-widens-new-peak-bond-yield-hits-record-high-2026-12-04/"
 lang: ja
 ---
 
-Oracle's cost of insuring against default surged to a record and yields across several of its dollar bonds hit new peaks on Friday, as concerns mounted over the cloud infrastructure company's exposure to OpenAI. The five-year credit default swap widened by 21.27 basis points to 384.87 basis points, Markit data showed. The yield on Oracle's 2031 bond rose to a record 8.47%, while its 2036 and 2050 bonds climbed to new peaks of 8.91% and 8.729%, according to Tradeweb. Oracle shares dropped 7.8% to their lowest in more than three years after the Wall Street Journal reported that OpenAI missed an internal fourth-quarter revenue target by nearly 20%; Oracle is OpenAI's primary computing infrastructure provider. OpenAI has added hundreds of billions of dollars to Oracle's cloud backlog, but fulfilling those contracts requires costly data-centre investment funded partly through debt and stock sales. S&P Global rates Oracle BBB-, one notch above junk, and the company reports second-quarter results in mid-December.
+クラウドインフラ企業であるオラクルのOpenAIへのエクスポージャーに対する懸念が強まり、金曜日に同社の債務不履行に備える保証料は過去最高に急上昇し、複数のドル建て社債の利回りも最高値を更新した。Markitのデータによると、5年物CDSは21.27ベーシスポイント拡大して384.87ベーシスポイントとなった。Tradewebによると、オラクルの2031年債の利回りは過去最高の8.47%に上昇し、2036年債と2050年債もそれぞれ8.91%、8.729%と最高値を更新した。ウォール・ストリート・ジャーナルが、OpenAIは社内の第4四半期売上高目標を20%近く下回ったと報じたことを受け、オラクル株は7.8%下落して3年超ぶりの安値となった。オラクルはOpenAIの主要な計算インフラ提供者である。OpenAIはオラクルのクラウド受注残を数千億ドル積み上げたが、それらの契約を履行するには多額のデータセンター投資が必要で、その資金の一部は借り入れと株式の売り出しでまかなわれている。S&Pグローバルはオラクルを投機的等級の1段階上にあたるBBB-に格付けしており、同社は12月中旬に第2四半期決算を発表する。
 
-**Why it matters:** The credit market is now pricing the OpenAI contract chain separately from the equity story: Oracle's funding cost, not its backlog, was the number that moved to a record.
+**なぜ重要か：** クレジット市場は、OpenAIとの契約の連鎖を株式のストーリーとは切り離して価格に織り込み始めている。過去最高に動いたのはオラクルの受注残ではなく、資金調達コストだった。
 
-Source: Reuters · 4 Dec 2026 — [original article](https://www.reuters.com/business/oracles-five-year-cds-widens-new-peak-bond-yield-hits-record-high-2026-12-04/)
-
----
-
-**甲骨文违约保险成本升至384.87个基点的历史新高**
-
-周五，甲骨文五年期信用违约互换（CDS）扩大21.27个基点至384.87个基点的历史新高，其2031年、2036年和2050年期美元债券收益率也升至8.47%、8.91%和8.729%的纪录高位。在《华尔街日报》报道OpenAI内部收入目标未达约20%后，甲骨文股价下跌7.8%，创三年多新低。标普对甲骨文的评级为BBB-，仅高于垃圾级一档。
+出典：ロイター・2026年12月4日 — [元記事](https://www.reuters.com/business/oracles-five-year-cds-widens-new-peak-bond-yield-hits-record-high-2026-12-04/)

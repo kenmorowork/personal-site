@@ -1,20 +1,14 @@
 ---
-title: "KDDI (9433) prices its first retail bond at 2.266% on a ¥100bn issue, 0.326 points above the 3-year retail JGB"
+title: "KDDI（9433）、初の個人向け社債の利率を2.266%に決定　発行額1000億円、個人向け3年国債を0.326ポイント上回る"
 date: 2026-11-26
-sector: "Telecom & Media"
-summary: "KDDI (9433) priced its first retail-targeted corporate bond on November 25, a 3-year unsecured issue of ¥100bn with a coupon of 2.266% a year, in ¥1m units. The coupon is 0.326 percentage points above the 1.94% on the comparable 3-year retail government bond, and the issue carries an AA rating from R&I. Subscriptions run from November 26 to December 8."
+sector: "Consumer & Services"
+summary: "KDDI（9433）は11月25日、初の個人投資家向け社債の条件を決定した。期間3年の無担保社債で、発行額は1000億円、利率は年2.266%、申込単位は100万円である。利率は同年限の個人向け国債（3年）の1.94%を0.326ポイント上回り、格付投資情報センター（R&I）からAAの格付けを取得している。申込期間は11月26日から12月8日まで。"
 externalUrl: "https://finance.yahoo.co.jp/news/detail/5416af71bfa1c1fae3814dce06947256ec9aad93"
 lang: ja
 ---
 
-The coupon landed slightly above the midpoint of the tentative 1.700-2.700% range. On ¥1m held for three years, the after-tax interest difference against the retail JGB is about ¥7,700. The bond pays interest each June 9 and December 9, matures on December 7, 2029, and was reported sold out at SBI Securities on the morning of November 26, the first subscription day.
+利率は仮条件の1.700〜2.700%の中間値をやや上回る水準で決まった。100万円を3年間保有した場合、個人向け国債との税引き後の利息の差は約7,700円となる。利払い日は毎年6月9日と12月9日、償還日は2029年12月7日で、申込初日の11月26日午前にはSBI証券で完売したと報じられた。
 
-**Why it matters:** The gap to the retail JGB is only 0.326 points, yet the issue sold out on day one at one broker, so demand is the story.
+**なぜ重要か：** 個人向け国債との差はわずか0.326ポイントだが、1社の証券会社で初日に完売しており、注目すべきは需要の強さである。
 
-Source: Yahoo Finance Japan / LIMO · 25 Nov 2026 — [original article](https://finance.yahoo.co.jp/news/detail/5416af71bfa1c1fae3814dce06947256ec9aad93)
-
----
-
-**KDDI（9433）首只面向个人的公司债利率定为2.266%，发行额1000亿日元，高出3年期个人国债0.326个百分点**
-
-KDDI（9433）在11月25日为其首只面向个人的公司债定价，这只3年期无担保债券发行额为1000亿日元，年利率为2.266%，以100万日元为单位发售。该利率高出同期限个人国债1.94%的利率0.326个百分点，评级为R&I的AA级。申购期为11月26日至12月8日。
+出典：Yahoo!ファイナンス／LIMO（2026年11月25日） — [元記事](https://finance.yahoo.co.jp/news/detail/5416af71bfa1c1fae3814dce06947256ec9aad93)

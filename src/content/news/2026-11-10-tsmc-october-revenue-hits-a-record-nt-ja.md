@@ -1,30 +1,14 @@
 ---
-title: "TSMC October revenue hits a record NT$586.89bn, +59.7% y/y"
+title: "TSMCの10月売上高、過去最高の5868億9000万台湾ドル　前年同月比59.7%増"
 date: 2026-11-10
 sector: "Semiconductors"
-summary: "TSMC reported October consolidated revenue of NT$586.89bn on 10 Nov — its highest monthly total in records back to 1999, up 59.7% y/y and 14.7% m/m, topping August's previous record of NT$514.81bn. Jan–Oct revenue reached NT$4,485.62bn, +43.3% y/y."
+summary: "TSMCは11月10日、10月の連結売上高が5868億9000万台湾ドルだったと発表した。1999年までさかのぼる記録で最高の月間売上高であり、前年同月比59.7%増、前月比14.7%増となって、8月の従来最高額5148億1000万台湾ドルを上回った。1〜10月の売上高は前年同期比43.3%増の4兆4856億2000万台湾ドルに達した。"
 externalUrl: "https://en.sedaily.com/world/2026/11/10/tsmc-october-revenue-jumps-60-percent-to-record-high-on-ai"
 lang: ja
 ---
 
-TSMC reported October consolidated revenue of NT$586.89bn on 10 Nov — its highest monthly total in records back to 1999, up 59.7% y/y and 14.7% m/m, topping August's previous record of NT$514.81bn. Jan–Oct revenue reached NT$4,485.62bn, +43.3% y/y. The monthly release gives no node or customer breakdown. Figures: TSMC October revenue report, 10 Nov 2026.
+TSMCは11月10日、10月の連結売上高が5868億9000万台湾ドルだったと発表した。1999年までさかのぼる記録で最高の月間売上高であり、前年同月比59.7%増、前月比14.7%増となって、8月の従来最高額5148億1000万台湾ドルを上回った。1〜10月の売上高は前年同期比43.3%増の4兆4856億2000万台湾ドルに達した。月次の発表にはプロセスノード別・顧客別の内訳はない。数値：TSMC 10月売上高報告、2026年11月10日。
 
-**Why it matters:** A record month with no slowdown signal — wafer starts underpin the equipment and materials names reporting today.
+**なぜ重要か：** 減速の兆しがない過去最高の月である。ウェハー投入が、本日決算を発表する装置・材料銘柄を下支えしている。
 
-Source: TSMC monthly revenue · 10 Nov — [original article](https://en.sedaily.com/world/2026/11/10/tsmc-october-revenue-jumps-60-percent-to-record-high-on-ai)
-
-
-
----
-
-
-
-**台积电10月营收创纪录：5868.9亿新台币，同比+59.7%**
-
-
-
-台积电11月10日公布10月合并营收5868.9亿新台币，为1999年有记录以来最高单月，同比+59.7%、环比+14.7%，超过8月5148.1亿新台币的前纪录。1–10月累计营收44856.2亿新台币，同比+43.3%。月度公告未披露制程或客户结构。数据来源：台积电10月营收公告，2026年11月10日。
-
-
-
-单月营收创纪录且无放缓信号——晶圆开工强度支撑今日公布业绩的设备与材料股。
+出典：TSMC月次売上高（11月10日） — [元記事](https://en.sedaily.com/world/2026/11/10/tsmc-october-revenue-jumps-60-percent-to-record-high-on-ai)

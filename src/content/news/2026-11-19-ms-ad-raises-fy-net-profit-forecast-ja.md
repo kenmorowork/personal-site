@@ -1,30 +1,14 @@
 ---
-title: "MS&AD raises FY net profit forecast to ¥490bn and sets a ¥135bn buyback"
+title: "MS&AD、通期純利益予想を4900億円に上方修正し1350億円の自社株買いを設定"
 date: 2026-11-19
 sector: "Macro & Policy"
-summary: "MS&AD lifted its FY Mar-2027 net profit forecast from ¥425bn to ¥490bn and announced a buyback of up to 52m shares (3.7% of shares ex-treasury) or ¥135bn; insurers were among the only risers in the morning sell-off, and Tokio Marine separately set a ¥280bn buyback cap (Nikkei)."
+summary: "MS&ADインシュアランスグループホールディングスは2027年3月期の純利益予想を4250億円から4900億円に引き上げ、上限5200万株（自己株式を除く発行済み株式の3.7%）または1350億円の自社株買いを発表した。午前の全面安のなかで保険株は数少ない上昇銘柄となり、東京海上ホールディングスも別途、上限2800億円の自社株買いを設定した（日本経済新聞）。"
 externalUrl: "https://minkabu.jp/"
 lang: ja
 ---
 
-MS&AD lifted its FY Mar-2027 net profit forecast from ¥425bn to ¥490bn and announced a buyback of up to 52m shares (3.7% of shares ex-treasury) or ¥135bn; insurers were among the only risers in the morning sell-off, and Tokio Marine separately set a ¥280bn buyback cap (Nikkei).
+MS&ADインシュアランスグループホールディングスは2027年3月期の純利益予想を4250億円から4900億円に引き上げ、上限5200万株（自己株式を除く発行済み株式の3.7%）または1350億円の自社株買いを発表した。午前の全面安のなかで保険株は数少ない上昇銘柄となり、東京海上ホールディングスも別途、上限2800億円の自社株買いを設定した（日本経済新聞）。
 
-**Why it matters:** A forecast raise plus a ¥135bn buyback, with Tokio Marine's ¥280bn cap alongside, made insurers the defensive pocket of a −4.49% morning — capital return, not earnings momentum, is the story.
+**なぜ重要か：** 予想の上方修正と1350億円の自社株買いに、東京海上の2800億円の買い枠が加わり、4.49%下落した午前の相場で保険株が守りの受け皿となった。材料は利益のモメンタムではなく株主還元である。
 
-Source: Minkabu (19 Nov evening disclosure) · 20 Nov 2026, 10:11 JST — [original article](https://minkabu.jp/)
-
-
-
----
-
-
-
-**MS&AD上调全年净利润预期至4,900亿日元并推出1,350亿日元回购**
-
-
-
-MS&AD将2027年3月期净利润预期从4,250亿日元上调至4,900亿日元，并宣布最高5200万股（占已发行股本3.7%）或1,350亿日元的回购；保险股是午间暴跌中少数上涨的板块之一，东京海上另行设定了2,800亿日元的回购上限（日经）。
-
-
-
-上调预期加上1,350亿日元回购、东京海上另设2,800亿日元上限，使保险股成为日经大跌4.49%的早盘中少数防御板块——看点在资本回报而非盈利动能。
+出典：みんかぶ（11月19日夕方の開示）、2026年11月20日 10時11分（日本時間） — [元記事](https://minkabu.jp/)

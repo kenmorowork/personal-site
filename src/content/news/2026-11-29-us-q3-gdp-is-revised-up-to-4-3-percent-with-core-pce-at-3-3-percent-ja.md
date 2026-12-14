@@ -1,20 +1,15 @@
 ---
-title: "US Q3 GDP is revised up to +4.3% annualised, with October core PCE at +3.3%"
+title: "米7〜9月期GDPは年率4.3%増に上方修正　10月のコアPCEは3.3%上昇"
 date: 2026-11-29
 sector: "Macro & Policy"
-summary: "The second estimate of US Q3 real GDP growth was revised up to +4.3% annualised from the +3.4% advance estimate, above the +3.5% consensus, while October core PCE rose +3.3% year on year, its fastest pace since late 2023, and headline PCE rose +3.8%. Consumer confidence jumped to 103.3 in November from 91.9 in October, the highest since January 2025."
+summary: "米国の7〜9月期実質GDP成長率の改定値は年率4.3%増と、速報値の3.4%増から上方修正され、市場予想の3.5%増を上回った。10月のコアPCE価格指数は前年同月比3.3%上昇と2023年後半以来の高い伸びとなり、総合PCEは3.8%上昇した。11月の消費者信頼感指数は10月の91.9から103.3に急上昇し、2025年1月以来の高水準となった。"
 externalUrl: "https://tritonpointpartners.com/investments-market-recap-week-ending-november-27-2026/"
 lang: ja
+duplicateOf: 2026-11-26-us-core-pce-rises-3-3-percent-in-october-a-three-year-high-as-q3-gdp-is-revised-up-to-4-3-percent
 ---
 
-The second estimate of US Q3 real GDP growth was revised up to +4.3% annualised from the +3.4% advance estimate, above the +3.5% consensus, while October core PCE rose +3.3% year on year, its fastest pace since late 2023, and headline PCE rose +3.8%. Consumer confidence jumped to 103.3 in November from 91.9 in October, the highest since January 2025.
+米国の7〜9月期実質GDP成長率の改定値は年率4.3%増と、速報値の3.4%増から上方修正され、市場予想の3.5%増を上回った。10月のコアPCE価格指数は前年同月比3.3%上昇と2023年後半以来の高い伸びとなり、総合PCEは3.8%上昇した。11月の消費者信頼感指数は10月の91.9から103.3に急上昇し、2025年1月以来の高水準となった。
 
-**Why it matters:** Growth and inflation both printed hot in the same week, and markets fully price a December Fed hike into the 8–9 December meeting.
+**なぜ重要か：** 成長率とインフレがともに同じ週に強い数字となり、市場は12月8〜9日の会合でのFRBの利上げを完全に織り込んでいる。
 
-Source: TritonPoint Partners weekly recap · week ending 27 Nov 2026 — [original article](https://tritonpointpartners.com/investments-market-recap-week-ending-november-27-2026/)
-
----
-
-**美国三季度GDP上修至年化+4.3%，10月核心PCE同比+3.3%**
-
-美国三季度实际GDP第二次估算上修至年化+4.3%，高于初值的+3.4%和市场预期的+3.5%；10月核心PCE同比上涨+3.3%，为2023年末以来最快，整体PCE同比+3.8%。消费者信心指数从10月的91.9升至11月的103.3，为2025年1月以来最高。
+出典：TritonPoint Partners 週間レビュー・2026年11月27日までの週 — [元記事](https://tritonpointpartners.com/investments-market-recap-week-ending-november-27-2026/)

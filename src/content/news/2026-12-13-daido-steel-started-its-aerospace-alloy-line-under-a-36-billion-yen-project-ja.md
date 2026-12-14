@@ -1,20 +1,14 @@
 ---
-title: "Daido Steel started its aerospace alloy line under a JPY 36 billion project"
+title: "大同特殊鋼、360億円プロジェクトの一環で航空機向け合金ラインを稼働"
 date: 2026-12-13
-sector: "Steel"
-summary: "Daido Steel (5471) started a large-diameter machining and inspection line for aerospace forgings at Shibukawa under its JPY 36 billion High-Alloy Process Reform Project. The project targets about twice the production volume and more than JPY 5 billion of extra operating profit."
+sector: "Materials & Chemicals"
+summary: "大同特殊鋼（5471）は、360億円を投じる高合金プロセス改革プロジェクトの一環として、渋川で航空機向け鍛造品の大径加工・検査ラインを稼働させた。同プロジェクトは生産量を約2倍にし、営業利益を50億円超上積みすることを目指す。"
 externalUrl: "https://finance.biggo.com/news/96e0de71-aab9-4fae-9c77-1b5c7403e4a3"
 lang: ja
 ---
 
-The line handles nickel-based alloys for large rotating parts in aerospace engines and rocket turbopumps, using peeling instead of turning and automated straightening and inspection. Chita No.2 added two special melting furnaces, and a large four-face forging press at Shibukawa is due to start in fiscal 2027.
+このラインは、航空機エンジンやロケットのターボポンプの大型回転部品に使うニッケル基合金を扱い、旋削の代わりにピーリングを採用し、矯正と検査を自動化している。知多第2工場では特殊溶解炉を2基増設し、渋川の大型4面鍛造プレスは2027年度に稼働する予定である。
 
-**Why it matters:** The company has put a number on the return — more than JPY 5 billion of annual operating profit from a JPY 36 billion project, against full-year operating profit guidance of JPY 46 billion.
+**なぜ重要か：** 同社は投資の見返りを数字で示した。360億円のプロジェクトで年間の営業利益を50億円超押し上げるというもので、通期の営業利益予想は460億円である。
 
-Source: https://finance.biggo.com/news/96e0de71-aab9-4fae-9c77-1b5c7403e4a3
-
----
-
-**大同特殊鋼启动了360亿日元的航空航天合金生产线**
-
-大同特殊鋼（5471）在360亿日元高合金工艺改革项目下，于涩川工厂启动了航空航天锻件大径加工与检查生产线。该项目目标是产量约翻倍，并增加50亿日元以上的营业利润。
+出典：[元記事](https://finance.biggo.com/news/96e0de71-aab9-4fae-9c77-1b5c7403e4a3)

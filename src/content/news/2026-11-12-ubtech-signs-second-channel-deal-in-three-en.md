@@ -1,7 +1,7 @@
 ---
 title: "UBTech signs second channel deal in three days: Yongda Auto to take 400 U1 Pro bionic humanoids"
 date: 2026-11-12
-sector: "China / Taiwan"
+sector: "China & Taiwan"
 summary: "UBTech (9880 HK) signed a strategic deal (announced 11 Nov) with luxury auto dealer Yongda Auto (3669 HK) for a first batch of 400 U1 Pro ultra-bionic humanoids, delivery planned within 2026 — its first publicly disclosed bulk order for a consumer-grade bionic robot."
 externalUrl: "https://www.21jingji.com/article/20261112/herald/b346271605809915f10ae770af130477.html"
 lang: en

@@ -1,20 +1,15 @@
 ---
-title: "H.I.S. posted a JPY 2.09 billion net loss for the year to October"
+title: "エイチ・アイ・エス、10月期決算は20億9000万円の最終赤字"
 date: 2026-12-12
-sector: "Services"
-summary: "H.I.S. (9603) revenue rose 4.6% to JPY 390.34 billion for the year to October 2026, but operating profit fell 13.6% to JPY 10.05 billion and the net loss was JPY 2.09 billion. The company forecasts operating profit of JPY 12.5 billion, up 24.4%, for the year to October 2027."
+sector: "Consumer & Services"
+summary: "エイチ・アイ・エス（9603）の2026年10月期の売上高は4.6%増の3903億4000万円だったが、営業利益は13.6%減の100億5000万円となり、最終損益は20億9000万円の赤字だった。2027年10月期の営業利益は24.4%増の125億円を見込む。"
 externalUrl: "https://en.traicy.com/posts/2026121243370/"
 lang: ja
+duplicateOf: 2026-12-11-his-sales-rose-4-6-percent-to-390-3-billion-yen-as-net-profit-turned-to-a-loss
 ---
 
-Profit fell on higher procurement costs from the weak yen, weaker Middle East and Europe demand, higher fuel surcharges and typhoon cancellations. The year-end dividend is planned at JPY 25 per share, rising to JPY 26 next year.
+円安による仕入れコストの上昇、中東・欧州の需要の弱さ、燃油サーチャージの上昇、台風による欠航が利益を押し下げた。期末配当は1株25円を予定し、来期は26円に増やす。
 
-**Why it matters:** Revenue grew while profit fell, making this a cost and mix story; the company's own forecast has operating profit recovering 24.4% next year.
+**なぜ重要か：** 売上高が伸びる一方で利益は減っており、コストと事業構成の問題である。会社自身の予想では、来期の営業利益は24.4%回復する。
 
-Source: https://en.traicy.com/posts/2026121243370/
-
----
-
-**HIS截至10月财年净亏损20.9亿日元**
-
-HIS（9603）截至2026年10月的财年收入增长4.6%至3,903.4亿日元，但营业利润下降13.6%至100.5亿日元，净亏损20.9亿日元。公司预计下一财年营业利润增长24.4%至125亿日元。
+出典：[元記事](https://en.traicy.com/posts/2026121243370/)

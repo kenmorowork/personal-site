@@ -1,20 +1,14 @@
 ---
-title: "The Bank of Canada raised its policy rate to 2.75%"
+title: "カナダ銀行、政策金利を2.75%に引き上げ"
 date: 2026-12-10
 sector: "Macro & Policy"
-summary: "The Bank of Canada raised its overnight rate target by 25 basis points to 2.75% on 9 December, its second consecutive hike. The Bank Rate is 3.00% and the deposit rate 2.70%, with the policy rate now at the midpoint of the neutral range."
+summary: "カナダ銀行は12月9日、翌日物金利の誘導目標を25ベーシスポイント引き上げて2.75%とした。2会合連続の利上げである。公定歩合は3.00%、預金金利は2.70%で、政策金利は中立金利レンジの中央に達した。"
 externalUrl: "https://www.reuters.com/markets/us/bank-canada-hikes-rates-says-it-is-well-placed-manage-risks-2026-12-09/"
 lang: ja
 ---
 
-Governor Macklem said the hike leaves policy well positioned to manage risks from the spillover of higher energy prices, and the statement carried no reference to further increases. The prime rate at major lenders is expected to rise to 4.95%. The next decision is on 27 January 2027.
+マックレム総裁は、今回の利上げで、エネルギー価格上昇の波及に伴うリスクに対処するうえで政策は適切な位置にあると述べ、声明では追加利上げに言及しなかった。大手金融機関のプライムレートは4.95%に上がる見通しである。次回の決定は2027年1月27日である。
 
-**Why it matters:** Canada hiked to neutral and stopped signalling, while the Fed hiked and signalled two more — the divergence is in the forward guidance, not the move.
+**なぜ重要か：** カナダは中立水準まで利上げし、その先のシグナルを止めた。一方、FRBは利上げしたうえでさらに2回の利上げを示唆している。違いは利上げそのものではなくフォワードガイダンスにある。
 
-Source: Reuters · 9 Dec 2026 — [original article](https://www.reuters.com/markets/us/bank-canada-hikes-rates-says-it-is-well-placed-manage-risks-2026-12-09/)
-
----
-
-**加拿大央行将政策利率上调至2.75%**
-
-加拿大央行于12月9日将隔夜利率目标上调25个基点至2.75%，为连续第二次加息。银行利率为3.00%，存款利率为2.70%，政策利率现处于中性区间的中点。行长麦克勒姆表示，此次加息使政策能够更好地应对能源价格上涨带来的风险。
+出典：ロイター、2026年12月9日 — [元記事](https://www.reuters.com/markets/us/bank-canada-hikes-rates-says-it-is-well-placed-manage-risks-2026-12-09/)

@@ -1,7 +1,7 @@
 ---
 title: "China's November CPI rose 0.6% and PPI slowed to 5.3%"
 date: 2026-12-09
-sector: "China / Taiwan"
+sector: "China & Taiwan"
 summary: "China's consumer price index rose 0.6% year on year in November, down from 0.7% in October, and fell 0.2% month on month. The producer price index rose 5.3%, slowing from 5.7% in October in its first deceleration in four months, and fell 0.3% month on month."
 externalUrl: "https://finance.biggo.com/news/50cb01c6-5940-42e4-b277-088a1d88c514"
 lang: en

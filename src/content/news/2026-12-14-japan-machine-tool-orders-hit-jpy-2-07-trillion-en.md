@@ -1,7 +1,7 @@
 ---
 title: "Japan machine tool orders hit JPY 2.07 trillion in January-November, a month ahead of the full-year target"
 date: 2026-12-14
-sector: "Machinery"
+sector: "Machinery & Heavy Industry"
 summary: "January-November orders reached JPY 2,073.990 billion, up 43.5% year on year, hitting the raised full-year forecast of JPY 2 trillion one month early. November orders were JPY 200.309 billion, up 46.2% year on year."
 externalUrl: "https://www.nikkan.co.jp/articles/view/799387"
 lang: en

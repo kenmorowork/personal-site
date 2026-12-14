@@ -1,20 +1,14 @@
 ---
-title: "Tesla fell 11.48% as SpaceX merger talks ended"
+title: "テスラ株が11.48%下落、スペースXとの合併協議が終了"
 date: 2026-12-07
-sector: "Technology"
-summary: "Tesla shares fell 11.48% to $363.49 after Tesla and SpaceX said in SEC filings on 7 December that they could not agree on valuation and had ended merger talks. Tesla was valued at about $1.62 trillion and SpaceX at about $1.8 trillion."
+sector: "Markets"
+summary: "テスラとスペースXは12月7日、評価額で合意できず合併協議を打ち切ったと米証券取引委員会（SEC）への提出書類で明らかにし、テスラ株は11.48%安の363.49ドルとなった。時価総額はテスラが約1兆6200億ドル、スペースXが約1兆8000億ドルだった。"
 externalUrl: "https://www.tradingview.com/news/gurufocus:27ae0e6bb094b:0-tesla-stocks-fall-11-48-as-spacex-merger-talks-collapse-over-valuation/"
 lang: ja
 ---
 
-Tesla shares fell 11.48% to $363.49 at 9:45 a.m. ET on Monday 7 December, after falling as much as 13% intraday, erasing about $180 billion in market value. Tesla and SpaceX said in separate SEC filings that their special committees could not agree on terms, including valuation, and had dissolved the committees. As of Friday, Tesla was valued at roughly $1.62 trillion and SpaceX at about $1.8 trillion. SpaceX shares fell 3% to $128.06, below the $135 price of its June IPO.
+テスラ株は12月7日（月）の米東部時間午前9時45分時点で11.48%安の363.49ドルとなり、取引時間中には一時13%下落して約1800億ドルの時価総額が失われた。テスラとスペースXはそれぞれのSEC提出書類で、両社の特別委員会が評価額を含む条件で合意できず、委員会を解散したと明らかにした。前週金曜日時点で、テスラの時価総額は約1兆6200億ドル、スペースXは約1兆8000億ドルだった。スペースX株は3%安の128.06ドルとなり、6月のIPO価格135ドルを下回った。
 
-**Why it matters:** The end of the talks removes the merger premium that had supported Tesla since the discussions were confirmed in October, leaving the share price to be set by Tesla's own fundamentals.
+**なぜ重要か：** 協議の終了により、10月に協議が確認されて以来テスラ株を支えてきた合併プレミアムが剥落し、株価はテスラ自身のファンダメンタルズで決まることになる。
 
-Source: TradingView / GuruFocus · 7 Dec 2026 — [original article](https://www.tradingview.com/news/gurufocus:27ae0e6bb094b:0-tesla-stocks-fall-11-48-as-spacex-merger-talks-collapse-over-valuation/)
-
----
-
-**特斯拉下跌11.48%，SpaceX合并谈判结束**
-
-特斯拉股价下跌11.48%至363.49美元。此前特斯拉和SpaceX在12月7日提交给SEC的文件中表示，双方无法就估值达成一致，已结束合并谈判。特斯拉市值约为1.62万亿美元，SpaceX约为1.8万亿美元。
+出典：TradingView／GuruFocus・2026年12月7日 — [元記事](https://www.tradingview.com/news/gurufocus:27ae0e6bb094b:0-tesla-stocks-fall-11-48-as-spacex-merger-talks-collapse-over-valuation/)

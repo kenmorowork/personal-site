@@ -1,7 +1,7 @@
 ---
 title: "Getworks installs Dell liquid-cooled B300 servers at its Yuzawa container data centre, building a 128-GPU cluster"
 date: 2026-11-17
-sector: "AIDC / Neocloud"
+sector: "AI & Data Centres"
 summary: "Getworks has completed installing Dell PowerEdge XE9780L servers (NVIDIA HGX B300, eight GPUs per server) in the IR7044 liquid-cooled rack solution at its Yuzawa GX container data centre in Niigata, forming a cluster of 128 B300 GPUs with direct liquid cooling."
 externalUrl: "https://www.jiji.com/jc/article?k=000000044.000141706&g=prt"
 lang: en

@@ -1,7 +1,7 @@
 ---
 title: "Trump threatens a 'tremendous tax' on US companies that build data centres overseas"
 date: 2026-11-20
-sector: "Power & Optics"
+sector: "Power & Energy"
 summary: "At a White House news conference on Friday, President Trump said the US would not allow its companies to build data centres outside the country and would impose a 'tremendous tax' on those that do (Reuters, 20 Nov)."
 externalUrl: "https://www.reuters.com/technology/trump-says-us-penalize-firms-building-data-centers-abroad-2026-11-20/"
 lang: en

@@ -1,30 +1,14 @@
 ---
-title: "Lam Research breaks ground on its Taiwan Technology Center in Zhunan, Miaoli, to speed chip development with TSMC"
+title: "ラムリサーチ、苗栗県竹南で台湾テクノロジーセンターを着工　TSMCとの協業でチップ開発を加速"
 date: 2026-11-19
 sector: "Semiconductors"
-summary: "Digitimes reported on 19 Nov that Lam Research announced on 18 Nov it had broken ground on its new Taiwan Technology Center in Zhunan, Miaoli County, an R&D expansion aimed at faster chip development in collaboration with TSMC; no investment figure was given in the report."
+summary: "DIGITIMESは11月19日、ラムリサーチが11月18日に苗栗県竹南で新たな台湾テクノロジーセンターの着工を発表したと報じた。TSMCとの協業によるチップ開発の迅速化を狙った研究開発拠点の拡張で、記事では投資額は示されていない。"
 externalUrl: "https://www.digitimes.com/news/a20261118PD254/lam-research-taiwan-development-tsmc-expansion.html?dt_ref=topic"
 lang: ja
 ---
 
-Digitimes reported on 19 Nov that Lam Research announced on 18 Nov it had broken ground on its new Taiwan Technology Center in Zhunan, Miaoli County, an R&D expansion aimed at faster chip development in collaboration with TSMC; no investment figure was given in the report.
+DIGITIMESは11月19日、ラムリサーチが11月18日に苗栗県竹南で新たな台湾テクノロジーセンターの着工を発表したと報じた。TSMCとの協業によるチップ開発の迅速化を狙った研究開発拠点の拡張で、記事では投資額は示されていない。
 
-**Why it matters:** Another equipment maker co-locating R&D with TSMC in Taiwan — process-development proximity, not just installed-base service, is becoming the competitive position to hold.
+**なぜ重要か：** また一つ装置メーカーが台湾でTSMCの近くに研究開発拠点を置く。設置済み装置の保守サービスだけでなく、プロセス開発での近接性が守るべき競争上の地位になりつつある。
 
-Source: Digitimes · 19 Nov 2026, 11:39 JST (10:39 Taiwan time) — [original article](https://www.digitimes.com/news/a20261118PD254/lam-research-taiwan-development-tsmc-expansion.html?dt_ref=topic)
-
-
-
----
-
-
-
-**泛林集团在台湾苗栗竹南动工建设台湾技术中心，与台积电加速芯片开发**
-
-
-
-Digitimes 11月19日报道，泛林集团（Lam Research）11月18日宣布其位于苗栗县竹南的新台湾技术中心破土动工，该研发扩张旨在与台积电合作加快芯片开发；报道未披露投资金额。
-
-
-
-又一家设备厂商将研发与台积电在台湾共址——工艺开发的贴近程度，而不只是装机售后服务，正成为需要守住的竞争位置。
+出典：DIGITIMES（2026年11月19日11時39分、日本時間〈台湾時間10時39分〉） — [元記事](https://www.digitimes.com/news/a20261118PD254/lam-research-taiwan-development-tsmc-expansion.html?dt_ref=topic)

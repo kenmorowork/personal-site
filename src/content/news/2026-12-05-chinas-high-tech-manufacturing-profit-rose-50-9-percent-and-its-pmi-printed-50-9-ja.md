@@ -1,20 +1,14 @@
 ---
-title: "China's high-tech manufacturing profit rose 50.9%, and its PMI printed 50.9%"
+title: "中国のハイテク製造業の利益は50.9%増、PMIも50.9%"
 date: 2026-12-05
-sector: "China / Taiwan"
-summary: "China's high-tech manufacturing profit rose 50.9% year on year in January–October 2026, 34.9 points above all above-scale industry. The sector's November PMI was 50.9%, a 22nd consecutive month in expansion, and October value added rose 17.6%."
+sector: "China & Taiwan"
+summary: "中国のハイテク製造業の利益は2026年1～10月に前年比50.9%増え、一定規模以上の工業全体を34.9ポイント上回った。同部門の11月PMIは50.9%と22カ月連続で拡大圏にあり、10月の付加価値は17.6%増えた。"
 externalUrl: "https://china.qianlong.com/2026/1205/8759562.shtml"
 lang: ja
 ---
 
-China's high-tech manufacturing profit rose 50.9% year on year in January–October 2026, 34.9 points faster than all above-scale industry. The high-tech manufacturing PMI for November was 50.9%, in expansion territory for a 22nd consecutive month. High-tech manufacturing value added rose 17.6% year on year in October, the highest monthly rate in five years. Profit in computer complete-machine manufacturing rose 4.1 times and in electronic special materials manufacturing 2.2 times, both linked to AI compute demand.
+中国のハイテク製造業の利益は2026年1～10月に前年比50.9%増え、伸び率は一定規模以上の工業全体を34.9ポイント上回った。11月のハイテク製造業PMIは50.9%で、22カ月連続で拡大圏にある。10月のハイテク製造業の付加価値は前年比17.6%増と、5年ぶりの高い月間伸び率となった。コンピューター完成品製造業の利益は4.1倍、電子専用材料製造業は2.2倍となり、いずれもAI向けの計算需要に関連している。
 
-**Why it matters:** Profit, output and sentiment point the same way in China's high-tech sector, with AI-linked electronics carrying the increase — the same concentration pattern as Japan's earnings aggregate.
+**なぜ重要か：** 中国のハイテク部門では利益、生産、景況感が同じ方向を指しており、増加を担っているのはAI関連の電子分野である。日本企業の業績集計と同じ集中の構図だ。
 
-Source: Economic Daily · 5 Dec 2026 — [original article](https://china.qianlong.com/2026/1205/8759562.shtml)
-
----
-
-**中国高技术制造业利润增长50.9%，PMI为50.9%**
-
-中国1至10月高技术制造业利润同比增长50.9%，高于全部规模以上工业34.9个百分点。11月高技术制造业PMI为50.9%，连续22个月处于扩张区间，10月增加值同比增长17.6%。
+出典：経済日報 2026年12月5日 — [元記事](https://china.qianlong.com/2026/1205/8759562.shtml)

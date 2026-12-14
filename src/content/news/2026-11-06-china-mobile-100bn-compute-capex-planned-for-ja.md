@@ -1,30 +1,14 @@
 ---
-title: "China Mobile: ¥100bn compute capex planned for 2027, seven GW-scale data centres"
+title: "中国移動、2027年に計算基盤投資¥1000億を計画　GW級データセンター7カ所"
 date: 2026-11-06
-sector: "China / Taiwan"
-summary: "Caixin's weekly also flags Taiwan weighing tighter semiconductor export controls to the mainland, and the US AI-infra selloff. Domestic optical names were hit in sympathy on 6 Nov — Zhongji Innolight −8.78%, Eoptolink −7.04%, TFC −5.29% at midday."
+sector: "China & Taiwan"
+summary: "財新週刊は、台湾が中国本土向け半導体輸出規制の強化を検討していることと、米国のAIインフラ株売りにも触れている。11月6日には国内の光通信銘柄が連れ安となり、昼時点で中際旭創が−8.78%、新易盛が−7.04%、天孚通信が−5.29%だった。"
 externalUrl: "https://www.caixin.com/2026-11-06/102502019.html"
 lang: ja
 ---
 
-Caixin's weekly also flags Taiwan weighing tighter semiconductor export controls to the mainland, and the US AI-infra selloff. Domestic optical names were hit in sympathy on 6 Nov — Zhongji Innolight −8.78%, Eoptolink −7.04%, TFC −5.29% at midday.
+財新週刊は、台湾が中国本土向け半導体輸出規制の強化を検討していることと、米国のAIインフラ株売りにも触れている。11月6日には国内の光通信銘柄が連れ安となり、昼時点で中際旭創が−8.78%、新易盛が−7.04%、天孚通信が−5.29%だった。
 
-**Why it matters:** Evening angle: does China's GW-scale build offset a US 2028→2029 push-out for fibre / optics orders?
+**なぜ重要か：** 夕方の論点：中国のGW級建設は、米国の2028年→2029年への後ずれによる光ファイバー・光部品の受注減を相殺できるのか。
 
-Source: Caixin Weekly · 财新周报 · 6 Nov — [original article](https://www.caixin.com/2026-11-06/102502019.html)
-
-
-
----
-
-
-
-**中国移动：2027年计划算力投资1000亿元，投入7个吉瓦级数据中心**
-
-
-
-财新周报还提到台湾拟进一步限制对大陆的半导体出口，以及美国AI基建股下跌。国内光模块厂商11月6日受牵连下跌——午间收盘中际旭创跌8.78%、新易盛跌7.04%、天孚通信跌5.29%。
-
-
-
-晚间角度：中国的吉瓦级建设能否抵消美国2028→2029年推迟对光纤/光模块订单的影响？
+出典：財新週刊 2026年11月6日 — [元記事](https://www.caixin.com/2026-11-06/102502019.html)

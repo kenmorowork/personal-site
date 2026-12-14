@@ -1,20 +1,14 @@
 ---
-title: "Tokyo core CPI rises 2.9% in November, the fastest since July 2025, as electricity gains 9.5% and rice falls almost 34%"
+title: "11月の東京都区部コアCPIは2.9%上昇、2025年7月以来の高い伸び　電気代9.5%上昇、コメは約34%下落"
 date: 2026-11-27
 sector: "Macro & Policy"
-summary: "Tokyo core CPI rose 2.9% year on year in November, up from 2.6% in October and the highest since July 2025, while headline CPI rose 2.8% and core-core rose 2.5%. Electricity gained 9.5% and city gas almost 14% as utility subsidies ended, while rice prices fell almost 34%, the biggest decline in data back to 1971."
+summary: "11月の東京都区部コアCPIは前年同月比2.9%上昇し、10月の2.6%から加速して2025年7月以来の高水準となった。総合CPIは2.8%、コアコアは2.5%の上昇だった。光熱費の補助金終了で電気代は9.5%、都市ガスは約14%上昇した一方、コメ価格は約34%下落し、1971年までさかのぼるデータで最大の下落となった。"
 externalUrl: "https://www.businesstimes.com.sg/international/tokyo-inflation-accelerates-backing-case-boj-rate-hike"
 lang: ja
 ---
 
-Tokyo core consumer prices rose 2.9% year on year in November, the fastest pace since July 2025, with headline CPI up 2.8% and the core-core index up 2.5%. Electricity rose 9.5% and city gas almost 14% after government utility subsidies ended, service prices rose 2.1%, and rice prices fell almost 34%, the biggest decline in data going back to 1971.
+11月の東京都区部のコア消費者物価は前年同月比2.9%上昇し、2025年7月以来の高い伸びとなった。総合CPIは2.8%、コアコア指数は2.5%の上昇だった。政府の光熱費補助金の終了で電気代は9.5%、都市ガスは約14%上昇し、サービス価格は2.1%上昇した。コメ価格は約34%下落し、1971年までさかのぼるデータで最大の下落となった。
 
-**Why it matters:** The acceleration was energy-led while the core-core measure eased — headline and underlying inflation moved in opposite directions into the December Bank of Japan meeting.
+**なぜ重要か：** 加速はエネルギー主導で、コアコアはむしろ鈍化した。12月の日銀会合を前に、表面上のインフレと基調的なインフレが逆方向に動いた。
 
-Source: Business Times / Bloomberg · 27 Nov 2026 — [original article](https://www.businesstimes.com.sg/international/tokyo-inflation-accelerates-backing-case-boj-rate-hike)
-
----
-
-**东京11月核心CPI上涨2.9%，为2025年7月以来最快，电价上涨9.5%，大米价格下跌近34%**
-
-东京11月核心CPI同比上涨2.9%，高于10月的2.6%，为2025年7月以来最高，整体CPI上涨2.8%，核心核心指数上涨2.5%。电价上涨9.5%，城市燃气上涨近14%，大米价格下跌近34%，为1971年有数据以来最大跌幅。
+出典：ビジネス・タイムズ／ブルームバーグ・2026年11月27日 — [元記事](https://www.businesstimes.com.sg/international/tokyo-inflation-accelerates-backing-case-boj-rate-hike)

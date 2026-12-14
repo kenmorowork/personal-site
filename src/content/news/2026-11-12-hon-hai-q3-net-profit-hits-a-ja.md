@@ -1,30 +1,14 @@
 ---
-title: "Hon Hai Q3 net profit hits a record NT$77.52bn, +34% y/y, as AI servers pass half of revenue"
+title: "鴻海の第3四半期純利益は過去最高の775億2000万台湾ドル、前年比34%増　AIサーバーが売上高の過半に"
 date: 2026-11-12
 sector: "Semiconductors"
-summary: "Hon Hai (Foxconn) Q3 2026: net profit NT$77.52bn (+34% y/y, +29% q/q), beating the LSEG consensus of NT$69.6bn; revenue NT$3.02tn (+46% y/y), EPS NT$5.51. Cloud &amp; networking products including AI servers reached 54% of revenue, up from 51% in Q2; gross margin 6.02%."
+summary: "鴻海精密工業（フォックスコン）の2026年第3四半期は、純利益が775億2000万台湾ドル（前年同期比34%増、前四半期比29%増）とLSEGの市場予想696億台湾ドルを上回った。売上高は3兆200億台湾ドル（前年同期比46%増）、EPSは5.51台湾ドルだった。AIサーバーを含むクラウド・ネットワーク製品の売上高比率は第2四半期の51%から54%に上昇し、売上総利益率は6.02%だった。"
 externalUrl: "https://focustaiwan.tw/business/202611120018"
 lang: ja
 ---
 
-Hon Hai (Foxconn) Q3 2026: net profit NT$77.52bn (+34% y/y, +29% q/q), beating the LSEG consensus of NT$69.6bn; revenue NT$3.02tn (+46% y/y), EPS NT$5.51. Cloud &amp; networking products including AI servers reached 54% of revenue, up from 51% in Q2; gross margin 6.02%. Figures: Focus Taiwan (CNA), 12 Nov 2026.
+鴻海精密工業（フォックスコン）の2026年第3四半期は、純利益が775億2000万台湾ドル（前年同期比34%増、前四半期比29%増）とLSEGの市場予想696億台湾ドルを上回った。売上高は3兆200億台湾ドル（前年同期比46%増）、EPSは5.51台湾ドルだった。AIサーバーを含むクラウド・ネットワーク製品の売上高比率は第2四半期の51%から54%に上昇し、売上総利益率は6.02%だった。数値の出所：Focus Taiwan（中央通訊社）、2026年11月12日。
 
-**Why it matters:** AI servers passing half of revenue at the largest ODM reframes Hon Hai from assembler to AI infrastructure — and the beat versus consensus sets the tone for Taiwan EMS peers reporting this week.
+**なぜ重要か：** 最大手ODMでAIサーバーが売上高の半分を超えたことで、鴻海は組立業者からAIインフラ企業へと位置づけが変わる。市場予想を上回った今回の結果は、今週決算を発表する台湾EMS各社の地合いを決めることになる。
 
-Source: Focus Taiwan (CNA) · 12 Nov 2026 18:29 JST — [original article](https://focustaiwan.tw/business/202611120018)
-
-
-
----
-
-
-
-**鸿海三季度净利润创纪录达775.2亿新台币，同比+34%，AI服务器占营收过半**
-
-
-
-鸿海（富士康）2026年三季度净利润775.2亿新台币（同比+34%、环比+29%），高于LSEG一致预期的696亿；营收3.02万亿新台币（同比+46%），EPS 5.51新台币。含AI服务器的云端网络产品占营收54%（二季度为51%），毛利率6.02%。数据来源：Focus Taiwan（CNA），2026年11月12日。
-
-
-
-AI服务器占全球最大代工厂营收过半，鸿海的定位正从组装厂转向AI基础设施商；业绩超预期也为本周公布业绩的台湾代工同行定下基调。
+出典：Focus Taiwan（中央通訊社）（2026年11月12日18時29分、日本時間） — [元記事](https://focustaiwan.tw/business/202611120018)

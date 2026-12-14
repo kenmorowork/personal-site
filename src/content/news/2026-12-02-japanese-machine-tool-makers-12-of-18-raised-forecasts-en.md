@@ -1,7 +1,7 @@
 ---
 title: "Japanese machine-tool makers: 12 of 18 raised full-year forecasts"
 date: 2026-12-02
-sector: "Machinery"
+sector: "Machinery & Heavy Industry"
 summary: "A review of 18 major Japanese machine-tool makers shows 12 raised at least one full-year forecast, with 14 expecting higher sales and 10 higher operating profit. Makino raised its sales forecast to ¥306bn, up 17.2%, on half-year orders of ¥177.9bn, up 42.2%, while Okuma and DMG Mori left sales forecasts unchanged as delivery times lengthened."
 externalUrl: "https://in.asia-manufactures.com/japanese-machine-tool-makers-delivery-constraints/"
 lang: en

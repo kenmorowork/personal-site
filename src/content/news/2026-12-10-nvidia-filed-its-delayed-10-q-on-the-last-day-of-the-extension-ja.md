@@ -1,20 +1,14 @@
 ---
-title: "Nvidia filed its delayed 10-Q on the last day of the extension"
+title: "エヌビディア、遅延していた10-Qを延長期限の最終日に提出　株価は2.3%高の132.82ドル"
 date: 2026-12-10
 sector: "Semiconductors"
-summary: "Nvidia filed its October-quarter 10-Q on 9 December, within the five-day extension after missing the original deadline over material weaknesses in reporting controls. Reported figures were unchanged, with third-quarter revenue of $115.8 billion, and the shares closed up 2.3% at $132.82."
+summary: "エヌビディアは、財務報告に係る内部統制の重要な不備により当初の期限に間に合わなかった10月期の四半期報告書（10-Q）を、5日間の延長期間内の12月9日に提出した。報告済みの数値に変更はなく、第3四半期の売上高は1158億ドルだった。株価は2.3%高の132.82ドルで引けた。"
 externalUrl: "https://www.reuters.com/business/finance/nvidia-shares-rise-after-it-files-its-delayed-quarterly-report-slashes-ceo-2026-12-09/"
 lang: ja
 ---
 
-The filing shows United States sales of $72.9 billion, Taiwan sales of $30.3 billion (about 26% of the total) and China and Hong Kong sales of $11.1 billion. It also discloses reviews of certain Taiwan shipments for possible export-control violations. In a separate filing, CEO Jensen Huang's salary was cut to $1 a year and he forfeited about $189 million in unvested equity.
+報告書によると、米国の売上高は729億ドル、台湾は303億ドル（全体の約26%）、中国・香港は111億ドルだった。台湾向けの一部出荷について、輸出規制違反の可能性に関する調査が行われていることも開示した。別の届出では、ジェンスン・フアンCEOの年俸が1ドルに引き下げられ、同氏が未確定の株式報酬約1億8900万ドルを放棄したことが明らかになった。
 
-**Why it matters:** The filing landed with no restatement, which removes the overhang that hit Asian chip shares on 9 December; the new information sits in the investigation and export-control footnotes.
+**なぜ重要か：** 修正再表示なしで提出されたことで、12月9日にアジアの半導体株を押し下げた重荷が取り除かれた。新たな情報は、調査と輸出規制に関する注記にある。
 
-Source: Reuters · 9 Dec 2026 — [original article](https://www.reuters.com/business/finance/nvidia-shares-rise-after-it-files-its-delayed-quarterly-report-slashes-ceo-2026-12-09/)
-
----
-
-**英伟达在延期最后一天提交了迟交的10-Q报告**
-
-英伟达于12月9日在五天延期期限内提交了10月季度10-Q报告，此前因财务报告内部控制存在重大缺陷而错过原定期限。已公布数字未作修改，第三季度收入为1,158亿美元，股价收涨2.3%，至132.82美元。
+出典：ロイター（2026年12月9日） — [元記事](https://www.reuters.com/business/finance/nvidia-shares-rise-after-it-files-its-delayed-quarterly-report-slashes-ceo-2026-12-09/)

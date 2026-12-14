@@ -1,7 +1,7 @@
 ---
 title: "SK Telecom partners with Hyosung Heavy on 345kV power equipment for its AI data centres"
 date: 2026-11-16
-sector: "Power & Optics"
+sector: "Power & Energy"
 summary: "SK Telecom has formed a strategic partnership with Hyosung Heavy Industries to supply transformers and switchgear for 345kV substations powering its AI data centres, including joint testing of 800-volt DC systems."
 externalUrl: "https://www.ytcig.com/skt-hyosung-aidc.html"
 lang: en

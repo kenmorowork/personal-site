@@ -1,7 +1,7 @@
 ---
 title: "Samsung and Rainbow Robotics are building a five-finger direct-drive humanoid hand for a prototype debut at CES 2027"
 date: 2026-11-22
-sector: "Heavy Equipment"
+sector: "Machinery & Heavy Industry"
 summary: "South Korea's Newsworks reported on 16 Nov (via The Robotics Media, updated 22 Nov) that Samsung Electronics and its wholly owned Rainbow Robotics are building a humanoid hand with five fingers, each driven by its own motor, sensing grip force through motor current rather than a separate touch…"
 externalUrl: "https://theroboticsmedia.com/article/samsung-humanoid-robot-five-finger-hand-ces-2027"
 lang: en

@@ -1,7 +1,7 @@
 ---
 title: "Trial Holdings (141A): GIC invests ¥36.8bn as growth plan rises to ¥185bn"
 date: 2026-12-03
-sector: "Consumer & Retail"
+sector: "Consumer & Services"
 summary: "Singapore's GIC will invest ¥36.8bn in Trial Holdings through preferred shares, plus about ¥0.2bn in stock acquisition rights, in a deal expected to close on 29 January 2027. Trial raised its three-year growth investment to June 2029 from ¥130bn to ¥185bn, its FY2029 EBITDA target from ¥100bn to ¥108bn and its net profit target from ¥27bn to ¥41.5bn."
 externalUrl: "http://www.dealstreetasia.com/stories/gic-to-invest-237m-in-japans-trial-holdings-to-fund-expansion-502835"
 lang: en

@@ -1,7 +1,7 @@
 ---
 title: "US reportedly preparing rule to block China's remote use of Nvidia chips via overseas data centres"
 date: 2026-11-12
-sector: "China / Taiwan"
+sector: "China & Taiwan"
 summary: "The US Commerce Department is reportedly finalising a rule to stop Chinese AI firms from remotely accessing advanced Nvidia compute through overseas data centres, extending licensing/monitoring to seven countries including Singapore, Malaysia, Thailand and Indonesia, possibly announced this month."
 externalUrl: "https://technews.tw/2026/11/12/us-reportedly-plans-block-7-countries-amid-concerns-china-nvidia-chips-overseas-data-centers/"
 lang: en

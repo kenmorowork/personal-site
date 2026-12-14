@@ -1,10 +1,10 @@
 ---
-title: "Nvidia、Isaac Lab 3.0と参照人型ロボットAgile ONE SNを発表"
+title: "エヌビディア、Isaac Lab 3.0とリファレンス人型ロボットAgile ONE SNを発表"
 date: 2026-11-23
-sector: "ロボティクス"
-summary: "エヌビディアはGTCベルリンでIsaac Lab 3.0とIsaac OSを発表し、Agile Robotsの人型ロボットAgile ONE SNをリファレンス機に選定しました。高さ1.4m、31自由度で、2027年初めの出荷を予定しています。"
+sector: "Machinery & Heavy Industry"
+summary: "エヌビディアはGTCベルリンでIsaac Lab 3.0とIsaac OSを発表し、Agile RobotsのAgile ONE SNをリファレンスの人型ロボットに指定した。身長1.4m、自由度31で、2027年初めに出荷される。"
 externalUrl: "https://www.threads.com/@moro.ken.jp"
 lang: ja
 ---
 
-エヌビディアはGTCベルリンでIsaac Lab 3.0とIsaac OSを発表し、Agile Robotsの人型ロボットAgile ONE SNをリファレンス機に選定しました。高さ1.4m、31自由度で、2027年初めの出荷を予定しています。
+エヌビディアはGTCベルリンでIsaac Lab 3.0とIsaac OSを発表し、Agile RobotsのAgile ONE SNをリファレンスの人型ロボットに指定した。身長1.4m、自由度31で、2027年初めに出荷される。

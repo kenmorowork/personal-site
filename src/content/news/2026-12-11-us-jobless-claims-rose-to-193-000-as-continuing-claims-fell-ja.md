@@ -1,20 +1,14 @@
 ---
-title: "US jobless claims rose to 193,000 as continuing claims fell"
+title: "米新規失業保険申請件数は19万3000件に増加、継続受給者数は減少"
 date: 2026-12-11
 sector: "Macro & Policy"
-summary: "US initial jobless claims rose 12,000 to a seasonally adjusted 193,000 in the week ended 5 December, above the 191,000 forecast. The four-week average fell 2,250 to 191,750, and continuing claims fell 51,000 to 1.661 million in the week ended 28 November."
+summary: "12月5日終了週の米新規失業保険申請件数（季節調整済み）は1万2000件増の19万3000件と、予想の19万1000件を上回った。4週移動平均は2250件減の19万1750件となり、11月28日終了週の継続受給者数は5万1000人減の166万1000人だった。"
 externalUrl: "https://wtbx.com/2026/12/10/us-weekly-jobless-claims-increase-moderately-3/"
 lang: ja
 ---
 
-Continuing claims were measured against a prior week revised down by 18,000 to 1.712 million. Unadjusted initial claims rose 82,175, more than the 65,524 increase seasonal factors had expected.
+継続受給者数の比較対象となる前週の値は、1万8000人下方修正されて171万2000人となった。季節調整前の新規申請件数は8万2175件増え、季節要因が想定していた6万5524件の増加を上回った。
 
-**Why it matters:** Claims rose on the week while the average and continuing claims fell, so the release does not show layoffs broadening.
+**なぜ重要か：** 申請件数は週ベースで増えたが、4週平均と継続受給者数は減っており、今回の統計は解雇が広がっていることを示していない。
 
-Source: US Labor Department via Reuters · 10 Dec 2026 — [original article](https://wtbx.com/2026/12/10/us-weekly-jobless-claims-increase-moderately-3/)
-
----
-
-**美国初请失业金人数升至19.3万，续请人数下降**
-
-截至12月5日当周，美国初请失业金人数增加1.2万，至经季节调整的19.3万，高于19.1万的预期。四周平均值下降2,250至191,750，截至11月28日当周的续请人数减少5.1万，至166.1万。
+出典：米労働省（ロイター経由）・2026年12月10日 — [元記事](https://wtbx.com/2026/12/10/us-weekly-jobless-claims-increase-moderately-3/)

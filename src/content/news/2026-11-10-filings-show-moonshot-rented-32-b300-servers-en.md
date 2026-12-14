@@ -1,7 +1,7 @@
 ---
 title: "Filings show Moonshot rented 32 B300 servers inside China — Moonshot disputes the documents"
 date: 2026-11-10
-sector: "China / Taiwan"
+sector: "China & Taiwan"
 summary: "Bloomberg reported on 10 Nov that Beijing regulatory filings show Moonshot AI signed a contract in August to rent 32 Super Micro servers equipped with Nvidia B300 GPUs, valued at RMB 432m (about $64.8m) and located in China — a possible breach of US rules if no export licence was obtained, which…"
 externalUrl: "https://www.tradingview.com/news/seekingalpha:b28633549094b:0-china-s-moonshot-ai-rents-advanced-nvidia-chips-bloomberg/"
 lang: en

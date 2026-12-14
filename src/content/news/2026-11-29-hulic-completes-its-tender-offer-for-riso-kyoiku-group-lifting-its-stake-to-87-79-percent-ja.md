@@ -1,20 +1,14 @@
 ---
-title: "Hulic completes its tender offer for Riso Kyoiku Group, lifting its stake from 50.87% to 87.79% at ¥295 a share"
+title: "ヒューリック、リソー教育へのTOBが成立　1株295円で議決権比率は50.87%から87.79%へ"
 date: 2026-11-29
-sector: "Services"
-summary: "Hulic's tender offer for Riso Kyoiku Group closed successfully at ¥295 per share, with 62,795,726 shares purchased and 63,075,636 tendered in total, above the minimum requirement. Hulic's voting-rights ownership rises from 50.87% to 87.79%, settlement starts on 3 December 2026, and procedures toward a full buyout and delisting of the Prime Market shares will follow."
+sector: "Consumer & Services"
+summary: "ヒューリックによるリソー教育へのTOB（株式公開買い付け）は1株295円で成立した。応募総数6307万5636株は買付予定数の下限を上回り、6279万5726株を買い付ける。ヒューリックの議決権所有割合は50.87%から87.79%に上がり、決済は2026年12月3日に始まる。今後、完全子会社化とプライム市場上場株の上場廃止に向けた手続きを進める。"
 externalUrl: "https://filingreader.com/news-wire/tokyo/2026-11-27/hulic-successfully-completes-tender-offer-for-reso-education"
 lang: ja
 ---
 
-Hulic's tender offer for Riso Kyoiku Group closed successfully at ¥295 per share, with 62,795,726 shares purchased and 63,075,636 tendered in total, above the minimum requirement. Hulic's voting-rights ownership rises from 50.87% to 87.79%, settlement starts on 3 December 2026, and procedures toward a full buyout and delisting of the Prime Market shares will follow.
+ヒューリックによるリソー教育へのTOB（株式公開買い付け）は1株295円で成立した。応募総数6307万5636株は買付予定数の下限を上回り、6279万5726株を買い付ける。ヒューリックの議決権所有割合は50.87%から87.79%に上がり、決済は2026年12月3日に始まる。今後、完全子会社化とプライム市場上場株の上場廃止に向けた手続きを進める。
 
-**Why it matters:** At 87.79%, the squeeze-out to full ownership is a formality — another parent-child listing is being unwound.
+**なぜ重要か：** 87.79%に達したことで、完全子会社化に向けたスクイーズアウトは形式的な手続きとなる。また1つ親子上場が解消される。
 
-Source: Regulatory filing via FilingReader · 27 Nov 2026 — [original article](https://filingreader.com/news-wire/tokyo/2026-11-27/hulic-successfully-completes-tender-offer-for-reso-education)
-
----
-
-**Hulic完成对理综教育集团的要约收购，持股比例从50.87%升至87.79%**
-
-Hulic对理综教育集团的要约收购以每股295日元成功完成，共收购62,795,726股，应募总数为63,075,636股，超过最低收购数量。Hulic的表决权比例从50.87%升至87.79%，结算将于2026年12月3日开始，随后将推进全资收购及退市程序。
+出典：適時開示（FilingReader経由）、2026年11月27日 — [元記事](https://filingreader.com/news-wire/tokyo/2026-11-27/hulic-successfully-completes-tender-offer-for-reso-education)

@@ -1,7 +1,7 @@
 ---
 title: "ROBOTERA humanoids reach 11 China Post hubs in 8 Guangdong cities, sorting over 1,500 parcels an hour"
 date: 2026-11-17
-sector: "Heavy Equipment"
+sector: "Machinery & Heavy Industry"
 summary: "ROBOTERA said on 17 Nov its humanoid robots have been deployed across China Post Group Guangdong Branch's network, reaching 11 postal hubs in 8 cities including Guangzhou, Shenzhen and Dongguan — described as the largest-scale deployment of embodied-intelligence robots in logistics to date."
 externalUrl: "https://www.asiaone.com/paid-media-releases/robotera-expands-humanoid-robot-deployment-across-china-posts-guangdong-network"
 lang: en

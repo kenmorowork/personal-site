@@ -1,30 +1,14 @@
 ---
-title: "Nvidia says it is no longer shipping licensed Hopper data-centre products to China"
+title: "エヌビディア、許可を得た中国向けHopperデータセンター製品の出荷を停止したと表明"
 date: 2026-11-18
 sector: "Semiconductors"
-summary: "Nvidia said licensed Hopper data-centre sales to China were $2.4bn in Q3, but it is no longer shipping those products and its Q4 guidance includes none. Washington still bans Blackwell and Rubin exports to China."
+summary: "エヌビディアは、許可を得た中国向けHopperデータセンター製品の第3四半期の売上高が24億ドルだったと明らかにしたが、これらの製品はもう出荷しておらず、第4四半期の業績見通しにも一切含めていないとした。米政府はBlackwellとRubinの中国向け輸出を引き続き禁じている。"
 externalUrl: "https://witness.co.za/news/2026/11/18/nvidia-says-no-longer-shipping-hopper-ai-chips-to-china/"
 lang: ja
 ---
 
-Nvidia said licensed Hopper data-centre sales to China were $2.4bn in Q3, but it is no longer shipping those products and its Q4 guidance includes none. Washington still bans Blackwell and Rubin exports to China.
+エヌビディアは、許可を得た中国向けHopperデータセンター製品の第3四半期の売上高が24億ドルだったと明らかにしたが、これらの製品はもう出荷しておらず、第4四半期の業績見通しにも一切含めていないとした。米政府はBlackwellとRubinの中国向け輸出を引き続き禁じている。
 
-**Why it matters:** Licensed Hopper was the last legal data-centre channel into China; Nvidia confirming shipments have stopped — and that the Q4 guide carries none of it — closes that revenue line and leaves the China question resting on Blackwell and Rubin policy, not on Hopper.
+**なぜ重要か：** 許可を得たHopperは、中国向けデータセンター製品として最後に残った合法的な販路だった。エヌビディアが出荷停止と第4四半期見通しに含めていないことを認めたことで、この収益源は途絶え、中国をめぐる問題はHopperではなくBlackwellとRubinに関する政策次第となった。
 
-Source: The Witness / AFP · 18 Nov 2026, 18:51 JST — [original article](https://witness.co.za/news/2026/11/18/nvidia-says-no-longer-shipping-hopper-ai-chips-to-china/)
-
-
-
----
-
-
-
-**英伟达称已停止向中国出货获许可的Hopper数据中心产品**
-
-
-
-英伟达表示，第三季度获许可的Hopper数据中心产品对华销售额为24亿美元，但公司已停止出货，且第四季度指引未包含此类销售。美国仍禁止Blackwell与Rubin对华出口。
-
-
-
-获许可的Hopper曾是对华数据中心销售的最后合法通道；英伟达确认已停止出货、且第四季度指引不含此类销售，意味着这条收入线关闭，中国问题回到Blackwell与Rubin的政策本身。
+出典：The Witness／AFP通信・2026年11月18日 18:51（日本時間） — [元記事](https://witness.co.za/news/2026/11/18/nvidia-says-no-longer-shipping-hopper-ai-chips-to-china/)

@@ -1,20 +1,14 @@
 ---
-title: "US stocks fell after the Fed hiked and signalled more increases"
+title: "米国株は下落、FRBが利上げし追加利上げを示唆"
 date: 2026-12-10
 sector: "Markets"
-summary: "US stocks fell on 9 December after the Federal Reserve raised rates and signalled more increases in 2027. The Dow fell 0.42% to 50,524.23, the S&P 500 fell 0.48% to 7,222.26 and the Nasdaq Composite fell 0.34% to 23,948.24."
+summary: "12月9日の米国株は、連邦準備制度理事会（FRB）が利上げを実施し、2027年の追加利上げを示唆したことを受けて下落した。ダウ平均は0.42%安の50,524.23、S&P500は0.48%安の7,222.26、ナスダック総合指数は0.34%安の23,948.24だった。"
 externalUrl: "https://live.euronext.com/en/financial-news/us-stocks-and-yields-fall-fed-hikes-signals-more-rate-increases"
 lang: ja
 ---
 
-Fed projections show at least another 50 basis points of increases in 2027, with 8 of 18 officials seeing a third quarter-point increase over the year. Treasury yields and the dollar index also fell on the day in the Reuters wrap.
+FRBの見通しでは2027年に少なくともさらに50ベーシスポイントの利上げが示され、18人の参加者のうち8人が年内に3回目の0.25ポイントの利上げを見込んでいる。ロイターのまとめによると、同日は米国債利回りとドル指数も低下した。
 
-**Why it matters:** All three indices fell by less than 0.5%, so the market absorbed a hawkish dot plot without a disorderly move at the close.
+**なぜ重要か：** 3指数の下落率はいずれも0.5%未満にとどまり、市場はタカ派的なドットチャートを引けにかけて混乱なく消化した。
 
-Source: Reuters · 9 Dec 2026 — [original article](https://live.euronext.com/en/financial-news/us-stocks-and-yields-fall-fed-hikes-signals-more-rate-increases)
-
----
-
-**美联储加息并暗示更多加息后，美国股市下跌**
-
-12月9日，美联储加息并暗示2027年将进一步加息后，美国股市下跌。道琼斯指数下跌0.42%，报50,524.23点；标普500指数下跌0.48%，报7,222.26点；纳斯达克综合指数下跌0.34%，报23,948.24点。美联储预测显示2027年至少再加息50个基点。
+出典：ロイター・2026年12月9日 — [元記事](https://live.euronext.com/en/financial-news/us-stocks-and-yields-fall-fed-hikes-signals-more-rate-increases)

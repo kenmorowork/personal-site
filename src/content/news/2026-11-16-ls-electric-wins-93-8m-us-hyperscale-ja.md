@@ -1,30 +1,14 @@
 ---
-title: "LS ELECTRIC wins $93.8m US hyperscale data-centre switchgear order"
+title: "LSエレクトリック、米ハイパースケールデータセンター向け開閉装置を9380万ドルで受注"
 date: 2026-11-16
-sector: "Power & Optics"
-summary: "LS ELECTRIC signed a KRW 130 billion (US$93.83 million) contract to supply 38kV high- and low-voltage switchgear for a global tech company's US hyperscale AI data centre, with phased deliveries (Transformer Technology, 16 Nov 2026)."
+sector: "Power & Energy"
+summary: "LSエレクトリックは、グローバルIT企業の米国ハイパースケールAIデータセンター向けに38kVの高圧・低圧開閉装置を供給する1300億ウォン（9383万ドル）の契約を締結した。納入は段階的に行う（Transformer Technology、2026年11月16日）。"
 externalUrl: "https://transformer-technology.com/ls-electric-wins-93-8-million-us-ai-data-center-switchgear-order/"
 lang: ja
 ---
 
-LS ELECTRIC signed a KRW 130 billion (US$93.83 million) contract to supply 38kV high- and low-voltage switchgear for a global tech company's US hyperscale AI data centre, with phased deliveries (Transformer Technology, 16 Nov 2026). It follows a 1 Oct contract of KRW 181.2 billion (US$133.41 million) for 345kV transformers to nine substations through 2030.
+LSエレクトリックは、グローバルIT企業の米国ハイパースケールAIデータセンター向けに38kVの高圧・低圧開閉装置を供給する1300億ウォン（9383万ドル）の契約を締結した。納入は段階的に行う（Transformer Technology、2026年11月16日）。これは、10月1日に結んだ1812億ウォン（1億3341万ドル）の契約に続くものである。同契約は、2030年までに9カ所の変電所へ345kV変圧器を納める内容だった。
 
-**Why it matters:** Switchgear follows transformers into the US hyperscale order book: two dated contracts in six weeks show LS ELECTRIC winning both sides of the substation.
+**なぜ重要か：** 米国のハイパースケール向け受注で、変圧器に続いて開閉装置も獲得した。6週間で日付の明確な2件の契約を得たことは、LSエレクトリックが変電所の両面を取り込んでいることを示す。
 
-Source: Transformer Technology · 16 Nov 2026, 18:33 JST — [original article](https://transformer-technology.com/ls-electric-wins-93-8-million-us-ai-data-center-switchgear-order/)
-
-
-
----
-
-
-
-**LS ELECTRIC获得9383万美元美国超大规模数据中心开关设备订单**
-
-
-
-LS ELECTRIC签署了1300亿韩元（9383万美元）的合同，为一家全球科技公司的美国超大规模AI数据中心供应38kV高低压开关设备，并将分阶段交付（Transformer Technology，2026年11月16日）。此前在10月1日，该公司还获得了1812亿韩元（1.3341亿美元）的345kV变压器合同，供应九座变电站，期限至2030年。
-
-
-
-开关设备继变压器之后进入美国超大规模订单簿：六周内两份有日期的合同显示LS ELECTRIC在变电站两侧都在拿单。
+出典：Transformer Technology・2026年11月16日 18:33（日本時間） — [元記事](https://transformer-technology.com/ls-electric-wins-93-8-million-us-ai-data-center-switchgear-order/)

@@ -1,30 +1,14 @@
 ---
-title: "Osaki Electric (6644) second ransomware report: smart-meter production and shipments still halted, restart timing undetermined"
+title: "大崎電気工業（6644）、ランサムウェア被害の第2報――スマートメーターの生産・出荷は停止が続き、再開時期は未定"
 date: 2026-11-20
-sector: "Power & Optics"
-summary: "Second report dated 20 Nov (TDnet): the intrusion is estimated at about 01:30 on 15 Nov, presumed via a VPN-device authentication breach involving an account without multi-factor authentication."
+sector: "Power & Energy"
+summary: "11月20日付の第2報（TDnet）によると、侵入は11月15日午前1時30分ごろと推定され、多要素認証を設定していないアカウントを通じたVPN機器の認証突破によるものとみられる。"
 externalUrl: "https://japanir.jp/company/company-6644/ir/6644-20261120-01_wp_general_ir/"
 lang: ja
 ---
 
-Second report dated 20 Nov (TDnet): the intrusion is estimated at about 01:30 on 15 Nov, presumed via a VPN-device authentication breach involving an account without multi-factor authentication. Production-related systems remain stopped while recovery proceeds; backups are confirmed intact and a phased restart will follow safety checks. Restart timing and the earnings impact are still undetermined, and a possible leak of technical information is under investigation (first report 18 Nov).
+11月20日付の第2報（TDnet）によると、侵入は11月15日午前1時30分ごろと推定され、多要素認証を設定していないアカウントを通じたVPN機器の認証突破によるものとみられる。生産関連システムは停止したまま復旧作業が進められている。バックアップが無事であることは確認済みで、安全確認の後に段階的に再稼働する。再稼働の時期と業績への影響はまだ決まっておらず、技術情報が流出した可能性についても調査中である（第1報は11月18日）。
 
-**Why it matters:** Production and shipments remain halted with restart timing undetermined, so the smart-meter supply impact is still open; the entry route — a VPN account without multi-factor authentication — is the detail utilities and vendors will be asked about.
+**なぜ重要か：** 生産と出荷は停止したままで再開時期も未定であり、スマートメーターの供給への影響はまだ見通せない。侵入経路が多要素認証のないVPNアカウントだったという点は、電力会社や機器メーカーが問われることになる論点である。
 
-Source: Japan IR (TDnet summary) · Fri 20 Nov 2026 — [original article](https://japanir.jp/company/company-6644/ir/6644-20261120-01_wp_general_ir/)
-
-
-
----
-
-
-
-**大崎电气（6644）勒索软件第二报：智能电表生产与出货仍停滞，重启时间未定**
-
-
-
-11月20日第二份报告（TDnet）：入侵估计发生在11月15日01:30左右，推定经由未设多因素认证的账户突破VPN设备认证。生产相关系统仍处于停止状态，恢复工作进行中；备份已确认完好，安全检查后将分阶段重启。重启时间与业绩影响仍未确定，技术信息可能外泄一事正在调查（第一报为11月18日）。
-
-
-
-生产与出货仍停滞、重启时间未定，智能电表供应影响仍未明朗；入侵路径——未设多因素认证的VPN账户——是公用事业公司与供应商将被追问的细节。
+出典：Japan IR（TDnet要約）・2026年11月20日（金） — [元記事](https://japanir.jp/company/company-6644/ir/6644-20261120-01_wp_general_ir/)

@@ -1,7 +1,7 @@
 ---
 title: "Japan consumer confidence falls to 34.5 in November, a five-month low"
 date: 2026-12-02
-sector: "Economy"
+sector: "Macro & Policy"
 summary: "Japan's consumer confidence index fell to 34.5 in November 2026 from 35.0 in October, below the 34.7 consensus cited in the report and a five-month low. All four components declined: overall livelihood to 32.8, income growth to 39.7, employment to 38.9 and willingness to buy durables to 26.7."
 externalUrl: "https://www.FX.co/en/amp/forex-news/2778755"
 lang: en

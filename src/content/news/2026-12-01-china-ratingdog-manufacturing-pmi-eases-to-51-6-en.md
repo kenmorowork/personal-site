@@ -1,7 +1,7 @@
 ---
 title: "China's RatingDog manufacturing PMI eases to 51.6 in November, above the official 49.4"
 date: 2026-12-01
-sector: "China / Taiwan"
+sector: "China & Taiwan"
 summary: "The RatingDog China General Manufacturing PMI fell to 51.6 in November from 52.0 in October, its slowest expansion in three months but above the 51.5 Reuters poll forecast. Employment fell for the first time since May, while the official NBS survey stayed in contraction at 49.4."
 externalUrl: "https://www.reuters.com/world/china/china-factory-activity-expands-slowest-pace-3-months-private-pmi-shows-2026-12-01/"
 lang: en

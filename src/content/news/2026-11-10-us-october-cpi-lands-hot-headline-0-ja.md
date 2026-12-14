@@ -1,30 +1,14 @@
 ---
-title: "US October CPI lands hot: headline +0.4% m/m, core +0.3% — both 0.1pp above consensus, no y/y print"
+title: "米10月CPIは上振れ　総合は前月比0.4%上昇、コアは0.3%上昇でともに予想を0.1ポイント上回る、前年比は公表なし"
 date: 2026-11-10
 sector: "Macro & Policy"
-summary: "BLS released Oct CPI at 22:30 JST on 10 Nov: headline +0.4% m/m (consensus +0.3%, Sep +0.6%), core +0.3% (consensus +0.2%) — the third straight +0.3% core month, annualising to ~3.6%. No y/y rates were published: Oct 2025 survey data was not collected during the shutdown."
+summary: "米労働統計局（BLS）は11月10日22時30分（日本時間）に10月CPIを発表した。総合は前月比0.4%上昇（予想0.3%上昇、9月は0.6%上昇）、コアは0.3%上昇（予想0.2%上昇）だった。コアの0.3%上昇は3カ月連続で、年率換算では約3.6%となる。政府閉鎖中に2025年10月の調査データが収集されなかったため、前年比の伸び率は公表されなかった。"
 externalUrl: "https://www.bls.gov/news.release/cpi.nr0.htm"
 lang: ja
 ---
 
-BLS released Oct CPI at 22:30 JST on 10 Nov: headline +0.4% m/m (consensus +0.3%, Sep +0.6%), core +0.3% (consensus +0.2%) — the third straight +0.3% core month, annualising to ~3.6%. No y/y rates were published: Oct 2025 survey data was not collected during the shutdown. Shelter +0.3% drove over 30% of the monthly rise; energy +0.7%, food +0.5%. Figures: BLS CPI release, 10 Nov 2026; consensus via Dow Jones/Bloomberg surveys.
+米労働統計局（BLS）は11月10日22時30分（日本時間）に10月CPIを発表した。総合は前月比0.4%上昇（予想0.3%上昇、9月は0.6%上昇）、コアは0.3%上昇（予想0.2%上昇）だった。コアの0.3%上昇は3カ月連続で、年率換算では約3.6%となる。政府閉鎖中に2025年10月の調査データが収集されなかったため、前年比の伸び率は公表されなかった。住居費は0.3%上昇して月間上昇分の30%超を占め、エネルギーは0.7%上昇、食品は0.5%上昇した。数値はBLSの2026年11月10日のCPI発表、予想はダウ・ジョーンズ／ブルームバーグの調査による。
 
-**Why it matters:** A third straight +0.3% core month keeps December hike pricing live — funding costs for leveraged AIDC borrowers stay the pressure point.
+**なぜ重要か：** コアの0.3%上昇が3カ月連続となったことで、12月利上げの織り込みは消えずに残る。レバレッジをかけたAIDC関連の借り手にとって、資金調達コストが引き続き圧力点となる。
 
-Source: BLS · 10 Nov 22:30 JST — [original article](https://www.bls.gov/news.release/cpi.nr0.htm)
-
-
-
----
-
-
-
-**美国10月CPI超预期：总体环比+0.4%、核心+0.3%，均高于预期0.1个百分点，无同比数据**
-
-
-
-美国劳工统计局于11月10日22:30 JST公布：总体CPI环比+0.4%（预期+0.3%，9月+0.6%），核心CPI环比+0.3%（预期+0.2%），核心已连续第三个月+0.3%，折年率约3.6%。因停摆期间未采集2025年10月数据，本月未公布同比。住房+0.3%，贡献月度涨幅三成以上；能源+0.7%，食品+0.5%。数据来源：BLS，2026年11月10日；预期为道琼斯/彭博调查。
-
-
-
-核心连续第三个月+0.3%，12月加息预期仍在——杠杆型AIDC借款人的融资成本仍是压力点。
+出典：BLS・2026年11月10日22時30分（日本時間） — [元記事](https://www.bls.gov/news.release/cpi.nr0.htm)

@@ -1,20 +1,14 @@
 ---
-title: "Hoya (7741) buys back ¥25.0bn in November; ¥200bn programme half done"
+title: "HOYA（7741）、11月に250億円の自社株買い　2000億円枠の半分を消化"
 date: 2026-12-03
 sector: "Semiconductors"
-summary: "Hoya bought back 1,060,500 shares for ¥24.998bn in November, taking cumulative purchases under its current programme to 4,043,800 shares for ¥99.996bn. The programme allows up to 10 million shares (2.99% of shares outstanding) worth up to ¥200bn through 24 March 2027."
+summary: "HOYAは11月に106万500株を249億9800万円で買い付け、現行の自社株買い枠での累計取得は404万3800株、999億9600万円となった。同枠は2027年3月24日までに最大1000万株（発行済み株式の2.99%）、上限2000億円の取得を認めている。"
 externalUrl: "https://bstockb.com/newsroom/hoya-hyb-f-buybacks-continue-as-ai-lifts-euv-mask-blanks-428507"
 lang: ja
 ---
 
-In the quarter to September 2026, revenue rose 10.9% to ¥260.2bn and operating profit rose 27% to ¥89.4bn, both quarterly records, driven by AI demand for EUV mask blanks and HDD glass substrates. Information Technology revenue rose 23.4% to almost ¥107bn, and a new glass substrate factory in Vietnam is planned for about ¥50bn. The shares still fell 8% after the results and touched ¥21,575 on 6 November.
+2026年7〜9月期の売上高は10.9%増の2602億円、営業利益は27%増の894億円と、いずれも四半期として過去最高だった。AI需要によるEUVマスクブランクスとHDD用ガラス基板が押し上げた。情報・通信事業の売上高は23.4%増の1070億円近くとなり、ベトナムに約500億円でガラス基板の新工場を建設する計画である。それでも株価は決算後に8%下落し、11月6日には2万1575円をつけた。
 
-**Why it matters:** Hoya is returning cash at the same pace as the equipment names while its AI-linked materials businesses post record results, with about ¥100bn of the programme still to run to March 2027.
+**なぜ重要か：** HOYAはAI関連の素材事業が過去最高益を出す中、装置メーカーと同じペースで株主還元を進めており、2027年3月までに自社株買い枠の約1000億円分がなお残っている。
 
-Source: Hoya disclosure via BStockB · 1 Dec 2026 — [original article](https://bstockb.com/newsroom/hoya-hyb-f-buybacks-continue-as-ai-lifts-euv-mask-blanks-428507)
-
----
-
-**HOYA（7741）11月回购约250亿日元，2,000亿日元计划已完成一半**
-
-HOYA于11月回购1,060,500股，金额249.98亿日元，本轮计划累计回购4,043,800股、约999.96亿日元。该计划上限为1,000万股（占已发行股份2.99%）、2,000亿日元，期限至2027年3月24日。截至9月的季度收入同比增长10.9%至2,602亿日元，营业利润增长27%至894亿日元，均创季度纪录。
+出典：HOYAの開示（BStockB経由）、2026年12月1日 — [元記事](https://bstockb.com/newsroom/hoya-hyb-f-buybacks-continue-as-ai-lifts-euv-mask-blanks-428507)

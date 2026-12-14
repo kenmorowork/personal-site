@@ -1,7 +1,7 @@
 ---
 title: "Hagihara's operating profit rose 63.3% to ¥2,397 million"
 date: 2026-12-07
-sector: "Machinery"
+sector: "Machinery & Heavy Industry"
 summary: "Hagihara Industries (7856) reported full-year operating profit up 63.3% year on year to ¥2,397 million, on sales up 8.0% to a record ¥34,509 million. Ordinary profit rose 46.8% to ¥2,666 million, net profit was flat at ¥1,792 million, and next year's sales plan is ¥37,500 million."
 externalUrl: "https://www.nikkei.com/article/DGXZQOCC0723A0X01C26A2000000/"
 lang: en

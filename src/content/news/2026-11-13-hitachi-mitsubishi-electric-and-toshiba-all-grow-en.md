@@ -1,7 +1,7 @@
 ---
 title: "Hitachi, Mitsubishi Electric and Toshiba all grow sales and operating profit in Apr-Sep 2026 on data-centre demand; Hitachi Energy revenue up 32.0% to ¥1.8723tn, Toshiba operating profit doubles to ¥234.7bn"
 date: 2026-11-13
-sector: "Power & Optics"
+sector: "Power & Energy"
 summary: "The Japanese heavy-electrical trio's H1 results, out by 13 November, showed transmission and distribution gear, UPS, FA equipment and GTCC turbine enquiries strong on data-centre demand."
 externalUrl: "https://news.yahoo.co.jp/articles/7a7bcab5460baf06ec736ed25d40a3358419d7ad"
 lang: en

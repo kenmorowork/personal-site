@@ -1,30 +1,14 @@
 ---
-title: "Digital Realty to invest a further $10bn in Japan data centres — capacity from 193MW toward about 700MW"
+title: "デジタル・リアルティ、日本のデータセンターに100億ドルを追加投資　容量を193MWから約700MWへ"
 date: 2026-11-15
-sector: "AIDC / Neocloud"
-summary: "Digital Realty Trust will invest an additional $10bn in Japanese data centres over the next decade, in partnership with Mitsubishi Corporation, its CEO told Nikkei Asia (15 Nov 2026)."
+sector: "AI & Data Centres"
+summary: "デジタル・リアルティ・トラストは、今後10年間で日本のデータセンターに100億ドルを追加投資する。三菱商事と提携して進めるもので、同社CEOが日経アジアに明らかにした（2026年11月15日）。"
 externalUrl: "https://asia.nikkei.com/business/technology/artificial-intelligence/digital-realty-trust-to-spend-10bn-more-on-japan-data-centers-ceo"
 lang: ja
 ---
 
-Digital Realty Trust will invest an additional $10bn in Japanese data centres over the next decade, in partnership with Mitsubishi Corporation, its CEO told Nikkei Asia (15 Nov 2026). Japan capacity is currently 193MW and is targeted to reach roughly 700MW, against about 3,000MW operating globally and a further 9,000MW planned.
+デジタル・リアルティ・トラストは、今後10年間で日本のデータセンターに100億ドルを追加投資する。三菱商事と提携して進めるもので、同社CEOが日経アジアに明らかにした（2026年11月15日）。日本での容量は現在193MWで、約700MWまで拡大する目標である。世界全体では約3,000MWが稼働しており、さらに9,000MWが計画されている。
 
-**Why it matters:** A US hyperscale landlord adding $10bn to Japan is direct demand evidence for the domestic chain Ken covers — transformers, switchgear, cooling and construction — and it lands ahead of Nvidia's 17 Nov earnings.
+**なぜ重要か：** 米国のハイパースケール向けデータセンター事業者が日本に100億ドルを追加することは、J-Coreがカバーする国内サプライチェーン（変圧器、開閉装置、冷却、建設）に対する直接的な需要の証拠である。しかも11月17日のエヌビディア決算の前に出てきた。
 
-Source: Nikkei Asia · 15 Nov 2026, 04:50 JST — [original article](https://asia.nikkei.com/business/technology/artificial-intelligence/digital-realty-trust-to-spend-10bn-more-on-japan-data-centers-ceo)
-
-
-
----
-
-
-
-**Digital Realty拟再向日本数据中心投资100亿美元——容量从193MW迈向约700MW**
-
-
-
-Digital Realty Trust首席执行官向日经亚洲表示，公司将在未来十年与三菱商事合作、再向日本数据中心投资100亿美元（2026年11月15日）。其日本容量目前为193MW，目标提升至约700MW；全球在运营容量约3,000MW，另有9,000MW在规划中。
-
-
-
-美国超大规模数据中心运营商再向日本投入100亿美元，直接印证了Ken所覆盖的国内产业链需求——变压器、开关设备、冷却与建筑——且时点正值英伟达11月17日财报之前。
+出典：日経アジア、2026年11月15日 4時50分（日本時間） — [元記事](https://asia.nikkei.com/business/technology/artificial-intelligence/digital-realty-trust-to-spend-10bn-more-on-japan-data-centers-ceo)

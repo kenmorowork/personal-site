@@ -1,20 +1,14 @@
 ---
-title: "The Nikkei closed 3.76% lower at 57,564.61 on broad-based selling"
+title: "日経平均、幅広い売りで3.76%安の5万7564円61銭で終える"
 date: 2026-12-11
 sector: "Markets"
-summary: "The Nikkei 225 closed on 11 December at 57,564.61, down 2,249.43 points or 3.76%, for its first close below 58,000 in about two weeks. TOPIX fell 2.96% to 3,779.24, only 18 of the 225 Nikkei constituents rose against 207 fallers, and chip shares led the decline, with Kioxia down 8.15%, Kokusai Electric down 6.93% and SUMCO down 6.45%."
+summary: "日経平均株価は12月11日、2249円43銭（3.76%）安の5万7564円61銭で取引を終え、約2週間ぶりに5万8000円を下回って引けた。TOPIXは2.96%安の3779.24で、日経平均採用225銘柄のうち値上がりは18、値下がりは207だった。下落を主導したのは半導体株で、キオクシアホールディングスは8.15%安、KOKUSAI ELECTRICは6.93%安、SUMCOは6.45%安となった。"
 externalUrl: "https://jen.jiji.com/business/markets/2026121101061/"
 lang: ja
 ---
 
-Advantest fell 5.61%, SCREEN fell 4.74% and Tokyo Electron fell 4.15%, while the 10-year Japanese government bond yield fell 10.71 basis points to 2.5320%. The session was the December SQ settlement day, following a 3.13% fall in the Dow and a 4.69% fall in the SOX index in New York, with the Bank of Japan's Tankan due on 14 December and its policy meeting on 17–18 December.
+アドバンテストは5.61%安、SCREENホールディングスは4.74%安、東京エレクトロンは4.15%安となった。一方、10年物国債利回りは10.71ベーシスポイント低下して2.5320%となった。この日は12月限のSQ算出日で、前日のニューヨーク市場ではダウ工業株30種平均が3.13%、SOX指数が4.69%下落していた。日銀短観は12月14日、日銀の金融政策決定会合は12月17〜18日に予定されている。
 
-**Why it matters:** With 207 of 225 constituents down, Tokyo priced the financing layer of the AI build-out across the whole index, not in a handful of chip names.
+**なぜ重要か：** 225銘柄のうち207銘柄が下落しており、東京市場はAIインフラ整備の資金調達面のリスクを、一握りの半導体銘柄ではなく指数全体で織り込んだ。
 
-Source: Jiji Press · 11 Dec 2026 — [original article](https://jen.jiji.com/business/markets/2026121101061/)
-
----
-
-**日经指数收盘下跌3.76%至57,564.61点，全面下挫**
-
-12月11日，日经225指数收盘报57,564.61点，下跌2,249.43点，跌幅3.76%，约两周来首次收于58,000点下方。TOPIX下跌2.96%至3,779.24点；225只成分股中仅18只上涨、207只下跌，芯片股领跌，铠侠下跌8.15%，国际电气下跌6.93%，SUMCO下跌6.45%。
+出典：時事通信・2026年12月11日 — [元記事](https://jen.jiji.com/business/markets/2026121101061/)

@@ -1,30 +1,14 @@
 ---
-title: "Samsung Electronics reported in talks to acquire data-centre cooling maker Modine Manufacturing"
+title: "サムスン電子、データセンター冷却のモディーン買収を協議と報道　時価総額約56億ドル"
 date: 2026-11-13
-sector: "AIDC / Neocloud"
-summary: "Per CLS on 13 Nov, Samsung is negotiating to buy Modine Manufacturing (market cap about $5.6bn; shares down about 15% since its disappointing 3 Nov results), with a deal possible within weeks, though talks could still fail or draw rival bidders."
+sector: "AI & Data Centres"
+summary: "財聯社が11月13日に報じたところによると、サムスン電子はモディーン・マニュファクチャリング（時価総額約56億ドル、11月3日の期待外れの決算以降、株価は約15%下落）の買収を交渉しており、数週間以内に合意する可能性がある。ただし交渉が決裂したり、対抗する買い手が現れたりする可能性もある。"
 externalUrl: "https://finance.jrj.com.cn/2026/11/13083159124835.shtml"
 lang: ja
 ---
 
-Per CLS on 13 Nov, Samsung is negotiating to buy Modine Manufacturing (market cap about $5.6bn; shares down about 15% since its disappointing 3 Nov results), with a deal possible within weeks, though talks could still fail or draw rival bidders. Daikin, LG Electronics and Vertiv are also competing for data-centre cooling opportunities.
+財聯社が11月13日に報じたところによると、サムスン電子はモディーン・マニュファクチャリング（時価総額約56億ドル、11月3日の期待外れの決算以降、株価は約15%下落）の買収を交渉しており、数週間以内に合意する可能性がある。ただし交渉が決裂したり、対抗する買い手が現れたりする可能性もある。ダイキン工業、LG電子、バーティブもデータセンター冷却の商機を争っている。
 
-**Why it matters:** Cooling is becoming an M&A battleground: a Samsung move on Modine would put it directly against Daikin, LG Electronics and Vertiv in data-centre cooling — a direct read-across for Japan's thermal and AIDC supply names.
+**なぜ重要か：** 冷却はM&Aの主戦場になりつつある。サムスン電子がモディーンを買収すれば、データセンター冷却でダイキン工業、LG電子、バーティブと正面から競合することになり、日本の熱管理・AIデータセンター関連のサプライヤーにも直接の示唆がある。
 
-Source: CLS （财联社） via JRJ · 13 Nov 2026 09:31 JST — [original article](https://finance.jrj.com.cn/2026/11/13083159124835.shtml)
-
-
-
----
-
-
-
-**据报三星电子洽谈收购数据中心冷却厂商摩丁制造，交易最快数周内达成**
-
-
-
-据财联社11月13日报道，三星电子正洽谈收购摩丁制造（市值约56亿美元，自11月3日业绩令市场失望以来股价已跌约15%），交易最快可能在数周内达成，但谈判仍可能破裂。大金工业、LG电子和维谛技术也在争夺数据中心冷却市场机会。
-
-
-
-冷却正成为并购战场：若三星推进收购摩丁，将与大金工业、LG电子和维谛技术在数据中心冷却领域直接竞争——对日本热管理与AIDC供应链厂商是直接映射。
+出典：財聯社（CLS）、金融界（JRJ）経由・2026年11月13日 9:31（日本時間） — [元記事](https://finance.jrj.com.cn/2026/11/13083159124835.shtml)

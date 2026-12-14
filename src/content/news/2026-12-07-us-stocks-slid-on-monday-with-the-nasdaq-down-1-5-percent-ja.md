@@ -1,20 +1,14 @@
 ---
-title: "US stocks slid on Monday, with the Nasdaq down 1.5%"
+title: "米国株、月曜に下落　ナスダック1.5%安"
 date: 2026-12-07
 sector: "Markets"
-summary: "The S&P 500 fell 0.9% to 7,229.36, the Nasdaq Composite fell 1.5% to 23,829.50 and the Dow fell 0.5% to 50,523.23 in Monday's session tape on 7 December, as Nvidia and Tesla led technology shares lower ahead of the FOMC decision."
+summary: "12月7日月曜の取引で、S&P500は0.9%安の7229.36、ナスダック総合指数は1.5%安の2万3829.50、ダウ平均は0.5%安の5万523.23となった。FOMCの決定を前に、エヌビディアとテスラがハイテク株の下げを主導した。"
 externalUrl: "https://www.opphubamerica.com/explore/major-indices-slide-tech-shares-drop-monday-trade"
 lang: ja
 ---
 
-US stocks slid on Monday 7 December in the session tape: the S&P 500 fell 0.9%, or 67.71 points, to 7,229.36, the Nasdaq Composite fell 1.5%, or 357.28 points, to 23,829.50, and the Dow Jones Industrial Average fell 0.5%, or 237.56 points, to 50,523.23. Nvidia, down more than 7%, and Tesla, down about 11%, led technology lower, and the S&P 500 and Nasdaq 100 fell to one-week lows. Markets priced a quarter-point Fed rate hike at the 8–9 December FOMC as near certain, and the 10-year Treasury yield was about 5.01%. Monday extended Friday's falls, when the S&P 500 closed down 1.5% at 7,297.07 and the Nasdaq down 2.4% at 24,186.78.
+12月7日月曜の米国株は下落した。S&P500は0.9%（67.71ポイント）安の7229.36、ナスダック総合指数は1.5%（357.28ポイント）安の2万3829.50、ダウ工業株30種平均は0.5%（237.56ドル）安の5万523.23だった。7%超下げたエヌビディアと約11%下げたテスラがハイテク株の下げを主導し、S&P500とナスダック100は1週間ぶりの安値をつけた。市場は12月8〜9日のFOMCでの0.25ポイント利上げをほぼ確実と織り込み、10年国債利回りは約5.01%だった。月曜は金曜の下げを引き継いだ。金曜はS&P500が1.5%安の7297.07、ナスダックが2.4%安の2万4186.78で引けていた。
 
-**Why it matters:** Two sessions of index falls carried mainly by Nvidia and Tesla show how concentrated the US market's leadership has become heading into the Fed decision.
+**なぜ重要か：** 主にエヌビディアとテスラによる2日続けての指数下落は、FRBの決定を前に米国市場の主導役がいかに集中しているかを示している。
 
-Source: OppHub America Markets · 7 Dec 2026 — [original article](https://www.opphubamerica.com/explore/major-indices-slide-tech-shares-drop-monday-trade)
-
----
-
-**美国股市周一下跌，纳斯达克指数下跌1.5%**
-
-在12月7日周一的交易中，标普500指数下跌0.9%至7,229.36点，纳斯达克综合指数下跌1.5%至23,829.50点，道琼斯指数下跌0.5%至50,523.23点。Nvidia和特斯拉领跌科技股，市场正等待美联储的决定。
+出典：OppHub America Markets、2026年12月7日 — [元記事](https://www.opphubamerica.com/explore/major-indices-slide-tech-shares-drop-monday-trade)

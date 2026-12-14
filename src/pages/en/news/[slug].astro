@@ -5,18 +5,44 @@ import NewsArticle from '../../../components/NewsArticle.astro';
 import { newsSlug } from '../../../components/labels';
 
 export async function getStaticPaths() {
-  const all = (await getCollection('news', ({ data }) => data.lang === 'en')).sort(
-    (a, b) => b.data.date.valueOf() - a.data.date.valueOf(),
-  );
+  const every = await getCollection('news', ({ data }) => data.lang === 'en');
+  const all = every
+    .filter((e) => !e.data.duplicateOf)
+    .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
   const other = new Set((await getCollection('news', ({ data }) => data.lang === 'ja')).map((e) => newsSlug(e.id)));
-  return all.map((entry, i) => ({
+  const pages = all.map((entry, i) => ({
     params: { slug: newsSlug(entry.id) },
     props: { entry, newer: all[i - 1] ?? null, older: all[i + 1] ?? null, hasOther: other.has(newsSlug(entry.id)) },
   }));
+  // A duplicate keeps its URL and sends readers to the original item.
+  const dups = every
+    .filter((e) => e.data.duplicateOf)
+    .map((entry) => ({
+      params: { slug: newsSlug(entry.id) },
+      props: { entry, newer: null, older: null, hasOther: false },
+    }));
+  return [...pages, ...dups];
 }
 const { entry, newer, older, hasOther } = Astro.props;
 const slug = newsSlug(entry.id);
+const dupOf = entry.data.duplicateOf;
 ---
+
+{
+  dupOf ? (
+    <html lang="en">
+      <head>
+        <meta charset="utf-8" />
+        <title>{entry.data.title}</title>
+        <link rel="canonical" href={`https://jcoreresearch.com/en/news/${dupOf}/`} />
+        <meta name="robots" content="noindex" />
+        <meta http-equiv="refresh" content={`0; url=/en/news/${dupOf}/`} />
+      </head>
+      <body>
+        <a href={`/en/news/${dupOf}/`}>{entry.data.title}</a>
+      </body>
+    </html>
+  ) : (
 
 <Base
   lang="en"
@@ -26,3 +52,5 @@ const slug = newsSlug(entry.id);
 >
   <NewsArticle lang="en" entry={entry} newer={newer} older={older} />
 </Base>
+  )
+}

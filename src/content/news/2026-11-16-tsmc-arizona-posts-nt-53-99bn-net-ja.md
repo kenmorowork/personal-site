@@ -1,30 +1,14 @@
 ---
-title: "TSMC Arizona posts NT$53.99bn net income in 9M 2026 — more than 11× a year earlier; Japan's JASM turns profitable"
+title: "TSMCアリゾナ、2026年1〜9月の純利益は539億9000万台湾ドルと前年の11倍超　日本のJASMは黒字転換"
 date: 2026-11-16
 sector: "Semiconductors"
-summary: "TSMC's Arizona subsidiary earned NT$53.99 billion in the first nine months of 2026, more than 11 times the NT$4.77 billion of a year earlier and the group's most profitable overseas manufacturing unit (H1 NT$36.07bn implies about NT$17.92bn in Q3)."
+summary: "TSMCのアリゾナ子会社は2026年1〜9月に539億9000万台湾ドルの純利益を計上した。前年同期の47億7000万台湾ドルの11倍超で、グループの海外製造拠点の中で最も利益が大きい（上期の360億7000万台湾ドルから逆算すると、第3四半期は約179億2000万台湾ドルとなる）。"
 externalUrl: "https://www.tokenpost.com/news/business/57987"
 lang: ja
 ---
 
-TSMC's Arizona subsidiary earned NT$53.99 billion in the first nine months of 2026, more than 11 times the NT$4.77 billion of a year earlier and the group's most profitable overseas manufacturing unit (H1 NT$36.07bn implies about NT$17.92bn in Q3). Japan's JASM recorded a NT$2.40 billion profit against an NT$8.38 billion loss a year earlier, while Germany's ESMC lost NT$1.08 billion; overseas operations received NT$167.59 billion in government grants across four countries through September. TSMC expects overseas fabs to cut 2026 gross margin by nearly 2 points, widening to 3–4 points in coming years; Arizona fab 2 is installing equipment for volume production in Q3 2027, slightly ahead of schedule.
+TSMCのアリゾナ子会社は2026年1〜9月に539億9000万台湾ドルの純利益を計上した。前年同期の47億7000万台湾ドルの11倍超で、グループの海外製造拠点の中で最も利益が大きい（上期の360億7000万台湾ドルから逆算すると、第3四半期は約179億2000万台湾ドルとなる）。日本のJASMは前年同期の83億8000万台湾ドルの赤字から24億台湾ドルの黒字に転じた一方、ドイツのESMCは10億8000万台湾ドルの赤字だった。海外拠点は9月までに4カ国で計1675億9000万台湾ドルの政府補助金を受け取った。TSMCは海外工場が2026年の売上総利益率を2ポイント近く押し下げ、今後数年はその影響が3〜4ポイントに広がると見込んでいる。アリゾナ第2工場は2027年第3四半期の量産に向けて装置の搬入を進めており、予定よりやや早い。
 
-**Why it matters:** Overseas fabs are no longer a pure margin drag: Arizona's 11x profit jump and JASM's swing to profit change the maths behind TSMC's 3–4 point long-run margin warning.
+**なぜ重要か：** 海外工場はもはや単なる利益率の重荷ではない。アリゾナの利益の11倍増とJASMの黒字転換は、TSMCが長期的な利益率押し下げを3〜4ポイントと警告した計算の前提を変える。
 
-Source: TokenPost · 16 Nov 2026, 10:55 JST — [original article](https://www.tokenpost.com/news/business/57987)
-
-
-
----
-
-
-
-**台积电亚利桑那子公司前三季度净利润539.9亿新台币，同比增逾11倍；日本JASM实现扭亏**
-
-
-
-台积电亚利桑那子公司2026年前三季度净利润达新台币539.9亿元，为上年同期47.7亿元的11倍以上，成为集团最赚钱的海外制造子公司（上半年360.7亿元推算三季度单季约179.2亿元）。日本JASM盈利24.0亿新台币，上年同期为亏损83.8亿元；德国ESMC亏损10.8亿元。海外业务截至9月在四国共获政府补助1675.9亿新台币。台积电预计海外工厂将使2026年毛利率下降近2个百分点，未来数年扩大至3–4个百分点；亚利桑那第二厂正安装设备，计划2027年三季度量产，略早于原计划。
-
-
-
-海外工厂不再只是毛利率拖累：亚利桑那利润增逾11倍、JASM扭亏，正在改写台积电长期3–4个百分点毛利率拖累警告背后的算术。
+出典：TokenPost・2026年11月16日10時55分（日本時間） — [元記事](https://www.tokenpost.com/news/business/57987)

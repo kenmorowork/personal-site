@@ -1,7 +1,7 @@
 ---
 title: "House Foods (2810) sells Ichibanya (7630) to KKR in a ¥168.8bn take-private"
 date: 2026-12-02
-sector: "Consumer & Retail"
+sector: "Consumer & Services"
 summary: "House Foods Group will sell its 51% stake in Ichibanya, operator of the CoCo Ichibanya curry chain, to KKR for about ¥71bn. KKR plans a tender offer at ¥1,250 per share from around late January 2027, valuing the acquisition at about ¥168.8bn, after which Ichibanya is expected to be delisted."
 externalUrl: "https://www.nippon.com/ja/articles/-/58201"
 lang: en

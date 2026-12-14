@@ -1,7 +1,7 @@
 ---
 title: "Texas delayed 18 data centre projects holding 11 GW of demand"
 date: 2026-12-12
-sector: "AI data centres"
+sector: "AI & Data Centres"
 summary: "ERCOT delayed 18 AI-related developments representing 11 GW of power after a state-ordered audit, and the Public Utility Commission of Texas reviews the findings on 17 December 2026. Rowan Digital Infrastructure paused its 400 MW Project Stampede in Temple, part of a $4.2 billion project, because ERCOT's reclassification removed certainty over when it can connect to the grid at full capacity."
 externalUrl: "https://www.bisnow.com/news/national/data-center-development/texas-presses-pause-on-18-data-center-projects-grid-connection-after-audit"
 lang: en
