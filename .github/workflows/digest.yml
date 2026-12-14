@@ -80,6 +80,7 @@ jobs:
           fi
 
       - name: Commit and push
+        id: push
         if: steps.build.outputs.made == 'yes' && !inputs.dry_run
         env:
           DAY: ${{ steps.when.outputs.day }}
@@ -94,7 +95,23 @@ jobs:
           fi
           git commit -m "News digest: ${DAY} ${SLOT}"
           for i in 1 2 3; do
-            git pull --rebase -q origin main && git push origin HEAD:main && exit 0
+            if git pull --rebase -q origin main && git push origin HEAD:main; then
+              echo "pushed=yes" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
             sleep 10
           done
           exit 1
+
+      # Cloudflare does not build commits pushed by this workflow's bot,
+      # so ask it to build through a Deploy Hook kept as a repository secret.
+      - name: Ask Cloudflare to build
+        if: steps.push.outputs.pushed == 'yes'
+        env:
+          HOOK: ${{ secrets.CF_DEPLOY_HOOK }}
+        run: |
+          if [ -z "$HOOK" ]; then
+            echo "::warning::CF_DEPLOY_HOOK is not set, so the site will not update until the next push to main."
+            exit 0
+          fi
+          curl -fsS -X POST "$HOOK" > /dev/null && echo "Build requested."
