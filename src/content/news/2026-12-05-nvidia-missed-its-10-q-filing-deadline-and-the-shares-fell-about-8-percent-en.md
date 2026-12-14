@@ -3,7 +3,7 @@ title: "Nvidia missed its 10-Q filing deadline and the shares fell about 8%"
 date: 2026-12-05
 sector: "Semiconductors"
 summary: "Nvidia was expected to miss Friday's deadline to file its quarterly 10-Q for the period ended 25 October, 40 days after the quarter ended, after reporting results on 17 November without the filing. The shares fell about 7.8% on Friday, the PHLX Semiconductor Index dropped 6.40%, the Nasdaq Composite fell 2.19% and the S&P 500 fell 1.04%."
-externalUrl: "https://www.channelnewsasia.com/business/stocks-slip-nvidia-filing-delay-6603886"
+externalUrl: "https://247wallst.com/investing/2026/12/05/nvidia-delays-its-10-q-and-says-past-internal-control-sign-offs-should-no-longer-be-relied-upon/"
 lang: en
 ---
 
@@ -11,4 +11,4 @@ US stocks dropped on Friday on a report that Nvidia was delaying its quarterly f
 
 **Why it matters:** The delay is about disclosure and controls, not the reported numbers — but for the market's largest AI name, a missing attestation lands in the same week as congressional scrutiny of its China exposure.
 
-Source: Reuters via CNA / Barron's · 4 Dec 2026 — [original article](https://www.channelnewsasia.com/business/stocks-slip-nvidia-filing-delay-6603886)
+Source: 24/7 Wall St · 5 Dec 2026 — [original article](https://247wallst.com/investing/2026/12/05/nvidia-delays-its-10-q-and-says-past-internal-control-sign-offs-should-no-longer-be-relied-upon/)

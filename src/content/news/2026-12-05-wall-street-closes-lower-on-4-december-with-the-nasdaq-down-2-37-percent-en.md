@@ -3,7 +3,7 @@ title: "Wall Street closes lower on 4 December, with the Nasdaq down 2.37% and c
 date: 2026-12-05
 sector: "Markets"
 summary: "US stocks closed lower on Friday 4 December, with the Dow Jones Industrial Average down 0.77% to 50,760.79, the S&P 500 down 1.47% to 7,297.07 and the Nasdaq Composite down 2.37% to 24,186.78. The PHLX Semiconductor Index fell 6.40%, as the November payrolls miss, Nvidia's delayed quarterly filing and the OpenAI revenue report combined in one session."
-externalUrl: "https://www.channelnewsasia.com/business/stocks-slip-nvidia-filing-delay-6603886"
+externalUrl: "https://www.staradvertiser.com/2026/12/04/breaking-news/wall-street-records-sharp-drop-as-nvidia-sparks-fresh-ai-worries/"
 lang: en
 ---
 
@@ -11,4 +11,4 @@ US stocks dropped on Friday 4 December on a report that Nvidia was delaying its 
 
 **Why it matters:** These closing levels are what Monday's Tokyo session opens against — and the decline was led by the semiconductor index, down 6.40%, rather than by the broad market.
 
-Source: Reuters via CNA · 4 Dec 2026 — [original article](https://www.channelnewsasia.com/business/stocks-slip-nvidia-filing-delay-6603886)
+Source: Reuters via Honolulu Star-Advertiser · 4 Dec 2026 — [original article](https://www.staradvertiser.com/2026/12/04/breaking-news/wall-street-records-sharp-drop-as-nvidia-sparks-fresh-ai-worries/)

@@ -3,7 +3,7 @@ title: "エアトランク、日本で約200億ドル・900MWのデータセン�
 date: 2026-12-05
 sector: "AI & Data Centres"
 summary: "エアトランクは日本で約200億ドルを投じ、約900MWのデータセンターを整備する計画である。内訳は大阪で130MW超、首都圏で360MW超、GX地域クラスターでの第1期400MWで、最初の容量は2029年から稼働する。"
-externalUrl: "https://compute.world/brief"
+externalUrl: "https://www.telecomtv.com/content/digital-platforms-services/airtrunk-plans-circa-20bn-for-new-developments-in-japan-under-its-30bn-roadmap-56809/"
 lang: ja
 ---
 
@@ -11,4 +11,4 @@ lang: ja
 
 **なぜ重要か：** 欧州の送電系統運用者が大型の新規接続を停止したのと同じ時期に、日本は900MWのコミットメントを受けている。立地は需要だけでなく、送電網への接続によっても決まりつつある。
 
-出典：エアトランク（compute.world経由）・2026年12月4日 — [元記事](https://compute.world/brief)
+出典：エアトランク（TelecomTV経由）・2026年12月4日 — [元記事](https://www.telecomtv.com/content/digital-platforms-services/airtrunk-plans-circa-20bn-for-new-developments-in-japan-under-its-30bn-roadmap-56809/)
