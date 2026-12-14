@@ -79,7 +79,7 @@ sector):
 
 ### digest — `src/content/digest/YYYY-MM-DD-{am,pm}-<lang>.md`
 
-Morning (about 07:30 JST) and evening (about 18:30 JST) editions of 5-6
+Morning (about 07:15 JST, retried until 08:12) and evening (about 18:15 JST, retried until 19:12) editions of 5-6
 picked news items, each with one line on why it matters. Made by
 `python3 scripts/digest/make_digest.py --date YYYY-MM-DD --slot am|pm`,
 which also draws the link-card picture in `public/og/digest/`. See
