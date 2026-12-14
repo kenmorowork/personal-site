@@ -1,0 +1,100 @@
+# Builds the morning and evening news digest editions and pushes them to main,
+# which deploys the site. Runs at 07:30 and 18:30 JST (GitHub may start it a
+# few minutes late). See docs/NEWS-DIGEST.md.
+name: News digest
+
+on:
+  schedule:
+    - cron: "30 22 * * *"  # 07:30 JST, morning edition
+    - cron: "30 9 * * *"   # 18:30 JST, evening edition
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "Edition day YYYY-MM-DD (JST). Empty = today"
+        required: false
+      slot:
+        description: "am or pm. Empty = from the current JST hour"
+        required: false
+      dry_run:
+        description: "Only print the edition, commit nothing"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: news-digest
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install fonts and Python packages
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq fonts-ipafont-gothic fonts-dejavu-core
+          pip install -q pyyaml pillow
+
+      - name: Pick date and slot
+        id: when
+        env:
+          IN_DATE: ${{ inputs.date }}
+          IN_SLOT: ${{ inputs.slot }}
+        run: |
+          day="${IN_DATE:-$(TZ=Asia/Tokyo date +%F)}"
+          slot="$IN_SLOT"
+          if [ -z "$slot" ]; then
+            hour=$(TZ=Asia/Tokyo date +%-H)
+            if [ "$hour" -lt 12 ]; then slot=am; else slot=pm; fi
+          fi
+          case "$slot" in am|pm) ;; *) echo "bad slot: $slot"; exit 1;; esac
+          echo "day=$day" >> "$GITHUB_OUTPUT"
+          echo "slot=$slot" >> "$GITHUB_OUTPUT"
+          echo "Edition: $day $slot"
+
+      - name: Build the edition
+        id: build
+        env:
+          DAY: ${{ steps.when.outputs.day }}
+          SLOT: ${{ steps.when.outputs.slot }}
+          DRY: ${{ inputs.dry_run && '--dry-run' || '' }}
+        run: |
+          if [ -f "src/content/digest/${DAY}-${SLOT}-ja.md" ] && [ -z "$DRY" ]; then
+            echo "Edition ${DAY}-${SLOT} already exists; nothing to do."
+            echo "made=no" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          if python3 scripts/digest/make_digest.py --date "$DAY" --slot "$SLOT" $DRY; then
+            echo "made=yes" >> "$GITHUB_OUTPUT"
+          else
+            echo "::warning::Not enough news for ${DAY} ${SLOT}; no edition this time."
+            echo "made=no" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Commit and push
+        if: steps.build.outputs.made == 'yes' && !inputs.dry_run
+        env:
+          DAY: ${{ steps.when.outputs.day }}
+          SLOT: ${{ steps.when.outputs.slot }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/content/digest public/og/digest
+          if git diff --cached --quiet; then
+            echo "No changes."
+            exit 0
+          fi
+          git commit -m "News digest: ${DAY} ${SLOT}"
+          for i in 1 2 3; do
+            git pull --rebase -q origin main && git push origin HEAD:main && exit 0
+            sleep 10
+          done
+          exit 1
