@@ -38,6 +38,22 @@ ROOT = Path(__file__).resolve().parents[2]
 NEWS = ROOT / "src/content/news"
 DIGEST = ROOT / "src/content/digest"
 OG = ROOT / "public/og/digest"
+SECTORS_TS = ROOT / "src/data/news-sectors.ts"
+
+
+def sector_aliases() -> dict[str, str]:
+    """Read SECTOR_ALIASES from the site's own category list, so a news file
+    with an older spelling ("Services", "Machinery") lands in the same
+    category here as it does on the site."""
+    text = SECTORS_TS.read_text(encoding="utf-8")
+    block = re.search(r"SECTOR_ALIASES[^{]*\{(.*?)\n\};", text, re.S)
+    out = {}
+    for m in re.finditer(r"^\s*(?:'([^']+)'|([^\s:'/][^:]*?)):\s*'([^']+)'", block.group(1) if block else "", re.M):
+        out[(m.group(1) or m.group(2)).strip()] = m.group(3)
+    return out
+
+
+ALIASES = sector_aliases()
 FONT_CANDIDATES = [
     "/usr/share/fonts/opentype/ipafont-gothic/ipag.ttf",
     "/usr/share/fonts/truetype/fonts-japanese-gothic.ttf",
@@ -90,6 +106,8 @@ def load_news():
         m = WHY.get(lang, WHY["en"]).search(body)
         if m:
             why = m.group(1).strip()
+        if fm.get("sector") in ALIASES:
+            fm["sector"] = ALIASES[fm["sector"]]
         items.setdefault(slug, {})[lang] = {**fm, "date": d, "why": why, "slug": slug}
     return items
 
@@ -166,6 +184,33 @@ def pick(news, day: dt.date, slot: str, n: int = 6):
         if len(out) == n:
             break
     return out
+
+
+def explain(news, day: dt.date, slot: str) -> str:
+    """Why each news item in the window was left out, so a short edition
+    never fails without saying what to fix."""
+    used = used_slugs(f"{day.isoformat()}-{slot}")
+    window = {day, day - dt.timedelta(days=1)}
+    lines = []
+    for slug, langs in sorted(news.items()):
+        ja, en = langs.get("ja"), langs.get("en")
+        d = (ja or en or {}).get("date")
+        if d not in window:
+            continue
+        if not ja or not en:
+            why = "missing its " + ("ja" if not ja else "en") + " file"
+        elif ja.get("duplicateOf"):
+            why = "marked duplicateOf"
+        elif slug in used:
+            why = "already in an earlier edition"
+        elif not ja.get("why"):
+            why = "ja file has no **なぜ重要か：** line (is the ja file in Japanese?)"
+        elif not en.get("why"):
+            why = "en file has no **Why it matters:** line"
+        else:
+            why = "candidate"
+        lines.append(f"  {slug}: {why}")
+    return "\n".join(lines) or "  (no news dated on this day or the day before)"
 
 
 def headline_part(t: str, k: int = 40) -> str:
@@ -312,7 +357,10 @@ def main():
     news = load_news()
     slugs = pick(news, day, a.slot)
     if len(slugs) < 3:
-        sys.exit(f"only {len(slugs)} candidates for {day} {a.slot}; nothing written")
+        sys.exit(
+            f"only {len(slugs)} candidates for {day} {a.slot}; nothing written\n"
+            + explain(news, day, a.slot)
+        )
     for lang in ("ja", "en"):
         path, text, fm = write_md(day, a.slot, lang, slugs, news)
         if a.dry_run:

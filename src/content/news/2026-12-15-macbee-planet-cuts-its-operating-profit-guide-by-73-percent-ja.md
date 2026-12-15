@@ -1,20 +1,14 @@
 ---
-title: "Macbee Planet cuts its operating-profit guide by 73% to ¥800 million"
+title: "Macbee Planet、営業利益計画を73%下げ8億円に"
 date: 2026-12-15
 sector: "Consumer & Services"
-summary: "Macbee Planet (7095) reported first-half revenue up 27.1% year on year to ¥14.89 billion but operating profit down 30.4% to ¥603 million after a ¥590 million goodwill impairment. The company cut its full-year revenue guide from ¥51.0 billion to ¥29.7 billion and its operating-profit guide by 73%, from ¥3.0 billion to ¥800 million, as the sold All Ads business leaves the group and one-off costs reach ¥1.29 billion."
+summary: "Macbee Planet（7095）の上期の売上収益は前年同期比27.1%増の148億9000万円だったが、5億9000万円ののれん減損により営業利益は30.4%減の6億300万円となった。売却した「All Ads」事業がグループから外れ、一時費用が12億9000万円に達するため、通期の売上収益計画を510億円から297億円に、営業利益計画を30億円から8億円へ73%引き下げた。"
 externalUrl: "https://finance.yahoo.co.jp/news/detail/359aea6d44d603b9a1d03276aaa99efc1618be43"
 lang: ja
 ---
 
-Excluding one-off costs, the continuing-business outlook is operating profit of ¥2.09 billion, above the prior forecast restated for continuing operations at ¥1.87 billion. Net profit attributable to owners fell 57.6% in the half to ¥474 million, the full-year net guide was cut 56.8% to ¥820 million, and the ¥55 annual dividend was kept.
+一時費用を除いた継続事業ベースの営業利益見通しは20億9000万円で、継続事業ベースに組み替えた前回予想の18億7000万円を上回る。上期の親会社所有者に帰属する当期利益は57.6%減の4億7400万円で、通期の純利益計画は56.8%減の8億2000万円に引き下げた。年間配当55円は維持する。
 
-**Why it matters:** Most of the headline cut is perimeter and one-offs — the continuing business guide, restated, actually rose.
+**なぜ重要か：** 見出しの大幅な下方修正の大半は連結範囲の変更と一時費用によるもので、組み替え後の継続事業の計画はむしろ上がっている。
 
-Source: https://finance.yahoo.co.jp/news/detail/359aea6d44d603b9a1d03276aaa99efc1618be43
-
----
-
-**Macbee Planet将营业利润指引下调73%至8亿日元**
-
-Macbee Planet（7095）上半年营收同比增长27.1%至148.9亿日元，但计提5.9亿日元商誉减值后，营业利润下降30.4%至6.03亿日元。公司将全年营收指引从510亿日元下调至297亿日元，营业利润指引下调73%，从30亿日元降至8亿日元；剔除一次性费用后，持续经营业务的营业利润展望为20.9亿日元。
+出典：[元記事](https://finance.yahoo.co.jp/news/detail/359aea6d44d603b9a1d03276aaa99efc1618be43)

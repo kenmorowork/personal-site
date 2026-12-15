@@ -1,0 +1,30 @@
+# Checks the Japanese news files a push adds or changes. A ja file that is not
+# in Japanese, or has no "なぜ重要か" line, cannot go into a digest edition, so
+# it shows here as a red check on that push instead of as a missing edition
+# hours later. See docs/NEWS-DIGEST.md.
+name: News check
+
+on:
+  push:
+    branches: [main]
+    paths: ["src/content/news/**"]
+  pull_request:
+    paths: ["src/content/news/**"]
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Check the Japanese news files in this change
+        env:
+          BEFORE: ${{ github.event.before || github.event.pull_request.base.sha }}
+          AFTER: ${{ github.sha }}
+        run: |
+          if [ -z "$BEFORE" ] || ! git cat-file -e "$BEFORE" 2>/dev/null; then BEFORE="$AFTER~1"; fi
+          files=$(git diff --name-only --diff-filter=AM "$BEFORE" "$AFTER" -- 'src/content/news/*-ja.md')
+          if [ -z "$files" ]; then echo "No Japanese news files changed."; exit 0; fi
+          python3 scripts/digest/check_news.py $files

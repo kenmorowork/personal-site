@@ -80,11 +80,15 @@ jobs:
             echo "made=no" >> "$GITHUB_OUTPUT"
             exit 0
           fi
+          # A short edition fails the run on purpose: GitHub then emails the
+          # failure, and the log lists every item in the window with the
+          # reason it was left out. A silent skip is how 2026-12-15 pm went
+          # missing (the news was there, but its ja files were in English).
           if python3 scripts/digest/make_digest.py --date "$DAY" --slot "$SLOT" $DRY; then
             echo "made=yes" >> "$GITHUB_OUTPUT"
           else
-            echo "::warning::Not enough news for ${DAY} ${SLOT}; no edition this time."
-            echo "made=no" >> "$GITHUB_OUTPUT"
+            echo "::error::No edition for ${DAY} ${SLOT}: fewer than 3 usable news items. The log above says why each item was left out."
+            exit 1
           fi
 
       - name: Commit and push

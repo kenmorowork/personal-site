@@ -1,20 +1,14 @@
 ---
-title: "All three US indexes fell over 1% on December 14 as chip stocks dropped 3.1%"
+title: "米主要3指数が12月14日にそろって1%超下落　半導体株は3.1%安"
 date: 2026-12-15
 sector: "Markets"
-summary: "All three major US indexes fell over 1% on December 14, 2026: the S&P 500 lost 1.15% to 6,984.58, the Nasdaq Composite lost 1.18% to 23,308.75 and the Dow fell 1.01% to 48,499.55. The Philadelphia semiconductor index dropped 3.07% and Nvidia fell 3.07% to $123.62, its lowest close since May 2025."
+summary: "2026年12月14日の米主要3指数はそろって1%超下げた。S&P500は1.15%安の6984.58、ナスダック総合は1.18%安の2万3308.75、ダウ平均は1.01%安の4万8499.55だった。フィラデルフィア半導体株指数は3.07%下げ、エヌビディアは3.07%安の123.62ドルと2025年5月以来の安値で終えた。"
 externalUrl: "https://www.straitstimes.com/business/companies-markets/us-stocks-close-lower-with-chip-stocks-ai-concerns-linger"
 lang: ja
 ---
 
-Intel fell 5.11%, Qualcomm 4.69% and Meta 4.10%, technology fell about 2% as the weakest S&P 500 sector, and the S&P 500 bank index dropped 2.3%. Anthropic rose 1.3% as its post-IPO quiet period ended, bucking the day's trend.
+インテルは5.11%、クアルコムは4.69%、メタは4.10%下げた。テクノロジーは約2%安とS&P500で最も弱い業種となり、S&P500銀行株指数は2.3%下げた。上場後の沈黙期間が明けたアンソロピックは1.3%上げ、全体の流れに逆らった。
 
-**Why it matters:** The index fell 1% but the chip index fell 3% — the repricing is still concentrated in the AI chain, not the whole market.
+**なぜ重要か：** 指数は1%の下げだったが半導体株指数は3%下げており、見直しはなお市場全体ではなくAI関連に集中している。
 
-Source: https://www.straitstimes.com/business/companies-markets/us-stocks-close-lower-with-chip-stocks-ai-concerns-linger
-
----
-
-**美国三大股指12月14日均跌超1%，芯片股下跌3.1%**
-
-12月14日美国三大股指均下跌超过1%：标普500指数下跌1.15%至6984.58点，纳斯达克综合指数下跌1.18%至23308.75点，道琼斯指数下跌1.01%至48499.55点。费城半导体指数下跌3.07%，英伟达下跌3.07%至123.62美元，为2025年5月以来的最低收盘价。
+出典：[元記事](https://www.straitstimes.com/business/companies-markets/us-stocks-close-lower-with-chip-stocks-ai-concerns-linger)
