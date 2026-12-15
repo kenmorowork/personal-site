@@ -1,20 +1,14 @@
 ---
-title: "GENDA cuts its EBITDA guide by 20% to ¥24 billion as net profit falls 96.2%"
+title: "GENDA、EBITDA計画を20%下げ240億円に　純利益は96.2%減"
 date: 2026-12-15
 sector: "Consumer & Services"
-summary: "GENDA (9166) reported nine-month sales up 34.7% year on year to ¥161.1 billion and operating profit up 5.4% to ¥5.3 billion, but net profit fell 96.2% to ¥79 million. The company cut its full-year adjusted EBITDA guide by 20%, from ¥30.0 billion to ¥24.0 billion, kept the sales guide at ¥215.0 billion and left adjusted net income undetermined pending a possible asset-valuation review."
+summary: "GENDA（9166）の9カ月累計の売上高は前年同期比34.7%増の1611億円、営業利益は5.4%増の53億円だったが、純利益は96.2%減の7900万円だった。通期の調整後EBITDA計画を300億円から240億円へ20%引き下げ、売上高計画は2150億円に据え置いた。調整後純利益は、資産評価の見直しの可能性があるとして未定とした。"
 externalUrl: "https://finance.yahoo.co.jp/news/detail/eb733e3145cb8129a93f7c9c35a3c8d0706c2d38"
 lang: ja
 ---
 
-Domestic amusement was strong, with GiGO monthly sales passing ¥10 billion in a single month for the first time, while North America's mini-location stores recovered less than planned and the segment's quarterly adjusted EBITDA turned to a loss. Nine-month adjusted EBITDA rose 27.0% to ¥18.8 billion.
+国内アミューズメントは好調で、GiGOの月間売上高は初めて単月100億円を超えた。一方、北米のミニロケーション店舗の回復は計画を下回り、同セグメントの四半期の調整後EBITDAは赤字に転じた。9カ月累計の調整後EBITDAは27.0%増の188億円だった。
 
-**Why it matters:** Sales are not the problem — the guide cut is a profit and asset-valuation question concentrated in one overseas business.
+**なぜ重要か：** 売上高は問題ではない。計画の引き下げは、海外の一事業に集中した利益と資産評価の問題だ。
 
-Source: https://finance.yahoo.co.jp/news/detail/eb733e3145cb8129a93f7c9c35a3c8d0706c2d38
-
----
-
-**GENDA将EBITDA指引下调20%至240亿日元，净利润下降96.2%**
-
-GENDA（9166）前三季度销售额同比增长34.7%至1611亿日元，营业利润增长5.4%至53亿日元，但净利润下降96.2%至7900万日元。公司将全年调整后EBITDA指引下调20%，从300亿日元降至240亿日元，销售额指引维持2150亿日元不变，调整后净利润因可能进行资产评估复核而改为未定。
+出典：[元記事](https://finance.yahoo.co.jp/news/detail/eb733e3145cb8129a93f7c9c35a3c8d0706c2d38)

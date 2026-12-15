@@ -1,20 +1,14 @@
 ---
-title: "Nomura Sangyo's net profit rose 43.9% to ¥731 million"
+title: "野村産業、純利益43.9%増の7億3100万円"
 date: 2026-12-15
 sector: "Materials & Chemicals"
-summary: "Nomura Sangyo (7131) reported FY2026/10 net profit of ¥731 million, up 43.9% year on year, on sales up 13.6% to ¥8,075 million and recurring profit up 36.6% to ¥1,029 million. Packaging segment profit rose 37.7% to ¥935 million on price pass-through and strong machinery orders."
+summary: "野村産業（7131）の2026年10月期の純利益は前期比43.9%増の7億3100万円だった。売上高は13.6%増の80億7500万円、経常利益は36.6%増の10億2900万円。包装セグメントの利益は価格転嫁と機械受注の好調で37.7%増の9億3500万円となった。"
 externalUrl: "https://finance.biggo.jp/news/jpx_tdnet_140120261214595941"
 lang: ja
 ---
 
-The FY2027/10 guide is for sales of ¥8,411 million, up 4.2%, and net profit of ¥751 million, up 2.8%, with the annual dividend planned at ¥131, up ¥9 from ¥122. Logistics packaging profit rose 21.2% to ¥89 million.
+2027年10月期は売上高4.2%増の84億1100万円、純利益2.8%増の7億5100万円を計画し、年間配当は122円から9円増の131円を予定する。物流包装の利益は21.2%増の8900万円だった。
 
-**Why it matters:** Profit grew three times as fast as sales because pass-through and machinery mix, not volume alone, carried the year.
+**なぜ重要か：** 利益が売上高の3倍の速さで伸びたのは、数量だけでなく価格転嫁と機械の構成が一年を支えたからだ。
 
-Source: https://finance.biggo.jp/news/jpx_tdnet_140120261214595941
-
----
-
-**野村产业净利润增长43.9%，达7.31亿日元**
-
-野村产业（7131）公布2026年10月期净利润为7.31亿日元，同比增长43.9%，销售额增长13.6%至80.75亿日元，经常利润增长36.6%至10.29亿日元。包装业务利润增长37.7%至9.35亿日元，2027年10月期股息计划为131日元。
+出典：[元記事](https://finance.biggo.jp/news/jpx_tdnet_140120261214595941)

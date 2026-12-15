@@ -1,20 +1,14 @@
 ---
-title: "Japan's industrial machinery orders rose 65.8% to ¥660.5 billion in October"
+title: "10月の産業機械受注は65.8%増の6605億円"
 date: 2026-12-15
 sector: "Machinery"
-summary: "Japan's industrial machinery orders rose 65.8% year on year to ¥660.5 billion in October 2026, with export orders up 125.9% to ¥284.5 billion and domestic orders up 38.0% to ¥375.9 billion. Plant orders alone were ¥106.3 billion across 9 projects."
+summary: "日本の2026年10月の産業機械受注額は前年同月比65.8%増の6605億円だった。外需は125.9%増の2845億円、内需は38.0%増の3759億円。プラント受注だけで9件、1063億円にのぼった。"
 externalUrl: "https://www.nikkei.com/article/DGXZRSP716644_U6A211C2000000/"
 lang: ja
 ---
 
-Domestic non-manufacturing orders rose 110.8% year on year, while metal processing machinery orders rose 350.6% overall and chemical machinery rose 106.6%. Tanks fell 80.7% and plastics machinery fell 7.7%.
+内需のうち非製造業は110.8%増えた。機種別では金属加工機械が350.6%増、化学機械が106.6%増だった一方、タンクは80.7%減、プラスチック加工機械は7.7%減だった。
 
-**Why it matters:** A 65.8% rise led by exports and plant projects is project demand, not a broad small-order recovery.
+**なぜ重要か：** 外需とプラント案件が引っ張った65.8%増であり、小口受注の幅広い回復ではなく案件主導の需要だ。
 
-Source: https://www.nikkei.com/article/DGXZRSP716644_U6A211C2000000/
-
----
-
-**日本10月产业机械订单增长65.8%，达6605亿日元**
-
-日本2026年10月产业机械订单同比增长65.8%，达6605亿日元，其中出口订单增长125.9%至2845亿日元，国内订单增长38.0%至3759亿日元。仅成套设备订单就有9个项目、1063亿日元，金属加工机械整体增长350.6%。
+出典：[元記事](https://www.nikkei.com/article/DGXZRSP716644_U6A211C2000000/)
