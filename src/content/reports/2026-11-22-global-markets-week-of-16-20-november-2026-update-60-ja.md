@@ -9,7 +9,7 @@ externalUrl: "/ja/reports/2026-11-22-global-markets-week-of-16-20-november-2026-
 lang: ja
 ---
 
-A correction week that the volumes did not cause: Nikkei −7.70% to 56,436.65; S&P 500 −8.50% to 6,918.45 (correction, seventh straight fall); Nasdaq −9.88%; TAIEX −17.50%. Yet Nvidia Q3 revenue was $115.8bn (+103% YoY) vs ~$109.1bn consensus with a $130.0bn ±3% Q4 guide, Anthropic raised $81.3bn at $83 in the largest IPO on record, Japan October exports hit a record ¥11.768tn (+20.5%) and September core machinery orders rose +13.4% YoY. **Friday's driver was a Reuters report that the SEC is examining potential Nvidia accounting issues (sources, unproven): the shares fell −13.8% to $125.84, −22.7% on the week**. Full report text is in the Markdown copy weekly-market-report-2026-11-22.md saved alongside this report.
+A correction week that the volumes did not cause: Nikkei −7.70% to 56,436.65; S&P 500 −8.50% to 6,918.45 (correction, seventh straight fall); Nasdaq −9.88%; TAIEX −17.50%. Yet Nvidia Q3 revenue was $115.8bn (+103% YoY) vs ~$109.1bn consensus with a $130.0bn ±3% Q4 guide, Anthropic raised $81.3bn at $83 in the largest IPO on record, Japan October exports hit a record ¥11.768tn (+20.5%) and September core machinery orders rose +13.4% YoY. **Friday's driver was a Reuters report that the SEC is examining potential Nvidia accounting issues (sources, unproven): the shares fell −13.8% to $125.84, −22.7% on the week**.
 
 **Figure 1. Fixed tracker — the week's key prints**
 

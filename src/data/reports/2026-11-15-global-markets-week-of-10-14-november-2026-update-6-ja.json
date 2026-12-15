@@ -113,7 +113,7 @@
       "type": "section",
       "heading": "The week in numbers — rotation, then unwind",
       "level": "section",
-      "html": "<p>The week had two halves. Into Wednesday, semiconductor and AI names were bought: on 11 Nov (US) the SOX rose 5.66% with all 30 constituents up, and CoreWeave gained 24.71% after its print. Tokyo did not follow on 12 Nov — the Nikkei fell 0.70% to 60,819.36 on afternoon selling in chip and AI names (Advantest the largest drag) while TOPIX rose 0.20%, showing the selling was concentrated rather than broad.</p>\n<p><strong>By Friday the trade had reversed. The US close on 13 Nov was Nasdaq -0.91%, SOX -3.4%, AMD -8.8% and Nvidia -2.0%</strong>. Tokyo steadied the same day (Nikkei +0.53% to 61,142.35, TOPIX +0.11%). A full weekly sector matrix for the US, China, Taiwan, Korea and Europe is the standard pack from the next edition; in this test run, the Japan industry snapshot below is shown as the format sample, and weekly moves for the other regions are marked 未取得 rather than estimated.</p>",
+      "html": "<p>The week had two halves. Into Wednesday, semiconductor and AI names were bought: on 11 Nov (US) the SOX rose 5.66% with all 30 constituents up, and CoreWeave gained 24.71% after its print. Tokyo did not follow on 12 Nov — the Nikkei fell 0.70% to 60,819.36 on afternoon selling in chip and AI names (Advantest the largest drag) while TOPIX rose 0.20%, showing the selling was concentrated rather than broad.</p>\n<p><strong>By Friday the trade had reversed. The US close on 13 Nov was Nasdaq -0.91%, SOX -3.4%, AMD -8.8% and Nvidia -2.0%</strong>. Tokyo steadied the same day (Nikkei +0.53% to 61,142.35, TOPIX +0.11%). A full weekly sector matrix for the US, China, Taiwan, Korea and Europe is the standard pack from the next edition; the Japan industry snapshot below shows daily moves, and weekly moves for the other regions are marked 未取得 rather than estimated.</p>",
       "figures": []
     },
     {
@@ -135,7 +135,7 @@
           "id": "f4",
           "number": "Figure 2",
           "titleHtml": "Japan industry performance, latest session (%)",
-          "sourceHtml": "TradingView Japan sector/industry table, retrieved 15 Nov 2026 (latest session). Daily, not weekly, moves — shown as the format sample for the sector pack.",
+          "sourceHtml": "TradingView Japan sector/industry table, retrieved 15 Nov 2026 (latest session). Daily, not weekly, moves.",
           "kind": "image",
           "src": "/report-assets/2026-11-15-global-markets-week-of-10-14-november-2026-update-6/f4.svg",
           "alt": "Japan industry performance, latest session (%)"
@@ -223,7 +223,7 @@
             ],
             [
               "Weekly sector matrix (US/CN/TW/KR/EU)",
-              "未取得 in this test run",
+              "未取得",
               "Standard pack from next edition"
             ]
           ]

@@ -51,7 +51,7 @@ Volumes strong, prices whipsawed: This week's prints confirmed AI data-centre de
 
 The week had two halves. Into Wednesday, semiconductor and AI names were bought: on 11 Nov (US) the SOX rose 5.66% with all 30 constituents up, and CoreWeave gained 24.71% after its print. Tokyo did not follow on 12 Nov — the Nikkei fell 0.70% to 60,819.36 on afternoon selling in chip and AI names (Advantest the largest drag) while TOPIX rose 0.20%, showing the selling was concentrated rather than broad.
 
-**By Friday the trade had reversed. The US close on 13 Nov was Nasdaq -0.91%, SOX -3.4%, AMD -8.8% and Nvidia -2.0%**. Tokyo steadied the same day (Nikkei +0.53% to 61,142.35, TOPIX +0.11%). A full weekly sector matrix for the US, China, Taiwan, Korea and Europe is the standard pack from the next edition; in this test run, the Japan industry snapshot below is shown as the format sample, and weekly moves for the other regions are marked 未取得 rather than estimated.
+**By Friday the trade had reversed. The US close on 13 Nov was Nasdaq -0.91%, SOX -3.4%, AMD -8.8% and Nvidia -2.0%**. Tokyo steadied the same day (Nikkei +0.53% to 61,142.35, TOPIX +0.11%). A full weekly sector matrix for the US, China, Taiwan, Korea and Europe is the standard pack from the next edition; the Japan industry snapshot below shows daily moves, and weekly moves for the other regions are marked 未取得 rather than estimated.
 
 ## Sector and company performance — Japan snapshot
 
@@ -65,7 +65,7 @@ Company-level, the week's defining path was Nvidia's (Figure 3): a -13.1% open o
 
 **Figure 3. Japan industry performance, latest session (%)**
 
-*Source: TradingView Japan sector/industry table, retrieved 15 Nov 2026 (latest session). Daily, not weekly, moves — shown as the format sample for the sector pack.*
+*Source: TradingView Japan sector/industry table, retrieved 15 Nov 2026 (latest session). Daily, not weekly, moves.*
 
 ## Part 2 — Coverage, capex and statistics
 
@@ -101,7 +101,7 @@ GlobalFoundries' Q3 gross margin was a record 31.4% and its 2026 silicon-photoni
 | Foundry utilisation (China) | SMIC 97.3% | Company Q3, 13 Nov |
 | HBM packaging capacity | Samsung plant pulled forward to Jun 2028 | Digitimes, 12 Nov |
 | China AI accelerator share | Domestic makers passed Nvidia; Ascend 28% | Industry data via noon packet, 14 Nov |
-| Weekly sector matrix (US/CN/TW/KR/EU) | 未取得 in this test run | Standard pack from next edition |
+| Weekly sector matrix (US/CN/TW/KR/EU) | 未取得 | Standard pack from next edition |
 
 *Source: Official statistics and company guidance via the daily packets, 10–14 Nov 2026.*
 
