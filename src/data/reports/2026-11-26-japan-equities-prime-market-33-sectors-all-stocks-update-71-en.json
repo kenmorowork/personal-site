@@ -84,7 +84,7 @@
     },
     {
       "leadHtml": "The last three months unwound the AI trade.",
-      "html": "TOPIX −7.5%; Nonferrous Metals −49.7% and Electric Appliances −17.2% (total return), while Insurance +12.6% and Pharmaceutical +14.8% led."
+      "html": "TOPIX −7.5%; Nonferrous Metals −49.6% and Electric Appliances −17.2% (total return), while Insurance +12.6% and Pharmaceutical +14.8% led."
     },
     {
       "leadHtml": "The extremes were single-stock stories.",
@@ -184,7 +184,7 @@
       "type": "section",
       "heading": "2. Sector returns and valuation — dispersion was the story",
       "level": "section",
-      "html": "<p><strong>The 18 months were about dispersion, not direction.</strong> Sector total returns ran from Nonferrous Metals +79.0% to Other Products +4.3%. In Banks, 97% of stocks beat TOPIX and the median stock gained +99.4%. Financials and resources led on earnings; Information &amp; Communication and Machinery lagged in the middle of a capex boom. The last three months flipped the leadership: Insurance (+12.6%) and Pharmaceutical (+14.8%) led, and Nonferrous Metals halved.</p>",
+      "html": "<p><strong>The 18 months were about dispersion, not direction.</strong> Sector total returns ran from Nonferrous Metals +79.0% to Other Products +4.2%. In Banks, 97% of stocks beat TOPIX and the median stock gained +99.4%. Financials and resources led on earnings; Information &amp; Communication and Machinery lagged in the middle of a capex boom. The last three months flipped the leadership: Insurance (+12.6%) and Pharmaceutical (+14.8%) led, and Nonferrous Metals halved.</p>",
       "figures": [
         {
           "id": "f2",
@@ -899,7 +899,7 @@
       "type": "section",
       "heading": "3. EPS versus PER — what actually moved prices",
       "level": "section",
-      "html": "<p><strong>Where EPS did the work, the rise was earned; where PER did it, the rise is now being tested.</strong> Nonferrous Metals rose on an EPS factor of +92.5% with the PER lower. Electric Appliances is the mirror image: EPS factor −13.7%, PER +69.9% — the purest multiple story in the market. Electric Power &amp; Gas (EPS factor −38.0%, PER contribution +83.9 log pts) and Marine Transportation (EPS factor −71.7%, PER contribution +100.2 log pts) show the two forces pulling hard in opposite directions. Contributions are in log points and add to the price change.</p>",
+      "html": "<p><strong>Where EPS did the work, the rise was earned; where PER did it, the rise is now being tested.</strong> Nonferrous Metals rose on an EPS factor of +92.5% with the PER lower. Electric Appliances is the mirror image: EPS factor −13.7%, PER +69.9% — the purest multiple story in the market. Electric Power &amp; Gas (EPS factor −38.0%, PER contribution +83.9 log pts) and Marine Transportation (EPS factor −51.2%, PER contribution +100.2 log pts) show the two forces pulling hard in opposite directions. Contributions are in log points and add to the price change.</p>",
       "figures": [
         {
           "id": "f5",

@@ -394,7 +394,9 @@ const keyData = model.keyData ?? [];
   @media (max-width: 900px) {
     :global(.dark) .rpt-sheet { padding: 26px 20px 24px; }
     .rpt-toc { position: static; }
-    .rpt-grid { grid-template-columns: 1fr; gap: 22px; }
+    .rpt-grid { grid-template-columns: minmax(0, 1fr); gap: 22px; }
+    /* Long unbroken strings wrap on phones; tables keep scrolling in their own box. */
+    .rpt-sheet { overflow-wrap: break-word; }
     .rpt-rail { order: -1; }
     .rpt-company { font-size: 21px; }
     .rpt-headline { font-size: 16.5px; }

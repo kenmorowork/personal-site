@@ -46,7 +46,7 @@ Multiples did the work. Over 18 months TOPIX returned +38.6% including dividends
 - **A re-rating market.** PER expansion (+20.9%) contributed roughly twice the EPS factor (+10.7%) on the Prime weighted average.
 - **Breadth was real; leadership was narrow.** 1,227 of 1,536 stocks rose, but only 560 (36%) beat TOPIX.
 - **Earnings-led winners were the durable ones.** Nonferrous Metals gained +79.0% on an EPS factor of +92.5% with the PER down; the median bank stock gained +99.4%.
-- **The last three months unwound the AI trade.** TOPIX −7.5%; Nonferrous Metals −49.7% and Electric Appliances −17.2% (total return), while Insurance +12.6% and Pharmaceutical +14.8% led.
+- **The last three months unwound the AI trade.** TOPIX −7.5%; Nonferrous Metals −49.6% and Electric Appliances −17.2% (total return), while Insurance +12.6% and Pharmaceutical +14.8% led.
 - **The extremes were single-stock stories.** Kioxia Holdings +887.1% at the top; GMO Internet −87.5% at the bottom.
 
 ## Part 1 — The market frame
@@ -59,7 +59,7 @@ Multiples did the work. Over 18 months TOPIX returned +38.6% including dividends
 
 ## 2. Sector returns and valuation — dispersion was the story
 
-**The 18 months were about dispersion, not direction.** Sector total returns ran from Nonferrous Metals +79.0% to Other Products +4.3%. In Banks, 97% of stocks beat TOPIX and the median stock gained +99.4%. Financials and resources led on earnings; Information & Communication and Machinery lagged in the middle of a capex boom. The last three months flipped the leadership: Insurance (+12.6%) and Pharmaceutical (+14.8%) led, and Nonferrous Metals halved.
+**The 18 months were about dispersion, not direction.** Sector total returns ran from Nonferrous Metals +79.0% to Other Products +4.2%. In Banks, 97% of stocks beat TOPIX and the median stock gained +99.4%. Financials and resources led on earnings; Information & Communication and Machinery lagged in the middle of a capex boom. The last three months flipped the leadership: Insurance (+12.6%) and Pharmaceutical (+14.8%) led, and Nonferrous Metals halved.
 
 **Figure 2. Sector excess return — 18M (bars) and last 3M (dots) vs TOPIX (pp)**
 
@@ -147,7 +147,7 @@ Multiples did the work. Over 18 months TOPIX returned +38.6% including dividends
 
 ## 3. EPS versus PER — what actually moved prices
 
-**Where EPS did the work, the rise was earned; where PER did it, the rise is now being tested.** Nonferrous Metals rose on an EPS factor of +92.5% with the PER lower. Electric Appliances is the mirror image: EPS factor −13.7%, PER +69.9% — the purest multiple story in the market. Electric Power & Gas (EPS factor −38.0%, PER contribution +83.9 log pts) and Marine Transportation (EPS factor −71.7%, PER contribution +100.2 log pts) show the two forces pulling hard in opposite directions. Contributions are in log points and add to the price change.
+**Where EPS did the work, the rise was earned; where PER did it, the rise is now being tested.** Nonferrous Metals rose on an EPS factor of +92.5% with the PER lower. Electric Appliances is the mirror image: EPS factor −13.7%, PER +69.9% — the purest multiple story in the market. Electric Power & Gas (EPS factor −38.0%, PER contribution +83.9 log pts) and Marine Transportation (EPS factor −51.2%, PER contribution +100.2 log pts) show the two forces pulling hard in opposite directions. Contributions are in log points and add to the price change.
 
 **Figure 5. EPS / PER decomposition — all 33 sectors (log points)**
 
