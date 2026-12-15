@@ -1,13 +1,23 @@
 # Builds the morning and evening news digest editions and pushes them to main,
 # which deploys the site. See docs/NEWS-DIGEST.md.
 #
-# GitHub often starts scheduled runs late, and sometimes skips one (the first
-# 07:30 run on 2026-12-15 had not started 27 minutes later). So each edition is
-# tried three times, at minutes off the busy :00 and :30 marks. A try finds the
-# edition already made and stops, so only the first one that runs does work.
+# GitHub's scheduled runs are unreliable for this repository: on 2026-12-15
+# only one of nine scheduled tries started at all. Push events, by contrast,
+# start within seconds. So the main trigger is a push to main:
+#   - Muse pushes the morning news around 06:20 JST and the daily price
+#     refresh around 18:05 JST, which builds the edition right away;
+#   - Muse also pushes an empty "Digest tick" commit at 07:14 and 18:14 JST
+#     when the edition is still missing (see docs/NEWS-DIGEST.md);
+#   - any other push inside a slot's window does the same.
+# A push only builds inside a window (morning 06:00-11:59, evening 18:00-23:59
+# JST) and only while that edition is missing. The schedule below stays as a
+# backup. A try that finds the edition already made changes nothing, so extra
+# triggers never duplicate or overwrite an edition.
 name: News digest
 
 on:
+  push:
+    branches: [main]
   schedule:
     - cron: "12 22 * * *"  # 07:12 JST, morning edition
     - cron: "42 22 * * *"  # 07:42 JST, morning retry
@@ -56,20 +66,33 @@ jobs:
         env:
           IN_DATE: ${{ inputs.date }}
           IN_SLOT: ${{ inputs.slot }}
+          EVENT: ${{ github.event_name }}
         run: |
           day="${IN_DATE:-$(TZ=Asia/Tokyo date +%F)}"
           slot="$IN_SLOT"
-          if [ -z "$slot" ]; then
-            hour=$(TZ=Asia/Tokyo date +%-H)
+          hour=$(TZ=Asia/Tokyo date +%-H)
+          if [ "$EVENT" = "push" ]; then
+            # A push builds only inside a slot's window, and only while that
+            # edition is missing; otherwise the run ends quietly.
+            if [ "$hour" -ge 6 ] && [ "$hour" -lt 12 ]; then slot=am
+            elif [ "$hour" -ge 18 ]; then slot=pm
+            else
+              echo "Push outside the 06-12 and 18-24 JST windows; nothing to do."
+              echo "go=no" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+          elif [ -z "$slot" ]; then
             if [ "$hour" -lt 12 ]; then slot=am; else slot=pm; fi
           fi
           case "$slot" in am|pm) ;; *) echo "bad slot: $slot"; exit 1;; esac
+          echo "go=yes" >> "$GITHUB_OUTPUT"
           echo "day=$day" >> "$GITHUB_OUTPUT"
           echo "slot=$slot" >> "$GITHUB_OUTPUT"
-          echo "Edition: $day $slot"
+          echo "Edition: $day $slot (trigger: $EVENT)"
 
       - name: Build the edition
         id: build
+        if: steps.when.outputs.go == 'yes'
         env:
           DAY: ${{ steps.when.outputs.day }}
           SLOT: ${{ steps.when.outputs.slot }}
