@@ -1,0 +1,14 @@
+---
+title: "Marumae's September–November operating profit rises 158.8% to ¥1.76 billion on record chip-parts sales; full-year forecast kept"
+date: 2026-12-25
+sector: "Semiconductors"
+summary: "Marumae (6264), a Kagoshima-based maker of vacuum parts for semiconductor and flat-panel equipment, reported sales up 67.1% to ¥7.09 billion and operating profit up 158.8% to ¥1.76 billion for September–November 2026, with the operating margin widening to 24.8% from 16.0%, as chip-related sales and orders set quarterly records and demand at its KMAC aluminium unit far exceeded capacity. The company kept its full-year forecast for the year to August 2027 at sales of ¥28 billion, operating profit of ¥6.5 billion and net profit of ¥4.2 billion, while saying profit is tracking above plan."
+externalUrl: "https://tokyobrief.com/articles/marumae-profit-ahead-of-plan-forecast-unchanged"
+lang: en
+---
+
+Marumae (6264), a Kagoshima-based maker of vacuum parts for semiconductor and flat-panel equipment, reported sales of ¥7.09 billion for September to November 2026, up 67.1% year on year, and operating profit of ¥1.76 billion, up 158.8% from ¥679 million, with the operating margin widening to 24.8% from 16.0%. The quarterly statements have not been reviewed by an auditor. Chipmaking-equipment precision parts sales rose 65.3% to ¥2.50 billion, flat-panel-equipment precision parts rose 135.5% to ¥482 million, IT equipment materials at the KMAC aluminium subsidiary rose 38.5% to ¥1.24 billion, and chip-equipment components at KMAC rose 190.7% to ¥1.17 billion. Segment profit rose 186.3% to ¥947 million in precision parts and 128.3% to ¥799 million at KMAC, after goodwill amortisation. Chip-related sales and orders in precision parts both set quarterly records, and at KMAC demand for chip-equipment components far exceeded capacity, with vacuum chamber sales at a record and delivery delays against customer requests continuing. Management cited AI data-centre demand continuing since early 2026 and investment in NAND memory starting to move. On 1 September, Marumae bought ULVAC Techno's aluminium surface-treatment business at the Izumi plant for ¥397 million in cash, creating ¥264 million of goodwill to be amortised over 10 years. The company kept the full-year forecast published on 9 October: sales of ¥28 billion, operating profit of ¥6.5 billion and net profit of ¥4.2 billion for the year to August 2027, with first-half targets of ¥13.8 billion in sales and ¥3.1 billion in operating profit, while saying profit is tracking above plan as price increases take effect.
+
+**Why it matters:** Marumae is a small-cap read on the same AI data-centre and NAND capital-spending chain behind the larger equipment names, and its constraint is stated as capacity rather than demand, which makes the first-half result and any forecast revision the next test.
+
+Source: https://tokyobrief.com/articles/marumae-profit-ahead-of-plan-forecast-unchanged
