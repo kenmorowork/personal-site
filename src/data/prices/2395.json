@@ -5,7 +5,7 @@
  "source": "Yahoo Finance",
  "frequency": "daily closes",
  "from": "2025-12-24",
- "to": "2026-12-23",
+ "to": "2026-12-24",
  "closes": [
   {
    "time": "2025-12-24",
@@ -974,6 +974,10 @@
   {
    "time": "2026-12-23",
    "value": 813.0
+  },
+  {
+   "time": "2026-12-24",
+   "value": 807.0
   }
  ]
 }
