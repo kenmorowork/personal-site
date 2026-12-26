@@ -1,0 +1,14 @@
+---
+title: "New York enacts the Responsible Data Center Development Act, extending the hyperscale moratorium through 2027 and ending tax breaks at 20 MW"
+date: 2026-12-24
+sector: "AI & Data Centres"
+summary: "New York Governor Kathy Hochul signed the Responsible Data Center Development Act on Wednesday 23 December 2026, her office announced on Thursday, putting the state's July 2026 moratorium into statute, lowering the hyperscale threshold from 50 MW to 36 MW and extending the freeze by six months after the state's environmental survey, which sponsors describe as running through the end of 2027. Facilities of 20 MW or more lose state sales tax breaks and discounted hydropower and must procure at least 70% renewable energy by 2040, while projects of 36 MW or more must contribute at least $1 million per megawatt to a community investment fund and agree community benefits before permits are issued."
+externalUrl: "https://www.governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law"
+lang: en
+---
+
+New York Governor Kathy Hochul signed the Responsible Data Center Development Act (S.10642/A.11560) late on Wednesday 23 December 2026, after chapter-amendment negotiations that ran to the deadline, and her office announced the signing on 24 December, calling it the nation's strongest data centre protections. The law codifies the first-in-nation statewide moratorium Hochul established by executive order in July 2026, then covering 50 MW or more: the hyperscale threshold is lowered to 36 MW or more, and the moratorium is extended by an additional six months taking effect after completion of the ongoing General Environmental Impact Survey, which both sponsors describe as running through the end of 2027. For facilities of 20 MW or more, at least 70% of energy must be procured from renewable sources by 2040, state sales tax breaks end, and discounted hydropower and financial incentives from the New York Power Authority no longer apply. For facilities of 36 MW or more, community notice, at least two public hearings in each host community and a legally binding community-benefits agreement are required before permits, and hyperscale projects must contribute at least $1 million per megawatt of power usage to a community investment fund. The governor signed with an approval memo, so the negotiated chapter amendments still need a legislative vote in January 2027.
+
+**Why it matters:** This is the enacted-law stage of the July 2026 New York moratorium already tracked on the site, and its two-tier costing template — a 70% renewable share by 2040, $1 million per megawatt for host communities and no tax breaks at 20 MW — is a benchmark other US states' data centre bills can be measured against.
+
+Source: https://www.governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law
