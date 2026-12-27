@@ -1,0 +1,14 @@
+---
+title: "Nitto Denko completes its purchase of Sharp's Hisai factory for about $140 million, making it the core site for thin chip-mounting substrates within a $265 million investment"
+date: 2026-12-24
+sector: "Semiconductors"
+summary: "Nitto Denko (6988) announced on Thursday 24 December 2026 that it had completed the acquisition of the land, buildings and other assets of Sharp's (6753) Hisai factory in Tsu, Mie Prefecture, under a purchase agreement signed on 12 November 2026, SemiMap's daily semiconductor news reported. The site becomes the core production base for the company's new thin substrates for semiconductor chip mounting. Total investment is about $265 million, of which the acquisition accounts for about $140 million, just over half. Equipment will be brought in in stages from the second half of fiscal 2027 and mass production is aimed at fiscal 2029; the company targets sales of at least $221 million from this business in fiscal 2030, within a semiconductor business target of at least $631 million of revenue at an operating margin of at least 30%."
+externalUrl: "https://semimap.ai/en/site/semiconductor-news-db/2026-12-25-0482/"
+lang: en
+---
+
+Nitto Denko (6988) announced on Thursday 24 December 2026 that it had completed the acquisition of the land, buildings and other assets of the Hisai factory of Sharp (6753) in Tsu, Mie Prefecture, under the purchase agreement signed on 12 November 2026, according to SemiMap's daily semiconductor news of 25 December. The factory will serve as the core production site for Nitto Denko's new business in thin substrates for semiconductor chip mounting. Total investment is approximately $265 million, including approximately $140 million of acquisition costs — just over half of the total — with buying an existing factory removing the time needed to construct new buildings. The company plans to bring equipment online in stages starting in the second half of fiscal 2027 and aims to begin mass production in fiscal 2029. It targets sales of at least $221 million from this business in fiscal 2030, just over one-third of its target for the semiconductor business as a whole of at least $631 million of revenue and an operating margin of at least 30% in the same year. The thin substrates use the company's thin-film deposition and circuit patterning technologies, and the company cites a thin profile, fine interconnects, reduced warpage and competitive mass production costs; it will initially target semiconductor devices for high-end smartphones as it commercialises the substrates.
+
+**Why it matters:** A materials maker buying a finished Sharp plant rather than building one sets the timetable — equipment from the second half of fiscal 2027, mass production in fiscal 2029 — for a new Japanese entrant in chip-mounting substrates, against the fiscal 2030 targets it has now published.
+
+Source: https://semimap.ai/en/site/semiconductor-news-db/2026-12-25-0482/
