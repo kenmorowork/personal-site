@@ -1,0 +1,14 @@
+---
+title: "Xcel Energy signs a 20-year power deal with an unnamed hyperscaler backed by about 4,400 MW of new generation and roughly $8 billion of investment"
+date: 2027-01-01
+sector: "Power & Energy"
+summary: "Xcel Energy entered into a 20-year electric service agreement in December 2026 with a hyperscaler for a data centre supported by approximately 4,400 MW of new generation resources — 3,000 MW company-owned and 1,400 MW from power purchase agreements — with an incremental capital investment of approximately $8 billion, the company disclosed in a Form 8-K filed with the US Securities and Exchange Commission on 31 December 2026. The site customer will be responsible for the incremental costs of serving its new load for the duration of the agreement, and regulatory filings seeking approval are expected in 2027."
+externalUrl: "https://www.sec.gov/Archives/edgar/data/72903/000007290326000195/xel-20261230.htm"
+lang: en
+---
+
+Xcel Energy entered into a 20-year electric service agreement with a hyperscaler in December 2026 for a data centre supported by approximately 4,400 MW of new generation resources, the company disclosed in a Form 8-K filed with the US Securities and Exchange Commission on 31 December 2026, with a date of earliest event reported of 30 December 2026. Of the new generation, 3,000 MW will be company-owned and 1,400 MW will come from power purchase agreements, and the incremental capital investment is approximately $8 billion. Under the agreement, the site customer will be responsible for the incremental costs associated with serving its new load for the duration of the agreement, with relevant credit protections, consistent with applicable regulatory requirements. The regulatory filings seeking approval of the electric service agreement and the associated generation resources are expected in 2027. The filing, made under Item 7.01, Regulation FD Disclosure, does not name the hyperscaler, the state or site, the generation types, the data centre's own load in megawatts, or a date for service to begin; the 4,400 MW figure is generation capacity, not the data centre's consumption. In a parallel disclosure, NRG Energy said on 30 December that it would supply about 1 GW of power to a cloud and AI hyperscaler in Texas, supporting a planned $3.2 billion power generation project. Xcel had previously, in November, set out plans to spend $7 billion through 2031 to serve contracted data centres.
+
+**Why it matters:** A single unnamed hyperscaler contract now carries about 4,400 MW of new generation and roughly $8 billion of utility investment, with the customer bearing the incremental costs — the generation-side scale against which transformer and heavy electrical equipment demand for AI data centres is contracted, ahead of the 2027 regulatory filings that should name the site and the load.
+
+Source: https://www.sec.gov/Archives/edgar/data/72903/000007290326000195/xel-20261230.htm
