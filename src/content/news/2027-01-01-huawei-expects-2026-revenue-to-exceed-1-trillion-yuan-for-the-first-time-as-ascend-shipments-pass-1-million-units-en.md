@@ -1,0 +1,14 @@
+---
+title: "Huawei expects 2026 revenue to exceed 1 trillion yuan for the first time, as Ascend shipments pass 1 million units and suppliers are told to prepare for more than 2 million in 2027"
+date: 2027-01-01
+sector: "China & Taiwan"
+summary: "Huawei expects its 2026 revenue to exceed 1 trillion yuan (about $150 billion) for the first time, at least 13.5% above 880.9 billion yuan in 2025, rotating chairman Eric Xu said in the company's New Year message on 30 December 2026; the figure is an unaudited company estimate and no profit was given. Xu told a supplier conference on 11 December that Ascend AI chip shipments exceeded 1 million units in 2026, beating the company's initial forecast, and suppliers have reportedly been told to prepare for more than 2 million units in 2027. Audited figures are due in the annual report around the end of March 2027."
+externalUrl: "https://www.scmp.com/tech/article/3379754/annual-letter-huawei-vows-bet-big-ai-computing-infrastructure-next-year?module=topic_widget&pgtype=article"
+lang: en
+---
+
+Huawei expects its 2026 revenue to exceed 1 trillion yuan, about $150 billion, for the first time and to a record, rotating chairman Eric Xu Zhijun said in the company's New Year message on 30 December 2026, the South China Morning Post reported. Against 880.9 billion yuan in 2025 that is growth of at least 13.5%. The figure is an unaudited company estimate, no profit figure was given, and audited results are due in the annual report around the end of March 2027. At Huawei's Global Core Supply Partner Conference on 11 December, Xu said shipments of its Ascend AI chips exceeded 1 million units in 2026, beating the company's initial forecast, and that shipments could grow tenfold over the next five years; suppliers have reportedly been told to prepare for more than 2 million units in 2027, which is planning guidance to suppliers rather than a company forecast. The Ascend 950 series has begun serving internet companies and model developers at scale. Xu said Huawei would concentrate its limited resources in 2027 on artificial intelligence computing infrastructure, building AI factories and clearing supply bottlenecks, and warned that geopolitical uncertainty would keep supplies of advanced manufacturing processes, semiconductor equipment and materials tight for an extended period. The message also listed 600,000 5G-A sites built with carriers serving 180 million users, and more than 100 million HarmonyOS phones, tablets and PCs.
+
+**Why it matters:** The 1 million Ascend units shipped in 2026 and the more-than-2-million preparation figure for 2027 are the supply-side reference numbers for how far China's domestic AI compute can substitute for the chips the new United States export law, in force from 1 January 2027, bars from licence.
+
+Source: https://www.scmp.com/tech/article/3379754/annual-letter-huawei-vows-bet-big-ai-computing-infrastructure-next-year?module=topic_widget&pgtype=article
